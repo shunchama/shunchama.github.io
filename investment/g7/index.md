@@ -2,7 +2,7 @@
 layout: default
 title: G7の財政状況
 parent: 投資情報
-nav_order: 24
+nav_order: 4
 has_children: true
 date: 2026-11-28
 ---

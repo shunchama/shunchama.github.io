@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 地理
-nav_order: 3
+nav_order: 4
 has_children: true # 今後この下に記事を増やすならこれが必要
 ---
 
@@ -9,17 +9,25 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 
 ## カテゴリ
 
+### ゲーム
+
 - [国旗覚えゲーム](./dev/flag-master.html)
 - [中華人民共和国 地名暗記ゲーム](./dev/china-map-master.html)
-- [主要国のGDP推移](./gdp/index.md)
+
+### 攻略
+
 - [GeoGuessr ヨーロッパ攻略](./geoguessr/europe/index.md)
+
+### データ
+
+- [主要国のGDP推移](./gdp/index.md)
+- [PPP vs. GDP](./md/ppp-vs-gdp.md) 2026-02-16
+
+### 準備中
+
 - [知識(準備中)](#)
 - [QGIS(準備中)](#)
 - [日記(準備中)](#)
-
-## 単発
-
-- [PPP vs. GDP](./md/ppp-vs-gdp.md) 2026-02-16
 
 ---
 

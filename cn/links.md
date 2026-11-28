@@ -2,7 +2,7 @@
 layout: default
 title: 中国政府関連リンク集
 parent: 中国
-nav_order: 15
+nav_order: 10
 date: 2026-11-28
 ---
 

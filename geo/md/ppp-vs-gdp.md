@@ -2,7 +2,7 @@
 layout: default
 title: PPP vs. GDP
 parent: 地理
-nav_order: 1
+nav_order: 2
 date: 2026-02-16
 ---
 

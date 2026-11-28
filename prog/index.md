@@ -1,7 +1,7 @@
 ---
 layout: default
 title: プログラミング
-nav_order: 4
+nav_order: 12
 has_children: true # 今後この下に記事を増やすならこれが必要
 ---
 

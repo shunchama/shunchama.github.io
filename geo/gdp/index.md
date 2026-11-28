@@ -2,7 +2,7 @@
 layout: default
 title: 主要国のGDP推移
 parent: 地理
-nav_order: 2
+nav_order: 1
 has_children: true
 date: 2026-11-28
 ---

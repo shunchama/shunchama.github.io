@@ -2,7 +2,7 @@
 layout: default
 title: 中国基礎知識
 parent: 中国
-nav_order: 10
+nav_order: 2
 has_children: true
 date: 2026-11-26
 ---

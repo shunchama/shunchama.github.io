@@ -9,16 +9,24 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 
 ## カテゴリ
 
+### 市場・日々の情報
+
 - [市場の振り返り](./report/index.md)
 - [信用貸借銘柄](./lending/index.md)
 - [投資ダッシュボード（市場クロック・指標カウントダウン・ニュース）](./dashboard/index.md)
 - [マーケットビューア（別サイト）](https://shunchama.github.io/market_viewer/index.html){:target="_blank" rel="noopener"}
-- [S&Pの格付け](./sp/index.md)
+- [投資日記(準備中)](#)
+
+### 財政・国債
+
+- [G7の財政状況](./g7/index.md)：日本・米国・ドイツ・英国・フランス・イタリア・カナダ
 - [フランスの財政難](./france/index.md)
 - [日本国債の保有者別割合](./jgb/index.md)
 - [主要国の国債保有者](./bond-holders/index.md)
-- [G7の財政状況](./g7/index.md)
-- [投資日記(準備中)](#)
+
+### 格付け
+
+- [S&Pの格付け](./sp/index.md)：記号の見方、主要国の推移
 
 ---
 

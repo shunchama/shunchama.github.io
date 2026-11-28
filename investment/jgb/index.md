@@ -2,7 +2,7 @@
 layout: default
 title: 日本国債の保有者別割合
 parent: 投資情報
-nav_order: 22
+nav_order: 6
 has_children: true
 date: 2026-11-28
 ---

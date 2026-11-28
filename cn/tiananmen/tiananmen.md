@@ -2,7 +2,7 @@
 layout: default
 title: 天安門事件
 parent: 中国
-nav_order: 1
+nav_order: 4
 date: 2026-02-18
 ---
 

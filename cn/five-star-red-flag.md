@@ -2,7 +2,7 @@
 layout: default
 title: 五星紅旗
 parent: 中国
-nav_order: 14
+nav_order: 8
 date: 2026-11-28
 ---
 

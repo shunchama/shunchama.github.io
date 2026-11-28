@@ -2,7 +2,7 @@
 layout: default
 title: 禁止ワード
 parent: 中国
-nav_order: 2
+nav_order: 5
 date: 2026-02-20
 ---
 

@@ -2,7 +2,7 @@
 layout: default
 title: 主要国の国債保有者
 parent: 投資情報
-nav_order: 23
+nav_order: 7
 has_children: true
 date: 2026-11-28
 ---

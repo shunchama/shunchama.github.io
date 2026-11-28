@@ -2,7 +2,7 @@
 layout: default
 title: S&Pの格付け
 parent: 投資情報
-nav_order: 20
+nav_order: 8
 has_children: true
 date: 2026-11-28
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: 情報統制
 parent: 中国
-nav_order: 3
+nav_order: 6
 date: 2026-02-20
 ---
 

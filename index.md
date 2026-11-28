@@ -39,19 +39,25 @@ nav_order: 1
 
 <h2 class="hp-bar">メニュー</h2>
 <table class="hp-table">
-  <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a></td></tr>
-  <tr><th><a href="{{ '/geo/' | relative_url }}">地理</a></th><td class="hp-sub">国旗・地図クイズ、各国データ</td></tr>
-  <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub">アルゴリズム、C / Java リファレンス</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 経済・投資</td></tr>
+  <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="{{ '/investment/g7/' | relative_url }}">G7の財政状況</a>、国債の保有者、S&amp;Pの格付け、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a></td></tr>
   <tr><th><a href="{{ '/statistics/' | relative_url }}">統計</a></th><td class="hp-sub">金融工学</td></tr>
-  <tr><th><a href="{{ '/cn/' | relative_url }}">中国</a></th><td class="hp-sub"><a href="{{ '/cn/news.html' | relative_url }}">ニュース</a>、ネット事情、歴史</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 地理</td></tr>
+  <tr><th><a href="{{ '/geo/' | relative_url }}">地理</a></th><td class="hp-sub">国旗・地図クイズ、GeoGuessr攻略、<a href="{{ '/geo/gdp/' | relative_url }}">主要国のGDP推移</a></td></tr>
+  <tr><td colspan="2" class="hp-group">■ 国際情勢・歴史</td></tr>
+  <tr><th><a href="{{ '/cn/' | relative_url }}">中国</a></th><td class="hp-sub"><a href="{{ '/cn/news.html' | relative_url }}">ニュース</a>、基礎知識、近現代史、天安門事件、記者交換協定、用語集</td></tr>
   <tr><th><a href="{{ '/taiwan/' | relative_url }}">台湾</a></th><td class="hp-sub">台湾の歴史（日本統治時代・民主化など）</td></tr>
-  <tr><th><a href="{{ '/japan/' | relative_url }}">大日本帝国</a></th><td class="hp-sub">明治維新から敗戦まで、評価をめぐる議論</td></tr>
   <tr><th><a href="{{ '/russia/' | relative_url }}">ロシア・ソ連</a></th><td class="hp-sub"><a href="{{ '/russia/soviet/' | relative_url }}">ソ連の歴史</a>、<a href="{{ '/russia/eastern-front/' | relative_url }}">独ソ戦</a>、用語集</td></tr>
   <tr><th><a href="{{ '/ukraine/' | relative_url }}">ウクライナの腐敗問題</a></th><td class="hp-sub">腐敗の実態、改革、戦時下の問題、報道の論点</td></tr>
-  <tr><th><a href="{{ '/defense/' | relative_url }}">日中防衛装備</a></th><td class="hp-sub"><a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、日本の装備、中国の装備</td></tr>
+  <tr><th><a href="{{ '/japan/' | relative_url }}">大日本帝国</a></th><td class="hp-sub">明治維新から敗戦まで、評価をめぐる議論</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 安全保障</td></tr>
+  <tr><th><a href="{{ '/defense/' | relative_url }}">日中防衛装備</a></th><td class="hp-sub"><a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、日本の装備、中国の装備、リンク集</td></tr>
   <tr><th><a href="{{ '/territory/' | relative_url }}">領海・領空</a></th><td class="hp-sub">情報源（海保・統合幕僚監部）、用語の整理</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 技術・ツール</td></tr>
+  <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub">アルゴリズム、C / Java リファレンス</td></tr>
   <tr><th><a href="{{ '/variety/' | relative_url }}">便利ウェブツール</a></th><td class="hp-sub">電気料金計算機</td></tr>
-  <tr><th><a href="{{ '/terms/' | relative_url }}">調べた用語</a></th><td class="hp-sub">気になって調べた言葉</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 用語</td></tr>
+  <tr><th><a href="{{ '/terms/' | relative_url }}">調べた用語</a></th><td class="hp-sub">共和国・連邦、還暦・米寿、定格消費電力など</td></tr>
 </table>
 
 <h2 class="hp-bar">ニュース（自動更新）</h2>

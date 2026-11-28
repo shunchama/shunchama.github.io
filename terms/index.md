@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 調べた用語
-nav_order: 8
+nav_order: 14
 has_children: true # 今後この下に記事を増やすならこれが必要
 ---
 

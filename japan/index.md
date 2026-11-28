@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 大日本帝国
-nav_order: 10
+nav_order: 9
 has_children: true
 ---
 

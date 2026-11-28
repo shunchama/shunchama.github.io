@@ -2,7 +2,7 @@
 layout: default
 title: 日中記者交換協定
 parent: 中国
-nav_order: 13
+nav_order: 7
 has_children: true
 date: 2026-11-27
 ---

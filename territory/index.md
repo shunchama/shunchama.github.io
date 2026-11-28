@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 領海・領空
-nav_order: 13
+nav_order: 11
 has_children: true
 date: 2026-11-28
 ---

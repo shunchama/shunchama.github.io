@@ -2,7 +2,7 @@
 layout: default
 title: フランスの財政難
 parent: 投資情報
-nav_order: 21
+nav_order: 5
 has_children: true
 date: 2026-11-28
 ---

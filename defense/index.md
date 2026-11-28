@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 日中防衛装備
-nav_order: 12
+nav_order: 10
 has_children: true
 date: 2026-11-27
 ---
