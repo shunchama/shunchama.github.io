@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 選択ソート(SelectionSort)
-parent: アルゴリズム
+grand_parent: アルゴリズムとデータ構造
+parent: ソート
 nav_order: 3
 date: 2026-02-19
 ---

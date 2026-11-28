@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 挿入ソート(InsertionSort)
-parent: アルゴリズム
+grand_parent: アルゴリズムとデータ構造
+parent: ソート
 nav_order: 1
 date: 2026-02-18
 ---

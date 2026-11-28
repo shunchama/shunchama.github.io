@@ -1,24 +1,12 @@
 ---
 layout: default
-title: リファレンス
-parent: プログラミング
-nav_order: 1
-has_children: true # 今後この下に記事を増やすならこれが必要
+title: ページ移動（プログラミング）
+nav_exclude: true
 ---
 
-# プログラミング
+# ページを移動しました
 
-## カテゴリ
+このページは、[プログラミング]({{ '/prog/' | relative_url }})に移動しました。自動で移動しない場合は、リンクをクリックしてください。
 
-- [C言語](./c/)
-- [Java](./java/)
-
----
-
-## 最新の記事・更新
-
-- 2026-02-08: サイトを開設しました。
-
----
-
-© 2026 shunchama. Built with GitHub Pages.
+<meta http-equiv="refresh" content="0; url={{ '/prog/' | relative_url }}">
+<script>location.replace("{{ '/prog/' | relative_url }}");</script>

@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 安定ソート(StableSort)
-parent: アルゴリズム
+grand_parent: アルゴリズムとデータ構造
+parent: ソート
 nav_order: 4
 date: 2026-02-19
 ---

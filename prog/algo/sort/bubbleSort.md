@@ -1,7 +1,8 @@
 ---
 layout: default
 title: バブルソート(BubbleSort)
-parent: アルゴリズム
+grand_parent: アルゴリズムとデータ構造
+parent: ソート
 nav_order: 2
 date: 2026-02-18
 ---

@@ -1,21 +1,12 @@
 ---
 layout: default
-title: C言語
-parent: リファレンス
-nav_order: 1
-has_children: true
+title: ページ移動（C言語）
+nav_exclude: true
 ---
 
-## カテゴリ
+# ページを移動しました
 
-- [ファイル操作](./file/)
+このページは、[C言語]({{ '/prog/c/' | relative_url }})に移動しました。自動で移動しない場合は、リンクをクリックしてください。
 
----
-
-## 最新の記事・更新
-
-- 2026-02-08: サイトを開設しました。
-
----
-
-© 2026 shunchama. Built with GitHub Pages.
+<meta http-equiv="refresh" content="0; url={{ '/prog/c/' | relative_url }}">
+<script>location.replace("{{ '/prog/c/' | relative_url }}");</script>
