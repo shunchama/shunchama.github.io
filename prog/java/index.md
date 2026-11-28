@@ -16,6 +16,8 @@ Javaの学習ノートです。**基礎から、中上級のテクニック、�
 - [Java：中上級テクニック](./advanced/)（9ページ）：Streamの応用、`java.util.concurrent`、関数型設計、ジェネリクス、リフレクション、NIOとネットワーク、JVMと性能、設計パターン、落とし穴
 - [Java：ライブラリ紹介](./libs/)（11ページ）：Guava、Apache Commons、**Jackson**、Lombok、**SLF4J／Logback**、**JUnit 5／AssertJ／Mockito**、**JDBC／HikariCP**、Caffeine、picocli、Resilience4j
 
+- [Java：用語集](./glossary.html)（約100語）：**忘れやすい用語**を、分野別にまとめました。迷ったら、まずここへ
+
 ## 関連
 
 - [アルゴリズムとデータ構造](../algo/)（サンプルはC言語）
