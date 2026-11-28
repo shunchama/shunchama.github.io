@@ -10,6 +10,9 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 LLMに答えさせたものがほとんど…
 
 - [定格消費電力](rated_power_consumption.md)
+- [共和国とは](republic.md)
+- [連邦とは](federation.md)
+- [政体と国家構造の違い](polity_structure.md)
 
 ---
 
