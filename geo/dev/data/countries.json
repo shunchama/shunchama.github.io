@@ -1504,20 +1504,20 @@
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Equatorial%20Guinea"
  },
  {
+  "id": "TW",
+  "nameJp": "台湾",
+  "nameEn": "Taiwan",
+  "flag": "flags/tw.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Taiwan"
+ },
+ {
   "id": "CF",
   "nameJp": "中央アフリカ",
   "nameEn": "Central African Republic",
   "flag": "flags/cf.svg",
   "region": "Africa",
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Central%20African%20Republic"
- },
- {
-  "id": "TW",
-  "nameJp": "中華民国",
-  "nameEn": "Taiwan",
-  "flag": "flags/tw.svg",
-  "region": "Asia",
-  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Taiwan"
  },
  {
   "id": "CN",
