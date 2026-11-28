@@ -15,6 +15,7 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 - [マーケットビューア（別サイト）](https://shunchama.github.io/market_viewer/index.html){:target="_blank" rel="noopener"}
 - [S&Pの格付け](./sp/index.md)
 - [フランスの財政難](./france/index.md)
+- [日本国債の保有者別割合](./jgb/index.md)
 - [投資日記(準備中)](#)
 
 ---
