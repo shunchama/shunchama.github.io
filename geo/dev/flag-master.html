@@ -275,27 +275,11 @@
 
       async function loadData() {
         try {
-          const res = await fetch("https://restcountries.com/v3.1/all?fields=name,translations,flags,region,subregion,maps,independent,unMember,cca2");
-          const data = await res.json();
-
-          const filteredData = data.filter(c => 
-            c.independent === true || c.unMember === true || ["TW", "HK", "MO"].includes(c.cca2)
-          );
-
-          allCountries = filteredData.map(c => {
-            let r = c.region;
-            if (c.subregion === "South America") r = "South America";
-            if (["North America", "Central America", "Caribbean"].includes(c.subregion)) r = "North America";
-
-            return {
-              id: c.cca2, // Used for localStorage key
-              nameJp: c.translations.jpn ? c.translations.jpn.common : c.name.common,
-              nameEn: c.name.common,
-              flag: c.flags.png,
-              region: r,
-              mapUrl: c.maps.googleMaps,
-            };
-          }).sort((a, b) => a.nameJp.localeCompare(b.nameJp, "ja"));
+          // 外部APIには依存せず、サイト内に保存したデータを読み込みます（data/countries.json）。
+          // 国旗画像は flags/ 内のSVG（flag-icons, MIT License）です。
+          const res = await fetch("data/countries.json");
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          allCountries = await res.json();
 
           initUI();
           document.getElementById("loading").style.display = "none";

@@ -1,0 +1,1578 @@
+[
+ {
+  "id": "AE",
+  "nameJp": "UAE",
+  "nameEn": "United Arab Emirates",
+  "flag": "flags/ae.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=United%20Arab%20Emirates"
+ },
+ {
+  "id": "IS",
+  "nameJp": "アイスランド",
+  "nameEn": "Iceland",
+  "flag": "flags/is.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iceland"
+ },
+ {
+  "id": "IE",
+  "nameJp": "アイルランド",
+  "nameEn": "Ireland",
+  "flag": "flags/ie.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ireland"
+ },
+ {
+  "id": "AZ",
+  "nameJp": "アゼルバイジャン",
+  "nameEn": "Azerbaijan",
+  "flag": "flags/az.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Azerbaijan"
+ },
+ {
+  "id": "AF",
+  "nameJp": "アフガニスタン",
+  "nameEn": "Afghanistan",
+  "flag": "flags/af.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Afghanistan"
+ },
+ {
+  "id": "US",
+  "nameJp": "アメリカ",
+  "nameEn": "United States",
+  "flag": "flags/us.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=United%20States"
+ },
+ {
+  "id": "DZ",
+  "nameJp": "アルジェリア",
+  "nameEn": "Algeria",
+  "flag": "flags/dz.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Algeria"
+ },
+ {
+  "id": "AR",
+  "nameJp": "アルゼンチン",
+  "nameEn": "Argentina",
+  "flag": "flags/ar.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Argentina"
+ },
+ {
+  "id": "AL",
+  "nameJp": "アルバニア",
+  "nameEn": "Albania",
+  "flag": "flags/al.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Albania"
+ },
+ {
+  "id": "AM",
+  "nameJp": "アルメニア",
+  "nameEn": "Armenia",
+  "flag": "flags/am.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Armenia"
+ },
+ {
+  "id": "AO",
+  "nameJp": "アンゴラ",
+  "nameEn": "Angola",
+  "flag": "flags/ao.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Angola"
+ },
+ {
+  "id": "AG",
+  "nameJp": "アンティグア・バーブーダ",
+  "nameEn": "Antigua and Barbuda",
+  "flag": "flags/ag.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Antigua%20and%20Barbuda"
+ },
+ {
+  "id": "AD",
+  "nameJp": "アンドラ",
+  "nameEn": "Andorra",
+  "flag": "flags/ad.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Andorra"
+ },
+ {
+  "id": "YE",
+  "nameJp": "イエメン",
+  "nameEn": "Yemen",
+  "flag": "flags/ye.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Yemen"
+ },
+ {
+  "id": "GB",
+  "nameJp": "イギリス",
+  "nameEn": "United Kingdom",
+  "flag": "flags/gb.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=United%20Kingdom"
+ },
+ {
+  "id": "IL",
+  "nameJp": "イスラエル",
+  "nameEn": "Israel",
+  "flag": "flags/il.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Israel"
+ },
+ {
+  "id": "IT",
+  "nameJp": "イタリア",
+  "nameEn": "Italy",
+  "flag": "flags/it.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Italy"
+ },
+ {
+  "id": "IQ",
+  "nameJp": "イラク",
+  "nameEn": "Iraq",
+  "flag": "flags/iq.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iraq"
+ },
+ {
+  "id": "IR",
+  "nameJp": "イラン",
+  "nameEn": "Iran",
+  "flag": "flags/ir.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Iran"
+ },
+ {
+  "id": "IN",
+  "nameJp": "インド",
+  "nameEn": "India",
+  "flag": "flags/in.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=India"
+ },
+ {
+  "id": "ID",
+  "nameJp": "インドネシア",
+  "nameEn": "Indonesia",
+  "flag": "flags/id.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Indonesia"
+ },
+ {
+  "id": "UG",
+  "nameJp": "ウガンダ",
+  "nameEn": "Uganda",
+  "flag": "flags/ug.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Uganda"
+ },
+ {
+  "id": "UA",
+  "nameJp": "ウクライナ",
+  "nameEn": "Ukraine",
+  "flag": "flags/ua.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ukraine"
+ },
+ {
+  "id": "UZ",
+  "nameJp": "ウズベキスタン",
+  "nameEn": "Uzbekistan",
+  "flag": "flags/uz.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Uzbekistan"
+ },
+ {
+  "id": "UY",
+  "nameJp": "ウルグアイ",
+  "nameEn": "Uruguay",
+  "flag": "flags/uy.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Uruguay"
+ },
+ {
+  "id": "EC",
+  "nameJp": "エクアドル",
+  "nameEn": "Ecuador",
+  "flag": "flags/ec.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ecuador"
+ },
+ {
+  "id": "EG",
+  "nameJp": "エジプト",
+  "nameEn": "Egypt",
+  "flag": "flags/eg.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Egypt"
+ },
+ {
+  "id": "EE",
+  "nameJp": "エストニア",
+  "nameEn": "Estonia",
+  "flag": "flags/ee.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Estonia"
+ },
+ {
+  "id": "SZ",
+  "nameJp": "エスワティニ",
+  "nameEn": "Eswatini",
+  "flag": "flags/sz.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Eswatini"
+ },
+ {
+  "id": "ET",
+  "nameJp": "エチオピア",
+  "nameEn": "Ethiopia",
+  "flag": "flags/et.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ethiopia"
+ },
+ {
+  "id": "ER",
+  "nameJp": "エリトリア",
+  "nameEn": "Eritrea",
+  "flag": "flags/er.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Eritrea"
+ },
+ {
+  "id": "SV",
+  "nameJp": "エルサルバドル",
+  "nameEn": "El Salvador",
+  "flag": "flags/sv.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Salvador"
+ },
+ {
+  "id": "AU",
+  "nameJp": "オーストラリア",
+  "nameEn": "Australia",
+  "flag": "flags/au.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Australia"
+ },
+ {
+  "id": "AT",
+  "nameJp": "オーストリア",
+  "nameEn": "Austria",
+  "flag": "flags/at.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Austria"
+ },
+ {
+  "id": "OM",
+  "nameJp": "オマーン",
+  "nameEn": "Oman",
+  "flag": "flags/om.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Oman"
+ },
+ {
+  "id": "NL",
+  "nameJp": "オランダ",
+  "nameEn": "Netherlands",
+  "flag": "flags/nl.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Netherlands"
+ },
+ {
+  "id": "GH",
+  "nameJp": "ガーナ",
+  "nameEn": "Ghana",
+  "flag": "flags/gh.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ghana"
+ },
+ {
+  "id": "CV",
+  "nameJp": "カーボベルデ",
+  "nameEn": "Cape Verde",
+  "flag": "flags/cv.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cape%20Verde"
+ },
+ {
+  "id": "GY",
+  "nameJp": "ガイアナ",
+  "nameEn": "Guyana",
+  "flag": "flags/gy.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Guyana"
+ },
+ {
+  "id": "KZ",
+  "nameJp": "カザフスタン",
+  "nameEn": "Kazakhstan",
+  "flag": "flags/kz.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kazakhstan"
+ },
+ {
+  "id": "QA",
+  "nameJp": "カタール",
+  "nameEn": "Qatar",
+  "flag": "flags/qa.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Qatar"
+ },
+ {
+  "id": "CA",
+  "nameJp": "カナダ",
+  "nameEn": "Canada",
+  "flag": "flags/ca.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Canada"
+ },
+ {
+  "id": "GA",
+  "nameJp": "ガボン",
+  "nameEn": "Gabon",
+  "flag": "flags/ga.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gabon"
+ },
+ {
+  "id": "CM",
+  "nameJp": "カメルーン",
+  "nameEn": "Cameroon",
+  "flag": "flags/cm.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cameroon"
+ },
+ {
+  "id": "GM",
+  "nameJp": "ガンビア",
+  "nameEn": "Gambia",
+  "flag": "flags/gm.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gambia"
+ },
+ {
+  "id": "KH",
+  "nameJp": "カンボジア",
+  "nameEn": "Cambodia",
+  "flag": "flags/kh.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cambodia"
+ },
+ {
+  "id": "GN",
+  "nameJp": "ギニア",
+  "nameEn": "Guinea",
+  "flag": "flags/gn.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Guinea"
+ },
+ {
+  "id": "GW",
+  "nameJp": "ギニアビサウ",
+  "nameEn": "Guinea-Bissau",
+  "flag": "flags/gw.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Guinea-Bissau"
+ },
+ {
+  "id": "CY",
+  "nameJp": "キプロス",
+  "nameEn": "Cyprus",
+  "flag": "flags/cy.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cyprus"
+ },
+ {
+  "id": "CU",
+  "nameJp": "キューバ",
+  "nameEn": "Cuba",
+  "flag": "flags/cu.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cuba"
+ },
+ {
+  "id": "GR",
+  "nameJp": "ギリシャ",
+  "nameEn": "Greece",
+  "flag": "flags/gr.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Greece"
+ },
+ {
+  "id": "KI",
+  "nameJp": "キリバス",
+  "nameEn": "Kiribati",
+  "flag": "flags/ki.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kiribati"
+ },
+ {
+  "id": "KG",
+  "nameJp": "キルギス",
+  "nameEn": "Kyrgyzstan",
+  "flag": "flags/kg.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kyrgyzstan"
+ },
+ {
+  "id": "GT",
+  "nameJp": "グアテマラ",
+  "nameEn": "Guatemala",
+  "flag": "flags/gt.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Guatemala"
+ },
+ {
+  "id": "KW",
+  "nameJp": "クウェート",
+  "nameEn": "Kuwait",
+  "flag": "flags/kw.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kuwait"
+ },
+ {
+  "id": "GD",
+  "nameJp": "グレナダ",
+  "nameEn": "Grenada",
+  "flag": "flags/gd.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Grenada"
+ },
+ {
+  "id": "HR",
+  "nameJp": "クロアチア",
+  "nameEn": "Croatia",
+  "flag": "flags/hr.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Croatia"
+ },
+ {
+  "id": "KE",
+  "nameJp": "ケニア",
+  "nameEn": "Kenya",
+  "flag": "flags/ke.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kenya"
+ },
+ {
+  "id": "CI",
+  "nameJp": "コートジボワール",
+  "nameEn": "Ivory Coast",
+  "flag": "flags/ci.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ivory%20Coast"
+ },
+ {
+  "id": "CR",
+  "nameJp": "コスタリカ",
+  "nameEn": "Costa Rica",
+  "flag": "flags/cr.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Costa%20Rica"
+ },
+ {
+  "id": "KM",
+  "nameJp": "コモロ",
+  "nameEn": "Comoros",
+  "flag": "flags/km.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Comoros"
+ },
+ {
+  "id": "CO",
+  "nameJp": "コロンビア",
+  "nameEn": "Colombia",
+  "flag": "flags/co.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Colombia"
+ },
+ {
+  "id": "CG",
+  "nameJp": "コンゴ共和国",
+  "nameEn": "Republic of the Congo",
+  "flag": "flags/cg.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Republic%20of%20the%20Congo"
+ },
+ {
+  "id": "CD",
+  "nameJp": "コンゴ民主共和国",
+  "nameEn": "DR Congo",
+  "flag": "flags/cd.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=DR%20Congo"
+ },
+ {
+  "id": "SA",
+  "nameJp": "サウジアラビア",
+  "nameEn": "Saudi Arabia",
+  "flag": "flags/sa.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saudi%20Arabia"
+ },
+ {
+  "id": "WS",
+  "nameJp": "サモア",
+  "nameEn": "Samoa",
+  "flag": "flags/ws.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Samoa"
+ },
+ {
+  "id": "ST",
+  "nameJp": "サントメ・プリンシペ",
+  "nameEn": "São Tomé and Príncipe",
+  "flag": "flags/st.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=S%C3%A3o%20Tom%C3%A9%20and%20Pr%C3%ADncipe"
+ },
+ {
+  "id": "ZM",
+  "nameJp": "ザンビア",
+  "nameEn": "Zambia",
+  "flag": "flags/zm.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Zambia"
+ },
+ {
+  "id": "SM",
+  "nameJp": "サンマリノ",
+  "nameEn": "San Marino",
+  "flag": "flags/sm.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=San%20Marino"
+ },
+ {
+  "id": "SL",
+  "nameJp": "シエラレオネ",
+  "nameEn": "Sierra Leone",
+  "flag": "flags/sl.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sierra%20Leone"
+ },
+ {
+  "id": "DJ",
+  "nameJp": "ジブチ",
+  "nameEn": "Djibouti",
+  "flag": "flags/dj.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Djibouti"
+ },
+ {
+  "id": "JM",
+  "nameJp": "ジャマイカ",
+  "nameEn": "Jamaica",
+  "flag": "flags/jm.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jamaica"
+ },
+ {
+  "id": "GE",
+  "nameJp": "ジョージア",
+  "nameEn": "Georgia",
+  "flag": "flags/ge.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Georgia"
+ },
+ {
+  "id": "SY",
+  "nameJp": "シリア",
+  "nameEn": "Syria",
+  "flag": "flags/sy.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Syria"
+ },
+ {
+  "id": "SG",
+  "nameJp": "シンガポール",
+  "nameEn": "Singapore",
+  "flag": "flags/sg.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Singapore"
+ },
+ {
+  "id": "ZW",
+  "nameJp": "ジンバブエ",
+  "nameEn": "Zimbabwe",
+  "flag": "flags/zw.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Zimbabwe"
+ },
+ {
+  "id": "CH",
+  "nameJp": "スイス",
+  "nameEn": "Switzerland",
+  "flag": "flags/ch.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Switzerland"
+ },
+ {
+  "id": "SE",
+  "nameJp": "スウェーデン",
+  "nameEn": "Sweden",
+  "flag": "flags/se.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sweden"
+ },
+ {
+  "id": "SD",
+  "nameJp": "スーダン",
+  "nameEn": "Sudan",
+  "flag": "flags/sd.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sudan"
+ },
+ {
+  "id": "ES",
+  "nameJp": "スペイン",
+  "nameEn": "Spain",
+  "flag": "flags/es.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Spain"
+ },
+ {
+  "id": "SR",
+  "nameJp": "スリナム",
+  "nameEn": "Suriname",
+  "flag": "flags/sr.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suriname"
+ },
+ {
+  "id": "LK",
+  "nameJp": "スリランカ",
+  "nameEn": "Sri Lanka",
+  "flag": "flags/lk.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Lanka"
+ },
+ {
+  "id": "SK",
+  "nameJp": "スロバキア",
+  "nameEn": "Slovakia",
+  "flag": "flags/sk.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Slovakia"
+ },
+ {
+  "id": "SI",
+  "nameJp": "スロベニア",
+  "nameEn": "Slovenia",
+  "flag": "flags/si.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Slovenia"
+ },
+ {
+  "id": "SC",
+  "nameJp": "セーシェル",
+  "nameEn": "Seychelles",
+  "flag": "flags/sc.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Seychelles"
+ },
+ {
+  "id": "SN",
+  "nameJp": "セネガル",
+  "nameEn": "Senegal",
+  "flag": "flags/sn.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Senegal"
+ },
+ {
+  "id": "RS",
+  "nameJp": "セルビア",
+  "nameEn": "Serbia",
+  "flag": "flags/rs.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Serbia"
+ },
+ {
+  "id": "KN",
+  "nameJp": "セントキッツ・ネーヴィス連邦",
+  "nameEn": "Saint Kitts and Nevis",
+  "flag": "flags/kn.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saint%20Kitts%20and%20Nevis"
+ },
+ {
+  "id": "VC",
+  "nameJp": "セントビンセント・グレナディーン",
+  "nameEn": "Saint Vincent and the Grenadines",
+  "flag": "flags/vc.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saint%20Vincent%20and%20the%20Grenadines"
+ },
+ {
+  "id": "LC",
+  "nameJp": "セントルシア",
+  "nameEn": "Saint Lucia",
+  "flag": "flags/lc.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Saint%20Lucia"
+ },
+ {
+  "id": "SO",
+  "nameJp": "ソマリア",
+  "nameEn": "Somalia",
+  "flag": "flags/so.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Somalia"
+ },
+ {
+  "id": "SB",
+  "nameJp": "ソロモン諸島",
+  "nameEn": "Solomon Islands",
+  "flag": "flags/sb.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Solomon%20Islands"
+ },
+ {
+  "id": "TH",
+  "nameJp": "タイ",
+  "nameEn": "Thailand",
+  "flag": "flags/th.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Thailand"
+ },
+ {
+  "id": "TJ",
+  "nameJp": "タジキスタン",
+  "nameEn": "Tajikistan",
+  "flag": "flags/tj.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tajikistan"
+ },
+ {
+  "id": "TZ",
+  "nameJp": "タンザニア",
+  "nameEn": "Tanzania",
+  "flag": "flags/tz.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tanzania"
+ },
+ {
+  "id": "CZ",
+  "nameJp": "チェコ",
+  "nameEn": "Czechia",
+  "flag": "flags/cz.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Czechia"
+ },
+ {
+  "id": "TD",
+  "nameJp": "チャド",
+  "nameEn": "Chad",
+  "flag": "flags/td.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chad"
+ },
+ {
+  "id": "TN",
+  "nameJp": "チュニジア",
+  "nameEn": "Tunisia",
+  "flag": "flags/tn.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tunisia"
+ },
+ {
+  "id": "CL",
+  "nameJp": "チリ",
+  "nameEn": "Chile",
+  "flag": "flags/cl.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Chile"
+ },
+ {
+  "id": "TV",
+  "nameJp": "ツバル",
+  "nameEn": "Tuvalu",
+  "flag": "flags/tv.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tuvalu"
+ },
+ {
+  "id": "DK",
+  "nameJp": "デンマーク",
+  "nameEn": "Denmark",
+  "flag": "flags/dk.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Denmark"
+ },
+ {
+  "id": "DE",
+  "nameJp": "ドイツ",
+  "nameEn": "Germany",
+  "flag": "flags/de.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Germany"
+ },
+ {
+  "id": "TG",
+  "nameJp": "トーゴ",
+  "nameEn": "Togo",
+  "flag": "flags/tg.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Togo"
+ },
+ {
+  "id": "DO",
+  "nameJp": "ドミニカ共和国",
+  "nameEn": "Dominican Republic",
+  "flag": "flags/do.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dominican%20Republic"
+ },
+ {
+  "id": "DM",
+  "nameJp": "ドミニカ国",
+  "nameEn": "Dominica",
+  "flag": "flags/dm.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dominica"
+ },
+ {
+  "id": "TT",
+  "nameJp": "トリニダード・トバゴ",
+  "nameEn": "Trinidad and Tobago",
+  "flag": "flags/tt.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Trinidad%20and%20Tobago"
+ },
+ {
+  "id": "TM",
+  "nameJp": "トルクメニスタン",
+  "nameEn": "Turkmenistan",
+  "flag": "flags/tm.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Turkmenistan"
+ },
+ {
+  "id": "TR",
+  "nameJp": "トルコ",
+  "nameEn": "Türkiye",
+  "flag": "flags/tr.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=T%C3%BCrkiye"
+ },
+ {
+  "id": "TO",
+  "nameJp": "トンガ",
+  "nameEn": "Tonga",
+  "flag": "flags/to.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tonga"
+ },
+ {
+  "id": "NG",
+  "nameJp": "ナイジェリア",
+  "nameEn": "Nigeria",
+  "flag": "flags/ng.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nigeria"
+ },
+ {
+  "id": "NR",
+  "nameJp": "ナウル",
+  "nameEn": "Nauru",
+  "flag": "flags/nr.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nauru"
+ },
+ {
+  "id": "NA",
+  "nameJp": "ナミビア",
+  "nameEn": "Namibia",
+  "flag": "flags/na.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Namibia"
+ },
+ {
+  "id": "NI",
+  "nameJp": "ニカラグア",
+  "nameEn": "Nicaragua",
+  "flag": "flags/ni.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nicaragua"
+ },
+ {
+  "id": "NE",
+  "nameJp": "ニジェール",
+  "nameEn": "Niger",
+  "flag": "flags/ne.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Niger"
+ },
+ {
+  "id": "NZ",
+  "nameJp": "ニュージーランド",
+  "nameEn": "New Zealand",
+  "flag": "flags/nz.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=New%20Zealand"
+ },
+ {
+  "id": "NP",
+  "nameJp": "ネパール",
+  "nameEn": "Nepal",
+  "flag": "flags/np.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nepal"
+ },
+ {
+  "id": "NO",
+  "nameJp": "ノルウェー",
+  "nameEn": "Norway",
+  "flag": "flags/no.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Norway"
+ },
+ {
+  "id": "BH",
+  "nameJp": "バーレーン",
+  "nameEn": "Bahrain",
+  "flag": "flags/bh.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bahrain"
+ },
+ {
+  "id": "HT",
+  "nameJp": "ハイチ",
+  "nameEn": "Haiti",
+  "flag": "flags/ht.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Haiti"
+ },
+ {
+  "id": "PK",
+  "nameJp": "パキスタン",
+  "nameEn": "Pakistan",
+  "flag": "flags/pk.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pakistan"
+ },
+ {
+  "id": "VA",
+  "nameJp": "バチカン",
+  "nameEn": "Vatican City",
+  "flag": "flags/va.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vatican%20City"
+ },
+ {
+  "id": "PA",
+  "nameJp": "パナマ",
+  "nameEn": "Panama",
+  "flag": "flags/pa.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Panama"
+ },
+ {
+  "id": "VU",
+  "nameJp": "バヌアツ",
+  "nameEn": "Vanuatu",
+  "flag": "flags/vu.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vanuatu"
+ },
+ {
+  "id": "BS",
+  "nameJp": "バハマ",
+  "nameEn": "Bahamas",
+  "flag": "flags/bs.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bahamas"
+ },
+ {
+  "id": "PG",
+  "nameJp": "パプアニューギニア",
+  "nameEn": "Papua New Guinea",
+  "flag": "flags/pg.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Papua%20New%20Guinea"
+ },
+ {
+  "id": "PW",
+  "nameJp": "パラオ",
+  "nameEn": "Palau",
+  "flag": "flags/pw.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Palau"
+ },
+ {
+  "id": "PY",
+  "nameJp": "パラグアイ",
+  "nameEn": "Paraguay",
+  "flag": "flags/py.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Paraguay"
+ },
+ {
+  "id": "BB",
+  "nameJp": "バルバドス",
+  "nameEn": "Barbados",
+  "flag": "flags/bb.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Barbados"
+ },
+ {
+  "id": "HU",
+  "nameJp": "ハンガリー",
+  "nameEn": "Hungary",
+  "flag": "flags/hu.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hungary"
+ },
+ {
+  "id": "BD",
+  "nameJp": "バングラデシュ",
+  "nameEn": "Bangladesh",
+  "flag": "flags/bd.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bangladesh"
+ },
+ {
+  "id": "FJ",
+  "nameJp": "フィジー",
+  "nameEn": "Fiji",
+  "flag": "flags/fj.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fiji"
+ },
+ {
+  "id": "PH",
+  "nameJp": "フィリピン",
+  "nameEn": "Philippines",
+  "flag": "flags/ph.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Philippines"
+ },
+ {
+  "id": "FI",
+  "nameJp": "フィンランド",
+  "nameEn": "Finland",
+  "flag": "flags/fi.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Finland"
+ },
+ {
+  "id": "BT",
+  "nameJp": "ブータン",
+  "nameEn": "Bhutan",
+  "flag": "flags/bt.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bhutan"
+ },
+ {
+  "id": "BR",
+  "nameJp": "ブラジル",
+  "nameEn": "Brazil",
+  "flag": "flags/br.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Brazil"
+ },
+ {
+  "id": "FR",
+  "nameJp": "フランス",
+  "nameEn": "France",
+  "flag": "flags/fr.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=France"
+ },
+ {
+  "id": "BG",
+  "nameJp": "ブルガリア",
+  "nameEn": "Bulgaria",
+  "flag": "flags/bg.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bulgaria"
+ },
+ {
+  "id": "BF",
+  "nameJp": "ブルキナファソ",
+  "nameEn": "Burkina Faso",
+  "flag": "flags/bf.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Burkina%20Faso"
+ },
+ {
+  "id": "BN",
+  "nameJp": "ブルネイ",
+  "nameEn": "Brunei",
+  "flag": "flags/bn.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Brunei"
+ },
+ {
+  "id": "BI",
+  "nameJp": "ブルンジ",
+  "nameEn": "Burundi",
+  "flag": "flags/bi.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Burundi"
+ },
+ {
+  "id": "VN",
+  "nameJp": "ベトナム",
+  "nameEn": "Vietnam",
+  "flag": "flags/vn.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vietnam"
+ },
+ {
+  "id": "BJ",
+  "nameJp": "ベナン",
+  "nameEn": "Benin",
+  "flag": "flags/bj.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Benin"
+ },
+ {
+  "id": "VE",
+  "nameJp": "ベネズエラ",
+  "nameEn": "Venezuela",
+  "flag": "flags/ve.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Venezuela"
+ },
+ {
+  "id": "BY",
+  "nameJp": "ベラルーシ",
+  "nameEn": "Belarus",
+  "flag": "flags/by.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Belarus"
+ },
+ {
+  "id": "BZ",
+  "nameJp": "ベリーズ",
+  "nameEn": "Belize",
+  "flag": "flags/bz.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Belize"
+ },
+ {
+  "id": "PE",
+  "nameJp": "ペルー",
+  "nameEn": "Peru",
+  "flag": "flags/pe.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Peru"
+ },
+ {
+  "id": "BE",
+  "nameJp": "ベルギー",
+  "nameEn": "Belgium",
+  "flag": "flags/be.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Belgium"
+ },
+ {
+  "id": "PL",
+  "nameJp": "ポーランド",
+  "nameEn": "Poland",
+  "flag": "flags/pl.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Poland"
+ },
+ {
+  "id": "BA",
+  "nameJp": "ボスニア・ヘルツェゴビナ",
+  "nameEn": "Bosnia and Herzegovina",
+  "flag": "flags/ba.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bosnia%20and%20Herzegovina"
+ },
+ {
+  "id": "BW",
+  "nameJp": "ボツワナ",
+  "nameEn": "Botswana",
+  "flag": "flags/bw.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Botswana"
+ },
+ {
+  "id": "BO",
+  "nameJp": "ボリビア",
+  "nameEn": "Bolivia",
+  "flag": "flags/bo.svg",
+  "region": "South America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bolivia"
+ },
+ {
+  "id": "PT",
+  "nameJp": "ポルトガル",
+  "nameEn": "Portugal",
+  "flag": "flags/pt.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Portugal"
+ },
+ {
+  "id": "HN",
+  "nameJp": "ホンジュラス",
+  "nameEn": "Honduras",
+  "flag": "flags/hn.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Honduras"
+ },
+ {
+  "id": "MH",
+  "nameJp": "マーシャル諸島",
+  "nameEn": "Marshall Islands",
+  "flag": "flags/mh.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Marshall%20Islands"
+ },
+ {
+  "id": "MO",
+  "nameJp": "マカオ",
+  "nameEn": "Macau",
+  "flag": "flags/mo.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Macau"
+ },
+ {
+  "id": "MG",
+  "nameJp": "マダガスカル",
+  "nameEn": "Madagascar",
+  "flag": "flags/mg.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Madagascar"
+ },
+ {
+  "id": "MW",
+  "nameJp": "マラウイ",
+  "nameEn": "Malawi",
+  "flag": "flags/mw.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Malawi"
+ },
+ {
+  "id": "ML",
+  "nameJp": "マリ",
+  "nameEn": "Mali",
+  "flag": "flags/ml.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mali"
+ },
+ {
+  "id": "MT",
+  "nameJp": "マルタ",
+  "nameEn": "Malta",
+  "flag": "flags/mt.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Malta"
+ },
+ {
+  "id": "MY",
+  "nameJp": "マレーシア",
+  "nameEn": "Malaysia",
+  "flag": "flags/my.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Malaysia"
+ },
+ {
+  "id": "FM",
+  "nameJp": "ミクロネシア",
+  "nameEn": "Micronesia",
+  "flag": "flags/fm.svg",
+  "region": "Oceania",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Micronesia"
+ },
+ {
+  "id": "MM",
+  "nameJp": "ミャンマー",
+  "nameEn": "Myanmar",
+  "flag": "flags/mm.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Myanmar"
+ },
+ {
+  "id": "MX",
+  "nameJp": "メキシコ",
+  "nameEn": "Mexico",
+  "flag": "flags/mx.svg",
+  "region": "North America",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mexico"
+ },
+ {
+  "id": "MU",
+  "nameJp": "モーリシャス",
+  "nameEn": "Mauritius",
+  "flag": "flags/mu.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mauritius"
+ },
+ {
+  "id": "MR",
+  "nameJp": "モーリタニア",
+  "nameEn": "Mauritania",
+  "flag": "flags/mr.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mauritania"
+ },
+ {
+  "id": "MZ",
+  "nameJp": "モザンビーク",
+  "nameEn": "Mozambique",
+  "flag": "flags/mz.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mozambique"
+ },
+ {
+  "id": "MC",
+  "nameJp": "モナコ",
+  "nameEn": "Monaco",
+  "flag": "flags/mc.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Monaco"
+ },
+ {
+  "id": "MV",
+  "nameJp": "モルディブ",
+  "nameEn": "Maldives",
+  "flag": "flags/mv.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Maldives"
+ },
+ {
+  "id": "MD",
+  "nameJp": "モルドバ",
+  "nameEn": "Moldova",
+  "flag": "flags/md.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Moldova"
+ },
+ {
+  "id": "MA",
+  "nameJp": "モロッコ",
+  "nameEn": "Morocco",
+  "flag": "flags/ma.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Morocco"
+ },
+ {
+  "id": "MN",
+  "nameJp": "モンゴル",
+  "nameEn": "Mongolia",
+  "flag": "flags/mn.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mongolia"
+ },
+ {
+  "id": "ME",
+  "nameJp": "モンテネグロ",
+  "nameEn": "Montenegro",
+  "flag": "flags/me.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Montenegro"
+ },
+ {
+  "id": "JO",
+  "nameJp": "ヨルダン",
+  "nameEn": "Jordan",
+  "flag": "flags/jo.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jordan"
+ },
+ {
+  "id": "LA",
+  "nameJp": "ラオス",
+  "nameEn": "Laos",
+  "flag": "flags/la.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Laos"
+ },
+ {
+  "id": "LV",
+  "nameJp": "ラトビア",
+  "nameEn": "Latvia",
+  "flag": "flags/lv.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Latvia"
+ },
+ {
+  "id": "LT",
+  "nameJp": "リトアニア",
+  "nameEn": "Lithuania",
+  "flag": "flags/lt.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lithuania"
+ },
+ {
+  "id": "LY",
+  "nameJp": "リビア",
+  "nameEn": "Libya",
+  "flag": "flags/ly.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Libya"
+ },
+ {
+  "id": "LI",
+  "nameJp": "リヒテンシュタイン",
+  "nameEn": "Liechtenstein",
+  "flag": "flags/li.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Liechtenstein"
+ },
+ {
+  "id": "LR",
+  "nameJp": "リベリア",
+  "nameEn": "Liberia",
+  "flag": "flags/lr.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Liberia"
+ },
+ {
+  "id": "RO",
+  "nameJp": "ルーマニア",
+  "nameEn": "Romania",
+  "flag": "flags/ro.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Romania"
+ },
+ {
+  "id": "LU",
+  "nameJp": "ルクセンブルク",
+  "nameEn": "Luxembourg",
+  "flag": "flags/lu.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Luxembourg"
+ },
+ {
+  "id": "RW",
+  "nameJp": "ルワンダ",
+  "nameEn": "Rwanda",
+  "flag": "flags/rw.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rwanda"
+ },
+ {
+  "id": "LS",
+  "nameJp": "レソト",
+  "nameEn": "Lesotho",
+  "flag": "flags/ls.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lesotho"
+ },
+ {
+  "id": "LB",
+  "nameJp": "レバノン",
+  "nameEn": "Lebanon",
+  "flag": "flags/lb.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lebanon"
+ },
+ {
+  "id": "RU",
+  "nameJp": "ロシア",
+  "nameEn": "Russia",
+  "flag": "flags/ru.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Russia"
+ },
+ {
+  "id": "KR",
+  "nameJp": "韓国",
+  "nameEn": "South Korea",
+  "flag": "flags/kr.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Korea"
+ },
+ {
+  "id": "HK",
+  "nameJp": "香港",
+  "nameEn": "Hong Kong",
+  "flag": "flags/hk.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hong%20Kong"
+ },
+ {
+  "id": "GQ",
+  "nameJp": "赤道ギニア",
+  "nameEn": "Equatorial Guinea",
+  "flag": "flags/gq.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Equatorial%20Guinea"
+ },
+ {
+  "id": "CF",
+  "nameJp": "中央アフリカ",
+  "nameEn": "Central African Republic",
+  "flag": "flags/cf.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Central%20African%20Republic"
+ },
+ {
+  "id": "TW",
+  "nameJp": "中華民国",
+  "nameEn": "Taiwan",
+  "flag": "flags/tw.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Taiwan"
+ },
+ {
+  "id": "CN",
+  "nameJp": "中国",
+  "nameEn": "China",
+  "flag": "flags/cn.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=China"
+ },
+ {
+  "id": "TL",
+  "nameJp": "東ティモール",
+  "nameEn": "Timor-Leste",
+  "flag": "flags/tl.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Timor-Leste"
+ },
+ {
+  "id": "ZA",
+  "nameJp": "南アフリカ",
+  "nameEn": "South Africa",
+  "flag": "flags/za.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Africa"
+ },
+ {
+  "id": "SS",
+  "nameJp": "南スーダン",
+  "nameEn": "South Sudan",
+  "flag": "flags/ss.svg",
+  "region": "Africa",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=South%20Sudan"
+ },
+ {
+  "id": "JP",
+  "nameJp": "日本",
+  "nameEn": "Japan",
+  "flag": "flags/jp.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Japan"
+ },
+ {
+  "id": "MK",
+  "nameJp": "北マケドニア",
+  "nameEn": "North Macedonia",
+  "flag": "flags/mk.svg",
+  "region": "Europe",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=North%20Macedonia"
+ },
+ {
+  "id": "KP",
+  "nameJp": "北朝鮮",
+  "nameEn": "North Korea",
+  "flag": "flags/kp.svg",
+  "region": "Asia",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=North%20Korea"
+ }
+]
