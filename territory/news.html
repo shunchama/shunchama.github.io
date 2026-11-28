@@ -10,7 +10,7 @@ nav_order: 1
 {% assign news = site.data.territory_news %}
 
 <p class="tn-news-meta">
-  領海侵入・領空侵犯・スクランブルなどに関する見出しを、各媒体のRSSから自動収集しています（1日4回更新・直近14日分）。
+  領海侵入・領空侵犯・スクランブルなどに関する見出しを、各媒体のRSSから自動収集しています（1日4回更新・見出しは直近14日分、カレンダーの件数は累積）。
   記事の本文は各媒体のサイトでご覧ください。
   {% if news.updated %}<br>最終更新: {{ news.updated | date: "%Y-%m-%d %H:%M" }} JST{% endif %}
 </p>
@@ -36,9 +36,34 @@ nav_order: 1
   }
   .tn-news-sub { color: #777; font-size: 0.8em; margin-left: 6px; white-space: nowrap; }
   .tn-news-empty { color: #888; margin-top: 24px; }
+  .tn-cal { margin: 16px 0 24px; max-width: 520px; border: 1px solid #ccc; border-radius: 8px; padding: 12px; background: #fff; }
+  .tn-cal-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .tn-cal-head strong { font-size: 1.05em; }
+  .tn-cal-head button { background: #fff; border: 1px solid #999; border-radius: 6px; padding: 2px 10px; cursor: pointer; font-size: 0.9em; color: #333; }
+  .tn-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+  .tn-cal-dow { text-align: center; font-size: 0.75em; color: #777; padding: 2px 0; }
+  .tn-cal-dow:first-child, .tn-cal-day.sun .tn-cal-num { color: #c0392b; }
+  .tn-cal-dow:nth-child(7), .tn-cal-day.sat .tn-cal-num { color: #2c6fbb; }
+  .tn-cal-day { position: relative; aspect-ratio: 1 / 1; min-height: 46px; border: 1px solid #e3e3e3; border-radius: 6px; background: #fafafa;
+    padding: 3px 4px; text-align: left; font: inherit; color: #333; cursor: default; display: flex; flex-direction: column; justify-content: space-between; }
+  .tn-cal-day.blank { border: 0; background: transparent; }
+  .tn-cal-day .tn-cal-num { font-size: 0.75em; }
+  .tn-cal-day .tn-cal-cnt { font-size: 1.05em; font-weight: bold; text-align: right; line-height: 1; }
+  .tn-cal-day.has { cursor: pointer; }
+  .tn-cal-day.lv1 { background: #e8f0fe; } .tn-cal-day.lv2 { background: #c6dafc; }
+  .tn-cal-day.lv3 { background: #8ab4f8; } .tn-cal-day.lv4 { background: #4285f4; color: #fff; }
+  .tn-cal-day.lv4 .tn-cal-num { color: #fff; }
+  .tn-cal-day.today { outline: 2px solid #f39c12; outline-offset: -2px; }
+  .tn-cal-day.sel { outline: 3px solid #0000ee; outline-offset: -3px; }
+  .tn-cal-note { font-size: 0.78em; color: #777; margin: 8px 0 0; line-height: 1.5; }
+  .tn-cal-chip { display: inline-flex; gap: 8px; align-items: center; margin: 0 0 12px; padding: 3px 10px; border: 1px solid #0000ee; border-radius: 14px; font-size: 0.85em; }
+  .tn-cal-chip button { border: 0; background: none; color: #0000ee; cursor: pointer; padding: 0; font-size: 1em; }
 </style>
 
 {% if news.items and news.items.size > 0 %}
+
+<div class="tn-cal" id="tn-cal" aria-label="日別の件数カレンダー"></div>
+<div id="tn-date-chip"></div>
 
 <div class="tn-news-controls" id="tn-news-cats" role="group" aria-label="カテゴリ"></div>
 <div class="tn-news-controls">
@@ -55,7 +80,7 @@ nav_order: 1
     <section class="tn-news-day"><h3>{{ item.published | date: "%Y-%m-%d (%a.)" }}</h3><ul>
     {% assign last_day = day %}
   {% endif %}
-  <li class="tn-news-item" data-cat="{{ item.category | escape }}" data-lang="{{ item.lang | escape }}">
+  <li class="tn-news-item" data-cat="{{ item.category | escape }}" data-lang="{{ item.lang | escape }}" data-date="{{ item.published | date: '%Y-%m-%d' }}">
     <span class="tn-news-tag">{{ item.category | escape }}</span>
     <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.title | escape }}</a>
     <span class="tn-news-sub">{{ item.source | escape }} · {{ item.published | date: "%H:%M" }}{% if item.lang == "en" %} · EN{% endif %}</span>
@@ -70,7 +95,8 @@ nav_order: 1
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll(".tn-news-item"));
   var days = Array.prototype.slice.call(document.querySelectorAll(".tn-news-day"));
-  var state = { cat: "", lang: "", q: "" };
+  var state = { cat: "", lang: "", q: "", date: "" };
+  var counts = {{ news.counts | jsonify }} || {};
 
   function makeButtons(container, values, key, allLabel) {
     var counts = {};
@@ -98,12 +124,94 @@ nav_order: 1
     items.forEach(function (li) {
       var ok = (!state.cat || li.dataset.cat === state.cat) &&
                (!state.lang || li.dataset.lang === state.lang) &&
+               (!state.date || li.dataset.date === state.date) &&
                (!q || li.textContent.toLowerCase().indexOf(q) !== -1);
       li.hidden = !ok;
       if (ok) shown++;
     });
     days.forEach(function (d) { d.hidden = !d.querySelector(".tn-news-item:not([hidden])"); });
     document.getElementById("tn-news-none").hidden = shown > 0;
+    renderCal();
+    renderChip();
+  }
+
+
+  // ---- カレンダー（日別の件数） ----
+  var calEl = document.getElementById("tn-cal");
+  var chipEl = document.getElementById("tn-date-chip");
+  var haveDates = {};
+  items.forEach(function (li) { haveDates[li.dataset.date] = true; });
+  var DOW = ["日", "月", "火", "水", "木", "金", "土"];
+  var JST_OFFSET = 9 * 60;
+  function todayJst() {
+    var d = new Date(Date.now() + (JST_OFFSET + new Date().getTimezoneOffset()) * 60000);
+    return d;
+  }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function ymd(y, m, d) { return y + "-" + pad(m + 1) + "-" + pad(d); }
+  function dayCount(key) {
+    var c = counts[key];
+    if (!c) return 0;
+    if (state.cat) return c[state.cat] || 0;
+    var s = 0;
+    Object.keys(c).forEach(function (k) { s += c[k]; });
+    return s;
+  }
+  var latest = Object.keys(counts).sort().pop();
+  var t0 = todayJst();
+  var view = latest ? { y: +latest.slice(0, 4), m: +latest.slice(5, 7) - 1 } : { y: t0.getFullYear(), m: t0.getMonth() };
+
+  function renderCal() {
+    if (!calEl) return;
+    var first = new Date(view.y, view.m, 1).getDay();
+    var days = new Date(view.y, view.m + 1, 0).getDate();
+    var max = 0;
+    for (var d = 1; d <= days; d++) max = Math.max(max, dayCount(ymd(view.y, view.m, d)));
+    var tk = ymd(t0.getFullYear(), t0.getMonth(), t0.getDate());
+    var html = '<div class="tn-cal-head"><button type="button" data-nav="-1" aria-label="前の月">‹</button>' +
+      '<strong>' + view.y + "年" + (view.m + 1) + '月</strong>' +
+      '<button type="button" data-nav="1" aria-label="次の月">›</button></div><div class="tn-cal-grid">';
+    DOW.forEach(function (w) { html += '<div class="tn-cal-dow">' + w + "</div>"; });
+    for (var i = 0; i < first; i++) html += '<div class="tn-cal-day blank"></div>';
+    for (var day = 1; day <= days; day++) {
+      var key = ymd(view.y, view.m, day), n = dayCount(key);
+      var wd = (first + day - 1) % 7;
+      var cls = "tn-cal-day" + (wd === 0 ? " sun" : wd === 6 ? " sat" : "") + (key === tk ? " today" : "") + (key === state.date ? " sel" : "");
+      if (n > 0) cls += " has lv" + Math.max(1, Math.ceil(n / max * 4));
+      var tip = key + "：" + n + "件";
+      if (n > 0 && counts[key]) {
+        var parts = [];
+        Object.keys(counts[key]).forEach(function (k) { parts.push(k + " " + counts[key][k]); });
+        tip += "（" + parts.join("、") + "）";
+      }
+      html += '<button type="button" class="' + cls + '" data-date="' + key + '" title="' + tip + '" aria-label="' + tip + '"' + (n > 0 ? "" : " disabled") + '>' +
+        '<span class="tn-cal-num">' + day + '</span><span class="tn-cal-cnt">' + (n > 0 ? n : "") + "</span></button>";
+    }
+    html += '</div><p class="tn-cal-note">数字は、<b>収集した見出しの数</b>です（実際の領海侵入・領空侵犯などの発生件数ではありません）。日付を押すと、その日の見出しに絞り込めます。' +
+      '見出しは直近14日分のみ保存され、それより前の日は件数だけが残ります。</p>';
+    calEl.innerHTML = html;
+  }
+  function renderChip() {
+    if (!chipEl) return;
+    if (!state.date) { chipEl.innerHTML = ""; return; }
+    var note = haveDates[state.date] ? "" : "（この日の見出しは保存期間を過ぎています）";
+    chipEl.innerHTML = '<span class="tn-cal-chip">選択中：' + state.date + note + ' <button type="button" id="tn-date-clear" aria-label="日付の絞り込みを解除">✕ 解除</button></span>';
+    document.getElementById("tn-date-clear").addEventListener("click", function () { state.date = ""; apply(); });
+  }
+  if (calEl) {
+    calEl.addEventListener("click", function (e) {
+      var nav = e.target.closest("[data-nav]");
+      if (nav) {
+        view.m += +nav.dataset.nav;
+        if (view.m < 0) { view.m = 11; view.y--; } else if (view.m > 11) { view.m = 0; view.y++; }
+        renderCal();
+        return;
+      }
+      var b = e.target.closest(".tn-cal-day[data-date]");
+      if (!b || b.disabled) return;
+      state.date = state.date === b.dataset.date ? "" : b.dataset.date;
+      apply();
+    });
   }
 
   makeButtons(document.getElementById("tn-news-cats"),
@@ -112,6 +220,7 @@ nav_order: 1
   makeButtons(document.getElementById("tn-news-langs"),
     [{ v: "ja", label: "日本語" }, { v: "en", label: "English" }], "lang", "全言語");
   document.getElementById("tn-news-q").addEventListener("input", function (e) { state.q = e.target.value; apply(); });
+  renderCal();
 })();
 </script>
 

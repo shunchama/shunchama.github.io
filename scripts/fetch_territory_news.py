@@ -6,9 +6,11 @@ RSSの解析・重複除外・保存の処理は fetch_cn_news.py を再利用�
 フィード一覧・キーワード・カテゴリだけを差し替えている。
 標準ライブラリのみで動作する。
 """
+import json
 import re
 import sys
 import urllib.parse
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -60,5 +62,50 @@ base.DEFAULT_CATEGORY = "その他（領土・安全保障）"
 base.OUTPUT = Path(__file__).resolve().parent.parent / "_data" / "territory_news.json"
 base.USER_AGENT = "Mozilla/5.0 (compatible; my-portal-news-bot)"
 
+COUNT_RETENTION_DAYS = 400  # 日ごとの件数は、記事（14日分）より長く保持する
+
+
+def read_counts():
+    try:
+        return json.loads(base.OUTPUT.read_text(encoding="utf-8")).get("counts", {})
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def update_counts(previous):
+    """収集した見出しの数を、日付×カテゴリで集計し、過去分と合わせて保存する。
+
+    記事は14日分しか保持しないため、日ごとの件数は別に累積する。
+    保持期間の境界で記事が欠けて件数が減らないよう、過去の値との max を採用する。
+    """
+    try:
+        data = json.loads(base.OUTPUT.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return
+    fresh = {}
+    for item in data.get("items", []):
+        day, cat = item["published"][:10], item["category"]
+        fresh.setdefault(day, {})
+        fresh[day][cat] = fresh[day].get(cat, 0) + 1
+
+    counts = {day: dict(cats) for day, cats in previous.items()}
+    for day, cats in fresh.items():
+        merged = counts.setdefault(day, {})
+        for cat, n in cats.items():
+            merged[cat] = max(merged.get(cat, 0), n)
+
+    jst = timezone(timedelta(hours=9))
+    cutoff = (datetime.now(jst) - timedelta(days=COUNT_RETENTION_DAYS)).strftime("%Y-%m-%d")
+    counts = {day: counts[day] for day in sorted(counts) if day >= cutoff}
+
+    if data.get("counts") == counts:
+        return
+    data["counts"] = counts
+    base.OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"updated counts for {len(counts)} days")
+
+
 if __name__ == "__main__":
+    previous_counts = read_counts()
     base.main()
+    update_counts(previous_counts)
