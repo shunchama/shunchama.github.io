@@ -15,6 +15,7 @@ date: 2026-11-28
 - [格付けの記号](./scale.html)
 - [アウトルックとクレジットウォッチ](./outlook.html)
 - [主な国の格付け（目安）](./sovereign.html)
+- [主要国の格付けの推移](./history.html)
 - [格付けの問題点と批判](./issues.html)
 - [関連リンク](./links.html)
 

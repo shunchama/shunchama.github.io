@@ -3,7 +3,7 @@ layout: default
 title: 関連リンク
 parent: S&Pの格付け
 grand_parent: 投資情報
-nav_order: 6
+nav_order: 7
 date: 2026-11-28
 ---
 

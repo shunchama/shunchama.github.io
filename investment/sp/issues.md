@@ -3,7 +3,7 @@ layout: default
 title: 格付けの問題点と批判
 parent: S&Pの格付け
 grand_parent: 投資情報
-nav_order: 5
+nav_order: 6
 date: 2026-11-28
 ---
 
