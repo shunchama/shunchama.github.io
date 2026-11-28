@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 変数とデータ型
-parent: C言語
+parent: C言語：基礎
+grand_parent: C言語
 nav_order: 2
 date: 2026-11-28
 ---

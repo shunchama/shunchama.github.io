@@ -7,22 +7,25 @@ has_children: true
 
 # プログラミング
 
-C言語とJavaの学習ノートと、アルゴリズム・データ構造をまとめています。**ページ内のコード例は、実際にコンパイル・実行して、実行結果を確認したもの**です（C言語：gcc 13、Java：JDK 21）。
+C言語とJavaの学習ノートと、アルゴリズム・データ構造をまとめています。**ページ内のコード例は、実際にコンパイル・実行して、結果を確認したもの**です（C言語：gcc 13、Java：JDK 21。Javaのライブラリは、実際に取得して動作確認）。
 
 ## 言語
 
-- [C言語](./c/)：環境構築から、ポインタ、メモリ管理、ファイル操作、デバッグまで（13ページ）
-- [Java](./java/)：基本文法から、クラス、コレクション、Stream、並行処理、ビルドとテストまで（14ページ）
+| | 基礎 | 中上級 | ライブラリ |
+| --- | --- | --- | --- |
+| **C言語** | [C言語：基礎](./c/group-basic.html)（13ページ） | [C言語：中上級テクニック](./c/advanced/)（10ページ） | — |
+| **Java** | [Java：基礎](./java/group-basic.html)（14ページ） | [Java：中上級テクニック](./java/advanced/)（9ページ） | [Java：ライブラリ紹介](./java/libs/)（11ページ） |
 
 ## アルゴリズムとデータ構造
 
 - [アルゴリズムとデータ構造](./algo/)：探索、ソート、スタック・キュー・リスト（サンプルはC言語）
 
-## 学習の順序（おすすめ）
+## 読み方のおすすめ
 
-1. [C言語のはじめに](./c/intro.html) → [ポインタ](./c/pointers.html) → [動的メモリ確保](./c/memory.html)：**コンピュータの仕組みに近い部分**を理解する。
-2. [Javaのはじめに](./java/intro.html) → [クラス](./java/classes.html) → [コレクション](./java/collections.html)：**オブジェクト指向と、実用的なライブラリ**を学ぶ。
-3. [ソート](./algo/sort/)・[探索](./algo/search/)・[データ構造](./algo/ds/)：**考え方**を身につける。
+- **入門**：[C言語のはじめに](./c/intro.html) → [ポインタ](./c/pointers.html)、[Javaのはじめに](./java/intro.html) → [クラス](./java/classes.html)
+- **中上級（C）**：[メモリ管理](./c/advanced/memory-techniques.html)、[マルチスレッド](./c/advanced/concurrency-pthread.html)、[性能](./c/advanced/performance.html)
+- **中上級（Java）**：[Streamの応用](./java/advanced/streams-advanced.html)、[並行処理](./java/advanced/concurrency-advanced.html)、[JVMと性能](./java/advanced/jvm-performance.html)
+- **実務（Java）**：[ライブラリの選び方](./java/libs/overview.html)、[Jackson](./java/libs/jackson.html)、[テスト](./java/libs/testing.html)
 
 ---
 

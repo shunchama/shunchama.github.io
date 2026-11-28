@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 制御構文
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 3
 date: 2026-11-28
 ---

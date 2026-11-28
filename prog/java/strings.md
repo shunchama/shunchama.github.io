@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 文字列
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 4
 date: 2026-11-28
 ---

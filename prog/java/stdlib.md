@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 標準ライブラリ早見表
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 14
 date: 2026-11-28
 ---

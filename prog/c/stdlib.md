@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 標準ライブラリ早見表
-parent: C言語
+parent: C言語：基礎
+grand_parent: C言語
 nav_order: 12
 date: 2026-11-28
 ---

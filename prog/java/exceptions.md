@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 例外処理
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 8
 date: 2026-11-28
 ---

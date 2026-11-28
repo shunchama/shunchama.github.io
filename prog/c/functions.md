@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 関数
-parent: C言語
+parent: C言語：基礎
+grand_parent: C言語
 nav_order: 4
 date: 2026-11-28
 ---

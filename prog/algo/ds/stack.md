@@ -159,7 +159,7 @@ int main(void)
 - ブラウザの「戻る」、エディタの「元に戻す（Undo）」。
 - 深さ優先探索（DFS）。
 
-関連：[キュー](./queue.html)、Javaでは`ArrayDeque`を使います（[コレクション](../../../java/collections.html)）。
+関連：[キュー](./queue.html)、Javaでは`ArrayDeque`を使います（[コレクション](../../java/collections.html)）。
 {% endraw %}
 
 ---

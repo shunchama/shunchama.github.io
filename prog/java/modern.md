@@ -1,7 +1,8 @@
 ---
 layout: default
 title: モダンJava（record・sealedなど）
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 11
 date: 2026-11-28
 ---

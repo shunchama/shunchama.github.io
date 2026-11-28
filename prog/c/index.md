@@ -8,29 +8,12 @@ has_children: true
 
 # C言語
 
-C言語の入門から、実践的なトピックまでをまとめています。すべてのコード例は、`gcc -std=c11 -Wall -Wextra -Werror`で、警告なしにコンパイルでき、実行結果を確認したものです。
+C言語の学習ノートです。**基礎から、実務や、他人のコードを読むための中上級テクニック**まで、扱います。すべてのコード例は、`gcc`で**実際にコンパイル・実行して確認**しています。
 
-## 基礎
+## 構成
 
-1. [はじめに（環境とHello World）](./intro.html)：コンパイルの流れ、オプション
-2. [変数とデータ型](./types.html)：整数、浮動小数点数、`printf`の書式、型変換
-3. [演算子と制御構文](./control.html)：`if`、`switch`、`for`、`while`、FizzBuzz
-4. [関数](./functions.html)：プロトタイプ、値渡し、再帰、`static`、可変長引数
-
-## データ
-
-5. [配列](./arrays.html)：宣言、2次元配列、関数への受け渡し、`qsort`
-6. [文字列](./strings.html)：`string.h`、`snprintf`、`strtol`、`fgets`
-7. [ポインタ](./pointers.html)：`&`と`*`、配列との関係、`const`、関数ポインタ
-8. [構造体・共用体・列挙型](./structs.html)：`struct`、`typedef`、`union`、`enum`
-
-## 実践
-
-9. [動的メモリ確保](./memory.html)：`malloc`、`realloc`、メモリのバグ、AddressSanitizer
-10. [ファイル操作](./file.html)：`fopen`、読み込み、書き込み
-11. [プリプロセッサとヘッダファイル](./preprocessor.html)：マクロ、複数ファイルへの分割、`Makefile`
-12. [標準ライブラリ早見表](./stdlib.html)：`stdio`、`stdlib`、`string`、`math`、`time`
-13. [よくあるバグとデバッグ](./debug.html)：警告、sanitizer、`gdb`
+- [C言語：基礎](./group-basic.html)（13ページ）：環境、型、制御構文、関数、配列、文字列、**ポインタ**、構造体、**動的メモリ**、ファイル操作、プリプロセッサ、標準ライブラリ、デバッグ
+- [C言語：中上級テクニック](./advanced/)（10ページ）：ポインタの応用、メモリ管理（アリーナなど）、ジェネリックなデータ構造、マクロ、ビット操作、エラー処理、**マルチスレッド**、**性能**、**POSIX**（`fork`・ソケット）、ビルドとツール
 
 ## 関連
 

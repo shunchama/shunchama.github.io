@@ -135,7 +135,7 @@ A が時刻 11 に完了
 | **デック（Deque）** | 両端から、追加・取り出しができる |
 | **優先度付きキュー** | 優先度の高いものから取り出す（ヒープで実装） |
 
-関連：[スタック](./stack.html)。Javaでは、`ArrayDeque`、`PriorityQueue`があります（[コレクション](../../../java/collections.html)）。
+関連：[スタック](./stack.html)。Javaでは、`ArrayDeque`、`PriorityQueue`があります（[コレクション](../../java/collections.html)）。
 {% endraw %}
 
 ---

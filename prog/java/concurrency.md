@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 並行処理
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 12
 date: 2026-11-28
 ---

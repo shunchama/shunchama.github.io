@@ -1,7 +1,8 @@
 ---
 layout: default
 title: ファイル操作
-parent: C言語
+parent: C言語：基礎
+grand_parent: C言語
 nav_order: 10
 ---
 

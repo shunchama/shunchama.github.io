@@ -1,7 +1,8 @@
 ---
 layout: default
 title: はじめに（環境とHello World）
-parent: C言語
+parent: C言語：基礎
+grand_parent: C言語
 nav_order: 1
 date: 2026-11-28
 ---

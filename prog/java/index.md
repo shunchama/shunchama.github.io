@@ -8,30 +8,13 @@ has_children: true
 
 # Java
 
-Javaの入門から、モダンJava（17／21）までをまとめています。すべてのコード例は、**JDK 21**で、実際に実行して結果を確認したものです。
+Javaの学習ノートです。**基礎から、中上級のテクニック、実務で使うライブラリ**まで、扱います。すべてのコード例は、**JDK 21**（ライブラリは、実際の依存を取得して）で、**実際に実行して確認**しています。
 
-## 基礎
+## 構成
 
-1. [はじめに（環境とHello World）](./intro.html)：JDK、`javac`、`java`、バージョン
-2. [基本文法（型・変数・演算子）](./basics.html)：プリミティブ型、`var`、型変換、`BigDecimal`
-3. [制御構文](./control.html)：`if`、**switch式**、ループ、メソッド
-4. [文字列](./strings.html)：`String`、`StringBuilder`、書式、テキストブロック、正規表現
-
-## オブジェクト指向
-
-5. [配列とコレクション](./collections.html)：`List`、`Map`、`Set`、`Deque`、並べ替え
-6. [クラスとオブジェクト](./classes.html)：カプセル化、`static`、`equals`／`hashCode`
-7. [継承とインターフェース](./inheritance.html)：多態性、抽象クラス、`default`メソッド
-8. [例外処理](./exceptions.html)：`try-with-resources`、独自の例外
-
-## 実践・モダンJava
-
-9. [ジェネリクス・ラムダ・Stream](./lambda-stream.html)：関数型インターフェース、Stream API、`Optional`
-10. [ファイル入出力](./io.html)：`Path`と`Files`、`BufferedReader`
-11. [モダンJava（record・sealedなど）](./modern.html)：`record`、`sealed`、パターンマッチング
-12. [並行処理](./concurrency.html)：`ExecutorService`、`CompletableFuture`、**仮想スレッド**
-13. [ビルドとテスト](./build-test.html)：Maven、Gradle、JUnit 5
-14. [標準ライブラリ早見表](./stdlib.html)：`java.time`、`Math`、HTTPクライアント
+- [Java：基礎](./group-basic.html)（14ページ）：環境、型、制御構文（switch式）、文字列、コレクション、クラス、継承、例外、Stream、ファイル入出力、モダンJava（record・sealed）、並行処理、ビルドとテスト
+- [Java：中上級テクニック](./advanced/)（9ページ）：Streamの応用、`java.util.concurrent`、関数型設計、ジェネリクス、リフレクション、NIOとネットワーク、JVMと性能、設計パターン、落とし穴
+- [Java：ライブラリ紹介](./libs/)（11ページ）：Guava、Apache Commons、**Jackson**、Lombok、**SLF4J／Logback**、**JUnit 5／AssertJ／Mockito**、**JDBC／HikariCP**、Caffeine、picocli、Resilience4j
 
 ## 関連
 

@@ -54,7 +54,7 @@ nav_order: 1
   <tr><th><a href="{{ '/defense/' | relative_url }}">日中防衛装備</a></th><td class="hp-sub"><a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、日本の装備、中国の装備、リンク集</td></tr>
   <tr><th><a href="{{ '/territory/' | relative_url }}">領海・領空</a></th><td class="hp-sub">情報源（海保・統合幕僚監部）、用語の整理</td></tr>
   <tr><td colspan="2" class="hp-group">■ 技術・ツール</td></tr>
-  <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub"><a href="{{ '/prog/c/' | relative_url }}">C言語</a>、<a href="{{ '/prog/java/' | relative_url }}">Java</a>、アルゴリズムとデータ構造（コード例は実行確認済み）</td></tr>
+  <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub"><a href="{{ '/prog/c/' | relative_url }}">C言語</a>（基礎・中上級）、<a href="{{ '/prog/java/' | relative_url }}">Java</a>（基礎・中上級・ライブラリ紹介）、<a href="{{ '/prog/algo/' | relative_url }}">アルゴリズム</a>（コード例は実行確認済み）</td></tr>
   <tr><th><a href="{{ '/variety/' | relative_url }}">便利ウェブツール</a></th><td class="hp-sub">電気料金計算機</td></tr>
   <tr><td colspan="2" class="hp-group">■ 用語</td></tr>
   <tr><th><a href="{{ '/terms/' | relative_url }}">調べた用語</a></th><td class="hp-sub">共和国・連邦、還暦・米寿、定格消費電力など</td></tr>

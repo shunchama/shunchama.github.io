@@ -1,7 +1,8 @@
 ---
 layout: default
 title: ファイル入出力
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 10
 date: 2026-11-28
 ---

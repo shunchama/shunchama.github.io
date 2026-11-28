@@ -1,7 +1,8 @@
 ---
 layout: default
 title: はじめに（環境とHello World）
-parent: Java
+parent: Java：基礎
+grand_parent: Java
 nav_order: 1
 date: 2026-11-28
 ---
