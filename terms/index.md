@@ -13,6 +13,7 @@ LLMに答えさせたものがほとんど…
 - [共和国とは](republic.md)
 - [連邦とは](federation.md)
 - [政体と国家構造の違い](polity_structure.md)
+- [還暦・米寿など長寿のお祝い](longevity_celebrations.md)
 
 ---
 
