@@ -2,7 +2,7 @@
 layout: default
 title: 情報源（どこで見られるか）
 parent: 領海・領空
-nav_order: 1
+nav_order: 2
 date: 2026-11-28
 ---
 

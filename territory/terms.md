@@ -2,7 +2,7 @@
 layout: default
 title: 用語の整理
 parent: 領海・領空
-nav_order: 2
+nav_order: 3
 date: 2026-11-28
 ---
 
