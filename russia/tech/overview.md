@@ -31,12 +31,13 @@ date: 2026-11-29
 
 ## このセクションの構成
 
-1. [ミサイルと航空機](./missiles-air.html)
-2. [艦艇・陸上装備・無人機](./naval-land.html)
-3. [宇宙と原子力](./space-nuclear.html)
-4. [IT・民生・科学](./it-science.html)
-5. [制裁と課題](./sanctions.html)
-6. [出典・参考](./sources.html)
+1. [自国で作れるもの（地下鉄・鉄道・自動車・航空機ほか）](./domestic-production.html)
+2. [ミサイルと航空機](./missiles-air.html)
+3. [艦艇・陸上装備・無人機](./naval-land.html)
+4. [宇宙と原子力](./space-nuclear.html)
+5. [IT・民生・科学](./it-science.html)
+6. [制裁と課題](./sanctions.html)
+7. [出典・参考](./sources.html)
 
 関連：[ロシア基礎知識（軍事）](../overview/military.html)・[冷戦](../../coldwar/)・[日本の防衛技術](../../defense/tech/)
 
