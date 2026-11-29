@@ -15,7 +15,7 @@ date: 2026-11-28
 
 ## 最新の侵犯情報（自動収集）
 
-領海侵入・領空侵犯・スクランブルなどの見出しを、各媒体のRSSから自動で集めています（1日4回更新）。{% if news.updated %}最終更新: {{ news.updated | date: "%Y-%m-%d %H:%M" }} JST{% endif %}
+領海侵入・領空侵犯・スクランブルなどの見出しを各媒体のRSSから自動で集めています（1日4回更新）。{% if news.updated %}最終更新: {{ news.updated | date: "%Y-%m-%d %H:%M" }} JST{% endif %}
 
 <ul class="tn-top-list">
 {%- for item in recent %}

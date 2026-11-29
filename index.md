@@ -10,8 +10,8 @@ nav_order: 1
   cat_keys / cat_labels にも同じキーを追加してください。
 {%- endcomment -%}
 {%- include home_style.html -%}
-{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,ukraine,jerusalem,palestine,japanese,defense,territory,variety,terms" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,ウクライナ,エルサレム,パレスチナ,日本語,領海領空,ツール,用語" | split: "," -%}
+{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,japanese,defense,territory,variety,terms" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,日本語,領海領空,ツール,用語" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 
@@ -48,6 +48,7 @@ nav_order: 1
   <tr><th><a href="{{ '/cn/' | relative_url }}">中国</a></th><td class="hp-sub"><a href="{{ '/cn/news.html' | relative_url }}">ニュース</a>、基礎知識、近現代史、天安門事件、記者交換協定、用語集</td></tr>
   <tr><th><a href="{{ '/taiwan/' | relative_url }}">台湾</a></th><td class="hp-sub">台湾の歴史（日本統治時代・民主化など）</td></tr>
   <tr><th><a href="{{ '/russia/' | relative_url }}">ロシア・ソ連</a></th><td class="hp-sub"><a href="{{ '/russia/soviet/' | relative_url }}">ソ連の歴史</a>、<a href="{{ '/russia/eastern-front/' | relative_url }}">独ソ戦</a>、用語集</td></tr>
+  <tr><th><a href="{{ '/coldwar/' | relative_url }}">冷戦</a></th><td class="hp-sub">起源から終結まで核軍拡競争、日本と冷戦、<a href="{{ '/coldwar/japan-nuclear.html' | relative_url }}">日本はなぜ核を持たないのか</a></td></tr>
   <tr><th><a href="{{ '/ukraine/' | relative_url }}">ウクライナの腐敗問題</a></th><td class="hp-sub">腐敗の実態、改革、戦時下の問題、報道の論点</td></tr>
   <tr><th><a href="{{ '/jerusalem/' | relative_url }}">エルサレムの歴史</a></th><td class="hp-sub">古代から十字軍、委任統治、現代の地位問題まで</td></tr>
   <tr><th><a href="{{ '/palestine/' | relative_url }}">パレスチナ問題</a></th><td class="hp-sub">歴史、1948年の戦争、和平の試み、ガザ、2023年以降、論点</td></tr>
