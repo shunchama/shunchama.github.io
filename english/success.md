@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-うまくいった・失敗した・挑戦する場面の表現。（41項目）
+うまくいった・失敗した・挑戦する場面の表現。（65項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -55,6 +55,30 @@ date: 2026-11-29
 | **make the most of** | 〜を最大限に活かす | Let's make the most of the time. |
 | **play your cards right** | うまく立ち回る | If you play your cards right, you'll get promoted. |
 | **the ball is in your court** | 次はあなたの番 | I've said my part. The ball is in your court. |
+| **take a leap of faith** | 思い切って賭ける | He took a leap of faith. |
+| **step out of one's comfort zone** | 安全圏から出る | Try stepping out of your comfort zone. |
+| **bite the dust** | 倒れる・失敗する | Another plan bit the dust. |
+| **go down in flames** | 派手に失敗する | The project went down in flames. |
+| **pull through** | 乗り切る | She pulled through the surgery. |
+| **stay on track** | 順調に進む | Let's stay on track. |
+| **off track** | 軌道を外れて | We're off track. |
+| **raise the bar** | 基準を上げる | The new phone raises the bar. |
+| **a make-or-break moment** | 運命の分かれ目 | This is a make-or-break moment. |
+| **the writing is on the wall** | 破滅の兆しが見える | The writing is on the wall. |
+| **turn the tables** | 形勢を逆転する | They turned the tables. |
+| **turn over a new leaf** | 心機一転する | I turned over a new leaf. |
+| **make a comeback** | 復活する | The band made a comeback. |
+| **level the playing field** | 条件を公平にする | The rule levels the playing field. |
+| **come out on top** | 勝ち残る | She came out on top. |
+| **a tough nut to crack** | 難問 | This problem is a tough nut to crack. |
+| **easy as pie** | とても簡単 | It's easy as pie. |
+| **a walk in the park** | 楽勝 | The test was a walk in the park. |
+| **child's play** | 朝飯前 | For him, it's child's play. |
+| **a no-brainer** | 考えるまでもないこと | Taking the offer was a no-brainer. |
+| **a long haul** | 長丁場 | It's going to be a long haul. |
+| **learn from one's mistakes** | 失敗から学ぶ | We learn from our mistakes. |
+| **push through** | 押し切る・やり抜く | I pushed through the pain. |
+| **stand a chance** | 勝ち目がある | Do we stand a chance? |
 
 [← 英語の慣用句集に戻る](./)
 

@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-日常会話でそのまま使える短い表現。（45項目）
+日常会話でそのまま使える短い表現。（82項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -59,6 +59,43 @@ date: 2026-11-29
 | **It's not my cup of tea** | 私の好みじゃない | Horror movies aren't my cup of tea. |
 | **I'm on it** | 任せて・今やってる | I'm on it. |
 | **Let's get this show on the road** | さあ始めよう | Let's get this show on the road. |
+| **What's up?** | 最近どう？ | Hey! What's up? |
+| **How's it going?** | 調子はどう？ | How's it going? |
+| **You bet** | もちろん | Can you help? You bet. |
+| **No way!** | まさか！ | No way! Really? |
+| **Seriously?** | 本気？ | Seriously? That's crazy. |
+| **Just kidding** | 冗談だよ | Just kidding! |
+| **Anything else?** | 他にありますか | Anything else? |
+| **Let me know** | 知らせて | Let me know if you need help. |
+| **Here you go** | はい、どうぞ | Here you go. |
+| **After you** | お先にどうぞ | After you. |
+| **I'm afraid so** | 残念ながらそうです | Is it closed? I'm afraid so. |
+| **Not really** | そうでもない | Do you like it? Not really. |
+| **Good for you!** | よかったね | You got the job? Good for you! |
+| **That's too bad** | それは残念だ | That's too bad. |
+| **Cheer up!** | 元気出して | Cheer up! |
+| **Come on!** | まさか・さあ頼むよ | Come on, give me a chance. |
+| **Whatever** | どうでもいい・好きにして | Whatever you want. |
+| **Don't worry about it** | 気にしないで | Don't worry about it. |
+| **What do you mean?** | どういう意味？ | What do you mean by that? |
+| **How come?** | どうして？ | How come you're late? |
+| **Guess what!** | ねえ聞いて | Guess what! I got a promotion. |
+| **To be honest** | 正直に言うと | To be honest, I don't like it. |
+| **By the way** | ところで | By the way, did you eat? |
+| **Speaking of** | 〜といえば | Speaking of food, I'm hungry. |
+| **As a matter of fact** | 実を言うと | As a matter of fact, I agree. |
+| **No offense** | 悪気はないけど | No offense, but I disagree. |
+| **Just saying** | 言ってみただけ | It's cold, just saying. |
+| **Spot on** | ズバリその通り | Your answer is spot on. |
+| **Not a chance** | まったく無理 | Will he agree? Not a chance. |
+| **Take your time** | ゆっくりどうぞ | Take your time. |
+| **Make yourself at home** | くつろいでね | Come in. Make yourself at home. |
+| **Help yourself** | ご自由にどうぞ | Help yourself to the snacks. |
+| **Wish me luck** | 幸運を祈って | I have an interview. Wish me luck. |
+| **Is that so?** | そうなんですか | Is that so? |
+| **I see** | なるほど | I see what you mean. |
+| **Excuse me** | すみません | Excuse me, where is the station? |
+| **I beg your pardon?** | もう一度お願いします | I beg your pardon? |
 
 [← 英語の慣用句集に戻る](./)
 

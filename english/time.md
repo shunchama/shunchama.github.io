@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-「たまに」「すぐに」「ぎりぎり」など、時間や程度を表す表現。（37項目）
+「たまに」「すぐに」「ぎりぎり」など、時間や程度を表す表現。（57項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -51,6 +51,26 @@ date: 2026-11-29
 | **again and again** | 何度も | I told him again and again. |
 | **easy come, easy go** | 簡単に得たものは簡単に失う | Easy come, easy go. |
 | **sooner rather than later** | できるだけ早く | Call him sooner rather than later. |
+| **in the blink of an eye** | あっという間に | It was over in the blink of an eye. |
+| **around the corner** | すぐそこに迫って | Christmas is around the corner. |
+| **on the dot** | ちょうどその時刻に | Be there at nine on the dot. |
+| **at a snail's pace** | とてもゆっくりと | Traffic moved at a snail's pace. |
+| **like clockwork** | 正確に・順調に | It ran like clockwork. |
+| **all of a sudden** | 突然 | All of a sudden, it started to rain. |
+| **in the meantime** | その間に | In the meantime, let's have tea. |
+| **every other day** | 1日おきに | I run every other day. |
+| **twenty-four seven (24/7)** | 年中無休で・いつも | The store is open 24/7. |
+| **ages ago** | ずっと昔に | I saw him ages ago. |
+| **back in the day** | 昔は | Back in the day, we had no phones. |
+| **in a jiffy** | すぐに | I'll be back in a jiffy. |
+| **in a flash** | 一瞬で | It was gone in a flash. |
+| **just in case** | 念のため | Take a coat just in case. |
+| **at long last** | ついに | At long last, it's finished. |
+| **long overdue** | とうに期限を過ぎて | A raise is long overdue. |
+| **time after time** | 何度も何度も | He fails time after time. |
+| **at any moment** | 今にも | It could rain at any moment. |
+| **as of now** | 現時点で | As of now, we have no plan. |
+| **from now on** | 今後は | From now on, I'll be careful. |
 
 [← 英語の慣用句集に戻る](./)
 

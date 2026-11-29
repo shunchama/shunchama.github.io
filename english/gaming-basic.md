@@ -61,6 +61,66 @@ date: 2026-11-29
 | **lag** | 遅延・カクつき | I died because of lag. |
 | **patch / hotfix** | 更新・修正 | A new patch is out. |
 
+## 追加の用語
+
+| 用語 | 意味 | ゲームでの例 |
+| --- | --- | --- |
+| **smurf** | 上手い人が別アカウントで初心者帯に降りること | He's a smurf. |
+| **stomp** | 圧勝する・圧勝 | We got stomped. |
+| **wipe / team wipe** | 全滅させる・全滅 | Team wipe! |
+| **sweaty** | 必死でガチな | The lobby was so sweaty. |
+| **cracked** | めちゃくちゃ上手い | He's cracked at aim. |
+| **goated** | 最高の・神がかった | That player is goated. |
+| **throw** | 勝てる試合を落とす | We threw the game. |
+| **feed** | やられ続けて相手を強くする | Stop feeding. |
+| **hardstuck** | 同じランクから上がれない | I'm hardstuck in Gold. |
+| **dodge** | 試合を拒否・避ける | He dodged the match. |
+| **queue / queue time** | マッチング待ち・待ち時間 | The queue time is 5 minutes. |
+| **main** | 主に使うキャラ | I main a sniper. |
+| **boost / booster** | ランクを不正に上げる／上げる人 | Boosting is against the rules. |
+| **grief / griefing** | 他人の邪魔をして楽しむ行為 | He was griefing the team. |
+| **kick / ban** | 退出させる／アカウント停止 | He got banned for cheating. |
+| **report** | 通報する | I reported the cheater. |
+| **mute** | 音声・チャットを切る | I muted the toxic player. |
+| **emote** | 感情表現のモーション | Use an emote. |
+| **skin** | 見た目の着せ替え | I bought a new skin. |
+| **battle pass** | 期間限定の報酬パス | I finished the battle pass. |
+| **loot box / gacha** | ランダム報酬 | Loot boxes are controversial. |
+| **RNG** | 乱数・運 | This game is RNG. |
+| **drop rate** | アイテムが出る確率 | The drop rate is low. |
+| **AoE** | 範囲攻撃 | AoE damage. |
+| **CC (crowd control)** | 行動妨害（スタンなど） | He used CC. |
+| **PvP / PvE** | 対人／対AI | I prefer PvE. |
+| **co-op** | 協力プレイ | We played co-op. |
+| **crossplay** | 異なる機種間での対戦 | Crossplay is supported. |
+| **FOV** | 視野角 | I raised the FOV. |
+| **sens (sensitivity)** | マウス・スティック感度 | What's your sens? |
+| **DPI** | マウスの解像度 | 800 DPI. |
+| **binds** | キー割り当て | Change your binds. |
+| **crosshair** | 照準 | My crosshair is green. |
+| **aim assist** | 照準補助 | Controller aim assist. |
+| **bloom** | 連射で弾が散る現象 | The bloom is annoying. |
+| **bunny hop** | ジャンプ連打で素早く動く | He bunny hopped. |
+| **quickscope / noscope** | 素早くスコープして撃つ／覗かず撃つ | A noscope kill! |
+| **trickshot** | 派手な曲芸撃ち | What a trickshot. |
+| **wallbang** | 壁越しに撃つ | He wallbanged me. |
+| **prefire / pre-aim** | 敵が出る前に撃つ・先に狙う | He prefired the corner. |
+| **hold an angle** | 一方向を見張る | Hold the angle. |
+| **crossfire** | 十字砲火 | Set up a crossfire. |
+| **trade (kill trade)** | 倒された直後に相打ちを取る | I traded him. |
+| **retake** | 奪い返す | We need to retake the site. |
+| **lurk** | 1人で離れて待ち伏せ | He's lurking. |
+| **entry fragger** | 最初に突入する人 | I'm the entry fragger. |
+| **IGL (in-game leader)** | チームの司令塔 | Who's the IGL? |
+| **bait** | 囮にする | He baited the enemy. |
+| **juke** | フェイントで翻弄する | He juked me. |
+| **anchor** | 拠点を守る人 | I anchor the site. |
+| **spawn camping** | 出現地点で待ち伏せ | Spawn camping is annoying. |
+| **hot drop** | 人が集まる場所に降下 | We hot dropped. |
+| **ping system** | マーカーで位置を知らせる機能 | Use the ping system. |
+| **third person / over the shoulder** | 三人称・肩越し視点 | The game has an over-the-shoulder camera. |
+| **cover system** | 遮蔽物に張りつく操作 | The cover system is smooth. |
+
 [← 英語の慣用句集に戻る](./)
 
 ---

@@ -1,0 +1,6018 @@
+[
+{
+"id": "feelings:under-the-weather",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "under the weather",
+"ja": "体調がすぐれない",
+"ex": "I'm a bit under the weather today."
+},
+{
+"id": "feelings:feel-like-a-million-bucks",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "feel like a million bucks",
+"ja": "最高の気分だ",
+"ex": "After the vacation, I feel like a million bucks."
+},
+{
+"id": "feelings:on-cloud-nine",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "on cloud nine",
+"ja": "有頂天で",
+"ex": "She was on cloud nine after the news."
+},
+{
+"id": "feelings:over-the-moon",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "over the moon",
+"ja": "大喜びして",
+"ex": "He's over the moon about the new job."
+},
+{
+"id": "feelings:walking-on-air",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "walking on air",
+"ja": "うれしくて浮かれている",
+"ex": "I'm walking on air since I passed the exam."
+},
+{
+"id": "feelings:tickled-pink",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "tickled pink",
+"ja": "とても喜んで",
+"ex": "She was tickled pink by the gift."
+},
+{
+"id": "feelings:jump-for-joy",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "jump for joy",
+"ja": "飛び上がって喜ぶ",
+"ex": "They jumped for joy when they won."
+},
+{
+"id": "feelings:in-high-spirits",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "in high spirits",
+"ja": "上機嫌で",
+"ex": "The team was in high spirits."
+},
+{
+"id": "feelings:feel-blue",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "feel blue",
+"ja": "気分が落ち込んでいる",
+"ex": "I've been feeling blue lately."
+},
+{
+"id": "feelings:down-in-the-dumps",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "down in the dumps",
+"ja": "落ち込んで",
+"ex": "He's been down in the dumps since the breakup."
+},
+{
+"id": "feelings:out-of-sorts",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "out of sorts",
+"ja": "なんとなく調子が悪い",
+"ex": "I'm feeling a bit out of sorts."
+},
+{
+"id": "feelings:have-a-lump-in-one-s-throat",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "have a lump in one's throat",
+"ja": "胸がいっぱいで言葉が出ない",
+"ex": "I had a lump in my throat at the farewell."
+},
+{
+"id": "feelings:sick-and-tired-of",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "sick and tired of",
+"ja": "〜にうんざりしている",
+"ex": "I'm sick and tired of this noise."
+},
+{
+"id": "feelings:fed-up-with",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "fed up with",
+"ja": "〜に我慢の限界だ",
+"ex": "I'm fed up with his excuses."
+},
+{
+"id": "feelings:at-the-end-of-one-s-rope",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "at the end of one's rope",
+"ja": "もう限界だ",
+"ex": "I'm at the end of my rope with this project."
+},
+{
+"id": "feelings:lose-one-s-temper",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "lose one's temper",
+"ja": "かっとなる",
+"ex": "Don't lose your temper over a small thing."
+},
+{
+"id": "feelings:hit-the-roof",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "hit the roof",
+"ja": "激怒する",
+"ex": "My dad hit the roof when he saw the bill."
+},
+{
+"id": "feelings:see-red",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "see red",
+"ja": "かっとなって怒る",
+"ex": "I saw red when he lied to me."
+},
+{
+"id": "feelings:blow-off-steam",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "blow off steam",
+"ja": "ストレスを発散する",
+"ex": "I go running to blow off steam."
+},
+{
+"id": "feelings:drive-someone-up-the-wall",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "drive someone up the wall",
+"ja": "(人)をいらいらさせる",
+"ex": "This noise is driving me up the wall."
+},
+{
+"id": "feelings:butterflies-in-one-s-stomach",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "butterflies in one's stomach",
+"ja": "緊張して落ち着かない",
+"ex": "I had butterflies in my stomach before the speech."
+},
+{
+"id": "feelings:on-pins-and-needles",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "on pins and needles",
+"ja": "そわそわして待つ",
+"ex": "We were on pins and needles waiting for the result."
+},
+{
+"id": "feelings:cool-as-a-cucumber",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "cool as a cucumber",
+"ja": "とても落ち着いている",
+"ex": "He stayed cool as a cucumber during the interview."
+},
+{
+"id": "feelings:get-cold-feet",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "get cold feet",
+"ja": "土壇場で怖気づく",
+"ex": "He got cold feet before the wedding."
+},
+{
+"id": "feelings:shake-like-a-leaf",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "shake like a leaf",
+"ja": "ひどく震える",
+"ex": "She was shaking like a leaf on stage."
+},
+{
+"id": "feelings:scared-stiff",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "scared stiff",
+"ja": "怖くて固まる",
+"ex": "I was scared stiff in the dark."
+},
+{
+"id": "feelings:pull-oneself-together",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "pull oneself together",
+"ja": "気持ちを立て直す",
+"ex": "Pull yourself together and try again."
+},
+{
+"id": "feelings:get-over-it",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "get over it",
+"ja": "(嫌なこと)を乗り越える",
+"ex": "It's time to get over it and move on."
+},
+{
+"id": "feelings:sleep-on-it",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "sleep on it",
+"ja": "一晩考える",
+"ex": "Let me sleep on it and tell you tomorrow."
+},
+{
+"id": "feelings:keep-your-chin-up",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "keep your chin up",
+"ja": "元気を出して",
+"ex": "Keep your chin up; things will get better."
+},
+{
+"id": "feelings:hang-in-there",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "hang in there",
+"ja": "がんばって耐える",
+"ex": "Hang in there. You're almost done."
+},
+{
+"id": "feelings:i-m-beat",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "I'm beat",
+"ja": "くたくただ",
+"ex": "I'm beat after the long day."
+},
+{
+"id": "feelings:dead-tired",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "dead tired",
+"ja": "疲れ切って",
+"ex": "I'm dead tired after work."
+},
+{
+"id": "feelings:burn-out",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "burn out",
+"ja": "燃え尽きる",
+"ex": "She burned out after years of overtime."
+},
+{
+"id": "feelings:run-out-of-steam",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "run out of steam",
+"ja": "息切れする",
+"ex": "I ran out of steam by the third lap."
+},
+{
+"id": "feelings:full-of-beans",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "full of beans",
+"ja": "元気いっぱいで",
+"ex": "The kids are full of beans today."
+},
+{
+"id": "feelings:fit-as-a-fiddle",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "fit as a fiddle",
+"ja": "とても元気で",
+"ex": "Grandpa is fit as a fiddle at 80."
+},
+{
+"id": "feelings:a-bundle-of-nerves",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "a bundle of nerves",
+"ja": "緊張でガチガチの人",
+"ex": "He was a bundle of nerves before the exam."
+},
+{
+"id": "feelings:on-edge",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "on edge",
+"ja": "神経がぴりぴりして",
+"ex": "I've been on edge all week."
+},
+{
+"id": "feelings:keep-your-cool",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "keep your cool",
+"ja": "冷静でいる",
+"ex": "Keep your cool, everyone."
+},
+{
+"id": "feelings:lose-it",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "lose it",
+"ja": "取り乱す・キレる",
+"ex": "I almost lost it in the meeting."
+},
+{
+"id": "feelings:bummed-out",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "bummed out",
+"ja": "がっかりして",
+"ex": "I'm bummed out about the cancellation."
+},
+{
+"id": "feelings:stressed-out",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "stressed out",
+"ja": "ストレスでまいっている",
+"ex": "She's stressed out about the exam."
+},
+{
+"id": "feelings:pumped",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "pumped",
+"ja": "やる気満々で",
+"ex": "I'm pumped for the game."
+},
+{
+"id": "feelings:drained",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "drained",
+"ja": "消耗して",
+"ex": "I feel drained after the trip."
+},
+{
+"id": "feelings:have-a-heavy-heart",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "have a heavy heart",
+"ja": "悲しい気持ちでいる",
+"ex": "I say this with a heavy heart."
+},
+{
+"id": "feelings:get-a-grip",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "get a grip",
+"ja": "落ち着く",
+"ex": "Get a grip and think clearly."
+},
+{
+"id": "feelings:a-weight-off-one-s-shoulders",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "a weight off one's shoulders",
+"ja": "肩の荷が下りた",
+"ex": "Finishing it was a weight off my shoulders."
+},
+{
+"id": "feelings:choked-up",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "choked up",
+"ja": "胸が詰まって",
+"ex": "He was choked up at the speech."
+},
+{
+"id": "feelings:burst-into-tears",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "burst into tears",
+"ja": "わっと泣き出す",
+"ex": "She burst into tears."
+},
+{
+"id": "feelings:blow-a-fuse",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "blow a fuse",
+"ja": "ぷっつり怒りが切れる",
+"ex": "Dad blew a fuse."
+},
+{
+"id": "feelings:have-mixed-feelings",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "have mixed feelings",
+"ja": "複雑な気持ちだ",
+"ex": "I have mixed feelings about moving."
+},
+{
+"id": "feelings:second-thoughts",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "second thoughts",
+"ja": "考え直し・迷い",
+"ex": "I'm having second thoughts."
+},
+{
+"id": "feelings:in-a-good-mood",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "in a good mood",
+"ja": "機嫌がいい",
+"ex": "She's in a good mood today."
+},
+{
+"id": "feelings:in-a-bad-mood",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "in a bad mood",
+"ja": "機嫌が悪い",
+"ex": "He's in a bad mood."
+},
+{
+"id": "feelings:wide-awake",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "wide awake",
+"ja": "すっかり目が覚めて",
+"ex": "I'm wide awake at 3 a.m."
+},
+{
+"id": "feelings:fall-apart",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "fall apart",
+"ja": "取り乱す・崩れる",
+"ex": "He fell apart after the news."
+},
+{
+"id": "feelings:feel-at-home",
+"cat": "feelings",
+"catName": "気持ち・体調",
+"en": "feel at home",
+"ja": "くつろぐ",
+"ex": "Make yourself feel at home."
+},
+{
+"id": "relationships:hit-it-off",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "hit it off",
+"ja": "すぐに意気投合する",
+"ex": "We hit it off right away."
+},
+{
+"id": "relationships:get-along-with",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "get along with",
+"ja": "〜と仲良くやっていく",
+"ex": "I get along well with my coworkers."
+},
+{
+"id": "relationships:see-eye-to-eye",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "see eye to eye",
+"ja": "意見が一致する",
+"ex": "We don't always see eye to eye."
+},
+{
+"id": "relationships:on-the-same-page",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "on the same page",
+"ja": "認識が一致している",
+"ex": "Let's make sure we're on the same page."
+},
+{
+"id": "relationships:have-a-crush-on",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "have a crush on",
+"ja": "〜に片思いしている",
+"ex": "I have a crush on my classmate."
+},
+{
+"id": "relationships:fall-for",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "fall for",
+"ja": "〜に恋に落ちる／〜にだまされる",
+"ex": "He fell for her at first sight."
+},
+{
+"id": "relationships:head-over-heels",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "head over heels",
+"ja": "ぞっこんで",
+"ex": "They are head over heels in love."
+},
+{
+"id": "relationships:the-apple-of-one-s-eye",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "the apple of one's eye",
+"ja": "目に入れても痛くない存在",
+"ex": "Their daughter is the apple of their eye."
+},
+{
+"id": "relationships:tie-the-knot",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "tie the knot",
+"ja": "結婚する",
+"ex": "They're going to tie the knot in June."
+},
+{
+"id": "relationships:break-up-with",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "break up with",
+"ja": "〜と別れる",
+"ex": "She broke up with him last month."
+},
+{
+"id": "relationships:an-old-flame",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "an old flame",
+"ja": "昔の恋人",
+"ex": "I ran into an old flame yesterday."
+},
+{
+"id": "relationships:a-shoulder-to-cry-on",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a shoulder to cry on",
+"ja": "話を聞いてくれる人",
+"ex": "He was a shoulder to cry on."
+},
+{
+"id": "relationships:a-fair-weather-friend",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a fair-weather friend",
+"ja": "都合のいい時だけの友達",
+"ex": "He's just a fair-weather friend."
+},
+{
+"id": "relationships:a-friend-in-need-is-a-friend-indeed",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a friend in need is a friend indeed",
+"ja": "まさかの友は真の友",
+"ex": "Thanks for helping. A friend in need is a friend indeed."
+},
+{
+"id": "relationships:birds-of-a-feather-flock-together",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "birds of a feather flock together",
+"ja": "類は友を呼ぶ",
+"ex": "They're both gamers. Birds of a feather."
+},
+{
+"id": "relationships:give-someone-the-cold-shoulder",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "give someone the cold shoulder",
+"ja": "(人)を冷たくあしらう",
+"ex": "She gave me the cold shoulder."
+},
+{
+"id": "relationships:stab-someone-in-the-back",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "stab someone in the back",
+"ja": "(人)を裏切る",
+"ex": "He stabbed me in the back."
+},
+{
+"id": "relationships:talk-behind-someone-s-back",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "talk behind someone's back",
+"ja": "陰口を言う",
+"ex": "Don't talk behind her back."
+},
+{
+"id": "relationships:bury-the-hatchet",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "bury the hatchet",
+"ja": "仲直りする",
+"ex": "They finally buried the hatchet."
+},
+{
+"id": "relationships:hold-a-grudge",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "hold a grudge",
+"ja": "恨みを持ち続ける",
+"ex": "He still holds a grudge against me."
+},
+{
+"id": "relationships:a-pain-in-the-neck",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a pain in the neck",
+"ja": "うっとうしい人・こと",
+"ex": "My little brother is a pain in the neck."
+},
+{
+"id": "relationships:a-wet-blanket",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a wet blanket",
+"ja": "場をしらけさせる人",
+"ex": "Don't be a wet blanket."
+},
+{
+"id": "relationships:the-life-of-the-party",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "the life of the party",
+"ja": "パーティーの人気者",
+"ex": "She's always the life of the party."
+},
+{
+"id": "relationships:a-black-sheep",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a black sheep",
+"ja": "一族の厄介者",
+"ex": "He's the black sheep of the family."
+},
+{
+"id": "relationships:two-faced",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "two-faced",
+"ja": "裏表のある",
+"ex": "I don't trust him. He's two-faced."
+},
+{
+"id": "relationships:have-a-chip-on-one-s-shoulder",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "have a chip on one's shoulder",
+"ja": "不満を抱えて突っかかる",
+"ex": "He has a chip on his shoulder."
+},
+{
+"id": "relationships:take-after",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "take after",
+"ja": "(親)に似ている",
+"ex": "She takes after her mother."
+},
+{
+"id": "relationships:like-father-like-son",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "like father, like son",
+"ja": "この父にしてこの子あり",
+"ex": "He's a great cook, like father, like son."
+},
+{
+"id": "relationships:blood-is-thicker-than-water",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "blood is thicker than water",
+"ja": "血は水よりも濃い",
+"ex": "Blood is thicker than water."
+},
+{
+"id": "relationships:the-odd-one-out",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "the odd one out",
+"ja": "仲間はずれ・一人だけ違う人",
+"ex": "I felt like the odd one out."
+},
+{
+"id": "relationships:go-dutch",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "go Dutch",
+"ja": "割り勘にする",
+"ex": "Let's go Dutch."
+},
+{
+"id": "relationships:drop-someone-a-line",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "drop someone a line",
+"ja": "(人)に連絡する",
+"ex": "Drop me a line when you arrive."
+},
+{
+"id": "relationships:keep-in-touch",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "keep in touch",
+"ja": "連絡を取り合う",
+"ex": "Let's keep in touch."
+},
+{
+"id": "relationships:lose-touch",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "lose touch",
+"ja": "連絡が途絶える",
+"ex": "We lost touch after college."
+},
+{
+"id": "relationships:hang-out",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "hang out",
+"ja": "一緒に過ごす",
+"ex": "We hang out every weekend."
+},
+{
+"id": "relationships:a-people-person",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a people person",
+"ja": "人づきあいの得意な人",
+"ex": "She's a real people person."
+},
+{
+"id": "relationships:easy-to-get-along-with",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "easy to get along with",
+"ja": "つきあいやすい",
+"ex": "He's easy to get along with."
+},
+{
+"id": "relationships:get-on-someone-s-nerves",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "get on someone's nerves",
+"ja": "(人)をいらいらさせる",
+"ex": "His humming gets on my nerves."
+},
+{
+"id": "relationships:have-a-falling-out",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "have a falling out",
+"ja": "仲たがいする",
+"ex": "They had a falling out."
+},
+{
+"id": "relationships:make-up",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "make up",
+"ja": "仲直りする",
+"ex": "We kissed and made up."
+},
+{
+"id": "relationships:keep-someone-at-arm-s-length",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "keep someone at arm's length",
+"ja": "距離を置く",
+"ex": "She keeps everyone at arm's length."
+},
+{
+"id": "relationships:play-hard-to-get",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "play hard to get",
+"ja": "気のないふりをする",
+"ex": "He's playing hard to get."
+},
+{
+"id": "relationships:wear-one-s-heart-on-one-s-sleeve",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "wear one's heart on one's sleeve",
+"ja": "感情を隠さない",
+"ex": "She wears her heart on her sleeve."
+},
+{
+"id": "relationships:a-soft-spot-for",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a soft spot for",
+"ja": "〜に弱い・情が移る",
+"ex": "I have a soft spot for dogs."
+},
+{
+"id": "relationships:show-someone-the-ropes",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "show someone the ropes",
+"ja": "やり方を教える",
+"ex": "She showed me the ropes."
+},
+{
+"id": "relationships:look-up-to",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "look up to",
+"ja": "尊敬する",
+"ex": "I look up to my teacher."
+},
+{
+"id": "relationships:look-down-on",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "look down on",
+"ja": "見下す",
+"ex": "Don't look down on others."
+},
+{
+"id": "relationships:put-up-with",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "put up with",
+"ja": "我慢する",
+"ex": "I can't put up with this noise."
+},
+{
+"id": "relationships:a-pet-peeve",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a pet peeve",
+"ja": "嫌でたまらないこと",
+"ex": "Slow walkers are my pet peeve."
+},
+{
+"id": "relationships:a-good-egg",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a good egg",
+"ja": "いい人",
+"ex": "He's a good egg."
+},
+{
+"id": "relationships:the-salt-of-the-earth",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "the salt of the earth",
+"ja": "善良な人",
+"ex": "My grandma is the salt of the earth."
+},
+{
+"id": "relationships:a-social-butterfly",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a social butterfly",
+"ja": "社交的な人",
+"ex": "She's a social butterfly."
+},
+{
+"id": "relationships:a-bookworm",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a bookworm",
+"ja": "本の虫",
+"ex": "He's a bookworm."
+},
+{
+"id": "relationships:a-night-owl",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "a night owl",
+"ja": "夜型の人",
+"ex": "I'm a night owl."
+},
+{
+"id": "relationships:an-early-bird",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "an early bird",
+"ja": "早起きの人",
+"ex": "My dad is an early bird."
+},
+{
+"id": "relationships:get-to-know",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "get to know",
+"ja": "知り合いになる",
+"ex": "I'm getting to know my neighbors."
+},
+{
+"id": "relationships:run-into",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "run into",
+"ja": "ばったり会う",
+"ex": "I ran into my old teacher."
+},
+{
+"id": "relationships:catch-up-with",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "catch up with",
+"ja": "近況を聞く・追いつく",
+"ex": "Let's catch up over coffee."
+},
+{
+"id": "relationships:hit-the-road",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "hit the road",
+"ja": "出発する",
+"ex": "We should hit the road."
+},
+{
+"id": "relationships:have-a-lot-in-common",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "have a lot in common",
+"ja": "共通点が多い",
+"ex": "We have a lot in common."
+},
+{
+"id": "relationships:rub-someone-the-wrong-way",
+"cat": "relationships",
+"catName": "人間関係・性格",
+"en": "rub someone the wrong way",
+"ja": "(人)の神経を逆なでする",
+"ex": "His tone rubbed me the wrong way."
+},
+{
+"id": "work:get-the-ball-rolling",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "get the ball rolling",
+"ja": "(物事を)始める",
+"ex": "Let's get the ball rolling."
+},
+{
+"id": "work:touch-base",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "touch base",
+"ja": "連絡を取る・近況を確認する",
+"ex": "I'll touch base with you next week."
+},
+{
+"id": "work:keep-someone-posted",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "keep someone posted",
+"ja": "(人)に逐一知らせる",
+"ex": "Please keep me posted."
+},
+{
+"id": "work:in-the-loop",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "in the loop",
+"ja": "情報を共有している",
+"ex": "Keep me in the loop."
+},
+{
+"id": "work:out-of-the-loop",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "out of the loop",
+"ja": "情報が回ってこない",
+"ex": "I was out of the loop."
+},
+{
+"id": "work:get-back-to-someone",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "get back to someone",
+"ja": "折り返し連絡する",
+"ex": "I'll get back to you by noon."
+},
+{
+"id": "work:on-the-same-page",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "on the same page",
+"ja": "認識が一致している",
+"ex": "Let's get on the same page before the meeting."
+},
+{
+"id": "work:bring-to-the-table",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "bring to the table",
+"ja": "(会議・仕事に)提供する",
+"ex": "What can you bring to the table?"
+},
+{
+"id": "work:think-outside-the-box",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "think outside the box",
+"ja": "型にはまらず考える",
+"ex": "We need to think outside the box."
+},
+{
+"id": "work:back-to-the-drawing-board",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "back to the drawing board",
+"ja": "最初からやり直し",
+"ex": "The plan failed. Back to the drawing board."
+},
+{
+"id": "work:the-bottom-line",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "the bottom line",
+"ja": "要点・最終的な結論",
+"ex": "The bottom line is that we need more time."
+},
+{
+"id": "work:hit-the-ground-running",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "hit the ground running",
+"ja": "最初から全力で取りかかる",
+"ex": "She hit the ground running in her new job."
+},
+{
+"id": "work:learn-the-ropes",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "learn the ropes",
+"ja": "仕事のコツを覚える",
+"ex": "It takes a month to learn the ropes."
+},
+{
+"id": "work:call-the-shots",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "call the shots",
+"ja": "指揮を執る",
+"ex": "The manager calls the shots."
+},
+{
+"id": "work:pull-strings",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "pull strings",
+"ja": "コネで動かす",
+"ex": "He pulled some strings to get the job."
+},
+{
+"id": "work:take-the-lead",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "take the lead",
+"ja": "主導する",
+"ex": "I'll take the lead on this project."
+},
+{
+"id": "work:wrap-up",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "wrap up",
+"ja": "(仕事・会議を)終わらせる",
+"ex": "Let's wrap up the meeting."
+},
+{
+"id": "work:get-down-to-business",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "get down to business",
+"ja": "本題に入る",
+"ex": "Let's get down to business."
+},
+{
+"id": "work:a-game-changer",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a game changer",
+"ja": "状況を一変させるもの",
+"ex": "This technology is a game changer."
+},
+{
+"id": "work:low-hanging-fruit",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "low-hanging fruit",
+"ja": "簡単に成果が出ること",
+"ex": "Let's start with the low-hanging fruit."
+},
+{
+"id": "work:on-the-back-burner",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "on the back burner",
+"ja": "後回しにして",
+"ex": "The plan is on the back burner."
+},
+{
+"id": "work:put-on-the-back-burner",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "put on the back burner",
+"ja": "後回しにする",
+"ex": "We put it on the back burner."
+},
+{
+"id": "work:up-in-the-air",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "up in the air",
+"ja": "未定で",
+"ex": "The schedule is still up in the air."
+},
+{
+"id": "work:the-big-picture",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "the big picture",
+"ja": "全体像",
+"ex": "Let's look at the big picture."
+},
+{
+"id": "work:a-win-win",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a win-win",
+"ja": "双方に得な",
+"ex": "It's a win-win situation."
+},
+{
+"id": "work:push-the-envelope",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "push the envelope",
+"ja": "限界に挑む",
+"ex": "The team pushes the envelope."
+},
+{
+"id": "work:get-the-green-light",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "get the green light",
+"ja": "承認される",
+"ex": "We got the green light for the project."
+},
+{
+"id": "work:red-tape",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "red tape",
+"ja": "お役所的な手続き",
+"ex": "There's too much red tape."
+},
+{
+"id": "work:in-the-red",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "in the red",
+"ja": "赤字で",
+"ex": "The company is in the red."
+},
+{
+"id": "work:in-the-black",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "in the black",
+"ja": "黒字で",
+"ex": "We finally got back in the black."
+},
+{
+"id": "work:break-even",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "break even",
+"ja": "収支が合う",
+"ex": "We broke even this quarter."
+},
+{
+"id": "work:swamped",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "swamped",
+"ja": "仕事に追われている",
+"ex": "I'm swamped with work."
+},
+{
+"id": "work:snowed-under",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "snowed under",
+"ja": "仕事に埋もれている",
+"ex": "I'm snowed under this week."
+},
+{
+"id": "work:burn-the-midnight-oil",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "burn the midnight oil",
+"ja": "夜遅くまで働く",
+"ex": "They burned the midnight oil to finish."
+},
+{
+"id": "work:work-around-the-clock",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "work around the clock",
+"ja": "昼夜を問わず働く",
+"ex": "We worked around the clock."
+},
+{
+"id": "work:go-the-extra-mile",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "go the extra mile",
+"ja": "一段と努力する",
+"ex": "She always goes the extra mile."
+},
+{
+"id": "work:cut-corners",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "cut corners",
+"ja": "手を抜く",
+"ex": "Don't cut corners on safety."
+},
+{
+"id": "work:by-the-book",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "by the book",
+"ja": "規則どおりに",
+"ex": "He does everything by the book."
+},
+{
+"id": "work:at-stake",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "at stake",
+"ja": "かかっている",
+"ex": "Our jobs are at stake."
+},
+{
+"id": "work:ballpark-figure",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "ballpark figure",
+"ja": "おおよその数字",
+"ex": "Give me a ballpark figure."
+},
+{
+"id": "work:off-the-record",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "off the record",
+"ja": "非公式に・オフレコで",
+"ex": "Off the record, I disagree."
+},
+{
+"id": "work:on-the-record",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "on the record",
+"ja": "公式に",
+"ex": "Let me say this on the record."
+},
+{
+"id": "work:ahead-of-schedule",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "ahead of schedule",
+"ja": "予定より早く",
+"ex": "We're ahead of schedule."
+},
+{
+"id": "work:behind-schedule",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "behind schedule",
+"ja": "予定より遅れて",
+"ex": "The project is behind schedule."
+},
+{
+"id": "work:pull-an-all-nighter",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "pull an all-nighter",
+"ja": "徹夜する",
+"ex": "I pulled an all-nighter."
+},
+{
+"id": "work:call-it-a-day",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "call it a day",
+"ja": "今日はここまでにする",
+"ex": "Let's call it a day."
+},
+{
+"id": "work:climb-the-corporate-ladder",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "climb the corporate ladder",
+"ja": "出世する",
+"ex": "He climbed the corporate ladder fast."
+},
+{
+"id": "work:the-elephant-in-the-room",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "the elephant in the room",
+"ja": "皆が触れたがらない問題",
+"ex": "We need to talk about the elephant in the room."
+},
+{
+"id": "work:my-hands-are-tied",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "my hands are tied",
+"ja": "手が出せない・自由がきかない",
+"ex": "I'd help, but my hands are tied."
+},
+{
+"id": "work:read-between-the-lines",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "read between the lines",
+"ja": "行間を読む",
+"ex": "You have to read between the lines."
+},
+{
+"id": "work:across-the-board",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "across the board",
+"ja": "全面的に",
+"ex": "Prices went up across the board."
+},
+{
+"id": "work:cross-that-bridge-when-we-come-to-it",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "cross that bridge when we come to it",
+"ja": "その時になったら考える",
+"ex": "We'll cross that bridge when we come to it."
+},
+{
+"id": "work:play-it-by-ear",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "play it by ear",
+"ja": "臨機応変にやる",
+"ex": "Let's play it by ear."
+},
+{
+"id": "work:table-the-discussion",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "table the discussion",
+"ja": "議論を棚上げする",
+"ex": "Let's table the discussion."
+},
+{
+"id": "work:a-steep-learning-curve",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a steep learning curve",
+"ja": "習得が大変なこと",
+"ex": "The job has a steep learning curve."
+},
+{
+"id": "work:pull-one-s-weight",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "pull one's weight",
+"ja": "自分の役割を果たす",
+"ex": "Everyone must pull their weight."
+},
+{
+"id": "work:step-up-to-the-plate",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "step up to the plate",
+"ja": "責任を引き受ける",
+"ex": "She stepped up to the plate."
+},
+{
+"id": "work:take-on",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "take on",
+"ja": "引き受ける",
+"ex": "I'll take on that task."
+},
+{
+"id": "work:pass-the-buck",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "pass the buck",
+"ja": "責任を押しつける",
+"ex": "Don't pass the buck."
+},
+{
+"id": "work:the-buck-stops-here",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "the buck stops here",
+"ja": "最終責任は私にある",
+"ex": "The buck stops here."
+},
+{
+"id": "work:burn-bridges",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "burn bridges",
+"ja": "関係を断つ",
+"ex": "Don't burn bridges with your boss."
+},
+{
+"id": "work:laid-off",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "laid off",
+"ja": "解雇された",
+"ex": "He was laid off last month."
+},
+{
+"id": "work:nine-to-five",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "nine to five",
+"ja": "定時の仕事",
+"ex": "She works a nine-to-five job."
+},
+{
+"id": "work:a-rat-race",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a rat race",
+"ja": "過酷な競争社会",
+"ex": "I want out of the rat race."
+},
+{
+"id": "work:a-dead-end-job",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a dead-end job",
+"ja": "将来性のない仕事",
+"ex": "He's stuck in a dead-end job."
+},
+{
+"id": "work:cover-all-the-bases",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "cover all the bases",
+"ja": "抜かりなく備える",
+"ex": "We need to cover all the bases."
+},
+{
+"id": "work:hit-a-snag",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "hit a snag",
+"ja": "問題にぶつかる",
+"ex": "We hit a snag in testing."
+},
+{
+"id": "work:get-cracking",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "get cracking",
+"ja": "さっさと始める",
+"ex": "Let's get cracking."
+},
+{
+"id": "work:in-the-pipeline",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "in the pipeline",
+"ja": "進行中で",
+"ex": "New products are in the pipeline."
+},
+{
+"id": "work:take-a-rain-check",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "take a rain check",
+"ja": "またの機会にする",
+"ex": "Can I take a rain check?"
+},
+{
+"id": "work:on-the-fly",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "on the fly",
+"ja": "その場で・即興で",
+"ex": "We made changes on the fly."
+},
+{
+"id": "work:get-someone-up-to-speed",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "get someone up to speed",
+"ja": "(人)に最新状況を伝える",
+"ex": "Let me get you up to speed."
+},
+{
+"id": "work:run-something-by-someone",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "run something by someone",
+"ja": "(人)に相談する",
+"ex": "Let me run it by my boss."
+},
+{
+"id": "work:circle-back",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "circle back",
+"ja": "あとで話を戻す",
+"ex": "Let's circle back next week."
+},
+{
+"id": "work:a-deep-dive",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a deep dive",
+"ja": "詳しく掘り下げること",
+"ex": "We did a deep dive into the data."
+},
+{
+"id": "work:bandwidth",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "bandwidth",
+"ja": "(仕事の)余力",
+"ex": "I don't have the bandwidth right now."
+},
+{
+"id": "work:sync-up",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "sync up",
+"ja": "認識を合わせる",
+"ex": "Let's sync up tomorrow."
+},
+{
+"id": "work:a-heads-up",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "a heads-up",
+"ja": "事前の知らせ",
+"ex": "Thanks for the heads-up."
+},
+{
+"id": "work:fyi",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "FYI",
+"ja": "参考までに（for your information）",
+"ex": "FYI, the meeting is moved."
+},
+{
+"id": "work:asap",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "ASAP",
+"ja": "できるだけ早く",
+"ex": "Please reply ASAP."
+},
+{
+"id": "work:on-the-same-team",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "on the same team",
+"ja": "同じチームで",
+"ex": "We're on the same team."
+},
+{
+"id": "work:the-final-say",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "the final say",
+"ja": "最終決定権",
+"ex": "The boss has the final say."
+},
+{
+"id": "work:work-out",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "work out",
+"ja": "うまくいく・解決する",
+"ex": "Things worked out."
+},
+{
+"id": "work:keep-up-the-good-work",
+"cat": "work",
+"catName": "仕事・ビジネス",
+"en": "keep up the good work",
+"ja": "その調子でがんばって",
+"ex": "Keep up the good work!"
+},
+{
+"id": "money:cost-an-arm-and-a-leg",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "cost an arm and a leg",
+"ja": "とても高い",
+"ex": "That car costs an arm and a leg."
+},
+{
+"id": "money:break-the-bank",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "break the bank",
+"ja": "大金を使い果たす",
+"ex": "A coffee won't break the bank."
+},
+{
+"id": "money:pay-through-the-nose",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "pay through the nose",
+"ja": "ぼられる・法外に払う",
+"ex": "We paid through the nose for the hotel."
+},
+{
+"id": "money:a-rip-off",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a rip-off",
+"ja": "ぼったくり",
+"ex": "That price is a rip-off."
+},
+{
+"id": "money:dirt-cheap",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "dirt cheap",
+"ja": "格安の",
+"ex": "The shirt was dirt cheap."
+},
+{
+"id": "money:a-bargain",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a bargain",
+"ja": "お買い得",
+"ex": "It's a real bargain."
+},
+{
+"id": "money:a-steal",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a steal",
+"ja": "格安のお買い得品",
+"ex": "At that price, it's a steal."
+},
+{
+"id": "money:worth-every-penny",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "worth every penny",
+"ja": "払った分の価値がある",
+"ex": "The trip was worth every penny."
+},
+{
+"id": "money:make-ends-meet",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "make ends meet",
+"ja": "やりくりして暮らす",
+"ex": "It's hard to make ends meet."
+},
+{
+"id": "money:live-paycheck-to-paycheck",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "live paycheck to paycheck",
+"ja": "その日暮らしをする",
+"ex": "Many people live paycheck to paycheck."
+},
+{
+"id": "money:strapped-for-cash",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "strapped for cash",
+"ja": "お金に困って",
+"ex": "I'm strapped for cash this month."
+},
+{
+"id": "money:on-a-shoestring",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "on a shoestring",
+"ja": "わずかな予算で",
+"ex": "They started the company on a shoestring."
+},
+{
+"id": "money:penny-pinching",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "penny-pinching",
+"ja": "けちけちした",
+"ex": "He's penny-pinching."
+},
+{
+"id": "money:save-for-a-rainy-day",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "save for a rainy day",
+"ja": "もしもの時に備えて貯める",
+"ex": "I'm saving for a rainy day."
+},
+{
+"id": "money:a-nest-egg",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a nest egg",
+"ja": "蓄え",
+"ex": "They have a nest egg for retirement."
+},
+{
+"id": "money:money-doesn-t-grow-on-trees",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "money doesn't grow on trees",
+"ja": "お金は木になるものではない",
+"ex": "Money doesn't grow on trees."
+},
+{
+"id": "money:a-penny-saved-is-a-penny-earned",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a penny saved is a penny earned",
+"ja": "節約は稼ぐのと同じ",
+"ex": "A penny saved is a penny earned."
+},
+{
+"id": "money:on-the-house",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "on the house",
+"ja": "店のおごりで",
+"ex": "The dessert is on the house."
+},
+{
+"id": "money:foot-the-bill",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "foot the bill",
+"ja": "支払いを持つ",
+"ex": "My boss footed the bill."
+},
+{
+"id": "money:pick-up-the-tab",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "pick up the tab",
+"ja": "勘定を払う",
+"ex": "I'll pick up the tab."
+},
+{
+"id": "money:it-s-on-me",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "it's on me",
+"ja": "私のおごり",
+"ex": "Dinner is on me."
+},
+{
+"id": "money:go-dutch",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "go Dutch",
+"ja": "割り勘にする",
+"ex": "Let's go Dutch."
+},
+{
+"id": "money:filthy-rich",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "filthy rich",
+"ja": "大金持ちの",
+"ex": "He's filthy rich."
+},
+{
+"id": "money:rolling-in-money",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "rolling in money",
+"ja": "お金が有り余って",
+"ex": "They're rolling in money."
+},
+{
+"id": "money:loaded",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "loaded",
+"ja": "お金持ちの",
+"ex": "Her family is loaded."
+},
+{
+"id": "money:cash-cow",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "cash cow",
+"ja": "安定して稼ぐ事業",
+"ex": "The app is our cash cow."
+},
+{
+"id": "money:get-your-money-s-worth",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "get your money's worth",
+"ja": "値段に見合う価値を得る",
+"ex": "I want to get my money's worth."
+},
+{
+"id": "money:cut-costs",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "cut costs",
+"ja": "コストを削る",
+"ex": "The company is cutting costs."
+},
+{
+"id": "money:in-the-red",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "in the red",
+"ja": "赤字で",
+"ex": "My account is in the red."
+},
+{
+"id": "money:buy-on-credit",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "buy on credit",
+"ja": "クレジットで買う",
+"ex": "He bought it on credit."
+},
+{
+"id": "money:buy-a-lemon",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "buy a lemon",
+"ja": "欠陥品を買う",
+"ex": "I bought a lemon of a car."
+},
+{
+"id": "money:a-drop-in-the-bucket",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a drop in the bucket",
+"ja": "焼け石に水",
+"ex": "That donation is a drop in the bucket."
+},
+{
+"id": "money:every-penny-counts",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "every penny counts",
+"ja": "1円でも大切",
+"ex": "Every penny counts when you're saving."
+},
+{
+"id": "money:the-price-is-right",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "the price is right",
+"ja": "手頃な値段だ",
+"ex": "The price is right."
+},
+{
+"id": "money:chip-in",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "chip in",
+"ja": "お金を出し合う",
+"ex": "Everyone chipped in for the gift."
+},
+{
+"id": "money:split-the-bill",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "split the bill",
+"ja": "勘定を分ける",
+"ex": "Let's split the bill."
+},
+{
+"id": "money:cash-in-on",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "cash in on",
+"ja": "〜を利用して儲ける",
+"ex": "He cashed in on the trend."
+},
+{
+"id": "money:make-a-killing",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "make a killing",
+"ja": "大もうけする",
+"ex": "They made a killing in stocks."
+},
+{
+"id": "money:go-broke",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "go broke",
+"ja": "破産する",
+"ex": "The store went broke."
+},
+{
+"id": "money:dirt-poor",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "dirt poor",
+"ja": "とても貧しい",
+"ex": "They were dirt poor."
+},
+{
+"id": "money:hard-up",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "hard up",
+"ja": "金に困って",
+"ex": "I'm hard up this month."
+},
+{
+"id": "money:tighten-one-s-belt",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "tighten one's belt",
+"ja": "出費を切り詰める",
+"ex": "We have to tighten our belts."
+},
+{
+"id": "money:money-talks",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "money talks",
+"ja": "金がものを言う",
+"ex": "Money talks."
+},
+{
+"id": "money:buy-in-bulk",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "buy in bulk",
+"ja": "まとめ買いする",
+"ex": "I buy rice in bulk."
+},
+{
+"id": "money:on-sale",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "on sale",
+"ja": "セール中で",
+"ex": "Shoes are on sale."
+},
+{
+"id": "money:haggle",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "haggle",
+"ja": "値切る",
+"ex": "He haggled with the seller."
+},
+{
+"id": "money:put-money-aside",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "put money aside",
+"ja": "お金を貯める",
+"ex": "I put money aside each month."
+},
+{
+"id": "money:a-gold-mine",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a gold mine",
+"ja": "宝の山",
+"ex": "The idea is a gold mine."
+},
+{
+"id": "money:a-money-pit",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "a money pit",
+"ja": "金食い虫",
+"ex": "The old house is a money pit."
+},
+{
+"id": "money:pay-off",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "pay off",
+"ja": "返済する・報われる",
+"ex": "My effort paid off."
+},
+{
+"id": "money:in-debt",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "in debt",
+"ja": "借金して",
+"ex": "He's deep in debt."
+},
+{
+"id": "money:easy-money",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "easy money",
+"ja": "楽に稼げるお金",
+"ex": "There's no such thing as easy money."
+},
+{
+"id": "money:fork-out",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "fork out",
+"ja": "(しぶしぶ)大金を払う",
+"ex": "I forked out $500 for repairs."
+},
+{
+"id": "money:out-of-pocket",
+"cat": "money",
+"catName": "お金・買い物",
+"en": "out of pocket",
+"ja": "自腹で",
+"ex": "I paid out of pocket."
+},
+{
+"id": "success:hit-the-jackpot",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "hit the jackpot",
+"ja": "大当たりする",
+"ex": "He hit the jackpot with his new business."
+},
+{
+"id": "success:hit-the-nail-on-the-head",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "hit the nail on the head",
+"ja": "ずばり的を射る",
+"ex": "You hit the nail on the head."
+},
+{
+"id": "success:nail-it",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "nail it",
+"ja": "完璧にやりとげる",
+"ex": "She nailed the presentation."
+},
+{
+"id": "success:pull-it-off",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "pull it off",
+"ja": "うまくやってのける",
+"ex": "I can't believe we pulled it off."
+},
+{
+"id": "success:break-a-leg",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "break a leg",
+"ja": "がんばって（幸運を祈る）",
+"ex": "Break a leg tonight!"
+},
+{
+"id": "success:the-sky-s-the-limit",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "the sky's the limit",
+"ja": "可能性は無限だ",
+"ex": "With this idea, the sky's the limit."
+},
+{
+"id": "success:go-for-it",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "go for it",
+"ja": "思い切ってやってみる",
+"ex": "If you want it, go for it."
+},
+{
+"id": "success:give-it-a-shot",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "give it a shot",
+"ja": "試しにやってみる",
+"ex": "Why not give it a shot?"
+},
+{
+"id": "success:a-long-shot",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a long shot",
+"ja": "成功の見込みの薄い挑戦",
+"ex": "It's a long shot, but let's try."
+},
+{
+"id": "success:leave-no-stone-unturned",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "leave no stone unturned",
+"ja": "あらゆる手を尽くす",
+"ex": "We left no stone unturned."
+},
+{
+"id": "success:get-the-hang-of-it",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "get the hang of it",
+"ja": "コツをつかむ",
+"ex": "I'm getting the hang of it."
+},
+{
+"id": "success:practice-makes-perfect",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "practice makes perfect",
+"ja": "習うより慣れよ",
+"ex": "Practice makes perfect."
+},
+{
+"id": "success:no-pain-no-gain",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "no pain, no gain",
+"ja": "苦労なくして得るものなし",
+"ex": "No pain, no gain."
+},
+{
+"id": "success:rome-wasn-t-built-in-a-day",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "Rome wasn't built in a day",
+"ja": "ローマは一日にして成らず",
+"ex": "Be patient. Rome wasn't built in a day."
+},
+{
+"id": "success:bite-off-more-than-one-can-chew",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "bite off more than one can chew",
+"ja": "手に余ることを引き受ける",
+"ex": "I bit off more than I could chew."
+},
+{
+"id": "success:fall-flat",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "fall flat",
+"ja": "うまくいかない",
+"ex": "The joke fell flat."
+},
+{
+"id": "success:back-to-square-one",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "back to square one",
+"ja": "振り出しに戻る",
+"ex": "We're back to square one."
+},
+{
+"id": "success:miss-the-boat",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "miss the boat",
+"ja": "チャンスを逃す",
+"ex": "I missed the boat on that deal."
+},
+{
+"id": "success:miss-the-mark",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "miss the mark",
+"ja": "的を外す",
+"ex": "The ad missed the mark."
+},
+{
+"id": "success:a-flash-in-the-pan",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a flash in the pan",
+"ja": "一時的な成功",
+"ex": "His success was a flash in the pan."
+},
+{
+"id": "success:a-blessing-in-disguise",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a blessing in disguise",
+"ja": "不幸に見えて実は幸運",
+"ex": "Losing that job was a blessing in disguise."
+},
+{
+"id": "success:every-cloud-has-a-silver-lining",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "every cloud has a silver lining",
+"ja": "どんな悪い事にも良い面がある",
+"ex": "Every cloud has a silver lining."
+},
+{
+"id": "success:the-last-straw",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "the last straw",
+"ja": "堪忍袋の緒が切れる決定打",
+"ex": "His late arrival was the last straw."
+},
+{
+"id": "success:add-insult-to-injury",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "add insult to injury",
+"ja": "さらに追い打ちをかける",
+"ex": "He was late, and to add insult to injury, he forgot the gift."
+},
+{
+"id": "success:out-of-the-woods",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "out of the woods",
+"ja": "危機を脱して",
+"ex": "The patient is out of the woods."
+},
+{
+"id": "success:get-away-with",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "get away with",
+"ja": "(悪いことを)罰せられずに済ます",
+"ex": "He got away with it."
+},
+{
+"id": "success:against-all-odds",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "against all odds",
+"ja": "困難にもかかわらず",
+"ex": "Against all odds, they won."
+},
+{
+"id": "success:down-to-the-wire",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "down to the wire",
+"ja": "土壇場まで",
+"ex": "It went down to the wire."
+},
+{
+"id": "success:a-close-call",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a close call",
+"ja": "危機一髪",
+"ex": "That was a close call."
+},
+{
+"id": "success:by-the-skin-of-one-s-teeth",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "by the skin of one's teeth",
+"ja": "かろうじて",
+"ex": "I passed by the skin of my teeth."
+},
+{
+"id": "success:neck-and-neck",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "neck and neck",
+"ja": "接戦で",
+"ex": "The two candidates are neck and neck."
+},
+{
+"id": "success:win-by-a-landslide",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "win by a landslide",
+"ja": "圧勝する",
+"ex": "She won by a landslide."
+},
+{
+"id": "success:throw-in-the-towel",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "throw in the towel",
+"ja": "あきらめる",
+"ex": "Don't throw in the towel yet."
+},
+{
+"id": "success:rise-to-the-occasion",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "rise to the occasion",
+"ja": "期待に応える",
+"ex": "He rose to the occasion."
+},
+{
+"id": "success:beginner-s-luck",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "beginner's luck",
+"ja": "ビギナーズラック",
+"ex": "It was just beginner's luck."
+},
+{
+"id": "success:learn-the-hard-way",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "learn the hard way",
+"ja": "痛い目にあって学ぶ",
+"ex": "I learned it the hard way."
+},
+{
+"id": "success:a-hit",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a hit",
+"ja": "大ヒット",
+"ex": "The movie was a hit."
+},
+{
+"id": "success:fall-short",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "fall short",
+"ja": "(基準に)届かない",
+"ex": "We fell short of our goal."
+},
+{
+"id": "success:make-the-most-of",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "make the most of",
+"ja": "〜を最大限に活かす",
+"ex": "Let's make the most of the time."
+},
+{
+"id": "success:play-your-cards-right",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "play your cards right",
+"ja": "うまく立ち回る",
+"ex": "If you play your cards right, you'll get promoted."
+},
+{
+"id": "success:the-ball-is-in-your-court",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "the ball is in your court",
+"ja": "次はあなたの番",
+"ex": "I've said my part. The ball is in your court."
+},
+{
+"id": "success:take-a-leap-of-faith",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "take a leap of faith",
+"ja": "思い切って賭ける",
+"ex": "He took a leap of faith."
+},
+{
+"id": "success:step-out-of-one-s-comfort-zone",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "step out of one's comfort zone",
+"ja": "安全圏から出る",
+"ex": "Try stepping out of your comfort zone."
+},
+{
+"id": "success:bite-the-dust",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "bite the dust",
+"ja": "倒れる・失敗する",
+"ex": "Another plan bit the dust."
+},
+{
+"id": "success:go-down-in-flames",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "go down in flames",
+"ja": "派手に失敗する",
+"ex": "The project went down in flames."
+},
+{
+"id": "success:pull-through",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "pull through",
+"ja": "乗り切る",
+"ex": "She pulled through the surgery."
+},
+{
+"id": "success:stay-on-track",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "stay on track",
+"ja": "順調に進む",
+"ex": "Let's stay on track."
+},
+{
+"id": "success:off-track",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "off track",
+"ja": "軌道を外れて",
+"ex": "We're off track."
+},
+{
+"id": "success:raise-the-bar",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "raise the bar",
+"ja": "基準を上げる",
+"ex": "The new phone raises the bar."
+},
+{
+"id": "success:a-make-or-break-moment",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a make-or-break moment",
+"ja": "運命の分かれ目",
+"ex": "This is a make-or-break moment."
+},
+{
+"id": "success:the-writing-is-on-the-wall",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "the writing is on the wall",
+"ja": "破滅の兆しが見える",
+"ex": "The writing is on the wall."
+},
+{
+"id": "success:turn-the-tables",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "turn the tables",
+"ja": "形勢を逆転する",
+"ex": "They turned the tables."
+},
+{
+"id": "success:turn-over-a-new-leaf",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "turn over a new leaf",
+"ja": "心機一転する",
+"ex": "I turned over a new leaf."
+},
+{
+"id": "success:make-a-comeback",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "make a comeback",
+"ja": "復活する",
+"ex": "The band made a comeback."
+},
+{
+"id": "success:level-the-playing-field",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "level the playing field",
+"ja": "条件を公平にする",
+"ex": "The rule levels the playing field."
+},
+{
+"id": "success:come-out-on-top",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "come out on top",
+"ja": "勝ち残る",
+"ex": "She came out on top."
+},
+{
+"id": "success:a-tough-nut-to-crack",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a tough nut to crack",
+"ja": "難問",
+"ex": "This problem is a tough nut to crack."
+},
+{
+"id": "success:easy-as-pie",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "easy as pie",
+"ja": "とても簡単",
+"ex": "It's easy as pie."
+},
+{
+"id": "success:a-walk-in-the-park",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a walk in the park",
+"ja": "楽勝",
+"ex": "The test was a walk in the park."
+},
+{
+"id": "success:child-s-play",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "child's play",
+"ja": "朝飯前",
+"ex": "For him, it's child's play."
+},
+{
+"id": "success:a-no-brainer",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a no-brainer",
+"ja": "考えるまでもないこと",
+"ex": "Taking the offer was a no-brainer."
+},
+{
+"id": "success:a-long-haul",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "a long haul",
+"ja": "長丁場",
+"ex": "It's going to be a long haul."
+},
+{
+"id": "success:learn-from-one-s-mistakes",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "learn from one's mistakes",
+"ja": "失敗から学ぶ",
+"ex": "We learn from our mistakes."
+},
+{
+"id": "success:push-through",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "push through",
+"ja": "押し切る・やり抜く",
+"ex": "I pushed through the pain."
+},
+{
+"id": "success:stand-a-chance",
+"cat": "success",
+"catName": "成功・失敗・挑戦",
+"en": "stand a chance",
+"ja": "勝ち目がある",
+"ex": "Do we stand a chance?"
+},
+{
+"id": "time:once-in-a-blue-moon",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "once in a blue moon",
+"ja": "ごくまれに",
+"ex": "He visits once in a blue moon."
+},
+{
+"id": "time:every-now-and-then",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "every now and then",
+"ja": "ときどき",
+"ex": "I eat out every now and then."
+},
+{
+"id": "time:from-time-to-time",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "from time to time",
+"ja": "ときどき",
+"ex": "We meet from time to time."
+},
+{
+"id": "time:on-and-off",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "on and off",
+"ja": "断続的に",
+"ex": "It rained on and off all day."
+},
+{
+"id": "time:day-in-day-out",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "day in, day out",
+"ja": "毎日毎日",
+"ex": "He works day in, day out."
+},
+{
+"id": "time:around-the-clock",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "around the clock",
+"ja": "24時間体制で",
+"ex": "The store is open around the clock."
+},
+{
+"id": "time:in-no-time",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in no time",
+"ja": "あっという間に",
+"ex": "We'll be there in no time."
+},
+{
+"id": "time:at-the-last-minute",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "at the last minute",
+"ja": "土壇場で",
+"ex": "He canceled at the last minute."
+},
+{
+"id": "time:in-the-nick-of-time",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in the nick of time",
+"ja": "ぎりぎり間に合って",
+"ex": "We arrived in the nick of time."
+},
+{
+"id": "time:at-the-eleventh-hour",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "at the eleventh hour",
+"ja": "ぎりぎりの時に",
+"ex": "They signed the deal at the eleventh hour."
+},
+{
+"id": "time:time-flies",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "time flies",
+"ja": "時間が経つのは早い",
+"ex": "Time flies when you're having fun."
+},
+{
+"id": "time:kill-time",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "kill time",
+"ja": "時間をつぶす",
+"ex": "I read a book to kill time."
+},
+{
+"id": "time:for-good",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "for good",
+"ja": "永遠に・完全に",
+"ex": "He left the country for good."
+},
+{
+"id": "time:for-the-time-being",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "for the time being",
+"ja": "当分の間",
+"ex": "Let's use this for the time being."
+},
+{
+"id": "time:sooner-or-later",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "sooner or later",
+"ja": "遅かれ早かれ",
+"ex": "Sooner or later, you'll find out."
+},
+{
+"id": "time:in-the-long-run",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in the long run",
+"ja": "長い目で見れば",
+"ex": "It will pay off in the long run."
+},
+{
+"id": "time:in-a-heartbeat",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in a heartbeat",
+"ja": "すぐに・ためらわず",
+"ex": "I'd do it again in a heartbeat."
+},
+{
+"id": "time:high-time",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "high time",
+"ja": "そろそろ〜する時だ",
+"ex": "It's high time you went to bed."
+},
+{
+"id": "time:the-other-day",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "the other day",
+"ja": "先日",
+"ex": "I saw him the other day."
+},
+{
+"id": "time:a-stone-s-throw-away",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "a stone's throw away",
+"ja": "すぐ近くに",
+"ex": "The station is a stone's throw away."
+},
+{
+"id": "time:far-and-wide",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "far and wide",
+"ja": "広く",
+"ex": "People came from far and wide."
+},
+{
+"id": "time:more-or-less",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "more or less",
+"ja": "だいたい",
+"ex": "It's more or less done."
+},
+{
+"id": "time:by-and-large",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "by and large",
+"ja": "全体として",
+"ex": "By and large, it went well."
+},
+{
+"id": "time:to-a-certain-extent",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "to a certain extent",
+"ja": "ある程度",
+"ex": "I agree to a certain extent."
+},
+{
+"id": "time:so-far-so-good",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "so far so good",
+"ja": "今のところ順調",
+"ex": "How's the new job? So far so good."
+},
+{
+"id": "time:to-a-t",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "to a T",
+"ja": "ぴったりと",
+"ex": "The shirt fits me to a T."
+},
+{
+"id": "time:at-the-drop-of-a-hat",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "at the drop of a hat",
+"ja": "すぐに・ためらわずに",
+"ex": "He'd fight at the drop of a hat."
+},
+{
+"id": "time:out-of-the-blue",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "out of the blue",
+"ja": "突然に",
+"ex": "She called me out of the blue."
+},
+{
+"id": "time:ahead-of-the-game",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "ahead of the game",
+"ja": "先んじて",
+"ex": "Start early to stay ahead of the game."
+},
+{
+"id": "time:behind-the-times",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "behind the times",
+"ja": "時代遅れで",
+"ex": "He's a bit behind the times."
+},
+{
+"id": "time:the-more-the-merrier",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "the more, the merrier",
+"ja": "多いほど楽しい",
+"ex": "Come join us. The more, the merrier."
+},
+{
+"id": "time:few-and-far-between",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "few and far between",
+"ja": "めったにない",
+"ex": "Good restaurants are few and far between."
+},
+{
+"id": "time:a-dime-a-dozen",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "a dime a dozen",
+"ja": "ありふれた",
+"ex": "Such books are a dime a dozen."
+},
+{
+"id": "time:once-and-for-all",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "once and for all",
+"ja": "きっぱりと",
+"ex": "Let's settle this once and for all."
+},
+{
+"id": "time:again-and-again",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "again and again",
+"ja": "何度も",
+"ex": "I told him again and again."
+},
+{
+"id": "time:easy-come-easy-go",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "easy come, easy go",
+"ja": "簡単に得たものは簡単に失う",
+"ex": "Easy come, easy go."
+},
+{
+"id": "time:sooner-rather-than-later",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "sooner rather than later",
+"ja": "できるだけ早く",
+"ex": "Call him sooner rather than later."
+},
+{
+"id": "time:in-the-blink-of-an-eye",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in the blink of an eye",
+"ja": "あっという間に",
+"ex": "It was over in the blink of an eye."
+},
+{
+"id": "time:around-the-corner",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "around the corner",
+"ja": "すぐそこに迫って",
+"ex": "Christmas is around the corner."
+},
+{
+"id": "time:on-the-dot",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "on the dot",
+"ja": "ちょうどその時刻に",
+"ex": "Be there at nine on the dot."
+},
+{
+"id": "time:at-a-snail-s-pace",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "at a snail's pace",
+"ja": "とてもゆっくりと",
+"ex": "Traffic moved at a snail's pace."
+},
+{
+"id": "time:like-clockwork",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "like clockwork",
+"ja": "正確に・順調に",
+"ex": "It ran like clockwork."
+},
+{
+"id": "time:all-of-a-sudden",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "all of a sudden",
+"ja": "突然",
+"ex": "All of a sudden, it started to rain."
+},
+{
+"id": "time:in-the-meantime",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in the meantime",
+"ja": "その間に",
+"ex": "In the meantime, let's have tea."
+},
+{
+"id": "time:every-other-day",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "every other day",
+"ja": "1日おきに",
+"ex": "I run every other day."
+},
+{
+"id": "time:twenty-four-seven-24-7",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "twenty-four seven (24/7)",
+"ja": "年中無休で・いつも",
+"ex": "The store is open 24/7."
+},
+{
+"id": "time:ages-ago",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "ages ago",
+"ja": "ずっと昔に",
+"ex": "I saw him ages ago."
+},
+{
+"id": "time:back-in-the-day",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "back in the day",
+"ja": "昔は",
+"ex": "Back in the day, we had no phones."
+},
+{
+"id": "time:in-a-jiffy",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in a jiffy",
+"ja": "すぐに",
+"ex": "I'll be back in a jiffy."
+},
+{
+"id": "time:in-a-flash",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "in a flash",
+"ja": "一瞬で",
+"ex": "It was gone in a flash."
+},
+{
+"id": "time:just-in-case",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "just in case",
+"ja": "念のため",
+"ex": "Take a coat just in case."
+},
+{
+"id": "time:at-long-last",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "at long last",
+"ja": "ついに",
+"ex": "At long last, it's finished."
+},
+{
+"id": "time:long-overdue",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "long overdue",
+"ja": "とうに期限を過ぎて",
+"ex": "A raise is long overdue."
+},
+{
+"id": "time:time-after-time",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "time after time",
+"ja": "何度も何度も",
+"ex": "He fails time after time."
+},
+{
+"id": "time:at-any-moment",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "at any moment",
+"ja": "今にも",
+"ex": "It could rain at any moment."
+},
+{
+"id": "time:as-of-now",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "as of now",
+"ja": "現時点で",
+"ex": "As of now, we have no plan."
+},
+{
+"id": "time:from-now-on",
+"cat": "time",
+"catName": "時間・頻度・程度",
+"en": "from now on",
+"ja": "今後は",
+"ex": "From now on, I'll be careful."
+},
+{
+"id": "proverbs:the-early-bird-catches-the-worm",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "The early bird catches the worm",
+"ja": "早起きは三文の徳",
+"ex": "Get up early. The early bird catches the worm."
+},
+{
+"id": "proverbs:look-before-you-leap",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Look before you leap",
+"ja": "石橋をたたいて渡れ",
+"ex": "Look before you leap."
+},
+{
+"id": "proverbs:better-safe-than-sorry",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Better safe than sorry",
+"ja": "念には念を",
+"ex": "Take an umbrella. Better safe than sorry."
+},
+{
+"id": "proverbs:better-late-than-never",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Better late than never",
+"ja": "遅くてもやらないよりはまし",
+"ex": "Better late than never."
+},
+{
+"id": "proverbs:two-heads-are-better-than-one",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Two heads are better than one",
+"ja": "三人寄れば文殊の知恵",
+"ex": "Two heads are better than one."
+},
+{
+"id": "proverbs:don-t-put-all-your-eggs-in-one-basket",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Don't put all your eggs in one basket",
+"ja": "1つに賭けるな",
+"ex": "Don't put all your eggs in one basket."
+},
+{
+"id": "proverbs:don-t-count-your-chickens-before-they-hatch",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Don't count your chickens before they hatch",
+"ja": "とらぬ狸の皮算用",
+"ex": "Don't count your chickens before they hatch."
+},
+{
+"id": "proverbs:actions-speak-louder-than-words",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Actions speak louder than words",
+"ja": "行動は言葉より雄弁",
+"ex": "Actions speak louder than words."
+},
+{
+"id": "proverbs:don-t-judge-a-book-by-its-cover",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Don't judge a book by its cover",
+"ja": "見た目で判断するな",
+"ex": "Don't judge a book by its cover."
+},
+{
+"id": "proverbs:the-grass-is-always-greener-on-the-other-side",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "The grass is always greener on the other side",
+"ja": "隣の芝生は青い",
+"ex": "The grass is always greener on the other side."
+},
+{
+"id": "proverbs:don-t-cry-over-spilled-milk",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Don't cry over spilled milk",
+"ja": "覆水盆に返らず",
+"ex": "Don't cry over spilled milk."
+},
+{
+"id": "proverbs:what-goes-around-comes-around",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "What goes around comes around",
+"ja": "因果応報",
+"ex": "What goes around comes around."
+},
+{
+"id": "proverbs:you-can-t-have-your-cake-and-eat-it-too",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "You can't have your cake and eat it too",
+"ja": "両方は手に入らない",
+"ex": "You can't have your cake and eat it too."
+},
+{
+"id": "proverbs:a-stitch-in-time-saves-nine",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "A stitch in time saves nine",
+"ja": "早めの対処が肝心",
+"ex": "A stitch in time saves nine."
+},
+{
+"id": "proverbs:when-in-rome-do-as-the-romans-do",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "When in Rome, do as the Romans do",
+"ja": "郷に入っては郷に従え",
+"ex": "When in Rome, do as the Romans do."
+},
+{
+"id": "proverbs:too-many-cooks-spoil-the-broth",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Too many cooks spoil the broth",
+"ja": "船頭多くして船山に登る",
+"ex": "Too many cooks spoil the broth."
+},
+{
+"id": "proverbs:curiosity-killed-the-cat",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Curiosity killed the cat",
+"ja": "好奇心は身を滅ぼす",
+"ex": "Curiosity killed the cat."
+},
+{
+"id": "proverbs:out-of-sight-out-of-mind",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Out of sight, out of mind",
+"ja": "去る者は日々に疎し",
+"ex": "Out of sight, out of mind."
+},
+{
+"id": "proverbs:absence-makes-the-heart-grow-fonder",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Absence makes the heart grow fonder",
+"ja": "会えないと想いが募る",
+"ex": "Absence makes the heart grow fonder."
+},
+{
+"id": "proverbs:speak-of-the-devil",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Speak of the devil",
+"ja": "噂をすれば影",
+"ex": "Speak of the devil! We were just talking about you."
+},
+{
+"id": "proverbs:it-takes-two-to-tango",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "It takes two to tango",
+"ja": "喧嘩は一人ではできない",
+"ex": "It takes two to tango."
+},
+{
+"id": "proverbs:a-leopard-can-t-change-its-spots",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "A leopard can't change its spots",
+"ja": "人の本性は変わらない",
+"ex": "A leopard can't change its spots."
+},
+{
+"id": "proverbs:beggars-can-t-be-choosers",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Beggars can't be choosers",
+"ja": "文句を言える立場ではない",
+"ex": "Beggars can't be choosers."
+},
+{
+"id": "proverbs:easier-said-than-done",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Easier said than done",
+"ja": "言うは易く行うは難し",
+"ex": "Easier said than done."
+},
+{
+"id": "proverbs:every-dog-has-its-day",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Every dog has its day",
+"ja": "誰にでもチャンスは来る",
+"ex": "Every dog has its day."
+},
+{
+"id": "proverbs:if-it-ain-t-broke-don-t-fix-it",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "If it ain't broke, don't fix it",
+"ja": "うまくいっているものはいじるな",
+"ex": "If it ain't broke, don't fix it."
+},
+{
+"id": "proverbs:kill-two-birds-with-one-stone",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Kill two birds with one stone",
+"ja": "一石二鳥",
+"ex": "Let's kill two birds with one stone."
+},
+{
+"id": "proverbs:let-sleeping-dogs-lie",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Let sleeping dogs lie",
+"ja": "寝た子を起こすな",
+"ex": "Let sleeping dogs lie."
+},
+{
+"id": "proverbs:many-hands-make-light-work",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Many hands make light work",
+"ja": "人手が多いと仕事は楽",
+"ex": "Many hands make light work."
+},
+{
+"id": "proverbs:no-news-is-good-news",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "No news is good news",
+"ja": "便りがないのは良い便り",
+"ex": "No news is good news."
+},
+{
+"id": "proverbs:practice-what-you-preach",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Practice what you preach",
+"ja": "言うことを実行せよ",
+"ex": "Practice what you preach."
+},
+{
+"id": "proverbs:the-pen-is-mightier-than-the-sword",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "The pen is mightier than the sword",
+"ja": "ペンは剣よりも強し",
+"ex": "The pen is mightier than the sword."
+},
+{
+"id": "proverbs:where-there-s-a-will-there-s-a-way",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Where there's a will, there's a way",
+"ja": "意志あるところに道あり",
+"ex": "Where there's a will, there's a way."
+},
+{
+"id": "proverbs:you-reap-what-you-sow",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "You reap what you sow",
+"ja": "まいた種は自分で刈る",
+"ex": "You reap what you sow."
+},
+{
+"id": "proverbs:haste-makes-waste",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Haste makes waste",
+"ja": "急がば回れ",
+"ex": "Haste makes waste."
+},
+{
+"id": "proverbs:silence-is-golden",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Silence is golden",
+"ja": "沈黙は金",
+"ex": "Silence is golden."
+},
+{
+"id": "proverbs:all-s-well-that-ends-well",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "All's well that ends well",
+"ja": "終わりよければすべてよし",
+"ex": "All's well that ends well."
+},
+{
+"id": "proverbs:don-t-bite-the-hand-that-feeds-you",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Don't bite the hand that feeds you",
+"ja": "恩を仇で返すな",
+"ex": "Don't bite the hand that feeds you."
+},
+{
+"id": "proverbs:birds-of-a-feather-flock-together",
+"cat": "proverbs",
+"catName": "ことわざ・助言",
+"en": "Birds of a feather flock together",
+"ja": "類は友を呼ぶ",
+"ex": "Birds of a feather flock together."
+},
+{
+"id": "phrases:long-time-no-see",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Long time no see",
+"ja": "久しぶり",
+"ex": "Long time no see!"
+},
+{
+"id": "phrases:no-worries",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "No worries",
+"ja": "気にしないで",
+"ex": "Sorry I'm late. No worries."
+},
+{
+"id": "phrases:no-big-deal",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "No big deal",
+"ja": "たいしたことない",
+"ex": "It's no big deal."
+},
+{
+"id": "phrases:it-s-up-to-you",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "It's up to you",
+"ja": "あなた次第です",
+"ex": "I don't mind. It's up to you."
+},
+{
+"id": "phrases:sounds-good",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Sounds good",
+"ja": "いいね",
+"ex": "Sounds good to me."
+},
+{
+"id": "phrases:fair-enough",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Fair enough",
+"ja": "もっともだ",
+"ex": "Fair enough."
+},
+{
+"id": "phrases:i-m-all-ears",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'm all ears",
+"ja": "ぜひ聞きたい",
+"ex": "Tell me. I'm all ears."
+},
+{
+"id": "phrases:i-couldn-t-agree-more",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I couldn't agree more",
+"ja": "まったく同感",
+"ex": "I couldn't agree more."
+},
+{
+"id": "phrases:that-makes-sense",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "That makes sense",
+"ja": "なるほど・筋が通る",
+"ex": "That makes sense."
+},
+{
+"id": "phrases:you-ve-got-a-point",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "You've got a point",
+"ja": "一理ある",
+"ex": "You've got a point there."
+},
+{
+"id": "phrases:count-me-in",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Count me in",
+"ja": "私も参加する",
+"ex": "Count me in."
+},
+{
+"id": "phrases:count-me-out",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Count me out",
+"ja": "私は抜ける",
+"ex": "Count me out this time."
+},
+{
+"id": "phrases:you-re-pulling-my-leg",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "You're pulling my leg",
+"ja": "からかってるでしょ",
+"ex": "Are you pulling my leg?"
+},
+{
+"id": "phrases:you-ve-got-to-be-kidding",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "You've got to be kidding",
+"ja": "冗談でしょ",
+"ex": "You've got to be kidding me."
+},
+{
+"id": "phrases:give-me-a-break",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Give me a break",
+"ja": "勘弁して",
+"ex": "Oh, give me a break."
+},
+{
+"id": "phrases:can-t-complain",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Can't complain",
+"ja": "まあまあ元気です",
+"ex": "How are you? Can't complain."
+},
+{
+"id": "phrases:same-here",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Same here",
+"ja": "私も同じです",
+"ex": "Same here."
+},
+{
+"id": "phrases:what-a-coincidence",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "What a coincidence",
+"ja": "偶然だね",
+"ex": "What a coincidence!"
+},
+{
+"id": "phrases:hang-on-a-second",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Hang on a second",
+"ja": "ちょっと待って",
+"ex": "Hang on a second."
+},
+{
+"id": "phrases:bear-with-me",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Bear with me",
+"ja": "少し待ってください",
+"ex": "Please bear with me."
+},
+{
+"id": "phrases:i-ll-keep-my-fingers-crossed",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'll keep my fingers crossed",
+"ja": "幸運を祈ってます",
+"ex": "I'll keep my fingers crossed for you."
+},
+{
+"id": "phrases:keep-me-posted",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Keep me posted",
+"ja": "進展を知らせて",
+"ex": "Keep me posted."
+},
+{
+"id": "phrases:i-ll-get-back-to-you",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'll get back to you",
+"ja": "折り返します",
+"ex": "I'll get back to you tomorrow."
+},
+{
+"id": "phrases:it-s-a-small-world",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "It's a small world",
+"ja": "世間は狭い",
+"ex": "Oh, you know her? It's a small world."
+},
+{
+"id": "phrases:that-s-the-last-thing-i-need",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "That's the last thing I need",
+"ja": "今それはいらない",
+"ex": "Another meeting? That's the last thing I need."
+},
+{
+"id": "phrases:it-s-not-rocket-science",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "It's not rocket science",
+"ja": "難しいことじゃない",
+"ex": "It's not rocket science."
+},
+{
+"id": "phrases:it-slipped-my-mind",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "It slipped my mind",
+"ja": "うっかり忘れた",
+"ex": "Sorry, it slipped my mind."
+},
+{
+"id": "phrases:it-s-on-the-tip-of-my-tongue",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "It's on the tip of my tongue",
+"ja": "喉まで出かかっている",
+"ex": "His name is on the tip of my tongue."
+},
+{
+"id": "phrases:let-s-call-it-a-night",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Let's call it a night",
+"ja": "今夜はここまでにしよう",
+"ex": "Let's call it a night."
+},
+{
+"id": "phrases:let-s-play-it-by-ear",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Let's play it by ear",
+"ja": "成り行きで決めよう",
+"ex": "Let's play it by ear."
+},
+{
+"id": "phrases:i-m-starving",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'm starving",
+"ja": "お腹ぺこぺこ",
+"ex": "I'm starving. Let's eat."
+},
+{
+"id": "phrases:i-m-stuffed",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'm stuffed",
+"ja": "お腹いっぱい",
+"ex": "I'm stuffed."
+},
+{
+"id": "phrases:take-it-easy",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Take it easy",
+"ja": "気楽にね・じゃあね",
+"ex": "Take it easy!"
+},
+{
+"id": "phrases:take-care",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Take care",
+"ja": "気をつけて",
+"ex": "Take care of yourself."
+},
+{
+"id": "phrases:don-t-mention-it",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Don't mention it",
+"ja": "どういたしまして",
+"ex": "Thanks! Don't mention it."
+},
+{
+"id": "phrases:my-pleasure",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "My pleasure",
+"ja": "どういたしまして",
+"ex": "My pleasure."
+},
+{
+"id": "phrases:i-owe-you-one",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I owe you one",
+"ja": "借りができた",
+"ex": "Thanks. I owe you one."
+},
+{
+"id": "phrases:you-name-it",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "You name it",
+"ja": "何でもどうぞ",
+"ex": "Pizza, pasta, you name it."
+},
+{
+"id": "phrases:that-s-a-relief",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "That's a relief",
+"ja": "ほっとした",
+"ex": "That's a relief."
+},
+{
+"id": "phrases:mind-your-own-business",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Mind your own business",
+"ja": "余計なお世話",
+"ex": "Mind your own business."
+},
+{
+"id": "phrases:what-s-the-catch",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "What's the catch?",
+"ja": "裏があるんじゃない？",
+"ex": "It's free? What's the catch?"
+},
+{
+"id": "phrases:you-made-my-day",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "You made my day",
+"ja": "最高にうれしい",
+"ex": "Thanks for the call. You made my day!"
+},
+{
+"id": "phrases:it-s-not-my-cup-of-tea",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "It's not my cup of tea",
+"ja": "私の好みじゃない",
+"ex": "Horror movies aren't my cup of tea."
+},
+{
+"id": "phrases:i-m-on-it",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'm on it",
+"ja": "任せて・今やってる",
+"ex": "I'm on it."
+},
+{
+"id": "phrases:let-s-get-this-show-on-the-road",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Let's get this show on the road",
+"ja": "さあ始めよう",
+"ex": "Let's get this show on the road."
+},
+{
+"id": "phrases:what-s-up",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "What's up?",
+"ja": "最近どう？",
+"ex": "Hey! What's up?"
+},
+{
+"id": "phrases:how-s-it-going",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "How's it going?",
+"ja": "調子はどう？",
+"ex": "How's it going?"
+},
+{
+"id": "phrases:you-bet",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "You bet",
+"ja": "もちろん",
+"ex": "Can you help? You bet."
+},
+{
+"id": "phrases:no-way",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "No way!",
+"ja": "まさか！",
+"ex": "No way! Really?"
+},
+{
+"id": "phrases:seriously",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Seriously?",
+"ja": "本気？",
+"ex": "Seriously? That's crazy."
+},
+{
+"id": "phrases:just-kidding",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Just kidding",
+"ja": "冗談だよ",
+"ex": "Just kidding!"
+},
+{
+"id": "phrases:anything-else",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Anything else?",
+"ja": "他にありますか",
+"ex": "Anything else?"
+},
+{
+"id": "phrases:let-me-know",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Let me know",
+"ja": "知らせて",
+"ex": "Let me know if you need help."
+},
+{
+"id": "phrases:here-you-go",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Here you go",
+"ja": "はい、どうぞ",
+"ex": "Here you go."
+},
+{
+"id": "phrases:after-you",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "After you",
+"ja": "お先にどうぞ",
+"ex": "After you."
+},
+{
+"id": "phrases:i-m-afraid-so",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I'm afraid so",
+"ja": "残念ながらそうです",
+"ex": "Is it closed? I'm afraid so."
+},
+{
+"id": "phrases:not-really",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Not really",
+"ja": "そうでもない",
+"ex": "Do you like it? Not really."
+},
+{
+"id": "phrases:good-for-you",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Good for you!",
+"ja": "よかったね",
+"ex": "You got the job? Good for you!"
+},
+{
+"id": "phrases:that-s-too-bad",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "That's too bad",
+"ja": "それは残念だ",
+"ex": "That's too bad."
+},
+{
+"id": "phrases:cheer-up",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Cheer up!",
+"ja": "元気出して",
+"ex": "Cheer up!"
+},
+{
+"id": "phrases:come-on",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Come on!",
+"ja": "まさか・さあ頼むよ",
+"ex": "Come on, give me a chance."
+},
+{
+"id": "phrases:whatever",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Whatever",
+"ja": "どうでもいい・好きにして",
+"ex": "Whatever you want."
+},
+{
+"id": "phrases:don-t-worry-about-it",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Don't worry about it",
+"ja": "気にしないで",
+"ex": "Don't worry about it."
+},
+{
+"id": "phrases:what-do-you-mean",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "What do you mean?",
+"ja": "どういう意味？",
+"ex": "What do you mean by that?"
+},
+{
+"id": "phrases:how-come",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "How come?",
+"ja": "どうして？",
+"ex": "How come you're late?"
+},
+{
+"id": "phrases:guess-what",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Guess what!",
+"ja": "ねえ聞いて",
+"ex": "Guess what! I got a promotion."
+},
+{
+"id": "phrases:to-be-honest",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "To be honest",
+"ja": "正直に言うと",
+"ex": "To be honest, I don't like it."
+},
+{
+"id": "phrases:by-the-way",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "By the way",
+"ja": "ところで",
+"ex": "By the way, did you eat?"
+},
+{
+"id": "phrases:speaking-of",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Speaking of",
+"ja": "〜といえば",
+"ex": "Speaking of food, I'm hungry."
+},
+{
+"id": "phrases:as-a-matter-of-fact",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "As a matter of fact",
+"ja": "実を言うと",
+"ex": "As a matter of fact, I agree."
+},
+{
+"id": "phrases:no-offense",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "No offense",
+"ja": "悪気はないけど",
+"ex": "No offense, but I disagree."
+},
+{
+"id": "phrases:just-saying",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Just saying",
+"ja": "言ってみただけ",
+"ex": "It's cold, just saying."
+},
+{
+"id": "phrases:spot-on",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Spot on",
+"ja": "ズバリその通り",
+"ex": "Your answer is spot on."
+},
+{
+"id": "phrases:not-a-chance",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Not a chance",
+"ja": "まったく無理",
+"ex": "Will he agree? Not a chance."
+},
+{
+"id": "phrases:take-your-time",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Take your time",
+"ja": "ゆっくりどうぞ",
+"ex": "Take your time."
+},
+{
+"id": "phrases:make-yourself-at-home",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Make yourself at home",
+"ja": "くつろいでね",
+"ex": "Come in. Make yourself at home."
+},
+{
+"id": "phrases:help-yourself",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Help yourself",
+"ja": "ご自由にどうぞ",
+"ex": "Help yourself to the snacks."
+},
+{
+"id": "phrases:wish-me-luck",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Wish me luck",
+"ja": "幸運を祈って",
+"ex": "I have an interview. Wish me luck."
+},
+{
+"id": "phrases:is-that-so",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Is that so?",
+"ja": "そうなんですか",
+"ex": "Is that so?"
+},
+{
+"id": "phrases:i-see",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I see",
+"ja": "なるほど",
+"ex": "I see what you mean."
+},
+{
+"id": "phrases:excuse-me",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "Excuse me",
+"ja": "すみません",
+"ex": "Excuse me, where is the station?"
+},
+{
+"id": "phrases:i-beg-your-pardon",
+"cat": "phrases",
+"catName": "会話のひとこと",
+"en": "I beg your pardon?",
+"ja": "もう一度お願いします",
+"ex": "I beg your pardon?"
+},
+{
+"id": "food-animals:a-piece-of-cake",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a piece of cake",
+"ja": "朝飯前",
+"ex": "The test was a piece of cake."
+},
+{
+"id": "food-animals:spill-the-beans",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "spill the beans",
+"ja": "秘密をばらす",
+"ex": "Don't spill the beans."
+},
+{
+"id": "food-animals:bring-home-the-bacon",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "bring home the bacon",
+"ja": "生活費を稼ぐ",
+"ex": "She brings home the bacon."
+},
+{
+"id": "food-animals:butter-someone-up",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "butter someone up",
+"ja": "(人)におべっかを使う",
+"ex": "He buttered up his boss."
+},
+{
+"id": "food-animals:couch-potato",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "couch potato",
+"ja": "ごろごろしてばかりの人",
+"ex": "He's a couch potato."
+},
+{
+"id": "food-animals:the-icing-on-the-cake",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "the icing on the cake",
+"ja": "さらなる幸運・おまけ",
+"ex": "Free shipping was the icing on the cake."
+},
+{
+"id": "food-animals:take-it-with-a-grain-of-salt",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "take it with a grain of salt",
+"ja": "話半分に聞く",
+"ex": "Take his stories with a grain of salt."
+},
+{
+"id": "food-animals:sour-grapes",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "sour grapes",
+"ja": "負け惜しみ",
+"ex": "That's just sour grapes."
+},
+{
+"id": "food-animals:a-bad-egg",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a bad egg",
+"ja": "悪い奴",
+"ex": "He's a bad egg."
+},
+{
+"id": "food-animals:a-hot-potato",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a hot potato",
+"ja": "扱いにくい問題",
+"ex": "Taxes are a political hot potato."
+},
+{
+"id": "food-animals:in-a-pickle",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "in a pickle",
+"ja": "困った状況に",
+"ex": "We're in a pickle."
+},
+{
+"id": "food-animals:have-a-sweet-tooth",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "have a sweet tooth",
+"ja": "甘党である",
+"ex": "I have a sweet tooth."
+},
+{
+"id": "food-animals:food-for-thought",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "food for thought",
+"ja": "考えるヒント",
+"ex": "That's food for thought."
+},
+{
+"id": "food-animals:eat-humble-pie",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "eat humble pie",
+"ja": "自分の非を認める",
+"ex": "He had to eat humble pie."
+},
+{
+"id": "food-animals:eat-one-s-words",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "eat one's words",
+"ja": "発言を撤回する",
+"ex": "I had to eat my words."
+},
+{
+"id": "food-animals:bread-and-butter",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "bread and butter",
+"ja": "生活の糧",
+"ex": "Teaching is his bread and butter."
+},
+{
+"id": "food-animals:the-best-thing-since-sliced-bread",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "the best thing since sliced bread",
+"ja": "画期的に良いもの",
+"ex": "This app is the best thing since sliced bread."
+},
+{
+"id": "food-animals:have-bigger-fish-to-fry",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "have bigger fish to fry",
+"ja": "もっと大事なことがある",
+"ex": "I have bigger fish to fry."
+},
+{
+"id": "food-animals:a-fish-out-of-water",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a fish out of water",
+"ja": "場違いな人",
+"ex": "I felt like a fish out of water."
+},
+{
+"id": "food-animals:let-the-cat-out-of-the-bag",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "let the cat out of the bag",
+"ja": "秘密を漏らす",
+"ex": "He let the cat out of the bag."
+},
+{
+"id": "food-animals:raining-cats-and-dogs",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "raining cats and dogs",
+"ja": "土砂降り",
+"ex": "It's raining cats and dogs."
+},
+{
+"id": "food-animals:when-pigs-fly",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "when pigs fly",
+"ja": "ありえない",
+"ex": "He'll apologize when pigs fly."
+},
+{
+"id": "food-animals:the-lion-s-share",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "the lion's share",
+"ja": "一番大きな分け前",
+"ex": "She took the lion's share."
+},
+{
+"id": "food-animals:a-wild-goose-chase",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a wild goose chase",
+"ja": "無駄骨",
+"ex": "It was a wild goose chase."
+},
+{
+"id": "food-animals:cry-wolf",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "cry wolf",
+"ja": "嘘で騒ぎ立てる",
+"ex": "Don't cry wolf."
+},
+{
+"id": "food-animals:a-dark-horse",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a dark horse",
+"ja": "伏兵",
+"ex": "He's a dark horse in the race."
+},
+{
+"id": "food-animals:a-lone-wolf",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a lone wolf",
+"ja": "一匹狼",
+"ex": "He's a lone wolf."
+},
+{
+"id": "food-animals:monkey-business",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "monkey business",
+"ja": "いかさま・いたずら",
+"ex": "No monkey business."
+},
+{
+"id": "food-animals:a-white-elephant",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "a white elephant",
+"ja": "無用の長物",
+"ex": "The stadium became a white elephant."
+},
+{
+"id": "food-animals:hold-your-horses",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "hold your horses",
+"ja": "落ち着いて・待って",
+"ex": "Hold your horses!"
+},
+{
+"id": "food-animals:straight-from-the-horse-s-mouth",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "straight from the horse's mouth",
+"ja": "本人から直接聞いた",
+"ex": "I heard it straight from the horse's mouth."
+},
+{
+"id": "food-animals:take-the-bull-by-the-horns",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "take the bull by the horns",
+"ja": "勇敢に立ち向かう",
+"ex": "Take the bull by the horns."
+},
+{
+"id": "food-animals:busy-as-a-bee",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "busy as a bee",
+"ja": "とても忙しい",
+"ex": "I'm busy as a bee."
+},
+{
+"id": "food-animals:eager-beaver",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "eager beaver",
+"ja": "やる気満々の人",
+"ex": "He's an eager beaver."
+},
+{
+"id": "food-animals:chicken-out",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "chicken out",
+"ja": "怖気づいてやめる",
+"ex": "I chickened out at the last moment."
+},
+{
+"id": "food-animals:pig-out",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "pig out",
+"ja": "食べすぎる",
+"ex": "We pigged out on pizza."
+},
+{
+"id": "food-animals:sick-as-a-dog",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "sick as a dog",
+"ja": "ひどく具合が悪い",
+"ex": "I'm sick as a dog."
+},
+{
+"id": "food-animals:dog-tired",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "dog-tired",
+"ja": "へとへとで",
+"ex": "I'm dog-tired."
+},
+{
+"id": "food-animals:bark-up-the-wrong-tree",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "bark up the wrong tree",
+"ja": "見当違いをする",
+"ex": "You're barking up the wrong tree."
+},
+{
+"id": "food-animals:go-to-the-dogs",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "go to the dogs",
+"ja": "落ちぶれる",
+"ex": "The company went to the dogs."
+},
+{
+"id": "food-animals:kill-the-goose-that-lays-the-golden-egg",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "kill the goose that lays the golden egg",
+"ja": "目先の利益で将来の利益を失う",
+"ex": "Don't kill the goose that lays the golden egg."
+},
+{
+"id": "food-animals:an-elephant-never-forgets",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "an elephant never forgets",
+"ja": "象は忘れない（恨みや記憶は長く続く）",
+"ex": "An elephant never forgets."
+},
+{
+"id": "food-animals:quiet-as-a-mouse",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "quiet as a mouse",
+"ja": "とても静かに",
+"ex": "She was quiet as a mouse."
+},
+{
+"id": "food-animals:sly-as-a-fox",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "sly as a fox",
+"ja": "とても狡猾で",
+"ex": "He's sly as a fox."
+},
+{
+"id": "food-animals:drink-like-a-fish",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "drink like a fish",
+"ja": "大酒を飲む",
+"ex": "He drinks like a fish."
+},
+{
+"id": "food-animals:sitting-duck",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "sitting duck",
+"ja": "格好の標的",
+"ex": "We're sitting ducks here."
+},
+{
+"id": "food-animals:ants-in-one-s-pants",
+"cat": "food-animals",
+"catName": "食べ物・動物",
+"en": "ants in one's pants",
+"ja": "そわそわして落ち着かない",
+"ex": "The kids have ants in their pants."
+},
+{
+"id": "body-weather:break-a-leg",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "break a leg",
+"ja": "がんばって",
+"ex": "Break a leg!"
+},
+{
+"id": "body-weather:pull-someone-s-leg",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "pull someone's leg",
+"ja": "(人)をからかう",
+"ex": "Are you pulling my leg?"
+},
+{
+"id": "body-weather:give-someone-a-hand",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "give someone a hand",
+"ja": "(人)を手伝う",
+"ex": "Can you give me a hand?"
+},
+{
+"id": "body-weather:lend-an-ear",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "lend an ear",
+"ja": "耳を貸す",
+"ex": "Can you lend me an ear?"
+},
+{
+"id": "body-weather:have-a-heart",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "have a heart",
+"ja": "思いやりを持つ",
+"ex": "Have a heart and help him."
+},
+{
+"id": "body-weather:cold-shoulder",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "cold shoulder",
+"ja": "冷たい扱い",
+"ex": "She gave me the cold shoulder."
+},
+{
+"id": "body-weather:on-the-tip-of-my-tongue",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "on the tip of my tongue",
+"ja": "喉まで出かかって",
+"ex": "It's on the tip of my tongue."
+},
+{
+"id": "body-weather:bite-one-s-tongue",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "bite one's tongue",
+"ja": "言いたいのをこらえる",
+"ex": "I had to bite my tongue."
+},
+{
+"id": "body-weather:up-in-arms",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "up in arms",
+"ja": "激しく抗議して",
+"ex": "Residents are up in arms."
+},
+{
+"id": "body-weather:put-one-s-foot-down",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "put one's foot down",
+"ja": "断固として反対する",
+"ex": "Mom put her foot down."
+},
+{
+"id": "body-weather:stand-on-one-s-own-two-feet",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "stand on one's own two feet",
+"ja": "自立する",
+"ex": "It's time to stand on your own two feet."
+},
+{
+"id": "body-weather:get-off-on-the-wrong-foot",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "get off on the wrong foot",
+"ja": "出だしでつまずく",
+"ex": "We got off on the wrong foot."
+},
+{
+"id": "body-weather:cross-one-s-fingers",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "cross one's fingers",
+"ja": "幸運を祈る",
+"ex": "I'm crossing my fingers."
+},
+{
+"id": "body-weather:a-green-thumb",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "a green thumb",
+"ja": "園芸の才能",
+"ex": "She has a green thumb."
+},
+{
+"id": "body-weather:face-the-music",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "face the music",
+"ja": "(結果を)受け入れる",
+"ex": "He had to face the music."
+},
+{
+"id": "body-weather:turn-a-blind-eye",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "turn a blind eye",
+"ja": "見て見ぬふりをする",
+"ex": "They turned a blind eye."
+},
+{
+"id": "body-weather:by-heart",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "by heart",
+"ja": "暗記して",
+"ex": "I know the song by heart."
+},
+{
+"id": "body-weather:thick-skin",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "thick skin",
+"ja": "(批判に)動じない性格",
+"ex": "You need thick skin in this job."
+},
+{
+"id": "body-weather:hands-down",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "hands down",
+"ja": "間違いなく・楽勝で",
+"ex": "She's the best hands down."
+},
+{
+"id": "body-weather:a-heart-to-heart",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "a heart-to-heart",
+"ja": "腹を割った話",
+"ex": "We had a heart-to-heart."
+},
+{
+"id": "body-weather:keep-an-eye-on",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "keep an eye on",
+"ja": "見張る・気にかける",
+"ex": "Keep an eye on my bag."
+},
+{
+"id": "body-weather:all-thumbs",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "all thumbs",
+"ja": "不器用で",
+"ex": "I'm all thumbs."
+},
+{
+"id": "body-weather:a-rule-of-thumb",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "a rule of thumb",
+"ja": "経験則",
+"ex": "As a rule of thumb, save 10%."
+},
+{
+"id": "body-weather:under-the-weather",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "under the weather",
+"ja": "体調が悪い",
+"ex": "I'm under the weather."
+},
+{
+"id": "body-weather:a-storm-in-a-teacup",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "a storm in a teacup",
+"ja": "つまらない騒ぎ",
+"ex": "It was a storm in a teacup."
+},
+{
+"id": "body-weather:the-calm-before-the-storm",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "the calm before the storm",
+"ja": "嵐の前の静けさ",
+"ex": "It's the calm before the storm."
+},
+{
+"id": "body-weather:come-rain-or-shine",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "come rain or shine",
+"ja": "晴れでも雨でも",
+"ex": "We'll go come rain or shine."
+},
+{
+"id": "body-weather:steal-someone-s-thunder",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "steal someone's thunder",
+"ja": "手柄を横取りする",
+"ex": "He stole my thunder."
+},
+{
+"id": "body-weather:the-tip-of-the-iceberg",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "the tip of the iceberg",
+"ja": "氷山の一角",
+"ex": "That's just the tip of the iceberg."
+},
+{
+"id": "body-weather:snowed-under",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "snowed under",
+"ja": "仕事に埋もれている",
+"ex": "I'm snowed under."
+},
+{
+"id": "body-weather:a-breath-of-fresh-air",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "a breath of fresh air",
+"ja": "新鮮な風・新しい風",
+"ex": "She's a breath of fresh air."
+},
+{
+"id": "body-weather:as-right-as-rain",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "as right as rain",
+"ja": "すっかり元気で",
+"ex": "I'll be right as rain tomorrow."
+},
+{
+"id": "body-weather:it-s-a-breeze",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "it's a breeze",
+"ja": "簡単だ",
+"ex": "The test was a breeze."
+},
+{
+"id": "body-weather:when-it-rains-it-pours",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "when it rains, it pours",
+"ja": "悪いことは重なる",
+"ex": "When it rains, it pours."
+},
+{
+"id": "body-weather:weather-the-storm",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "weather the storm",
+"ja": "困難を乗り切る",
+"ex": "We'll weather the storm."
+},
+{
+"id": "body-weather:a-bolt-from-the-blue",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "a bolt from the blue",
+"ja": "青天の霹靂",
+"ex": "The news was a bolt from the blue."
+},
+{
+"id": "body-weather:go-with-the-flow",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "go with the flow",
+"ja": "流れに任せる",
+"ex": "Let's just go with the flow."
+},
+{
+"id": "body-weather:swim-against-the-tide",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "swim against the tide",
+"ja": "流れに逆らう",
+"ex": "He swims against the tide."
+},
+{
+"id": "body-weather:in-the-same-boat",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "in the same boat",
+"ja": "同じ境遇で",
+"ex": "We're all in the same boat."
+},
+{
+"id": "body-weather:rock-the-boat",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "rock the boat",
+"ja": "波風を立てる",
+"ex": "Don't rock the boat."
+},
+{
+"id": "body-weather:smooth-sailing",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "smooth sailing",
+"ja": "順調に進む",
+"ex": "It's smooth sailing from here."
+},
+{
+"id": "body-weather:sink-or-swim",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "sink or swim",
+"ja": "一か八か",
+"ex": "It's sink or swim."
+},
+{
+"id": "body-weather:in-deep-water",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "in deep water",
+"ja": "困難な状況に",
+"ex": "He's in deep water."
+},
+{
+"id": "body-weather:blow-hot-and-cold",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "blow hot and cold",
+"ja": "気まぐれである",
+"ex": "She blows hot and cold."
+},
+{
+"id": "body-weather:fly-off-the-handle",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "fly off the handle",
+"ja": "かっとなる",
+"ex": "He flew off the handle."
+},
+{
+"id": "body-weather:break-the-ice",
+"cat": "body-weather",
+"catName": "体・天気・自然",
+"en": "break the ice",
+"ja": "緊張をほぐす",
+"ex": "A joke can break the ice."
+},
+{
+"id": "gaming-basic:hip-fire",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "hip fire",
+"ja": "銃を構えず腰だめで撃つ",
+"ex": "Hip fire is better at close range."
+},
+{
+"id": "gaming-basic:headshot",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "headshot",
+"ja": "頭への命中",
+"ex": "That was a clean headshot!"
+},
+{
+"id": "gaming-basic:one-shot-one-tap",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "one-shot / one-tap",
+"ja": "1発で倒すこと",
+"ex": "He got one-tapped."
+},
+{
+"id": "gaming-basic:frag",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "frag",
+"ja": "敵を倒すこと（またはグレネードの意味）",
+"ex": "I got 10 frags."
+},
+{
+"id": "gaming-basic:kill-death-assist",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "kill / death / assist",
+"ja": "撃破・やられた・撃破の手助け",
+"ex": "He has a 15/3/7 score."
+},
+{
+"id": "gaming-basic:k-d-ratio",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "K/D ratio",
+"ja": "キル数÷デス数",
+"ex": "My K/D is 1.5."
+},
+{
+"id": "gaming-basic:recoil",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "recoil",
+"ja": "撃った時の反動",
+"ex": "Control the recoil."
+},
+{
+"id": "gaming-basic:spread",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "spread",
+"ja": "弾のばらつき",
+"ex": "The spread gets worse when moving."
+},
+{
+"id": "gaming-basic:reload",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "reload",
+"ja": "弾の装填",
+"ex": "Reloading!"
+},
+{
+"id": "gaming-basic:ammo",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "ammo",
+"ja": "弾薬",
+"ex": "I'm low on ammo."
+},
+{
+"id": "gaming-basic:cover",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "cover",
+"ja": "遮蔽物",
+"ex": "Take cover!"
+},
+{
+"id": "gaming-basic:peek",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "peek",
+"ja": "物陰から少し顔を出して敵を見る",
+"ex": "Peek the corner."
+},
+{
+"id": "gaming-basic:loadout",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "loadout",
+"ja": "武器・装備の組み合わせ",
+"ex": "Choose your loadout."
+},
+{
+"id": "gaming-basic:attachment",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "attachment",
+"ja": "銃の付属パーツ（スコープ、サプレッサーなど）",
+"ex": "Add a scope attachment."
+},
+{
+"id": "gaming-basic:scope",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "scope",
+"ja": "スコープ・照準器",
+"ex": "A 4x scope."
+},
+{
+"id": "gaming-basic:suppressor",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "suppressor",
+"ja": "サプレッサー（消音器）",
+"ex": "Use a suppressor to stay quiet."
+},
+{
+"id": "gaming-basic:grenade-frag-grenade",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "grenade / frag grenade",
+"ja": "手榴弾",
+"ex": "Throw a grenade!"
+},
+{
+"id": "gaming-basic:flashbang",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "flashbang",
+"ja": "閃光手榴弾",
+"ex": "Flashbang out!"
+},
+{
+"id": "gaming-basic:smoke",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "smoke",
+"ja": "煙幕",
+"ex": "Pop smoke."
+},
+{
+"id": "gaming-basic:spawn-respawn",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "spawn / respawn",
+"ja": "出現・復活",
+"ex": "He respawned behind us."
+},
+{
+"id": "gaming-basic:loot",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "loot",
+"ja": "アイテムを拾う・拾ったアイテム",
+"ex": "Let's loot that building."
+},
+{
+"id": "gaming-basic:drop",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "drop",
+"ja": "降下する場所（バトロワ）、アイテムを落とす",
+"ex": "Where are we dropping?"
+},
+{
+"id": "gaming-basic:revive",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "revive",
+"ja": "倒れた味方を復活させる",
+"ex": "Revive me!"
+},
+{
+"id": "gaming-basic:downed-knocked",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "downed / knocked",
+"ja": "瀕死（ダウン）状態",
+"ex": "I'm downed!"
+},
+{
+"id": "gaming-basic:squad-duo-solo",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "squad / duo / solo",
+"ja": "チームの人数",
+"ex": "Let's play in a squad."
+},
+{
+"id": "gaming-basic:lobby",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "lobby",
+"ja": "ゲーム開始前の待機画面",
+"ex": "Waiting in the lobby."
+},
+{
+"id": "gaming-basic:matchmaking",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "matchmaking",
+"ja": "対戦相手を自動で選ぶ仕組み",
+"ex": "Matchmaking is slow today."
+},
+{
+"id": "gaming-basic:ranked-casual",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "ranked / casual",
+"ja": "ランクマッチ／カジュアルマッチ",
+"ex": "I only play ranked."
+},
+{
+"id": "gaming-basic:hitbox",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "hitbox",
+"ja": "当たり判定",
+"ex": "The hitbox is too big."
+},
+{
+"id": "gaming-basic:netcode",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "netcode",
+"ja": "通信処理の仕組み",
+"ex": "The netcode is terrible."
+},
+{
+"id": "gaming-basic:ping-latency",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "ping / latency",
+"ja": "通信の遅れ（ms）",
+"ex": "My ping is 20."
+},
+{
+"id": "gaming-basic:lag",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "lag",
+"ja": "遅延・カクつき",
+"ex": "I died because of lag."
+},
+{
+"id": "gaming-basic:patch-hotfix",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "patch / hotfix",
+"ja": "更新・修正",
+"ex": "A new patch is out."
+},
+{
+"id": "gaming-basic:smurf",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "smurf",
+"ja": "上手い人が別アカウントで初心者帯に降りること",
+"ex": "He's a smurf."
+},
+{
+"id": "gaming-basic:stomp",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "stomp",
+"ja": "圧勝する・圧勝",
+"ex": "We got stomped."
+},
+{
+"id": "gaming-basic:wipe-team-wipe",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "wipe / team wipe",
+"ja": "全滅させる・全滅",
+"ex": "Team wipe!"
+},
+{
+"id": "gaming-basic:sweaty",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "sweaty",
+"ja": "必死でガチな",
+"ex": "The lobby was so sweaty."
+},
+{
+"id": "gaming-basic:cracked",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "cracked",
+"ja": "めちゃくちゃ上手い",
+"ex": "He's cracked at aim."
+},
+{
+"id": "gaming-basic:goated",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "goated",
+"ja": "最高の・神がかった",
+"ex": "That player is goated."
+},
+{
+"id": "gaming-basic:throw",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "throw",
+"ja": "勝てる試合を落とす",
+"ex": "We threw the game."
+},
+{
+"id": "gaming-basic:feed",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "feed",
+"ja": "やられ続けて相手を強くする",
+"ex": "Stop feeding."
+},
+{
+"id": "gaming-basic:hardstuck",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "hardstuck",
+"ja": "同じランクから上がれない",
+"ex": "I'm hardstuck in Gold."
+},
+{
+"id": "gaming-basic:dodge",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "dodge",
+"ja": "試合を拒否・避ける",
+"ex": "He dodged the match."
+},
+{
+"id": "gaming-basic:queue-queue-time",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "queue / queue time",
+"ja": "マッチング待ち・待ち時間",
+"ex": "The queue time is 5 minutes."
+},
+{
+"id": "gaming-basic:main",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "main",
+"ja": "主に使うキャラ",
+"ex": "I main a sniper."
+},
+{
+"id": "gaming-basic:boost-booster",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "boost / booster",
+"ja": "ランクを不正に上げる／上げる人",
+"ex": "Boosting is against the rules."
+},
+{
+"id": "gaming-basic:grief-griefing",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "grief / griefing",
+"ja": "他人の邪魔をして楽しむ行為",
+"ex": "He was griefing the team."
+},
+{
+"id": "gaming-basic:kick-ban",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "kick / ban",
+"ja": "退出させる／アカウント停止",
+"ex": "He got banned for cheating."
+},
+{
+"id": "gaming-basic:report",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "report",
+"ja": "通報する",
+"ex": "I reported the cheater."
+},
+{
+"id": "gaming-basic:mute",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "mute",
+"ja": "音声・チャットを切る",
+"ex": "I muted the toxic player."
+},
+{
+"id": "gaming-basic:emote",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "emote",
+"ja": "感情表現のモーション",
+"ex": "Use an emote."
+},
+{
+"id": "gaming-basic:skin",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "skin",
+"ja": "見た目の着せ替え",
+"ex": "I bought a new skin."
+},
+{
+"id": "gaming-basic:battle-pass",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "battle pass",
+"ja": "期間限定の報酬パス",
+"ex": "I finished the battle pass."
+},
+{
+"id": "gaming-basic:loot-box-gacha",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "loot box / gacha",
+"ja": "ランダム報酬",
+"ex": "Loot boxes are controversial."
+},
+{
+"id": "gaming-basic:rng",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "RNG",
+"ja": "乱数・運",
+"ex": "This game is RNG."
+},
+{
+"id": "gaming-basic:drop-rate",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "drop rate",
+"ja": "アイテムが出る確率",
+"ex": "The drop rate is low."
+},
+{
+"id": "gaming-basic:aoe",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "AoE",
+"ja": "範囲攻撃",
+"ex": "AoE damage."
+},
+{
+"id": "gaming-basic:cc-crowd-control",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "CC (crowd control)",
+"ja": "行動妨害（スタンなど）",
+"ex": "He used CC."
+},
+{
+"id": "gaming-basic:pvp-pve",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "PvP / PvE",
+"ja": "対人／対AI",
+"ex": "I prefer PvE."
+},
+{
+"id": "gaming-basic:co-op",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "co-op",
+"ja": "協力プレイ",
+"ex": "We played co-op."
+},
+{
+"id": "gaming-basic:crossplay",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "crossplay",
+"ja": "異なる機種間での対戦",
+"ex": "Crossplay is supported."
+},
+{
+"id": "gaming-basic:fov",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "FOV",
+"ja": "視野角",
+"ex": "I raised the FOV."
+},
+{
+"id": "gaming-basic:sens-sensitivity",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "sens (sensitivity)",
+"ja": "マウス・スティック感度",
+"ex": "What's your sens?"
+},
+{
+"id": "gaming-basic:dpi",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "DPI",
+"ja": "マウスの解像度",
+"ex": "800 DPI."
+},
+{
+"id": "gaming-basic:binds",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "binds",
+"ja": "キー割り当て",
+"ex": "Change your binds."
+},
+{
+"id": "gaming-basic:crosshair",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "crosshair",
+"ja": "照準",
+"ex": "My crosshair is green."
+},
+{
+"id": "gaming-basic:aim-assist",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "aim assist",
+"ja": "照準補助",
+"ex": "Controller aim assist."
+},
+{
+"id": "gaming-basic:bloom",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "bloom",
+"ja": "連射で弾が散る現象",
+"ex": "The bloom is annoying."
+},
+{
+"id": "gaming-basic:bunny-hop",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "bunny hop",
+"ja": "ジャンプ連打で素早く動く",
+"ex": "He bunny hopped."
+},
+{
+"id": "gaming-basic:quickscope-noscope",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "quickscope / noscope",
+"ja": "素早くスコープして撃つ／覗かず撃つ",
+"ex": "A noscope kill!"
+},
+{
+"id": "gaming-basic:trickshot",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "trickshot",
+"ja": "派手な曲芸撃ち",
+"ex": "What a trickshot."
+},
+{
+"id": "gaming-basic:wallbang",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "wallbang",
+"ja": "壁越しに撃つ",
+"ex": "He wallbanged me."
+},
+{
+"id": "gaming-basic:prefire-pre-aim",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "prefire / pre-aim",
+"ja": "敵が出る前に撃つ・先に狙う",
+"ex": "He prefired the corner."
+},
+{
+"id": "gaming-basic:hold-an-angle",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "hold an angle",
+"ja": "一方向を見張る",
+"ex": "Hold the angle."
+},
+{
+"id": "gaming-basic:crossfire",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "crossfire",
+"ja": "十字砲火",
+"ex": "Set up a crossfire."
+},
+{
+"id": "gaming-basic:trade-kill-trade",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "trade (kill trade)",
+"ja": "倒された直後に相打ちを取る",
+"ex": "I traded him."
+},
+{
+"id": "gaming-basic:retake",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "retake",
+"ja": "奪い返す",
+"ex": "We need to retake the site."
+},
+{
+"id": "gaming-basic:lurk",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "lurk",
+"ja": "1人で離れて待ち伏せ",
+"ex": "He's lurking."
+},
+{
+"id": "gaming-basic:entry-fragger",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "entry fragger",
+"ja": "最初に突入する人",
+"ex": "I'm the entry fragger."
+},
+{
+"id": "gaming-basic:igl-in-game-leader",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "IGL (in-game leader)",
+"ja": "チームの司令塔",
+"ex": "Who's the IGL?"
+},
+{
+"id": "gaming-basic:bait",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "bait",
+"ja": "囮にする",
+"ex": "He baited the enemy."
+},
+{
+"id": "gaming-basic:juke",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "juke",
+"ja": "フェイントで翻弄する",
+"ex": "He juked me."
+},
+{
+"id": "gaming-basic:anchor",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "anchor",
+"ja": "拠点を守る人",
+"ex": "I anchor the site."
+},
+{
+"id": "gaming-basic:spawn-camping",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "spawn camping",
+"ja": "出現地点で待ち伏せ",
+"ex": "Spawn camping is annoying."
+},
+{
+"id": "gaming-basic:hot-drop",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "hot drop",
+"ja": "人が集まる場所に降下",
+"ex": "We hot dropped."
+},
+{
+"id": "gaming-basic:ping-system",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "ping system",
+"ja": "マーカーで位置を知らせる機能",
+"ex": "Use the ping system."
+},
+{
+"id": "gaming-basic:third-person-over-the-shoulder",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "third person / over the shoulder",
+"ja": "三人称・肩越し視点",
+"ex": "The game has an over-the-shoulder camera."
+},
+{
+"id": "gaming-basic:cover-system",
+"cat": "gaming-basic",
+"catName": "ゲーム：基本用語",
+"en": "cover system",
+"ja": "遮蔽物に張りつく操作",
+"ex": "The cover system is smooth."
+},
+{
+"id": "gaming-callouts:enemy-spotted-contact",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Enemy spotted / Contact!",
+"ja": "敵を発見した",
+"ex": "敵を見つけたとき"
+},
+{
+"id": "gaming-callouts:enemy-behind-you",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Enemy behind you!",
+"ja": "後ろに敵がいる",
+"ex": "警告"
+},
+{
+"id": "gaming-callouts:watch-your-six-i-ve-got-your-six",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Watch your six / I've got your six",
+"ja": "後ろに気をつけろ／後ろは任せろ（六時方向＝背後）",
+"ex": "援護"
+},
+{
+"id": "gaming-callouts:cover-me",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Cover me!",
+"ja": "援護して",
+"ex": "突撃・移動の前"
+},
+{
+"id": "gaming-callouts:i-need-backup-i-need-help",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "I need backup / I need help",
+"ja": "応援がほしい",
+"ex": "ピンチ"
+},
+{
+"id": "gaming-callouts:reloading",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Reloading!",
+"ja": "リロード中",
+"ex": "弾込めの間のカバーを頼む"
+},
+{
+"id": "gaming-callouts:i-m-out-of-ammo-i-m-dry",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "I'm out of ammo / I'm dry",
+"ja": "弾切れ",
+"ex": "補給の要請"
+},
+{
+"id": "gaming-callouts:he-s-low-one-shot",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "He's low / One shot!",
+"ja": "敵のHPが残りわずか",
+"ex": "とどめの指示"
+},
+{
+"id": "gaming-callouts:i-m-down-revive-me",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "I'm down! Revive me!",
+"ja": "やられた、助けて",
+"ex": "ダウン時"
+},
+{
+"id": "gaming-callouts:push",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Push!",
+"ja": "前進・攻めろ",
+"ex": "一気に攻める"
+},
+{
+"id": "gaming-callouts:hold-hold-position",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Hold! / Hold position",
+"ja": "その場を守れ",
+"ex": "待機・防御"
+},
+{
+"id": "gaming-callouts:fall-back-retreat",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Fall back! / Retreat!",
+"ja": "後退しろ",
+"ex": "撤退"
+},
+{
+"id": "gaming-callouts:regroup",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Regroup!",
+"ja": "合流しろ",
+"ex": "集合"
+},
+{
+"id": "gaming-callouts:rotate",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Rotate!",
+"ja": "別の場所へ移動しろ",
+"ex": "ポジション変更"
+},
+{
+"id": "gaming-callouts:flank-them",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Flank them!",
+"ja": "側面に回れ",
+"ex": "挟み撃ち"
+},
+{
+"id": "gaming-callouts:flashbang-out",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Flashbang out!",
+"ja": "閃光を投げた（目をつぶれ）",
+"ex": "味方に注意を促す"
+},
+{
+"id": "gaming-callouts:frag-out",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Frag out!",
+"ja": "手榴弾を投げた",
+"ex": "同上"
+},
+{
+"id": "gaming-callouts:smoke-out",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Smoke out!",
+"ja": "煙幕を張った",
+"ex": "視界を遮る"
+},
+{
+"id": "gaming-callouts:clear",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Clear!",
+"ja": "(この場所に)敵はいない",
+"ex": "確認後"
+},
+{
+"id": "gaming-callouts:on-my-way",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "On my way!",
+"ja": "向かっている",
+"ex": "合流中"
+},
+{
+"id": "gaming-callouts:third-party",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Third party!",
+"ja": "（戦闘中の2者に）第三者が割り込んだ",
+"ex": "バトロワなど"
+},
+{
+"id": "gaming-callouts:nice-shot-nice-one",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Nice shot! / Nice one!",
+"ja": "ナイスショット",
+"ex": "称賛"
+},
+{
+"id": "gaming-callouts:good-game-gg",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Good game / GG",
+"ja": "いい試合だった",
+"ex": "試合後"
+},
+{
+"id": "gaming-callouts:ggwp",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "GGWP",
+"ja": "いい試合でした（good game, well played）",
+"ex": "同上"
+},
+{
+"id": "gaming-callouts:glhf",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "GLHF",
+"ja": "楽しんでがんばって（good luck, have fun）",
+"ex": "試合前"
+},
+{
+"id": "gaming-callouts:eco-round",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Eco round",
+"ja": "(CSなど)お金を節約して、購入を控えるラウンド",
+"ex": "戦略"
+},
+{
+"id": "gaming-callouts:bomb-planted",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "Bomb planted",
+"ja": "爆弾が設置された",
+"ex": "爆破系のルール"
+},
+{
+"id": "gaming-callouts:rush",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "rush",
+"ja": "一気に突撃する",
+"ex": "(例) Rush B"
+},
+{
+"id": "gaming-callouts:camp-camper",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "camp / camper",
+"ja": "同じ場所に潜んで待つ・その人",
+"ex": "嫌がられることもある"
+},
+{
+"id": "gaming-callouts:flank",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "flank",
+"ja": "側面・背後に回り込む",
+"ex": "基本の戦術"
+},
+{
+"id": "gaming-callouts:peek-wide-peek-jiggle-peek",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "peek / wide peek / jiggle peek",
+"ja": "物陰から出て敵を見る動き",
+"ex": "覗き方の種類"
+},
+{
+"id": "gaming-callouts:push-hold-rotate",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "push / hold / rotate",
+"ja": "攻める／守る／移動する",
+"ex": "基本の動き"
+},
+{
+"id": "gaming-callouts:strafe",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "strafe",
+"ja": "横に移動しながら撃つ",
+"ex": "撃ち合いの基本"
+},
+{
+"id": "gaming-callouts:crouch-prone",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "crouch / prone",
+"ja": "しゃがむ／伏せる",
+"ex": "姿勢"
+},
+{
+"id": "gaming-callouts:spray",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "spray",
+"ja": "連射する",
+"ex": "(例) Spray and pray＝当てずに乱射"
+},
+{
+"id": "gaming-callouts:flick-flick-shot",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "flick / flick shot",
+"ja": "素早く照準を合わせて撃つ",
+"ex": "エイム技術"
+},
+{
+"id": "gaming-callouts:tracking",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "tracking",
+"ja": "動く敵に照準を合わせ続ける",
+"ex": "エイム技術"
+},
+{
+"id": "gaming-callouts:clutch",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "clutch",
+"ja": "不利な状況から勝つ（例：1対3に勝つ）",
+"ex": "(例) 1v3 clutch"
+},
+{
+"id": "gaming-callouts:ace",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "ace",
+"ja": "敵チームを1人で全滅させる",
+"ex": "CSなど"
+},
+{
+"id": "gaming-callouts:carry",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "carry",
+"ja": "チームを勝利に導く（人）",
+"ex": "(例) He carried us."
+},
+{
+"id": "gaming-callouts:support-tank-dps",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "support / tank / dps",
+"ja": "補助／盾役／攻撃役",
+"ex": "役割"
+},
+{
+"id": "gaming-callouts:cooldown",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "cooldown",
+"ja": "スキルの再使用までの待ち時間",
+"ex": "スキル系"
+},
+{
+"id": "gaming-callouts:ult-ultimate",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "ult / ultimate",
+"ja": "必殺技",
+"ex": "Apexなど"
+},
+{
+"id": "gaming-callouts:aggro",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "aggro",
+"ja": "敵の注意を引くこと",
+"ex": "(例) Pull aggro"
+},
+{
+"id": "gaming-callouts:cheese",
+"cat": "gaming-callouts",
+"catName": "ゲーム：フレーズ・立ち回り",
+"en": "cheese",
+"ja": "邪道・裏技的な戦術",
+"ex": "邪道な勝ち方"
+},
+{
+"id": "gaming-daily:gg",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "GG",
+"ja": "いい試合だった",
+"ex": "仕事を終えて：GG, everyone.（お疲れさま）"
+},
+{
+"id": "gaming-daily:carry",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "carry",
+"ja": "チームを勝たせる",
+"ex": "She carried the whole project.（彼女がプロジェクトを引っ張った）"
+},
+{
+"id": "gaming-daily:clutch",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "clutch",
+"ja": "土壇場で決める",
+"ex": "That was clutch!（あのタイミングはさすが）"
+},
+{
+"id": "gaming-daily:nerf",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "nerf",
+"ja": "弱体化",
+"ex": "They nerfed the discount.（割引が弱められた）"
+},
+{
+"id": "gaming-daily:buff",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "buff",
+"ja": "強化",
+"ex": "The new update buffed the app.（アップデートで強化された）"
+},
+{
+"id": "gaming-daily:meta",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "meta",
+"ja": "現在の最適な戦術",
+"ex": "What's the meta these days?（今の流行は）"
+},
+{
+"id": "gaming-daily:grind",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "grind",
+"ja": "作業的に経験値稼ぎを繰り返す",
+"ex": "I'm grinding at work this week.（今週は地道に働いている）"
+},
+{
+"id": "gaming-daily:level-up",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "level up",
+"ja": "レベルを上げる",
+"ex": "I need to level up my skills.（スキルを上げたい）"
+},
+{
+"id": "gaming-daily:tilt-tilted",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "tilt / tilted",
+"ja": "ミスで感情が乱れる",
+"ex": "I'm so tilted today.（今日は調子が狂っている）"
+},
+{
+"id": "gaming-daily:rage-quit",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "rage quit",
+"ja": "怒って途中でやめる",
+"ex": "I almost rage quit the meeting.（会議から飛び出しそうだった）"
+},
+{
+"id": "gaming-daily:brb",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "BRB",
+"ja": "すぐ戻る（be right back）",
+"ex": "BRB.（ちょっと待って）"
+},
+{
+"id": "gaming-daily:lag",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "lag",
+"ja": "遅延",
+"ex": "My brain is lagging.（頭が回らない）"
+},
+{
+"id": "gaming-daily:ping",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "ping",
+"ja": "通信の確認・通知",
+"ex": "Ping me when you're ready.（準備できたら連絡して）"
+},
+{
+"id": "gaming-daily:noob-newbie",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "noob / newbie",
+"ja": "初心者",
+"ex": "I'm a noob at cooking.（料理は初心者です）"
+},
+{
+"id": "gaming-daily:sweat-tryhard",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "sweat / tryhard",
+"ja": "必死にやりすぎる人",
+"ex": "Don't be such a tryhard.（そんなに必死にならないで）"
+},
+{
+"id": "gaming-daily:respawn",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "respawn",
+"ja": "復活",
+"ex": "Coffee is my respawn.（コーヒーで復活する）"
+},
+{
+"id": "gaming-daily:game-over",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "game over",
+"ja": "ゲームオーバー",
+"ex": "If I miss this deadline, it's game over.（この締切を逃したら終わりだ）"
+},
+{
+"id": "gaming-daily:boss",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "boss",
+"ja": "ボスキャラ",
+"ex": "My boss is a final boss.（うちの上司はラスボスだ）"
+},
+{
+"id": "gaming-daily:cheat-code",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "cheat code",
+"ja": "チート（裏技コード）",
+"ex": "Sleep is the cheat code for productivity.（睡眠は生産性の裏技）"
+},
+{
+"id": "gaming-daily:easter-egg",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "Easter egg",
+"ja": "隠しネタ",
+"ex": "The movie has an Easter egg.（映画に隠しネタがある）"
+},
+{
+"id": "gaming-daily:side-quest",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "side quest",
+"ja": "本筋と関係のない寄り道",
+"ex": "I'm on a side quest today.（今日は寄り道中）"
+},
+{
+"id": "gaming-daily:speedrun",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "speedrun",
+"ja": "最速クリア",
+"ex": "I speedran my chores.（家事を最速で終わらせた）"
+},
+{
+"id": "gaming-daily:reset-restart",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "reset / restart",
+"ja": "最初からやり直す",
+"ex": "I need to reset my life.（生活をやり直したい）"
+},
+{
+"id": "gaming-daily:toxic",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "toxic",
+"ja": "悪質な言動の",
+"ex": "He's toxic.（彼は悪い影響を与える）"
+},
+{
+"id": "gaming-daily:stack",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "stack",
+"ja": "仲間でチームを組む",
+"ex": "We stacked up for the trip.（旅行に仲間と行った）"
+},
+{
+"id": "gaming-daily:comms",
+"cat": "gaming-daily",
+"catName": "ゲーム：日常でも使える",
+"en": "comms",
+"ja": "連絡・コミュニケーション",
+"ex": "The comms were bad.（連絡がうまくいってなかった）"
+}
+]

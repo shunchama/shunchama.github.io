@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-友人・恋愛・家族・人のタイプを表す表現。（37項目）
+友人・恋愛・家族・人のタイプを表す表現。（61項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -51,6 +51,30 @@ date: 2026-11-29
 | **hang out** | 一緒に過ごす | We hang out every weekend. |
 | **a people person** | 人づきあいの得意な人 | She's a real people person. |
 | **easy to get along with** | つきあいやすい | He's easy to get along with. |
+| **get on someone's nerves** | (人)をいらいらさせる | His humming gets on my nerves. |
+| **have a falling out** | 仲たがいする | They had a falling out. |
+| **make up** | 仲直りする | We kissed and made up. |
+| **keep someone at arm's length** | 距離を置く | She keeps everyone at arm's length. |
+| **play hard to get** | 気のないふりをする | He's playing hard to get. |
+| **wear one's heart on one's sleeve** | 感情を隠さない | She wears her heart on her sleeve. |
+| **a soft spot for** | 〜に弱い・情が移る | I have a soft spot for dogs. |
+| **show someone the ropes** | やり方を教える | She showed me the ropes. |
+| **look up to** | 尊敬する | I look up to my teacher. |
+| **look down on** | 見下す | Don't look down on others. |
+| **put up with** | 我慢する | I can't put up with this noise. |
+| **a pet peeve** | 嫌でたまらないこと | Slow walkers are my pet peeve. |
+| **a good egg** | いい人 | He's a good egg. |
+| **the salt of the earth** | 善良な人 | My grandma is the salt of the earth. |
+| **a social butterfly** | 社交的な人 | She's a social butterfly. |
+| **a bookworm** | 本の虫 | He's a bookworm. |
+| **a night owl** | 夜型の人 | I'm a night owl. |
+| **an early bird** | 早起きの人 | My dad is an early bird. |
+| **get to know** | 知り合いになる | I'm getting to know my neighbors. |
+| **run into** | ばったり会う | I ran into my old teacher. |
+| **catch up with** | 近況を聞く・追いつく | Let's catch up over coffee. |
+| **hit the road** | 出発する | We should hit the road. |
+| **have a lot in common** | 共通点が多い | We have a lot in common. |
+| **rub someone the wrong way** | (人)の神経を逆なでする | His tone rubbed me the wrong way. |
 
 [← 英語の慣用句集に戻る](./)
 

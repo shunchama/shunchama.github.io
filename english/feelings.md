@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-うれしい・落ち込む・怒る・緊張するなど、気持ちや体調を表す表現。（38項目）
+うれしい・落ち込む・怒る・緊張するなど、気持ちや体調を表す表現。（58項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -52,6 +52,26 @@ date: 2026-11-29
 | **full of beans** | 元気いっぱいで | The kids are full of beans today. |
 | **fit as a fiddle** | とても元気で | Grandpa is fit as a fiddle at 80. |
 | **a bundle of nerves** | 緊張でガチガチの人 | He was a bundle of nerves before the exam. |
+| **on edge** | 神経がぴりぴりして | I've been on edge all week. |
+| **keep your cool** | 冷静でいる | Keep your cool, everyone. |
+| **lose it** | 取り乱す・キレる | I almost lost it in the meeting. |
+| **bummed out** | がっかりして | I'm bummed out about the cancellation. |
+| **stressed out** | ストレスでまいっている | She's stressed out about the exam. |
+| **pumped** | やる気満々で | I'm pumped for the game. |
+| **drained** | 消耗して | I feel drained after the trip. |
+| **have a heavy heart** | 悲しい気持ちでいる | I say this with a heavy heart. |
+| **get a grip** | 落ち着く | Get a grip and think clearly. |
+| **a weight off one's shoulders** | 肩の荷が下りた | Finishing it was a weight off my shoulders. |
+| **choked up** | 胸が詰まって | He was choked up at the speech. |
+| **burst into tears** | わっと泣き出す | She burst into tears. |
+| **blow a fuse** | ぷっつり怒りが切れる | Dad blew a fuse. |
+| **have mixed feelings** | 複雑な気持ちだ | I have mixed feelings about moving. |
+| **second thoughts** | 考え直し・迷い | I'm having second thoughts. |
+| **in a good mood** | 機嫌がいい | She's in a good mood today. |
+| **in a bad mood** | 機嫌が悪い | He's in a bad mood. |
+| **wide awake** | すっかり目が覚めて | I'm wide awake at 3 a.m. |
+| **fall apart** | 取り乱す・崩れる | He fell apart after the news. |
+| **feel at home** | くつろぐ | Make yourself feel at home. |
 
 [← 英語の慣用句集に戻る](./)
 

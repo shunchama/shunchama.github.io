@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-値段・節約・支払いに関する表現。（34項目）
+値段・節約・支払いに関する表現。（54項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -48,6 +48,26 @@ date: 2026-11-29
 | **a drop in the bucket** | 焼け石に水 | That donation is a drop in the bucket. |
 | **every penny counts** | 1円でも大切 | Every penny counts when you're saving. |
 | **the price is right** | 手頃な値段だ | The price is right. |
+| **chip in** | お金を出し合う | Everyone chipped in for the gift. |
+| **split the bill** | 勘定を分ける | Let's split the bill. |
+| **cash in on** | 〜を利用して儲ける | He cashed in on the trend. |
+| **make a killing** | 大もうけする | They made a killing in stocks. |
+| **go broke** | 破産する | The store went broke. |
+| **dirt poor** | とても貧しい | They were dirt poor. |
+| **hard up** | 金に困って | I'm hard up this month. |
+| **tighten one's belt** | 出費を切り詰める | We have to tighten our belts. |
+| **money talks** | 金がものを言う | Money talks. |
+| **buy in bulk** | まとめ買いする | I buy rice in bulk. |
+| **on sale** | セール中で | Shoes are on sale. |
+| **haggle** | 値切る | He haggled with the seller. |
+| **put money aside** | お金を貯める | I put money aside each month. |
+| **a gold mine** | 宝の山 | The idea is a gold mine. |
+| **a money pit** | 金食い虫 | The old house is a money pit. |
+| **pay off** | 返済する・報われる | My effort paid off. |
+| **in debt** | 借金して | He's deep in debt. |
+| **easy money** | 楽に稼げるお金 | There's no such thing as easy money. |
+| **fork out** | (しぶしぶ)大金を払う | I forked out $500 for repairs. |
+| **out of pocket** | 自腹で | I paid out of pocket. |
 
 [← 英語の慣用句集に戻る](./)
 

@@ -10,7 +10,7 @@ date: 2026-11-29
 
 > 意味は一般的な辞書の説明にもとづく**要約**で、例文は**短い自作の例**です。慣用句は**直訳では意味が通じません**。**カジュアルな表現が多い**ので、ビジネスや目上の人には場面を選んでください。国（米・英など）で使い方が異なるものもあります。
 
-会議・メール・職場でよく使う表現。（55項目）
+会議・メール・職場でよく使う表現。（84項目）
 
 | 英語 | 意味 | 例文 |
 | --- | --- | --- |
@@ -69,6 +69,35 @@ date: 2026-11-29
 | **play it by ear** | 臨機応変にやる | Let's play it by ear. |
 | **table the discussion** | 議論を棚上げする | Let's table the discussion. |
 | **a steep learning curve** | 習得が大変なこと | The job has a steep learning curve. |
+| **pull one's weight** | 自分の役割を果たす | Everyone must pull their weight. |
+| **step up to the plate** | 責任を引き受ける | She stepped up to the plate. |
+| **take on** | 引き受ける | I'll take on that task. |
+| **pass the buck** | 責任を押しつける | Don't pass the buck. |
+| **the buck stops here** | 最終責任は私にある | The buck stops here. |
+| **burn bridges** | 関係を断つ | Don't burn bridges with your boss. |
+| **laid off** | 解雇された | He was laid off last month. |
+| **nine to five** | 定時の仕事 | She works a nine-to-five job. |
+| **a rat race** | 過酷な競争社会 | I want out of the rat race. |
+| **a dead-end job** | 将来性のない仕事 | He's stuck in a dead-end job. |
+| **cover all the bases** | 抜かりなく備える | We need to cover all the bases. |
+| **hit a snag** | 問題にぶつかる | We hit a snag in testing. |
+| **get cracking** | さっさと始める | Let's get cracking. |
+| **in the pipeline** | 進行中で | New products are in the pipeline. |
+| **take a rain check** | またの機会にする | Can I take a rain check? |
+| **on the fly** | その場で・即興で | We made changes on the fly. |
+| **get someone up to speed** | (人)に最新状況を伝える | Let me get you up to speed. |
+| **run something by someone** | (人)に相談する | Let me run it by my boss. |
+| **circle back** | あとで話を戻す | Let's circle back next week. |
+| **a deep dive** | 詳しく掘り下げること | We did a deep dive into the data. |
+| **bandwidth** | (仕事の)余力 | I don't have the bandwidth right now. |
+| **sync up** | 認識を合わせる | Let's sync up tomorrow. |
+| **a heads-up** | 事前の知らせ | Thanks for the heads-up. |
+| **FYI** | 参考までに（for your information） | FYI, the meeting is moved. |
+| **ASAP** | できるだけ早く | Please reply ASAP. |
+| **on the same team** | 同じチームで | We're on the same team. |
+| **the final say** | 最終決定権 | The boss has the final say. |
+| **work out** | うまくいく・解決する | Things worked out. |
+| **keep up the good work** | その調子でがんばって | Keep up the good work! |
 
 [← 英語の慣用句集に戻る](./)
 
