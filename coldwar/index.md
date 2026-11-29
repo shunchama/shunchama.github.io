@@ -18,6 +18,10 @@ date: 2026-11-29
 - [冷戦の終結](./end.html)
 - [核軍拡競争](./nuclear.html)
 - [日本と冷戦](./japan.html)
+- [日本に置かれていた米軍の核（概要）](./us-nukes-in-japan.html)
+- [沖縄の核](./okinawa-nukes.html)
+- [核の持ち込みと密約](./secret-pacts.html)
+- [現在はどうか（日本に核はあるのか）](./nuclear-today.html)
 - [日本はなぜ核を持たないのか](./japan-nuclear.html)
 - [出典・参考](./sources.html)
 
