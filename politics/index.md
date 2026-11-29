@@ -1,0 +1,23 @@
+---
+layout: default
+title: 日本の政党・労組・メディア
+nav_order: 19
+has_children: true
+date: 2026-11-29
+---
+
+# 日本の政党・労組・メディア
+
+日本の政党・労働組合・メディアの立ち位置と関係を事実にもとづいて整理します。
+
+- [はじめに：「左翼」とは何か・このセクションの方針](./overview.html)
+- [政党の立ち位置](./parties.html)
+- [労働組合・団体と政党の関係](./unions.html)
+- [メディア（新聞・放送・雑誌）](./media.html)
+- [関係の整理（誰がどこと近いか）](./relations.html)
+- [見方と注意点](./caution.html)
+- [出典・参考](./sources.html)
+
+---
+
+© 2026 shunchama. Built with GitHub Pages.
