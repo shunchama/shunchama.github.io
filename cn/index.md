@@ -32,6 +32,10 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 - [禁止ワード](./internet/prohibited_word.md)
 - [情報統制（制限される情報）](./internet/restricted_information.md)
 
+### 社会・インフラ
+
+- [三峡ダム](./three-gorges/)：基本データ、危険性の整理、決壊の噂と検証
+
 ### 文化・シンボル
 
 - [五星紅旗](./five-star-red-flag.html)：国旗の由来・意味・法律上の扱い
