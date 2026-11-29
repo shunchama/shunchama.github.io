@@ -26,7 +26,7 @@ nav_order: 1
 
 <h2 class="hp-bar">更新履歴</h2>
 <ul class="hp-log">
-  {%- for p in sorted_pages limit:15 %}
+  {%- for p in sorted_pages limit:5 %}
   {%- assign key = p.path | split: "/" | first -%}
   {%- assign label = key -%}
   {%- for k in cat_keys -%}
@@ -34,22 +34,20 @@ nav_order: 1
   {%- endfor %}
   <li><span class="hp-date">{{ p.date | date: "%Y/%m/%d" }}</span><span class="hp-cat">[{{ label }}]</span><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
   {%- endfor %}
-  <li><span class="hp-date">2026/02/08</span>サイトを開設しました。</li>
 </ul>
+<p class="hp-more"><a href="{{ '/updates.html' | relative_url }}">&gt;&gt; 更新履歴をすべて見る</a></p>
 
 <h2 class="hp-bar">メニュー</h2>
 <table class="hp-table">
   <tr><td colspan="2" class="hp-group">■ 経済・投資</td></tr>
   <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="{{ '/investment/g7/' | relative_url }}">G7の財政状況</a>、国債の保有者、S&amp;Pの格付け、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a></td></tr>
   <tr><th><a href="{{ '/statistics/' | relative_url }}">統計</a></th><td class="hp-sub">金融工学</td></tr>
-  <tr><td colspan="2" class="hp-group">■ ロシアの技術</td></tr>
-  <tr><th><a href="{{ '/russia/tech/' | relative_url }}">ロシアの技術</a></th><td class="hp-sub"><a href="{{ '/russia/tech/domestic-production.html' | relative_url }}">自国で作れるもの（地下鉄・鉄道・自動車・航空機ほか）</a>、ミサイル・航空機、艦艇、宇宙・原子力、IT、制裁と課題</td></tr>
   <tr><td colspan="2" class="hp-group">■ 地理</td></tr>
   <tr><th><a href="{{ '/geo/' | relative_url }}">地理</a></th><td class="hp-sub">国旗・地図クイズ、GeoGuessr攻略、<a href="{{ '/geo/gdp/' | relative_url }}">主要国のGDP推移</a></td></tr>
   <tr><td colspan="2" class="hp-group">■ 国際情勢・歴史</td></tr>
   <tr><th><a href="{{ '/cn/' | relative_url }}">中国</a></th><td class="hp-sub"><a href="{{ '/cn/news.html' | relative_url }}">ニュース</a>、基礎知識、近現代史、天安門事件、記者交換協定、用語集</td></tr>
   <tr><th><a href="{{ '/taiwan/' | relative_url }}">台湾</a></th><td class="hp-sub">台湾の歴史（日本統治時代・民主化など）</td></tr>
-  <tr><th><a href="{{ '/russia/' | relative_url }}">ロシア・ソ連</a></th><td class="hp-sub"><a href="{{ '/russia/soviet/' | relative_url }}">ソ連の歴史</a>、<a href="{{ '/russia/eastern-front/' | relative_url }}">独ソ戦</a>、用語集</td></tr>
+  <tr><th><a href="{{ '/russia/' | relative_url }}">ロシア・ソ連</a></th><td class="hp-sub"><a href="{{ '/russia/soviet/' | relative_url }}">ソ連の歴史</a>、<a href="{{ '/russia/tech/' | relative_url }}">ロシアの技術</a>、<a href="{{ '/russia/eastern-front/' | relative_url }}">独ソ戦</a>、用語集</td></tr>
   <tr><th><a href="{{ '/ukraine/' | relative_url }}">ウクライナの腐敗問題</a></th><td class="hp-sub">腐敗の実態、改革、戦時下の問題、報道の論点</td></tr>
   <tr><th><a href="{{ '/jerusalem/' | relative_url }}">エルサレムの歴史</a></th><td class="hp-sub">古代から十字軍、委任統治、現代の地位問題まで</td></tr>
   <tr><th><a href="{{ '/palestine/' | relative_url }}">パレスチナ問題</a></th><td class="hp-sub">歴史、1948年の戦争、和平の試み、ガザ、2023年以降、論点</td></tr>
