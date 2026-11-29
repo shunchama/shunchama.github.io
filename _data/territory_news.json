@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-29T01:01:10+09:00",
+ "updated": "2026-11-29T09:00:32+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に中国船4隻",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdWhkY3NhRzBBS3ZGa2RzZUVGQjJSRmlxcC05VlVTU1VqT0lIRkJUUmwwa0pEd1ZXMjhtRzNrQVZIRmxwanJoRG1qTEVQdG9xdklmOUlFNlZJZ3pFX2c?oc=5",
+   "source": "沖縄タイムス社",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-11-29T03:57:00+09:00"
+  },
   {
    "title": "偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上（テレ朝NEWS）",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXlONzRDLTc5LWdZQVNDUUNNQTZaUE5fVDhDcF9CWFdoQm9IN2luZHJ6ZUxwNFhYd25PTHlfMDZKUmpGY18wSnhOXzFOcEJyT1ZrcDRENElLSTBNZ3o0STUyMEtDNXhiaG1OR0I5dzJ3LUVYLXdmaC0xVEdTTHMtUEhhV183WnM?oc=5",
@@ -130,6 +138,9 @@
   "2026-11-28": {
    "領空・スクランブル": 1,
    "領海・接続水域": 3
+  },
+  "2026-11-29": {
+   "領海・接続水域": 1
   }
  }
 }
