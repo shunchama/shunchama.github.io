@@ -2,7 +2,6 @@
 layout: default
 title: ミサイルと航空機
 parent: ロシアの技術
-grand_parent: ロシア・ソ連
 nav_order: 3
 date: 2026-11-29
 ---

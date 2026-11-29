@@ -2,7 +2,6 @@
 layout: default
 title: ロシアの技術：強みと弱み
 parent: ロシアの技術
-grand_parent: ロシア・ソ連
 nav_order: 1
 date: 2026-11-29
 ---

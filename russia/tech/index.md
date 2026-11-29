@@ -1,8 +1,7 @@
 ---
 layout: default
 title: ロシアの技術
-parent: ロシア・ソ連
-nav_order: 6
+nav_order: 1.5
 has_children: true
 date: 2026-11-29
 ---

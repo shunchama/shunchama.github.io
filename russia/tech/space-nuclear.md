@@ -2,7 +2,6 @@
 layout: default
 title: 宇宙と原子力
 parent: ロシアの技術
-grand_parent: ロシア・ソ連
 nav_order: 5
 date: 2026-11-29
 ---

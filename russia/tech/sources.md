@@ -2,7 +2,6 @@
 layout: default
 title: 出典・参考
 parent: ロシアの技術
-grand_parent: ロシア・ソ連
 nav_order: 8
 date: 2026-11-29
 ---

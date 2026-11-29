@@ -2,7 +2,6 @@
 layout: default
 title: 自国で作れるもの（地下鉄・鉄道・自動車・航空機ほか）
 parent: ロシアの技術
-grand_parent: ロシア・ソ連
 nav_order: 2
 date: 2026-11-29
 ---
