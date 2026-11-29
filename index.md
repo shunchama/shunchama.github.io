@@ -65,6 +65,13 @@ nav_order: 1
 </table>
 
 <h2 class="hp-bar">ニュース（自動更新）</h2>
+<p><b>■ 領海・領空</b></p>
+<ul class="hp-news">
+  {%- for item in site.data.territory_news.items limit:5 %}
+  <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a> <span class="hp-small">（{{ item.source }} {{ item.published | date: "%m/%d %H:%M" }}）</span></li>
+  {%- endfor %}
+</ul>
+<p class="hp-more"><a href="{{ '/territory/news.html' | relative_url }}">&gt;&gt; もっと見る</a></p>
 <p><b>■ マーケット</b></p>
 <ul class="hp-news">
   {%- for item in site.data.market_wire.items limit:5 %}
