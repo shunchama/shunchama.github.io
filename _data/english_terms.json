@@ -4000,6 +4000,1446 @@
 "ex": "I beg your pardon?"
 },
 {
+"id": "emotions:glad",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "glad",
+"ja": "【弱】うれしい（ほっとした喜び）",
+"ex": "I'm glad you could come."
+},
+{
+"id": "emotions:happy",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "happy",
+"ja": "【中】うれしい・幸せな",
+"ex": "I'm so happy to see you."
+},
+{
+"id": "emotions:pleased",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "pleased",
+"ja": "【中】満足して・喜んで",
+"ex": "I'm pleased with the result."
+},
+{
+"id": "emotions:delighted",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "delighted",
+"ja": "【強】大喜びで（丁寧）",
+"ex": "I'm delighted to meet you."
+},
+{
+"id": "emotions:thrilled",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "thrilled",
+"ja": "【強】わくわくして大喜び",
+"ex": "She was thrilled about the news."
+},
+{
+"id": "emotions:overjoyed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "overjoyed",
+"ja": "【強】有頂天で",
+"ex": "They were overjoyed at the birth."
+},
+{
+"id": "emotions:ecstatic",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "ecstatic",
+"ja": "【最強】狂喜して",
+"ex": "He was ecstatic when he won."
+},
+{
+"id": "emotions:have-a-great-time",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "have a great time",
+"ja": "【中】とても楽しむ",
+"ex": "We had a great time."
+},
+{
+"id": "emotions:looking-forward-to",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "looking forward to",
+"ja": "【中】楽しみにしている",
+"ex": "I'm looking forward to the trip."
+},
+{
+"id": "emotions:excited",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "excited",
+"ja": "【中】わくわくして",
+"ex": "I'm excited about tomorrow."
+},
+{
+"id": "emotions:can-t-wait",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "can't wait",
+"ja": "【強】待ちきれない",
+"ex": "I can't wait to see you."
+},
+{
+"id": "emotions:pumped",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "pumped",
+"ja": "【強】気合十分で（カジュアル）",
+"ex": "I'm so pumped for the concert."
+},
+{
+"id": "emotions:stoked",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "stoked",
+"ja": "【強】大興奮で（スラング）",
+"ex": "I'm stoked about the new game."
+},
+{
+"id": "emotions:eager",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "eager",
+"ja": "【中】熱望して",
+"ex": "She's eager to learn."
+},
+{
+"id": "emotions:grateful",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "grateful",
+"ja": "【中】感謝している",
+"ex": "I'm grateful for your help."
+},
+{
+"id": "emotions:thankful",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "thankful",
+"ja": "【中】ありがたく思う",
+"ex": "I'm thankful for my family."
+},
+{
+"id": "emotions:appreciate",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "appreciate",
+"ja": "【中】ありがたく思う（動詞）",
+"ex": "I really appreciate it."
+},
+{
+"id": "emotions:i-can-t-thank-you-enough",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I can't thank you enough",
+"ja": "【強】いくら感謝してもしきれない",
+"ex": "I can't thank you enough."
+},
+{
+"id": "emotions:fond-of",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "fond of",
+"ja": "【弱】〜が好きだ・親しみがある",
+"ex": "I'm fond of her."
+},
+{
+"id": "emotions:adore",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "adore",
+"ja": "【強】大好き・慕う",
+"ex": "She adores her grandmother."
+},
+{
+"id": "emotions:care-about",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "care about",
+"ja": "【中】大切に思う",
+"ex": "I care about you."
+},
+{
+"id": "emotions:treasure",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "treasure",
+"ja": "【強】大切にする",
+"ex": "I treasure our friendship."
+},
+{
+"id": "emotions:proud-of",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "proud of",
+"ja": "【中】〜を誇りに思う",
+"ex": "I'm proud of you."
+},
+{
+"id": "emotions:satisfied",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "satisfied",
+"ja": "【中】満足している",
+"ex": "I'm satisfied with the service."
+},
+{
+"id": "emotions:content",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "content",
+"ja": "【弱】満ち足りて・穏やかで",
+"ex": "I feel content at home."
+},
+{
+"id": "emotions:relieved",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "relieved",
+"ja": "【中】ほっとして",
+"ex": "I'm so relieved it's over."
+},
+{
+"id": "emotions:what-a-relief",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "What a relief",
+"ja": "【強】ああ、よかった",
+"ex": "What a relief!"
+},
+{
+"id": "emotions:at-ease",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "at ease",
+"ja": "【中】安心して・くつろいで",
+"ex": "I felt at ease with her."
+},
+{
+"id": "emotions:calm",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "calm",
+"ja": "【中】落ち着いて",
+"ex": "Stay calm."
+},
+{
+"id": "emotions:surprised",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "surprised",
+"ja": "【中】驚いて",
+"ex": "I was surprised to see him."
+},
+{
+"id": "emotions:shocked",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "shocked",
+"ja": "【強】衝撃を受けて",
+"ex": "I'm shocked by the news."
+},
+{
+"id": "emotions:stunned",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "stunned",
+"ja": "【強】呆然として",
+"ex": "She was stunned into silence."
+},
+{
+"id": "emotions:amazed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "amazed",
+"ja": "【強】驚嘆して",
+"ex": "I'm amazed by your skill."
+},
+{
+"id": "emotions:astonished",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "astonished",
+"ja": "【強】仰天して",
+"ex": "They were astonished."
+},
+{
+"id": "emotions:speechless",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "speechless",
+"ja": "【強】言葉を失って",
+"ex": "I'm speechless."
+},
+{
+"id": "emotions:blown-away",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "blown away",
+"ja": "【強】圧倒されて・感動して",
+"ex": "I was blown away by the show."
+},
+{
+"id": "emotions:touched",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "touched",
+"ja": "【中】心を動かされて",
+"ex": "I was touched by your letter."
+},
+{
+"id": "emotions:moved",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "moved",
+"ja": "【強】感動して",
+"ex": "I was deeply moved."
+},
+{
+"id": "emotions:amused",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "amused",
+"ja": "【弱】おもしろがって",
+"ex": "He was amused by the story."
+},
+{
+"id": "emotions:crack-up",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "crack up",
+"ja": "【強】大笑いする",
+"ex": "The joke cracked me up."
+},
+{
+"id": "emotions:sad",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "sad",
+"ja": "【中】悲しい",
+"ex": "I feel sad today."
+},
+{
+"id": "emotions:unhappy",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "unhappy",
+"ja": "【弱】不幸せな・不満な",
+"ex": "I'm unhappy with my job."
+},
+{
+"id": "emotions:down",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "down",
+"ja": "【弱】落ち込んで",
+"ex": "I've been feeling down."
+},
+{
+"id": "emotions:gloomy",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "gloomy",
+"ja": "【中】暗い気分で",
+"ex": "It was a gloomy day."
+},
+{
+"id": "emotions:heartbroken",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "heartbroken",
+"ja": "【強】悲嘆に暮れて",
+"ex": "She was heartbroken."
+},
+{
+"id": "emotions:devastated",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "devastated",
+"ja": "【最強】打ちのめされて",
+"ex": "I was devastated by the loss."
+},
+{
+"id": "emotions:miserable",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "miserable",
+"ja": "【強】みじめで",
+"ex": "I felt miserable."
+},
+{
+"id": "emotions:grieving",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "grieving",
+"ja": "【強】悲しみにくれる",
+"ex": "He's grieving for his father."
+},
+{
+"id": "emotions:in-tears",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "in tears",
+"ja": "【強】泣いて",
+"ex": "She was in tears."
+},
+{
+"id": "emotions:disappointed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "disappointed",
+"ja": "【中】がっかりして",
+"ex": "I'm disappointed with the result."
+},
+{
+"id": "emotions:let-down",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "let down",
+"ja": "【中】裏切られた気がして",
+"ex": "I felt let down."
+},
+{
+"id": "emotions:discouraged",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "discouraged",
+"ja": "【中】やる気をなくして",
+"ex": "I got discouraged."
+},
+{
+"id": "emotions:bummed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "bummed",
+"ja": "【弱】がっかり（カジュアル）",
+"ex": "I'm bummed about the weather."
+},
+{
+"id": "emotions:lonely",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "lonely",
+"ja": "【中】孤独で",
+"ex": "I feel lonely at night."
+},
+{
+"id": "emotions:homesick",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "homesick",
+"ja": "【中】ホームシックで",
+"ex": "I'm homesick."
+},
+{
+"id": "emotions:isolated",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "isolated",
+"ja": "【強】孤立して",
+"ex": "He felt isolated."
+},
+{
+"id": "emotions:i-miss-you",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I miss you",
+"ja": "【中】会えなくて寂しい",
+"ex": "I miss you so much."
+},
+{
+"id": "emotions:annoyed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "annoyed",
+"ja": "【弱】いらいらして",
+"ex": "I'm annoyed by the noise."
+},
+{
+"id": "emotions:irritated",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "irritated",
+"ja": "【弱】いらだって",
+"ex": "She was irritated."
+},
+{
+"id": "emotions:frustrated",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "frustrated",
+"ja": "【中】もどかしくて・いらだって",
+"ex": "I'm frustrated with this software."
+},
+{
+"id": "emotions:upset",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "upset",
+"ja": "【中】動揺して・腹を立てて",
+"ex": "He was upset about the delay."
+},
+{
+"id": "emotions:angry",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "angry",
+"ja": "【中】怒って",
+"ex": "I'm angry at him."
+},
+{
+"id": "emotions:mad",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "mad",
+"ja": "【中】怒って（米・カジュアル）",
+"ex": "Are you mad at me?"
+},
+{
+"id": "emotions:furious",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "furious",
+"ja": "【強】激怒して",
+"ex": "She was furious."
+},
+{
+"id": "emotions:livid",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "livid",
+"ja": "【強】激怒して（顔色が変わる怒り）",
+"ex": "I was livid."
+},
+{
+"id": "emotions:outraged",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "outraged",
+"ja": "【強】憤慨して",
+"ex": "People were outraged."
+},
+{
+"id": "emotions:fed-up",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "fed up",
+"ja": "【強】うんざりして",
+"ex": "I'm fed up with this."
+},
+{
+"id": "emotions:sick-and-tired-of",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "sick and tired of",
+"ja": "【強】〜にうんざり",
+"ex": "I'm sick and tired of it."
+},
+{
+"id": "emotions:nervous",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "nervous",
+"ja": "【弱】緊張して",
+"ex": "I'm nervous about the interview."
+},
+{
+"id": "emotions:worried",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "worried",
+"ja": "【中】心配して",
+"ex": "I'm worried about you."
+},
+{
+"id": "emotions:anxious",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "anxious",
+"ja": "【中】不安で",
+"ex": "She felt anxious."
+},
+{
+"id": "emotions:uneasy",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "uneasy",
+"ja": "【弱】落ち着かない",
+"ex": "I felt uneasy."
+},
+{
+"id": "emotions:concerned",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "concerned",
+"ja": "【弱】気にかけて（丁寧）",
+"ex": "We're concerned about safety."
+},
+{
+"id": "emotions:scared",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "scared",
+"ja": "【中】怖がって",
+"ex": "I'm scared of heights."
+},
+{
+"id": "emotions:afraid",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "afraid",
+"ja": "【中】恐れて",
+"ex": "I'm afraid of dogs."
+},
+{
+"id": "emotions:terrified",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "terrified",
+"ja": "【強】ひどく怖がって",
+"ex": "I was terrified."
+},
+{
+"id": "emotions:petrified",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "petrified",
+"ja": "【最強】恐怖で固まって",
+"ex": "He was petrified."
+},
+{
+"id": "emotions:panic",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "panic",
+"ja": "【強】パニックになる",
+"ex": "Don't panic."
+},
+{
+"id": "emotions:embarrassed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "embarrassed",
+"ja": "【中】恥ずかしくて",
+"ex": "I was embarrassed."
+},
+{
+"id": "emotions:awkward",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "awkward",
+"ja": "【弱】気まずくて",
+"ex": "It felt awkward."
+},
+{
+"id": "emotions:ashamed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "ashamed",
+"ja": "【強】恥じて",
+"ex": "I'm ashamed of what I did."
+},
+{
+"id": "emotions:humiliated",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "humiliated",
+"ja": "【強】屈辱を感じて",
+"ex": "He felt humiliated."
+},
+{
+"id": "emotions:mortified",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "mortified",
+"ja": "【最強】恥ずかしくて死にそう",
+"ex": "I was mortified."
+},
+{
+"id": "emotions:guilty",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "guilty",
+"ja": "【中】罪悪感がある",
+"ex": "I feel guilty."
+},
+{
+"id": "emotions:regret",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "regret",
+"ja": "【中】後悔する",
+"ex": "I regret saying that."
+},
+{
+"id": "emotions:jealous",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "jealous",
+"ja": "【中】嫉妬して",
+"ex": "He's jealous of her success."
+},
+{
+"id": "emotions:envious",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "envious",
+"ja": "【中】うらやんで",
+"ex": "I'm envious of your life."
+},
+{
+"id": "emotions:tired",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "tired",
+"ja": "【弱】疲れて",
+"ex": "I'm tired."
+},
+{
+"id": "emotions:exhausted",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "exhausted",
+"ja": "【強】疲れ果てて",
+"ex": "I'm exhausted."
+},
+{
+"id": "emotions:worn-out",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "worn out",
+"ja": "【強】くたくたで",
+"ex": "I'm worn out."
+},
+{
+"id": "emotions:burned-out",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "burned out",
+"ja": "【強】燃え尽きて",
+"ex": "She's burned out."
+},
+{
+"id": "emotions:bored",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "bored",
+"ja": "【中】退屈して",
+"ex": "I'm bored."
+},
+{
+"id": "emotions:overwhelmed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "overwhelmed",
+"ja": "【強】圧倒されて・手に余って",
+"ex": "I feel overwhelmed."
+},
+{
+"id": "emotions:stressed",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "stressed",
+"ja": "【中】ストレスを感じて",
+"ex": "I'm stressed about work."
+},
+{
+"id": "emotions:confused",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "confused",
+"ja": "【中】混乱して",
+"ex": "I'm confused."
+},
+{
+"id": "emotions:puzzled",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "puzzled",
+"ja": "【中】首をかしげて",
+"ex": "I'm puzzled by his answer."
+},
+{
+"id": "emotions:baffled",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "baffled",
+"ja": "【強】途方に暮れて",
+"ex": "They were baffled."
+},
+{
+"id": "emotions:indifferent",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "indifferent",
+"ja": "【弱】無関心で",
+"ex": "I'm indifferent to politics."
+},
+{
+"id": "emotions:i-feel",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I feel ___.",
+"ja": "〜な気分だ",
+"ex": "I feel tired."
+},
+{
+"id": "emotions:i-m-so",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm so ___.",
+"ja": "とても〜だ",
+"ex": "I'm so happy."
+},
+{
+"id": "emotions:i-m-about",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm ___ about ...",
+"ja": "〜について…な気持ちだ（excited/worried/nervous about）",
+"ex": "I'm nervous about the test."
+},
+{
+"id": "emotions:i-m-of",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm ___ of ...",
+"ja": "〜が…だ（afraid/proud/scared/jealous of）",
+"ex": "I'm proud of you."
+},
+{
+"id": "emotions:i-m-with",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm ___ with ...",
+"ja": "〜に…だ（pleased/angry/fed up with）",
+"ex": "I'm fed up with this traffic."
+},
+{
+"id": "emotions:i-m-at-by",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm ___ at/by ...",
+"ja": "〜に…だ（surprised at/by, angry at）",
+"ex": "I'm surprised by the news."
+},
+{
+"id": "emotions:it-makes-me",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "It makes me ___.",
+"ja": "それで〜な気持ちになる",
+"ex": "It makes me happy."
+},
+{
+"id": "emotions:it-makes-me-feel",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "It makes me feel ___.",
+"ja": "それで〜な気分になる",
+"ex": "It makes me feel proud."
+},
+{
+"id": "emotions:i-can-t-help-feeling",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I can't help feeling ___.",
+"ja": "〜と感じずにいられない",
+"ex": "I can't help feeling nervous."
+},
+{
+"id": "emotions:i-was-to-hear-that",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I was ___ to hear that ...",
+"ja": "〜と聞いて…だった",
+"ex": "I was glad to hear that."
+},
+{
+"id": "emotions:i-m-so-that",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm so ___ that ...",
+"ja": "〜すぎて…だ",
+"ex": "I'm so tired that I can't think."
+},
+{
+"id": "emotions:i-m-kind-of",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm kind of ___.",
+"ja": "ちょっと〜だ（弱める）",
+"ex": "I'm kind of nervous."
+},
+{
+"id": "emotions:i-m-a-little",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm a little ___.",
+"ja": "少し〜だ",
+"ex": "I'm a little worried."
+},
+{
+"id": "emotions:i-m-really",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm really ___.",
+"ja": "本当に〜だ",
+"ex": "I'm really excited."
+},
+{
+"id": "emotions:i-m-absolutely",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm absolutely ___.",
+"ja": "完全に〜だ（強い語と）",
+"ex": "I'm absolutely exhausted."
+},
+{
+"id": "emotions:i-have-mixed-feelings",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I have mixed feelings.",
+"ja": "複雑な気持ちだ",
+"ex": "I have mixed feelings about it."
+},
+{
+"id": "emotions:i-don-t-know-how-to-feel",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I don't know how to feel.",
+"ja": "どう感じていいかわからない",
+"ex": "I don't know how to feel about this."
+},
+{
+"id": "emotions:i-m-not-in-the-mood",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm not in the mood.",
+"ja": "そんな気分じゃない",
+"ex": "I'm not in the mood today."
+},
+{
+"id": "emotions:that-makes-me-so-happy",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "That makes me so happy!",
+"ja": "それは本当にうれしい",
+"ex": "That makes me so happy!"
+},
+{
+"id": "emotions:it-really-bothers-me",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "It really bothers me.",
+"ja": "それがとても気になる",
+"ex": "It really bothers me."
+},
+{
+"id": "emotions:how-are-you-feeling",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "How are you feeling?",
+"ja": "気分はどう？",
+"ex": "How are you feeling today?"
+},
+{
+"id": "emotions:what-s-wrong",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "What's wrong?",
+"ja": "どうしたの？",
+"ex": "You look upset. What's wrong?"
+},
+{
+"id": "emotions:are-you-okay",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Are you okay?",
+"ja": "大丈夫？",
+"ex": "Are you okay?"
+},
+{
+"id": "emotions:what-s-on-your-mind",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "What's on your mind?",
+"ja": "何か悩み？",
+"ex": "What's on your mind?"
+},
+{
+"id": "emotions:do-you-want-to-talk-about-it",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Do you want to talk about it?",
+"ja": "話したい？",
+"ex": "Do you want to talk about it?"
+},
+{
+"id": "emotions:that-sounds-tough",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "That sounds tough.",
+"ja": "それは大変そうだね",
+"ex": "That sounds tough."
+},
+{
+"id": "emotions:i-m-sorry-to-hear-that",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm sorry to hear that.",
+"ja": "それは気の毒に",
+"ex": "I'm sorry to hear that."
+},
+{
+"id": "emotions:that-must-be-hard",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "That must be hard.",
+"ja": "つらいだろうね",
+"ex": "That must be hard for you."
+},
+{
+"id": "emotions:i-can-imagine",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I can imagine.",
+"ja": "想像できるよ",
+"ex": "I can imagine how you feel."
+},
+{
+"id": "emotions:i-m-happy-for-you",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm happy for you.",
+"ja": "よかったね（あなたのことがうれしい）",
+"ex": "I'm so happy for you!"
+},
+{
+"id": "emotions:you-must-be-thrilled",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "You must be thrilled.",
+"ja": "うれしいでしょう",
+"ex": "You must be thrilled!"
+},
+{
+"id": "emotions:congratulations",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Congratulations!",
+"ja": "おめでとう",
+"ex": "Congratulations on your promotion!"
+},
+{
+"id": "emotions:it-s-okay-to-feel-that-way",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "It's okay to feel that way.",
+"ja": "そう感じて当然だよ",
+"ex": "It's okay to feel that way."
+},
+{
+"id": "emotions:that-s-understandable",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "That's understandable.",
+"ja": "もっともだ",
+"ex": "That's understandable."
+},
+{
+"id": "emotions:no-wonder-you-re-upset",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "No wonder you're upset.",
+"ja": "怒るのも無理ない",
+"ex": "No wonder you're upset."
+},
+{
+"id": "emotions:i-d-feel-the-same-way",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'd feel the same way.",
+"ja": "私でもそう思う",
+"ex": "I'd feel the same way."
+},
+{
+"id": "emotions:i-m-here-for-you",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm here for you.",
+"ja": "そばにいるよ",
+"ex": "I'm here for you."
+},
+{
+"id": "emotions:take-your-time",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Take your time.",
+"ja": "ゆっくりでいいよ",
+"ex": "Take your time."
+},
+{
+"id": "emotions:hang-in-there",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Hang in there.",
+"ja": "がんばって耐えて",
+"ex": "Hang in there."
+},
+{
+"id": "emotions:what-a-shame",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "What a shame.",
+"ja": "それは残念",
+"ex": "What a shame!"
+},
+{
+"id": "emotions:how-awful",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "How awful!",
+"ja": "ひどい！",
+"ex": "How awful!"
+},
+{
+"id": "emotions:that-s-wonderful-news",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "That's wonderful news!",
+"ja": "すばらしい知らせ",
+"ex": "That's wonderful news!"
+},
+{
+"id": "emotions:good-for-you",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Good for you!",
+"ja": "よかったね",
+"ex": "You passed? Good for you!"
+},
+{
+"id": "emotions:cheer-up",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "Cheer up!",
+"ja": "元気出して",
+"ex": "Cheer up!"
+},
+{
+"id": "emotions:i-felt-a-bit-hurt-when",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I felt a bit hurt when ...",
+"ja": "〜のとき少し傷ついた",
+"ex": "I felt a bit hurt when you didn't call."
+},
+{
+"id": "emotions:i-was-disappointed-that",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I was disappointed that ...",
+"ja": "〜でがっかりした",
+"ex": "I was disappointed that you canceled."
+},
+{
+"id": "emotions:to-be-honest-i-m-a-little-worried",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "To be honest, I'm a little worried.",
+"ja": "正直、少し心配だ",
+"ex": "To be honest, I'm a little worried."
+},
+{
+"id": "emotions:i-d-appreciate-it-if-you-could",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'd appreciate it if you could ...",
+"ja": "〜してもらえるとありがたい",
+"ex": "I'd appreciate it if you could call me."
+},
+{
+"id": "emotions:it-would-help-if",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "It would help if ...",
+"ja": "〜してくれると助かる",
+"ex": "It would help if you told me earlier."
+},
+{
+"id": "emotions:i-m-not-comfortable-with",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm not comfortable with ...",
+"ja": "〜は気が進まない",
+"ex": "I'm not comfortable with that."
+},
+{
+"id": "emotions:i-understand-how-you-feel-but",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I understand how you feel, but ...",
+"ja": "気持ちはわかるが…",
+"ex": "I understand how you feel, but I disagree."
+},
+{
+"id": "emotions:i-need-some-time-to-think",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I need some time to think.",
+"ja": "考える時間がほしい",
+"ex": "I need some time to think."
+},
+{
+"id": "emotions:i-d-rather-not-talk-about-it",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'd rather not talk about it.",
+"ja": "その話はしたくない",
+"ex": "I'd rather not talk about it."
+},
+{
+"id": "emotions:not-great-mixed-feelings-meh",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "not great / mixed feelings / meh",
+"ja": "微妙",
+"ex": "How was the movie? Meh."
+},
+{
+"id": "emotions:i-have-mixed-feelings-2",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I have mixed feelings",
+"ja": "複雑な気持ち",
+"ex": "I have mixed feelings about leaving."
+},
+{
+"id": "emotions:frustrated-it-really-stings-gutted",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "frustrated / It really stings / gutted(英)",
+"ja": "悔しい",
+"ex": "I lost by one point. It really stings."
+},
+{
+"id": "emotions:bittersweet-heartbreaking",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "bittersweet / heartbreaking",
+"ja": "切ない",
+"ex": "The ending was bittersweet."
+},
+{
+"id": "emotions:unsettled-something-s-bugging-me",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "unsettled / something's bugging me",
+"ja": "もやもやする",
+"ex": "Something's been bugging me all day."
+},
+{
+"id": "emotions:i-m-exhausted-it-s-tough",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm exhausted / It's tough",
+"ja": "しんどい",
+"ex": "This week has been really tough."
+},
+{
+"id": "emotions:soothing-it-calms-me-down",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "soothing / It calms me down",
+"ja": "癒やされる",
+"ex": "The music is so soothing."
+},
+{
+"id": "emotions:relieved-comforting",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "relieved / comforting",
+"ja": "ほっとする",
+"ex": "I'm relieved it's over."
+},
+{
+"id": "emotions:fed-up-sick-and-tired",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "fed up / sick and tired",
+"ja": "うんざり",
+"ex": "I'm fed up with this."
+},
+{
+"id": "emotions:excited-can-t-wait",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "excited / can't wait",
+"ja": "ワクワクする",
+"ex": "I'm so excited!"
+},
+{
+"id": "emotions:my-heart-is-racing-nervous",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "my heart is racing / nervous",
+"ja": "ドキドキする",
+"ex": "My heart was racing."
+},
+{
+"id": "emotions:what-a-hassle-a-pain",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "what a hassle / a pain",
+"ja": "めんどくさい",
+"ex": "This paperwork is such a hassle."
+},
+{
+"id": "emotions:i-appreciate-it-i-m-grateful",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I appreciate it / I'm grateful",
+"ja": "ありがたい",
+"ex": "I really appreciate your help."
+},
+{
+"id": "emotions:embarrassed-shy",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "embarrassed / shy",
+"ja": "恥ずかしい",
+"ex": "I'm embarrassed."
+},
+{
+"id": "emotions:lonely-i-miss-you",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "lonely / I miss you",
+"ja": "寂しい",
+"ex": "I feel lonely."
+},
+{
+"id": "emotions:nostalgic-it-takes-me-back",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "nostalgic / it takes me back",
+"ja": "懐かしい",
+"ex": "This song takes me back."
+},
+{
+"id": "emotions:pathetic-i-feel-useless",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "pathetic / I feel useless",
+"ja": "情けない",
+"ex": "I feel useless."
+},
+{
+"id": "emotions:i-was-moved-touching",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I was moved / touching",
+"ja": "感動した",
+"ex": "I was deeply moved."
+},
+{
+"id": "emotions:admire-look-up-to",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "admire / look up to",
+"ja": "尊敬する",
+"ex": "I admire her courage."
+},
+{
+"id": "emotions:i-m-dreading-it-i-m-not-looking-forward-to-it",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm dreading it / I'm not looking forward to it",
+"ja": "気が重い",
+"ex": "I'm dreading the meeting."
+},
+{
+"id": "emotions:i-m-looking-forward-to-it",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm looking forward to it",
+"ja": "楽しみ",
+"ex": "I'm looking forward to it."
+},
+{
+"id": "emotions:i-m-nervous-on-edge",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm nervous / on edge",
+"ja": "緊張する",
+"ex": "I'm so nervous."
+},
+{
+"id": "emotions:i-m-not-motivated-i-can-t-get-into-it",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I'm not motivated / I can't get into it",
+"ja": "やる気が出ない",
+"ex": "I can't get motivated today."
+},
+{
+"id": "emotions:irritated-on-edge",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "irritated / on edge",
+"ja": "イライラする",
+"ex": "I'm so irritated."
+},
+{
+"id": "emotions:it-makes-me-angry-it-ticks-me-off",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "It makes me angry / It ticks me off",
+"ja": "腹が立つ",
+"ex": "It really ticks me off."
+},
+{
+"id": "emotions:a-good-problem-to-have",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "a good problem to have",
+"ja": "うれしい悲鳴",
+"ex": "Too many orders? A good problem to have!"
+},
+{
+"id": "emotions:i-can-t-believe-it-appalled",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "I can't believe it / appalled",
+"ja": "あきれる",
+"ex": "I can't believe he said that."
+},
+{
+"id": "emotions:uneasy-something-feels-off",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "uneasy / something feels off",
+"ja": "モヤる",
+"ex": "Something feels off."
+},
+{
+"id": "emotions:wiped-out-drained",
+"cat": "emotions",
+"catName": "感情表現",
+"en": "wiped out / drained",
+"ja": "ぐったり",
+"ex": "I'm wiped out."
+},
+{
 "id": "food-animals:a-piece-of-cake",
 "cat": "food-animals",
 "catName": "食べ物・動物",
