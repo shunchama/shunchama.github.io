@@ -10,8 +10,8 @@ nav_order: 1
   cat_keys / cat_labels にも同じキーを追加してください。
 {%- endcomment -%}
 {%- include home_style.html -%}
-{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,defense,territory,variety,terms" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,軍事,領海領空,ツール,用語" | split: "," -%}
+{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,defense,territory,variety,terms" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,軍事,領海領空,ツール,用語" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 
@@ -55,8 +55,9 @@ nav_order: 1
   <tr><th><a href="{{ '/politics/' | relative_url }}">日本の政党・労組・メディア</a></th><td class="hp-sub">政党の立ち位置、労組・団体との関係、新聞・放送の論調と系列、関係の整理</td></tr>
   <tr><td colspan="2" class="hp-group">■ 安全保障</td></tr>
   <tr><th><a href="{{ '/defense/' | relative_url }}">軍事・安全保障</a></th><td class="hp-sub"><a href="{{ '/defense/japan/' | relative_url }}">日本の防衛装備</a>、<a href="{{ '/defense/china/' | relative_url }}">中国の防衛装備</a>、<a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、<a href="{{ '/defense/tech/' | relative_url }}">日本の防衛技術</a>、<a href="{{ '/territory/' | relative_url }}">領海・領空</a>、<a href="{{ '/coldwar/' | relative_url }}">冷戦</a>（<a href="{{ '/coldwar/japan-nuclear.html' | relative_url }}">日本はなぜ核を持たないのか</a>）</td></tr>
-  <tr><td colspan="2" class="hp-group">■ 日本語</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 言語</td></tr>
   <tr><th><a href="{{ '/japanese/' | relative_url }}">間違えやすい日本語</a></th><td class="hp-sub">意味の誤用、慣用句の混同、読み間違い、敬語</td></tr>
+  <tr><th><a href="{{ '/english/' | relative_url }}">英語の慣用句集</a></th><td class="hp-sub">気持ち・仕事・お金・ことわざ・会話表現など、場面別</td></tr>
   <tr><td colspan="2" class="hp-group">■ 技術・ツール</td></tr>
   <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub"><a href="{{ '/prog/c/' | relative_url }}">C言語</a>（基礎・中上級）、<a href="{{ '/prog/java/' | relative_url }}">Java</a>（基礎・中上級・ライブラリ紹介）、<a href="{{ '/prog/algo/' | relative_url }}">アルゴリズム</a>（コード例は実行確認済み）</td></tr>
   <tr><th><a href="{{ '/variety/' | relative_url }}">便利ウェブツール</a></th><td class="hp-sub">電気料金計算機</td></tr>
