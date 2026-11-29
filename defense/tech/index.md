@@ -16,6 +16,8 @@ date: 2026-11-29
 - [艦艇・潜水艦の技術](./naval.html)
 - [陸上装備・ミサイルの技術](./land.html)
 - [電子・素材・宇宙・サイバーの技術](./electronics.html)
+- [防衛ドローンと民間の動き](./drones.html)
+- [日本がリードしている分野と弱い分野](./strengths.html)
 - [出典・参考](./sources.html)
 
 ---
