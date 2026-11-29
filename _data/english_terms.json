@@ -7454,5 +7454,1333 @@
 "en": "comms",
 "ja": "連絡・コミュニケーション",
 "ex": "The comms were bad.（連絡がうまくいってなかった）"
+},
+{
+"id": "jp2en:hihellohowsitgoing:0",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お疲れ様です（すれ違い・あいさつ）",
+"ja": "Hi. / Hello. / How's it going?",
+"ex": "直訳の語はない。ただのあいさつなら Hi で十分"
+},
+{
+"id": "jp2en:goodworktodayseeyoutomorrowtha:1",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お疲れ様でした（終業時）",
+"ja": "Good work today. / See you tomorrow. / Thanks for everything today.",
+"ex": "労いは Thanks for your hard work. も使えるが少しかしこまる"
+},
+{
+"id": "jp2en:greatjobeveryonewelldone:2",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お疲れ様（プロジェクト終了後）",
+"ja": "Great job, everyone! / Well done!",
+"ex": "成果をねぎらう言い方"
+},
+{
+"id": "jp2en:ihopeyouarewellthankyouforyour:3",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お世話になっております（メール冒頭）",
+"ja": "I hope you are well. / Thank you for your continued support.",
+"ex": "I hope this email finds you well. は定型の書き出し"
+},
+{
+"id": "jp2en:nicetomeetyouilookforwardtowor:4",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "よろしくお願いします（初対面）",
+"ja": "Nice to meet you. / I look forward to working with you.",
+"ex": "自己紹介のあとに"
+},
+{
+"id": "jp2en:thankyouinadvanceidappreciatey:5",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "よろしくお願いします（依頼）",
+"ja": "Thank you in advance. / I'd appreciate your help.",
+"ex": "Thank you in advance. は押しつけに聞こえることもある"
+},
+{
+"id": "jp2en:bestregardskindregardsthankyou:6",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "よろしくお願いします（メールの結び）",
+"ja": "Best regards, / Kind regards, / Thank you,",
+"ex": "Sincerely, は改まった手紙向き"
+},
+{
+"id": "jp2en:letseatbonapptit:7",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "いただきます",
+"ja": "Let's eat. / Bon appétit.",
+"ex": "英語に決まった習慣はない。Thank you for the meal. でも通じるが不自然"
+},
+{
+"id": "jp2en:thatwasdeliciousthankyouforthe:8",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ごちそうさまでした",
+"ja": "That was delicious. / Thank you for the meal. / I'm full.",
+"ex": "おごってもらったら Thank you for treating me. も"
+},
+{
+"id": "jp2en:imoffimheadingoutseeyoulater:9",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "いってきます",
+"ja": "I'm off. / I'm heading out. / See you later.",
+"ex": "家を出るときの決まった言い方はない"
+},
+{
+"id": "jp2en:imhome:10",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ただいま",
+"ja": "I'm home.",
+"ex": "返事は Welcome home."
+},
+{
+"id": "jp2en:welcomehomewelcomeback:11",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "おかえりなさい",
+"ja": "Welcome home. / Welcome back.",
+"ex": "帰国後は Welcome back."
+},
+{
+"id": "jp2en:excusememayicomeinillbegoingno:12",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "失礼します（入室・退室）",
+"ja": "Excuse me. / May I come in? / I'll be going now.",
+"ex": "場面で使い分ける"
+},
+{
+"id": "jp2en:imheadingoutnowseeyoutomorrow:13",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お先に失礼します",
+"ja": "I'm heading out now. / See you tomorrow.",
+"ex": "I'll leave first. は不自然"
+},
+{
+"id": "jp2en:excuseme:14",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "すみません（呼びかけ）",
+"ja": "Excuse me.",
+"ex": "店員・通行人に"
+},
+{
+"id": "jp2en:imsorrysorryaboutthat:15",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "すみません（謝罪）",
+"ja": "I'm sorry. / Sorry about that.",
+"ex": "軽い謝罪は Sorry. 、重いときは I apologize."
+},
+{
+"id": "jp2en:thankyouthanksforyourhelp:16",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "すみません（感謝）",
+"ja": "Thank you. / Thanks for your help.",
+"ex": "日本語の「すみません」は感謝も表すが、英語は Sorry だと不自然"
+},
+{
+"id": "jp2en:thankyouverymuchireallyappreci:17",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ありがとうございます（丁寧）",
+"ja": "Thank you very much. / I really appreciate it.",
+"ex": "appreciate は丁寧で仕事向き"
+},
+{
+"id": "jp2en:iappreciateitthatsverykindofyo:18",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "恐れ入ります",
+"ja": "I appreciate it. / That's very kind of you.",
+"ex": "感謝と恐縮が混ざる"
+},
+{
+"id": "jp2en:imverysorryisincerelyapologize:19",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "申し訳ありません",
+"ja": "I'm very sorry. / I sincerely apologize.",
+"ex": "重い謝罪は apologize"
+},
+{
+"id": "jp2en:sorrytokeepyouwaitingthankyouf:20",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お待たせしました",
+"ja": "Sorry to keep you waiting. / Thank you for waiting.",
+"ex": "遅れを謝る/待ってくれた感謝"
+},
+{
+"id": "jp2en:pleasedontgotoanytrouble:21",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お構いなく",
+"ja": "Please don't go to any trouble.",
+"ex": "お茶などを出されたとき"
+},
+{
+"id": "jp2en:pleasedontworryaboutit:22",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お気遣いなく",
+"ja": "Please don't worry about it.",
+"ex": "相手の気遣いを断る"
+},
+{
+"id": "jp2en:notatalldontmentionityouretook:23",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "とんでもないです",
+"ja": "Not at all. / Don't mention it. / You're too kind.",
+"ex": "お礼や褒め言葉への返事"
+},
+{
+"id": "jp2en:thathelpsalotiappreciateit:24",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "助かります",
+"ja": "That helps a lot. / I appreciate it.",
+"ex": "助かった: You saved me."
+},
+{
+"id": "jp2en:goodluckyoucandoithanginthere:25",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "頑張ってください",
+"ja": "Good luck! / You can do it! / Hang in there.",
+"ex": "Do your best. はプレッシャーに聞こえることがある"
+},
+{
+"id": "jp2en:illdomybest:26",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "頑張ります",
+"ja": "I'll do my best.",
+"ex": "決意"
+},
+{
+"id": "jp2en:takecaregetwellsoon:27",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お大事に",
+"ja": "Take care. / Get well soon.",
+"ex": "病気の人に"
+},
+{
+"id": "jp2en:longtimenoseeitsbeenawhile:28",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お久しぶりです",
+"ja": "Long time no see. / It's been a while.",
+"ex": "丁寧には It's been a long time."
+},
+{
+"id": "jp2en:nicetomeetyou:29",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "初めまして",
+"ja": "Nice to meet you.",
+"ex": "First time は使わない"
+},
+{
+"id": "jp2en:congratulations:30",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "おめでとうございます",
+"ja": "Congratulations!",
+"ex": "複数のこと: Congratulations on ... "
+},
+{
+"id": "jp2en:afteryou:31",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お先にどうぞ",
+"ja": "After you.",
+"ex": "順番や通路で"
+},
+{
+"id": "jp2en:thankshi:32",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "どうも（軽い挨拶・感謝）",
+"ja": "Thanks. / Hi.",
+"ex": "場面で意味が変わる"
+},
+{
+"id": "jp2en:thankstoyouimdoingwellthankyou:33",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "おかげさまで",
+"ja": "Thanks to you. / I'm doing well, thank you.",
+"ex": "元気かと聞かれて"
+},
+{
+"id": "jp2en:dontworryaboutitnoworries:34",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "気にしないでください",
+"ja": "Don't worry about it. / No worries.",
+"ex": "軽い謝罪への返事"
+},
+{
+"id": "jp2en:havefunenjoy:35",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "楽しんできてね",
+"ja": "Have fun! / Enjoy!",
+"ex": "行く人に"
+},
+{
+"id": "jp2en:goodnightsleepwell:36",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "おやすみなさい",
+"ja": "Good night. / Sleep well.",
+"ex": "Good night は別れの挨拶としても"
+},
+{
+"id": "jp2en:haveahappynewyearhappyholidays:37",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "よいお年を",
+"ja": "Have a happy New Year. / Happy holidays.",
+"ex": "年末の挨拶"
+},
+{
+"id": "jp2en:imsorryihaventbeenintouch:38",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご無沙汰しております",
+"ja": "I'm sorry I haven't been in touch.",
+"ex": "連絡していないお詫び"
+},
+{
+"id": "jp2en:sorryaboutthatmyapologies:39",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "失礼しました",
+"ja": "Sorry about that. / My apologies.",
+"ex": "ミスを軽く謝る"
+},
+{
+"id": "jp2en:iseethatmakessensegotit:40",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "なるほど",
+"ja": "I see. / That makes sense. / Got it.",
+"ex": "納得したとき"
+},
+{
+"id": "jp2en:thatstruegoodpointtrue:41",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "たしかに",
+"ja": "That's true. / Good point. / True.",
+"ex": "同意"
+},
+{
+"id": "jp2en:thatsrightiagreeyesithinkso:42",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "そうですね（同意）",
+"ja": "That's right. / I agree. / Yes, I think so.",
+"ex": ""
+},
+{
+"id": "jp2en:letmeseewell:43",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "そうですね（考えながら）",
+"ja": "Let me see... / Well...",
+"ex": "つなぎ言葉"
+},
+{
+"id": "jp2en:ohreallywowinteresting:44",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "へえ",
+"ja": "Oh, really? / Wow. / Interesting.",
+"ex": "感心・軽い驚き"
+},
+{
+"id": "jp2en:iguesssokindof:45",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "まあね",
+"ja": "I guess so. / Kind of.",
+"ex": "曖昧な同意"
+},
+{
+"id": "jp2en:holdonasecondjustamoment:46",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ちょっと待って",
+"ja": "Hold on a second. / Just a moment.",
+"ex": ""
+},
+{
+"id": "jp2en:thatskindofdifficultimafraidth:47",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ちょっと（婉曲な断り）",
+"ja": "That's kind of difficult. / I'm afraid that's a bit hard.",
+"ex": "断りのクッション"
+},
+{
+"id": "jp2en:probablymaybeiguess:48",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "たぶん",
+"ja": "probably（高い）/ maybe（半々）/ I guess",
+"ex": "確率感が違う"
+},
+{
+"id": "jp2en:fornowfirstofalltostartwith:49",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "とりあえず",
+"ja": "for now / first of all / to start with",
+"ex": "とりあえずビール: Let's start with a beer."
+},
+{
+"id": "jp2en:justincasetechnicallysortof:50",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "一応",
+"ja": "just in case / technically / sort of",
+"ex": "念のため／形式上"
+},
+{
+"id": "jp2en:nothankyouimfine:51",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "大丈夫です（断り）",
+"ja": "No, thank you. / I'm fine.",
+"ex": "いりません"
+},
+{
+"id": "jp2en:itsokaynoproblemthatsfine:52",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "大丈夫です（問題ない）",
+"ja": "It's okay. / No problem. / That's fine.",
+"ex": "許可・可否"
+},
+{
+"id": "jp2en:areyouokayareyouallright:53",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "大丈夫ですか（気づかい）",
+"ja": "Are you okay? / Are you all right?",
+"ex": ""
+},
+{
+"id": "jp2en:nothankyou:54",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "結構です（断り）",
+"ja": "No, thank you.",
+"ex": "要らない"
+},
+{
+"id": "jp2en:thatsfinesoundsgood:55",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "結構です（承認）",
+"ja": "That's fine. / Sounds good.",
+"ex": "文脈で逆の意味になる"
+},
+{
+"id": "jp2en:sureokaythatsfine:56",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "いいですよ",
+"ja": "Sure. / Okay. / That's fine.",
+"ex": "承諾"
+},
+{
+"id": "jp2en:icantthatsnotpossible:57",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "無理です",
+"ja": "I can't. / That's not possible.",
+"ex": "はっきり断る"
+},
+{
+"id": "jp2en:thatmightbedifficultimafraidth:58",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "難しいですね（婉曲な断り）",
+"ja": "That might be difficult. / I'm afraid that's not possible.",
+"ex": "やんわり断る"
+},
+{
+"id": "jp2en:letmethinkaboutit:59",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "考えておきます",
+"ja": "Let me think about it.",
+"ex": "断りの意味のこともある"
+},
+{
+"id": "jp2en:wellconsideritpositively:60",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "前向きに検討します",
+"ja": "We'll consider it positively.",
+"ex": "実際は社交辞令のことも多い"
+},
+{
+"id": "jp2en:doyouhaveaminutedoyouhaveamome:61",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ちょっとお時間いいですか",
+"ja": "Do you have a minute? / Do you have a moment?",
+"ex": ""
+},
+{
+"id": "jp2en:whatawasteitsawasteto:62",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "もったいない",
+"ja": "What a waste. / It's a waste to ...",
+"ex": "mottainai は英語でも使われることがある"
+},
+{
+"id": "jp2en:itcantbehelpedohwellthatslife:63",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "しょうがない／仕方ない",
+"ja": "It can't be helped. / Oh well. / That's life.",
+"ex": "あきらめ"
+},
+{
+"id": "jp2en:itllworkoutthingswillbefine:64",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "なんとかなる",
+"ja": "It'll work out. / Things will be fine.",
+"ex": ""
+},
+{
+"id": "jp2en:asexpectedthatssolikeyouimpres:65",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "さすが",
+"ja": "As expected. / That's so like you. / Impressive.",
+"ex": "文脈で選ぶ"
+},
+{
+"id": "jp2en:iknewitasithoughtafterall:66",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "やっぱり",
+"ja": "I knew it. / As I thought. / after all",
+"ex": "予想どおり"
+},
+{
+"id": "jp2en:intheendafteralleventually:67",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "結局",
+"ja": "in the end / after all / eventually",
+"ex": ""
+},
+{
+"id": "jp2en:actuallytotellthetruth:68",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "実は",
+"ja": "Actually, / To tell the truth,",
+"ex": ""
+},
+{
+"id": "jp2en:sincewereheresinceyouwenttothe:69",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "せっかく（〜だから）",
+"ja": "Since we're here, ... / Since you went to the trouble, ...",
+"ex": "せっかくだから食べよう: Since we're here, let's eat."
+},
+{
+"id": "jp2en:gooutofoneswayalltheway:70",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "わざわざ",
+"ja": "go out of one's way / all the way",
+"ex": "わざわざ来てくれてありがとう: Thank you for coming all the way."
+},
+{
+"id": "jp2en:ifyoulikeifyoudontmind:71",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "よかったら",
+"ja": "If you like, / If you don't mind,",
+"ex": "誘い・提案"
+},
+{
+"id": "jp2en:donthesitatetofeelfreeto:72",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "遠慮なく",
+"ja": "Don't hesitate to ... / Feel free to ...",
+"ex": "遠慮なく聞いて: Feel free to ask."
+},
+{
+"id": "jp2en:imcuriousaboutitsonmymindimint:73",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "気になる",
+"ja": "I'm curious about ... / It's on my mind. / I'm interested in ...",
+"ex": "三つの意味がある"
+},
+{
+"id": "jp2en:notquitenotthatgood:74",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "いまいち",
+"ja": "not quite / not that good",
+"ex": "いまいちだった: It wasn't that great."
+},
+{
+"id": "jp2en:sosohangingintherenotbad:75",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ぼちぼち",
+"ja": "so-so / hanging in there / not bad",
+"ex": "景気はどう? ぼちぼち"
+},
+{
+"id": "jp2en:roughlyhoweveryoulike:76",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "適当に（ほどほど）",
+"ja": "roughly / however you like",
+"ex": "自由に"
+},
+{
+"id": "jp2en:carelesslyhalfheartedly:77",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "適当に（いい加減）",
+"ja": "carelessly / half-heartedly",
+"ex": "悪い意味"
+},
+{
+"id": "jp2en:readtheroom:78",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "空気を読む",
+"ja": "read the room",
+"ex": "国際的にも通じる"
+},
+{
+"id": "jp2en:justbeingpolitelipservice:79",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "社交辞令",
+"ja": "just being polite / lip service",
+"ex": ""
+},
+{
+"id": "jp2en:likekindof:80",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜みたいな",
+"ja": "like, ... / kind of ...",
+"ex": "話し言葉の若者表現"
+},
+{
+"id": "jp2en:orsomethingthingslike:81",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜とか",
+"ja": "... or something / things like ...",
+"ex": "例示・ぼかし"
+},
+{
+"id": "jp2en:imeanactually:82",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ってか",
+"ja": "I mean, ... / Actually, ...",
+"ex": "言い直し"
+},
+{
+"id": "jp2en:imeanorrather:83",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ていうか",
+"ja": "I mean, / Or rather,",
+"ex": ""
+},
+{
+"id": "jp2en:tobehonesthonestly:84",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "正直言って",
+"ja": "To be honest, / Honestly,",
+"ex": ""
+},
+{
+"id": "jp2en:betweenyouandme:85",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ここだけの話",
+"ja": "Between you and me, ...",
+"ex": "秘密"
+},
+{
+"id": "jp2en:bytheway:86",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ところで",
+"ja": "By the way,",
+"ex": ""
+},
+{
+"id": "jp2en:sothatswhy:87",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "というわけで",
+"ja": "So, / That's why ...",
+"ex": "まとめ"
+},
+{
+"id": "jp2en:understoodcertainlynoted:88",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "承知しました",
+"ja": "Understood. / Certainly. / Noted.",
+"ex": "上司・顧客に"
+},
+{
+"id": "jp2en:certainlyofcourse:89",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "かしこまりました",
+"ja": "Certainly. / Of course.",
+"ex": "サービス業"
+},
+{
+"id": "jp2en:pleaseholdjustamomentplease:90",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "少々お待ちください",
+"ja": "Please hold. / Just a moment, please.",
+"ex": "電話・窓口"
+},
+{
+"id": "jp2en:illcallyouback:91",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "折り返しお電話します",
+"ja": "I'll call you back.",
+"ex": ""
+},
+{
+"id": "jp2en:iknowyourebusybut:92",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お忙しいところ恐れ入ります",
+"ja": "I know you're busy, but ...",
+"ex": ""
+},
+{
+"id": "jp2en:sorrytotroubleyoubutcouldyoupl:93",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お手数ですが",
+"ja": "Sorry to trouble you, but ... / Could you please ...",
+"ex": ""
+},
+{
+"id": "jp2en:justaquicknotetokeepyouupdated:94",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "取り急ぎ",
+"ja": "Just a quick note ... / To keep you updated, ...",
+"ex": "メールの前置き"
+},
+{
+"id": "jp2en:pleasecheckpleaseconfirm:95",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご確認ください",
+"ja": "Please check ... / Please confirm ...",
+"ex": ""
+},
+{
+"id": "jp2en:pleasefindtheattachedfile:96",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "添付をご確認ください",
+"ja": "Please find the attached file.",
+"ex": "定型"
+},
+{
+"id": "jp2en:thankyouforgettingintouchthank:97",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご連絡ありがとうございます",
+"ja": "Thank you for getting in touch. / Thank you for your message.",
+"ex": ""
+},
+{
+"id": "jp2en:ilookforwardtocontinuingtowork:98",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "引き続きよろしくお願いします",
+"ja": "I look forward to continuing to work with you.",
+"ex": ""
+},
+{
+"id": "jp2en:regardingabout:99",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜の件",
+"ja": "Regarding ... / About ...",
+"ex": "メールの件名・書き出し"
+},
+{
+"id": "jp2en:welllookintoitwellconsiderit:100",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "検討します",
+"ja": "We'll look into it. / We'll consider it.",
+"ex": ""
+},
+{
+"id": "jp2en:sorryforthelatereplyapologiesf:101",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "遅くなって申し訳ありません",
+"ja": "Sorry for the late reply. / Apologies for the delay.",
+"ex": "返信が遅れた"
+},
+{
+"id": "jp2en:ilookforwardtoworkingwithyouin:102",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "今後ともよろしくお願いします",
+"ja": "I look forward to working with you in the future.",
+"ex": ""
+},
+{
+"id": "jp2en:myapologiessorryaboutthat:103",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "失礼いたしました",
+"ja": "My apologies. / Sorry about that.",
+"ex": ""
+},
+{
+"id": "jp2en:thatsallfrommethatsit:104",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "以上です",
+"ja": "That's all from me. / That's it.",
+"ex": "発言の終わり"
+},
+{
+"id": "jp2en:illsharethiswithyousharingthis:105",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "共有します",
+"ja": "I'll share this with you. / Sharing this for your reference.",
+"ex": ""
+},
+{
+"id": "jp2en:letmecheckcouldiconfirm:106",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "確認させてください",
+"ja": "Let me check. / Could I confirm ...?",
+"ex": ""
+},
+{
+"id": "jp2en:couldihaveafewminutesofyourtim:107",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お時間をいただけますか",
+"ja": "Could I have a few minutes of your time?",
+"ex": ""
+},
+{
+"id": "jp2en:whenwouldbeconvenientforyou:108",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご都合はいかがですか",
+"ja": "When would be convenient for you?",
+"ex": "日程調整"
+},
+{
+"id": "jp2en:wouldbegreatidliketogowith:109",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜でお願いします",
+"ja": "... would be great. / I'd like to go with ...",
+"ex": "注文・選択"
+},
+{
+"id": "jp2en:couldiaskyoutowouldyouminding:110",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お願いできますか",
+"ja": "Could I ask you to ...? / Would you mind ...-ing?",
+"ex": "依頼"
+},
+{
+"id": "jp2en:thankyouforyourhelpthankyoufor:111",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご対応ありがとうございます",
+"ja": "Thank you for your help. / Thank you for handling this.",
+"ex": ""
+},
+{
+"id": "jp2en:imsorryicouldntbeofmorehelp:112",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お力になれず申し訳ありません",
+"ja": "I'm sorry I couldn't be of more help.",
+"ex": "断るとき"
+},
+{
+"id": "jp2en:howisitgoinganyupdates:113",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "進捗はいかがですか",
+"ja": "How is it going? / Any updates?",
+"ex": "進み具合の確認"
+},
+{
+"id": "jp2en:letmetakethisbackandgetbacktoy:114",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "いったん持ち帰ります",
+"ja": "Let me take this back and get back to you.",
+"ex": "その場で決めない"
+},
+{
+"id": "jp2en:pleasereviewtheattached:115",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご査収ください",
+"ja": "Please review the attached.",
+"ex": "やや硬い定型"
+},
+{
+"id": "jp2en:iunderstandyourebusybut:116",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お忙しいとは存じますが",
+"ja": "I understand you're busy, but ...",
+"ex": "丁寧な依頼"
+},
+{
+"id": "jp2en:thankyouforyourconsideration:117",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご配慮ありがとうございます",
+"ja": "Thank you for your consideration.",
+"ex": ""
+},
+{
+"id": "jp2en:pleasetakealook:118",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お目通しください",
+"ja": "Please take a look.",
+"ex": ""
+},
+{
+"id": "jp2en:regardingtotheeffectthat:119",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜の旨",
+"ja": "Regarding ... / to the effect that ...",
+"ex": "書き言葉"
+},
+{
+"id": "jp2en:ifyouhaveanyquestions:120",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご不明な点があれば",
+"ja": "If you have any questions, ...",
+"ex": ""
+},
+{
+"id": "jp2en:ilookforwardtohearingfromyouwe:121",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お待ちしております",
+"ja": "I look forward to hearing from you. / We look forward to seeing you.",
+"ex": ""
+},
+{
+"id": "jp2en:imsorrytoaskbut:122",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "誠に恐縮ですが",
+"ja": "I'm sorry to ask, but ...",
+"ex": "丁寧"
+},
+{
+"id": "jp2en:couldyougivemeacall:123",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "お電話いただけますか",
+"ja": "Could you give me a call?",
+"ex": ""
+},
+{
+"id": "jp2en:idliketoreportthat:124",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご報告いたします",
+"ja": "I'd like to report that ...",
+"ex": ""
+},
+{
+"id": "jp2en:pleasereviewatyourconvenience:125",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "ご査収のほど",
+"ja": "Please review at your convenience.",
+"ex": ""
+},
+{
+"id": "jp2en:couldyoucanyou:126",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜してもらえますか",
+"ja": "Could you ...? / Can you ...?",
+"ex": "友人・同僚"
+},
+{
+"id": "jp2en:wouldyoumindingcouldyoupossibl:127",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜していただけますか",
+"ja": "Would you mind ...-ing? / Could you possibly ...?",
+"ex": "丁寧"
+},
+{
+"id": "jp2en:ihavetoishouldivegotto:128",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜しなきゃ",
+"ja": "I have to ... / I should ... / I've got to ...",
+"ex": "義務・必要"
+},
+{
+"id": "jp2en:youshouldyoudbetter:129",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜したほうがいい",
+"ja": "You should ... / You'd better ...",
+"ex": "had better は強い警告"
+},
+{
+"id": "jp2en:idliketotryingiwanttotry:130",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜してみたい",
+"ja": "I'd like to try ...-ing. / I want to try ...",
+"ex": ""
+},
+{
+"id": "jp2en:implanningtoimgoingto:131",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜するつもり",
+"ja": "I'm planning to ... / I'm going to ...",
+"ex": ""
+},
+{
+"id": "jp2en:letmeallowmeto:132",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜させてください",
+"ja": "Let me ... / Allow me to ...",
+"ex": ""
+},
+{
+"id": "jp2en:shouldbesupposedtobe:133",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜のはず",
+"ja": "should be ... / supposed to be ...",
+"ex": "予定・推量"
+},
+{
+"id": "jp2en:iheardthatapparently:134",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜らしい（伝聞）",
+"ja": "I heard that ... / Apparently, ...",
+"ex": ""
+},
+{
+"id": "jp2en:looksseems:135",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜そう（見た目）",
+"ja": "looks ... / seems ...",
+"ex": "おいしそう: It looks delicious."
+},
+{
+"id": "jp2en:ihearthat:136",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜そう（伝聞）",
+"ja": "I hear that ...",
+"ex": ""
+},
+{
+"id": "jp2en:mightmaycould:137",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜かもしれない",
+"ja": "might ... / may ... / could ...",
+"ex": ""
+},
+{
+"id": "jp2en:thisismyfirsttimeing:138",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜は初めて",
+"ja": "This is my first time ...-ing.",
+"ex": ""
+},
+{
+"id": "jp2en:ivebeforeihave:139",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜したことがある",
+"ja": "I've ... before. / I have ... (経験)",
+"ex": ""
+},
+{
+"id": "jp2en:illinadvanceillgoaheadand:140",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜しておく",
+"ja": "I'll ... in advance. / I'll go ahead and ...",
+"ex": ""
+},
+{
+"id": "jp2en:iaccidentallyiendeduping:141",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜してしまった",
+"ja": "I accidentally ... / I ended up ...-ing.",
+"ex": "うっかり"
+},
+{
+"id": "jp2en:ihavenochoicebutto:142",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜するしかない",
+"ja": "I have no choice but to ...",
+"ex": ""
+},
+{
+"id": "jp2en:keepingdonothingbut:143",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜ばかりしている",
+"ja": "keep ...-ing / do nothing but ...",
+"ex": ""
+},
+{
+"id": "jp2en:everytimewhenever:144",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜するたびに",
+"ja": "every time ... / whenever ...",
+"ex": ""
+},
+{
+"id": "jp2en:thanksto:145",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜のおかげで",
+"ja": "thanks to ...",
+"ex": "良い原因"
+},
+{
+"id": "jp2en:becauseofdueto:146",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜のせいで",
+"ja": "because of ... / due to ...",
+"ex": "悪い原因"
+},
+{
+"id": "jp2en:notasas:147",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜ほど〜ない",
+"ja": "not as ... as ...",
+"ex": ""
+},
+{
+"id": "jp2en:howaboutwhatdoyouthinkabout:148",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜はどうですか",
+"ja": "How about ...? / What do you think about ...?",
+"ex": ""
+},
+{
+"id": "jp2en:ithinkiguessibelieve:149",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜と思います",
+"ja": "I think ... / I guess ... / I believe ...",
+"ex": "断定の強さが違う"
+},
+{
+"id": "jp2en:rightisntit:150",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜ですよね",
+"ja": "..., right? / ..., isn't it?",
+"ex": "確認"
+},
+{
+"id": "jp2en:thankyouforing:151",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜してくれてありがとう",
+"ja": "Thank you for ...-ing.",
+"ex": ""
+},
+{
+"id": "jp2en:isitokayifimayi:152",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜してもいいですか",
+"ja": "Is it okay if I ...? / May I ...?",
+"ex": ""
+},
+{
+"id": "jp2en:youdonthaveto:153",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜しなくてもいい",
+"ja": "You don't have to ...",
+"ex": ""
+},
+{
+"id": "jp2en:youmustnotyoushouldnt:154",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜してはいけない",
+"ja": "You must not ... / You shouldn't ...",
+"ex": ""
+},
+{
+"id": "jp2en:imscheduledtoimplanningto:155",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜する予定です",
+"ja": "I'm scheduled to ... / I'm planning to ...",
+"ex": ""
+},
+{
+"id": "jp2en:imthinkingofing:156",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜しようと思う",
+"ja": "I'm thinking of ...-ing.",
+"ex": ""
+},
+{
+"id": "jp2en:ivedecidedto:157",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜することにした",
+"ja": "I've decided to ...",
+"ex": ""
+},
+{
+"id": "jp2en:becamehasbecome:158",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜になった",
+"ja": "became ... / has become ...",
+"ex": "変化"
+},
+{
+"id": "jp2en:itrytoimakeapointofing:159",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜ようにしている",
+"ja": "I try to ... / I make a point of ...-ing.",
+"ex": "習慣"
+},
+{
+"id": "jp2en:tendtobeproneto:160",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜しがち",
+"ja": "tend to ... / be prone to ...",
+"ex": ""
+},
+{
+"id": "jp2en:itmeans:161",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜という意味",
+"ja": "It means ...",
+"ex": ""
+},
+{
+"id": "jp2en:getusedto:162",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜に慣れる",
+"ja": "get used to ...",
+"ex": ""
+},
+{
+"id": "jp2en:forsureofcourse:163",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜に決まっている",
+"ja": "... for sure / of course ...",
+"ex": "強い断定"
+},
+{
+"id": "jp2en:ratherthanmorelike:164",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜というより",
+"ja": "rather than ... / more like ...",
+"ex": ""
+},
+{
+"id": "jp2en:mustbe:165",
+"cat": "jp2en",
+"catName": "日本語→英語",
+"en": "〜に違いない",
+"ja": "must be ...",
+"ex": "確信"
 }
 ]
