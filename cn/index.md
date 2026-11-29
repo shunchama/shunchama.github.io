@@ -30,7 +30,7 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 ### 情報統制・ネット
 
 - [禁止ワード](./internet/prohibited_word.md)
-- [情報統制（制限される情報）](./internet/restricted_information.md)
+- [情報統制](./internet/restricted_information.html)：体制と法律、GFW、プラットフォームの検閲、事例、監視、禁止ワード
 
 ### 社会・インフラ
 
