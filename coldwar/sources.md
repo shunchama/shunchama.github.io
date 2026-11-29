@@ -2,8 +2,9 @@
 layout: default
 title: 出典・参考
 parent: 冷戦
-nav_order: 10
+nav_order: 14
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 出典・参考
@@ -29,7 +30,7 @@ date: 2026-11-29
 
 - [ソ連の歴史](../russia/soviet/)
 - [中国近現代史](../cn/)
-- [日中防衛装備](../defense/)
+- [軍事・安全保障（日中防衛装備ほか）](../defense/)
 
 [← 冷戦に戻る](./)
 

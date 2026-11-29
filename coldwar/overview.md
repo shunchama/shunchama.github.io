@@ -4,6 +4,7 @@ title: 冷戦とは
 parent: 冷戦
 nav_order: 1
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 冷戦とは

@@ -1,9 +1,10 @@
 ---
 layout: default
 title: 領海・領空
-nav_order: 11
+nav_order: 5
 has_children: true
 date: 2026-11-28
+parent: 軍事・安全保障
 ---
 
 # 領海・領空

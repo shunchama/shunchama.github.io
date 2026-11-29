@@ -2,8 +2,9 @@
 layout: default
 title: 現在はどうか（日本に核はあるのか）
 parent: 冷戦
-nav_order: 7.4
+nav_order: 12
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 現在はどうか（日本に核はあるのか）

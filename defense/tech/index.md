@@ -1,8 +1,8 @@
 ---
 layout: default
 title: 日本の防衛技術
-parent: 日中防衛装備
-nav_order: 3.5
+parent: 軍事・安全保障
+nav_order: 4
 has_children: true
 date: 2026-11-29
 ---

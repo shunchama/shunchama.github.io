@@ -4,6 +4,7 @@ title: 情報源（どこで見られるか）
 parent: 領海・領空
 nav_order: 2
 date: 2026-11-28
+grand_parent: 軍事・安全保障
 ---
 
 # 情報源（どこで見られるか）

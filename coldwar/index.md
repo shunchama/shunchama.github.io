@@ -1,9 +1,10 @@
 ---
 layout: default
 title: 冷戦
-nav_order: 18
+nav_order: 6
 has_children: true
 date: 2026-11-29
+parent: 軍事・安全保障
 ---
 
 # 冷戦

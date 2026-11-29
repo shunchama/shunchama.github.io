@@ -4,6 +4,7 @@ title: 核軍拡競争
 parent: 冷戦
 nav_order: 7
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 核軍拡競争

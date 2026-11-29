@@ -2,8 +2,9 @@
 layout: default
 title: 沖縄の核
 parent: 冷戦
-nav_order: 7.2
+nav_order: 10
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 沖縄の核

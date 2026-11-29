@@ -2,7 +2,7 @@
 layout: default
 title: 艦艇・潜水艦の技術
 parent: 日本の防衛技術
-grand_parent: 日中防衛装備
+grand_parent: 軍事・安全保障
 nav_order: 3
 date: 2026-11-29
 ---

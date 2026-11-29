@@ -4,6 +4,7 @@ title: 起源（1945〜49年）
 parent: 冷戦
 nav_order: 2
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 起源（1945〜49年）

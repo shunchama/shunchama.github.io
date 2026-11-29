@@ -2,8 +2,8 @@
 layout: default
 title: 防衛ドローンと民間の動き
 parent: 日本の防衛技術
-grand_parent: 日中防衛装備
-nav_order: 4.5
+grand_parent: 軍事・安全保障
+nav_order: 6
 date: 2026-11-29
 ---
 

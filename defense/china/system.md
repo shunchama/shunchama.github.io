@@ -2,7 +2,7 @@
 layout: default
 title: 体制と国防費
 parent: 中国の防衛装備
-grand_parent: 日中防衛装備
+grand_parent: 軍事・安全保障
 nav_order: 1
 date: 2026-11-27
 ---

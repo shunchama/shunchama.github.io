@@ -2,7 +2,7 @@
 layout: default
 title: 防衛産業と技術開発の仕組み
 parent: 日本の防衛技術
-grand_parent: 日中防衛装備
+grand_parent: 軍事・安全保障
 nav_order: 1
 date: 2026-11-29
 ---

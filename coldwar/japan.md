@@ -4,6 +4,7 @@ title: 日本と冷戦
 parent: 冷戦
 nav_order: 8
 date: 2026-11-29
+grand_parent: 軍事・安全保障
 ---
 
 # 日本と冷戦

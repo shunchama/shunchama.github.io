@@ -2,7 +2,7 @@
 layout: default
 title: 同盟と地理の比較
 parent: 日中の比較
-grand_parent: 日中防衛装備
+grand_parent: 軍事・安全保障
 nav_order: 5
 date: 2026-11-27
 ---
