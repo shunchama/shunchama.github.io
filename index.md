@@ -57,7 +57,7 @@ nav_order: 1
   <tr><th><a href="{{ '/defense/' | relative_url }}">軍事・安全保障</a></th><td class="hp-sub"><a href="{{ '/defense/japan/' | relative_url }}">日本の防衛装備</a>、<a href="{{ '/defense/china/' | relative_url }}">中国の防衛装備</a>、<a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、<a href="{{ '/defense/tech/' | relative_url }}">日本の防衛技術</a>、<a href="{{ '/territory/' | relative_url }}">領海・領空</a>、<a href="{{ '/coldwar/' | relative_url }}">冷戦</a>（<a href="{{ '/coldwar/japan-nuclear.html' | relative_url }}">日本はなぜ核を持たないのか</a>）</td></tr>
   <tr><td colspan="2" class="hp-group">■ 言語</td></tr>
   <tr><th><a href="{{ '/japanese/' | relative_url }}">間違えやすい日本語</a></th><td class="hp-sub">意味の誤用、慣用句の混同、読み間違い、敬語</td></tr>
-  <tr><th><a href="{{ '/english/' | relative_url }}">英語の慣用句集</a></th><td class="hp-sub">気持ち・仕事・お金・ことわざ・会話表現など、場面別</td></tr>
+  <tr><th><a href="{{ '/english/' | relative_url }}">英語の慣用句集</a></th><td class="hp-sub">気持ち・仕事・お金・ことわざ・会話表現など、場面別。<a href="{{ '/english/gaming-basic.html' | relative_url }}">ゲーム英語（TPS・シューター）</a>も</td></tr>
   <tr><td colspan="2" class="hp-group">■ 技術・ツール</td></tr>
   <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub"><a href="{{ '/prog/c/' | relative_url }}">C言語</a>（基礎・中上級）、<a href="{{ '/prog/java/' | relative_url }}">Java</a>（基礎・中上級・ライブラリ紹介）、<a href="{{ '/prog/algo/' | relative_url }}">アルゴリズム</a>（コード例は実行確認済み）</td></tr>
   <tr><th><a href="{{ '/variety/' | relative_url }}">便利ウェブツール</a></th><td class="hp-sub">電気料金計算機</td></tr>
