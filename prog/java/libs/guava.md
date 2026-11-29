@@ -10,7 +10,7 @@ date: 2026-11-28
 {% raw %}
 # Guava（Google製の汎用ライブラリ）
 
-Googleが開発する、**コレクション、キャッシュ、文字列処理、ハッシュ、並行処理**などの、汎用ライブラリです。標準ライブラリにない、**実用的なデータ構造**が揃っています。
+Googleが開発する、**コレクション、キャッシュ、文字列処理、ハッシュ、並行処理**などの汎用ライブラリです。標準ライブラリにない、**実用的なデータ構造**が揃っています。
 
 | 項目 | 内容 |
 | --- | --- |
@@ -75,9 +75,9 @@ public class ImmutableDemo {
 変更不可
 ```
 
-## 2. Multimap：1つのキーに、複数の値
+## 2. Multimap：1つのキーに複数の値
 
-`Map<K, List<V>>`を、手で管理する面倒を、解消します。
+`Map<K, List<V>>`を手で管理する面倒を解消します。
 
 ```java
 import com.google.common.collect.*;
@@ -115,7 +115,7 @@ public class MultimapDemo {
 | クラス | 内容 |
 | --- | --- |
 | **Multiset** | **要素の出現回数**を数える集合（単語のカウントなど） |
-| **BiMap** | **キーと値の、双方向の対応**（値も一意）。`inverse()`で逆引き |
+| **BiMap** | **キーと値の双方向の対応**（値も一意）。`inverse()`で逆引き |
 | **Table** | **2つのキー（行・列）**で値を引く。`Map<R, Map<C, V>>`の代わり |
 
 ```java
@@ -332,8 +332,8 @@ true false
 | `Iterables` / `FluentIterable` | イテレータの操作 |
 | `Ordering` | 複雑な比較（現在は、`Comparator`で足りる場合が多い） |
 | `MoreExecutors` / `Futures` | 並行処理の補助（`ListenableFuture`） |
-| `EventBus` | 簡易なイベントバス（現在は、非推奨寄り） |
-| `Optional`、`Function` | **Java 8以降は、標準のものを使う** |
+| `EventBus` | 簡易なイベントバス（現在は非推奨寄り） |
+| `Optional`、`Function` | **Java 8以降は標準のものを使う** |
 
 ```java
 import com.google.common.collect.*;
@@ -365,10 +365,10 @@ public class MoreDemo {
 ## 使いどころの指針
 
 - **Java標準で足りるものは、標準を使う**（`List.of`、`Optional`、Stream）。
-- **標準にないデータ構造**（`Multimap`、`BiMap`、`Table`、`Range`、`Multiset`）が、Guavaの強み。
-- **キャッシュは、Caffeine**を検討する。
+- **標準にないデータ構造**（`Multimap`、`BiMap`、`Table`、`Range`、`Multiset`）がGuavaの強み。
+- **キャッシュはCaffeine**を検討する。
 - Guavaの`@Beta`付きのAPIは、**変更される可能性**がある。
-- 依存関係が増える点は、考慮する（Androidでは、サイズも気にする）。
+- 依存関係が増える点は考慮する（Androidでは、サイズも気にする）。
 
 公式：<https://github.com/google/guava>（リンクは記憶に基づく）
 {% endraw %}

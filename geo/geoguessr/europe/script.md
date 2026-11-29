@@ -16,7 +16,7 @@ date: 2026-11-28
 - **キリル文字**：<img src="{{ '/geo/dev/flags/ru.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/ua.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/by.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/bg.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/rs.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/mk.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/me.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/ba.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc">
   ロシア、ウクライナ、ベラルーシ、ブルガリア、セルビア（ラテン文字と併用）、北マケドニア、モンテネグロ・ボスニア（併用）など。
 - **ギリシャ文字**：<img src="{{ '/geo/dev/flags/gr.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc"> <img src="{{ '/geo/dev/flags/cy.svg' | relative_url }}" alt="" width="28" style="vertical-align:middle;border:1px solid #ccc">　ギリシャ、キプロス（ギリシャ語圏）。
-- それ以外は、**ラテン文字**。
+- それ以外は**ラテン文字**。
 
 ## キリル文字の見分け
 
@@ -34,7 +34,7 @@ date: 2026-11-28
 | 文字 | 言語・国（目安） |
 | --- | --- |
 | **ł ą ę ś ź ż ć ń ó** | ポーランド |
-| **č ř ě ů ď ť ň** | チェコ（ř・ě・ůは特に、チェコ語） |
+| **č ř ě ů ď ť ň** | チェコ（ř・ě・ůは特にチェコ語） |
 | **ĺ ľ ŕ ô ä** | スロバキア |
 | **ő ű** | ハンガリー |
 | **ă â î ș ț** | ルーマニア |

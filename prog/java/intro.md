@@ -10,9 +10,9 @@ date: 2026-11-28
 {% raw %}
 # Javaのはじめに
 
-Javaは、**オブジェクト指向**の言語で、**JVM（Java仮想マシン）上で動く**ため、OSが違っても同じプログラムが動きます（"Write once, run anywhere"）。業務システム、Webアプリ、Androidアプリなど、幅広く使われています。
+Javaは、**オブジェクト指向**の言語で**JVM（Java仮想マシン）上で動く**ため、OSが違っても同じプログラムが動きます（"Write once, run anywhere"）。業務システム、Webアプリ、Androidアプリなど、幅広く使われています。
 
-- **メリット**：型が厳密で、大規模開発に向く。ライブラリが豊富。メモリは自動管理（ガベージコレクション）。
+- **メリット**：型が厳密で大規模開発に向く。ライブラリが豊富。メモリは自動管理（ガベージコレクション）。
 - **特徴**：コンパイルでバイトコード（`.class`）にして、JVMが実行する。
 
 ## バージョン
@@ -28,7 +28,7 @@ Javaは、**オブジェクト指向**の言語で、**JVM（Java仮想マシン
 
 ## 環境
 
-JDK（Java Development Kit）を入れます。**Eclipse Temurin**などのOpenJDKが、無料で使えます。
+JDK（Java Development Kit）を入れます。**Eclipse Temurin**などのOpenJDKが無料で使えます。
 
 ```bash
 java -version      # 実行環境のバージョン
@@ -51,7 +51,7 @@ public class Hello {
 Hello, World!
 ```
 
-- `public class Hello`：**クラス名は、ファイル名（`Hello.java`）と一致**させる。
+- `public class Hello`：**クラス名はファイル名（`Hello.java`）と一致**させる。
 - `public static void main(String[] args)`：プログラムの開始点。
 - `System.out.println`：標準出力に表示して、改行する。
 
@@ -62,7 +62,7 @@ javac Hello.java      # Hello.class ができる
 java Hello            # 実行（クラス名を指定。.class は付けない）
 ```
 
-**Java 11以降は、1ファイルなら、コンパイルを省略して実行できます。**
+**Java 11以降は1ファイルなら、コンパイルを省略して実行できます。**
 
 ```bash
 java Hello.java

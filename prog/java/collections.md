@@ -12,7 +12,7 @@ date: 2026-11-28
 
 ## 配列
 
-配列は、**同じ型の要素を並べた、長さが固定のオブジェクト**です。
+配列は**同じ型の要素を並べた、長さが固定のオブジェクト**です。
 
 ```java
 import java.util.Arrays;
@@ -48,7 +48,7 @@ public class ArrayDemo {
 true
 ```
 
-範囲外の添字は、**`ArrayIndexOutOfBoundsException`**になります（C言語と違い、必ず検出される）。
+範囲外の添字は**`ArrayIndexOutOfBoundsException`**になります（C言語と違い、必ず検出される）。
 
 ## コレクションフレームワーク
 

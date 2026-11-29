@@ -10,12 +10,12 @@ date: 2026-11-28
 {% raw %}
 # Apache Commons
 
-Apache Software Foundationの、**小さな汎用ライブラリの集まり**です。**長い歴史**があり、多くのライブラリが、**依存として取り込んでいる**ため、プロジェクトの依存関係に、すでに含まれていることも多くあります。
+Apache Software Foundationの**小さな汎用ライブラリの集まり**です。**長い歴史**があり、多くのライブラリが、**依存として取り込んでいる**ため、プロジェクトの依存関係に、すでに含まれていることも多くあります。
 
 | ライブラリ | 内容 |
 | --- | --- |
 | **Commons Lang3** | 文字列、配列、数値、リフレクション、日時などの、`java.lang`の補完 |
-| **Commons IO** | ファイルとストリームの、補助 |
+| **Commons IO** | ファイルとストリームの補助 |
 | **Commons Collections4** | 標準にない、コレクション（`Bag`、`MultiValuedMap`、`LRUMap`など） |
 | **Commons CSV** | CSVの読み書き |
 | **Commons Codec** | Base64、16進数、ハッシュ、URLエンコードなど |
@@ -136,7 +136,7 @@ true -1
 
 ## 3. Commons Lang3：`EqualsBuilder`、`HashCodeBuilder`、`ToStringBuilder`
 
-`record`を使えない古いコードで、`equals`/`hashCode`/`toString`を、簡潔に書けます。
+`record`を使えない古いコードで、`equals`/`hashCode`/`toString`を簡潔に書けます。
 
 ```java
 import org.apache.commons.lang3.builder.*;
@@ -165,7 +165,7 @@ public class BuilderDemo {
 true true BuilderDemo.Point[x=1,y=2]
 ```
 
-（現在は、`record`または、`Objects.hash`で足ります。**既存のコードを読むために、知っておく**価値があります。）
+（現在は、`record`または、`Objects.hash`で足ります。**既存のコードを読むために知っておく**価値があります。）
 
 ## 4. Commons IO
 
@@ -216,11 +216,11 @@ pdf report x.tar
 false
 ```
 
-**標準のNIO**（`Files`、`Path`）で、**ほとんど同じことができる**ようになりました。Commons IOは、**ディレクトリごとのコピー・削除、ファイルフィルタ、ストリームのユーティリティ**で、便利です。
+**標準のNIO**（`Files`、`Path`）で、**ほとんど同じことができる**ようになりました。Commons IOは、**ディレクトリごとのコピー・削除、ファイルフィルタ、ストリームのユーティリティ**で便利です。
 
 ## 5. Commons CSV
 
-CSVは、**引用符、改行、カンマを含むフィールド**など、**手で`split(",")`では、正しく扱えない**ことがあります。
+CSVは**引用符、改行、カンマを含むフィールド**など、**手で`split(",")`では、正しく扱えない**ことがあります。
 
 ```java
 import org.apache.commons.csv.*;
@@ -339,10 +339,10 @@ true [[1, 2], [3, 4], [5]]
 
 ## 使いどころの指針
 
-- **Javaの標準ライブラリが、進化した**ため、Commons Lang3の一部は、不要になった（`String.isBlank`、`Objects`、`List.of`など）。
-- **Commons Lang3は、今でも便利**：`StringUtils`の`null`安全、`ArrayUtils`、`Pair`、`Validate`。
-- **CSVは、自分で書かず、Commons CSV（または、OpenCSV、Jackson CSV）**を使う。
-- バージョンの管理：**多くのライブラリが、Commonsの古いバージョンに依存**している。**脆弱性**（Commons Textの過去のCVEなど）の情報に、注意する。
+- **Javaの標準ライブラリが進化した**ため、Commons Lang3の一部は不要になった（`String.isBlank`、`Objects`、`List.of`など）。
+- **Commons Lang3は今でも便利**：`StringUtils`の`null`安全、`ArrayUtils`、`Pair`、`Validate`。
+- **CSVは自分で書かず、Commons CSV（または、OpenCSV、Jackson CSV）**を使う。
+- バージョンの管理：**多くのライブラリが、Commonsの古いバージョンに依存**している。**脆弱性**（Commons Textの過去のCVEなど）の情報に注意する。
 
 公式：<https://commons.apache.org/>（リンクは記憶に基づく）
 {% endraw %}

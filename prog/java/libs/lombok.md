@@ -10,13 +10,13 @@ date: 2026-11-28
 {% raw %}
 # Lombok（ボイラープレートの削減）
 
-**ゲッター、セッター、コンストラクタ、`equals`/`hashCode`/`toString`、Builder**などの**定型コードを、アノテーションから、コンパイル時に自動生成**するライブラリです。**アノテーションプロセッサ**として動作します。
+**ゲッター、セッター、コンストラクタ、`equals`/`hashCode`/`toString`、Builder**などの**定型コードをアノテーションから、コンパイル時に自動生成**するライブラリです。**アノテーションプロセッサ**として動作します。
 
 | 項目 | 内容 |
 | --- | --- |
 | 座標 | `org.projectlombok:lombok` |
 | 動作確認 | Lombok 1.18.48、JDK 21 |
-| スコープ | **`provided`**（コンパイル時のみ必要。実行時の依存は、不要） |
+| スコープ | **`provided`**（コンパイル時のみ必要。実行時の依存は不要） |
 
 ## 導入
 
@@ -40,7 +40,7 @@ testCompileOnly 'org.projectlombok:lombok:1.18.48'
 testAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
 ```
 
-**IDE**：IntelliJ IDEAは、**標準で対応**。Eclipse、VS Codeは、プラグイン／拡張が必要な場合がある。**アノテーション処理を有効**にする。
+**IDE**：IntelliJ IDEAは**標準で対応**。Eclipse、VS Codeは、プラグイン／拡張が必要な場合がある。**アノテーション処理を有効**にする。
 
 ## 1. 主なアノテーション
 
@@ -56,7 +56,7 @@ testAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
 | `@With` | **1項目を変更した、新しいコピー**を返すメソッド |
 | `@Slf4j` ほか | **ロガーの宣言**（`log`フィールド）：[ロギング](./logging.html) |
 | `@NonNull` | `null`チェックの自動挿入 |
-| `@SneakyThrows` | チェック例外を、宣言なしで投げる |
+| `@SneakyThrows` | チェック例外を宣言なしで投げる |
 | `@Cleanup` | リソースの自動クローズ（`try-with-resources`推奨） |
 | `val` / `var` | ローカル変数の型推論 |
 
@@ -149,7 +149,7 @@ IOException
 
 ## 3. `record`との使い分け
 
-Java 16以降は、**`record`が、不変のデータクラスを、標準で提供**します。Lombokの`@Value`と、役割が重なります。
+Java 16以降は**`record`が、不変のデータクラスを標準で提供**します。Lombokの`@Value`と役割が重なります。
 
 | | `record` | Lombok |
 | --- | --- | --- |
@@ -161,11 +161,11 @@ Java 16以降は、**`record`が、不変のデータクラスを、標準で提
 
 ## 4. 注意点（`@Data`の落とし穴）
 
-- **JPAのエンティティに`@Data`を付けない**：`equals`/`hashCode`/`toString`が、**遅延ロードや、双方向の関連（循環参照）**で問題を起こす。`@Getter`/`@Setter`のみ、必要なら`@EqualsAndHashCode(onlyExplicitlyIncluded = true)`。
+- **JPAのエンティティに`@Data`を付けない**：`equals`/`hashCode`/`toString`が、**遅延ロードや双方向の関連（循環参照）**で問題を起こす。`@Getter`/`@Setter`のみ、必要なら`@EqualsAndHashCode(onlyExplicitlyIncluded = true)`。
 - **`@EqualsAndHashCode`と継承**：`callSuper`の指定に注意する。
-- **`@ToString`に、機密情報（パスワード）を含めない**：`@ToString.Exclude`を使う。
+- **`@ToString`に機密情報（パスワード）を含めない**：`@ToString.Exclude`を使う。
 - **`@Builder`と継承**：`@SuperBuilder`が必要。
-- **コンパイルエラーのメッセージが、分かりにくい**場合がある。
+- **コンパイルエラーのメッセージが分かりにくい**場合がある。
 - **デバッグ時に、生成されたコードが見えない**：`delombok`でソースを展開できる。
 
 ## 5. 賛否
@@ -173,11 +173,11 @@ Java 16以降は、**`record`が、不変のデータクラスを、標準で提
 | 利点 | 欠点 |
 | --- | --- |
 | **コードが減る**（ゲッター・セッター・コンストラクタが不要） | **標準のJavaではない**（ツールチェーンの設定が必要） |
-| 項目を追加しても、`equals`などの更新を忘れない | 内部のAPIを使うため、**JDKの新バージョンで、動かなくなる**ことがある（追従は、早い） |
+| 項目を追加しても、`equals`などの更新を忘れない | 内部のAPIを使うため、**JDKの新バージョンで動かなくなる**ことがある（追従は早い） |
 | 学習コストが低い | **コードを読む人が、Lombokを知っている必要がある** |
-| — | **`record`、`sealed`など、標準の機能が、同じ目的を果たす**ようになった |
+| — | **`record`、`sealed`など、標準の機能が同じ目的を果たす**ようになった |
 
-**新規のコードでは、`record`を優先**し、**Lombokは、可変のクラス（JPAのエンティティなど）や、既存のコードベースで**使う、という方針が、現実的です。
+**新規のコードでは、`record`を優先**し、**Lombokは可変のクラス（JPAのエンティティなど）や既存のコードベースで**使う、という方針が現実的です。
 
 公式：<https://projectlombok.org/>（リンクは記憶に基づく）
 {% endraw %}

@@ -57,7 +57,7 @@ true 既定値
 
 ## 日付と時刻（`java.time`）
 
-古い`Date`や`Calendar`は使わず、**`java.time`**を使います。**イミュータブル**で、スレッドセーフです。
+古い`Date`や`Calendar`は使わず、**`java.time`**を使います。**イミュータブル**でスレッドセーフです。
 
 ```java
 import java.time.*;

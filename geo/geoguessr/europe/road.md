@@ -15,7 +15,7 @@ date: 2026-11-28
 
 <div style="display:flex;gap:16px;flex-wrap:wrap"><div style="flex:1;min-width:220px;border:1px solid #ddd;border-radius:6px;padding:10px"><b>左側通行</b><br><img src="{{ '/geo/dev/flags/gb.svg' | relative_url }}" alt="" width="34" style="vertical-align:middle;border:1px solid #ccc"> 英国　<img src="{{ '/geo/dev/flags/ie.svg' | relative_url }}" alt="" width="34" style="vertical-align:middle;border:1px solid #ccc"> アイルランド　<img src="{{ '/geo/dev/flags/mt.svg' | relative_url }}" alt="" width="34" style="vertical-align:middle;border:1px solid #ccc"> マルタ　<img src="{{ '/geo/dev/flags/cy.svg' | relative_url }}" alt="" width="34" style="vertical-align:middle;border:1px solid #ccc"> キプロス</div><div style="flex:1;min-width:220px;border:1px solid #ddd;border-radius:6px;padding:10px"><b>右側通行</b><br>ヨーロッパの<b>それ以外のほぼ全て</b>の国</div></div>
 
-- ヨーロッパで、左側通行は、**英国、アイルランド、マルタ、キプロス**の4か国。それ以外は、右側通行。
+- ヨーロッパで左側通行は**英国、アイルランド、マルタ、キプロス**の4か国。それ以外は右側通行。
 
 ## 道路標示
 
@@ -28,7 +28,7 @@ date: 2026-11-28
 ## 道路の見た目
 
 - **舗装の質**：整った国（ドイツ、スイス、北欧など）と、荒れた道が多い地域がある。
-- **道幅**：英国やアイルランドの田舎は、**幅の狭い道**に、**生垣や石垣**が多い。
+- **道幅**：英国やアイルランドの田舎は**幅の狭い道**に、**生垣や石垣**が多い。
 - **自転車専用道**：オランダ、デンマークなどで**多い**。
 
 [← GeoGuessr ヨーロッパ攻略に戻る](./)

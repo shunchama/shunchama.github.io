@@ -10,7 +10,7 @@ date: 2026-11-28
 {% raw %}
 # 例外処理
 
-実行時のエラー（ファイルがない、不正な値など）を、**例外**として扱う仕組みです。
+実行時のエラー（ファイルがない、不正な値など）を**例外**として扱う仕組みです。
 
 ## try / catch / finally
 
@@ -48,11 +48,11 @@ public class TryDemo {
 
 | 種類 | 例 | 扱い |
 | --- | --- | --- |
-| **チェック例外** | `IOException`、`SQLException` | **`catch`するか、`throws`で宣言**しないと、コンパイルエラー |
+| **チェック例外** | `IOException`、`SQLException` | **`catch`するか、`throws`で宣言**しないとコンパイルエラー |
 | **非チェック例外** | `NullPointerException`、`IllegalArgumentException`、`IndexOutOfBoundsException`（`RuntimeException`の子） | 宣言は不要。**プログラムのバグ**を表すことが多い |
 | **エラー** | `OutOfMemoryError`、`StackOverflowError` | 通常、捕まえない |
 
-## 例外を投げる（`throw`）と、宣言（`throws`）
+## 例外を投げる（`throw`）と宣言（`throws`）
 
 ```java
 public class ThrowDemo {
@@ -101,7 +101,7 @@ public class ThrowDemo {
 
 ## try-with-resources（リソースの自動クローズ）
 
-ファイルなど、**閉じる必要があるもの**は、`try ( ... )`の中で宣言すると、**自動で`close()`されます**（例外が起きても）。
+ファイルなど、**閉じる必要があるもの**は、`try ( ... )`の中で宣言すると**自動で`close()`されます**（例外が起きても）。
 
 ```java
 public class ResourceDemo {
@@ -134,7 +134,7 @@ close A
 捕まえた: 失敗
 ```
 
-閉じる順序は、**宣言と逆順**（B、A）です。
+閉じる順序は**宣言と逆順**（B、A）です。
 
 ## 例外の連鎖（原因を残す）
 
@@ -174,7 +174,7 @@ public class ChainDemo {
 
 - **例外を握りつぶさない**（空の`catch`は避ける）。最低限、ログに出す。
 - `catch (Exception e)`のような**広すぎる捕捉**は避け、必要な例外だけを捕まえる。
-- **制御の流れに、例外を使わない**（普通の条件分岐で書ける場合）。
+- **制御の流れに例外を使わない**（普通の条件分岐で書ける場合）。
 - **呼び出し側が回復できない**エラーは、**非チェック例外**にする。
 - 例外には、**原因が分かるメッセージ**を付ける。
 {% endraw %}

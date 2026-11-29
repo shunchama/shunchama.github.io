@@ -9,7 +9,7 @@ date: 2026-11-26
 
 # 中国基礎知識
 
-中華人民共和国（People's Republic of China）の基礎知識を、中国共産党による一党支配の実態を中心に整理します。
+中華人民共和国（People's Republic of China）の基礎知識を中国共産党による一党支配の実態を中心に整理します。
 
 - [基本データ](./basic.html)
 - [政治体制](./politics.html)

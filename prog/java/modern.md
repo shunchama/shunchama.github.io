@@ -14,7 +14,7 @@ Java 17、21で、書き方がより簡潔になりました。
 
 ## record（Java 16以降）
 
-**データを持つだけのクラス**を、1行で書けます。コンストラクタ、ゲッター、`equals`、`hashCode`、`toString`が自動で作られます。**フィールドは、変更できません**。
+**データを持つだけのクラス**を1行で書けます。コンストラクタ、ゲッター、`equals`、`hashCode`、`toString`が自動で作られます。**フィールドは変更できません**。
 
 ```java
 import java.util.*;
@@ -130,7 +130,7 @@ public class SealedDemo {
 6.00
 ```
 
-`Shape`に新しい型を追加すると、**`area`の`switch`がコンパイルエラーになり、対応漏れに気づけます**。
+`Shape`に新しい型を追加すると**`area`の`switch`がコンパイルエラーになり、対応漏れに気づけます**。
 
 ## switchのパターンマッチング（Java 21）
 
@@ -171,7 +171,7 @@ null
 
 ## recordパターン（Java 21）
 
-recordの中身を、**分解して取り出す**ことができます。
+recordの中身を**分解して取り出す**ことができます。
 
 ```java
 public class RecordPattern {

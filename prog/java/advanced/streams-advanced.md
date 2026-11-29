@@ -14,7 +14,7 @@ date: 2026-11-28
 
 ## 1. `groupingBy`と下流のCollector
 
-**グループ化した後の、各グループに対する処理**を、**下流（downstream）のCollector**で指定します。
+**グループ化した後の各グループに対する処理**を**下流（downstream）のCollector**で指定します。
 
 ```java
 import java.util.*;
@@ -77,7 +77,7 @@ food の最高額: 800
 
 ## 2. `partitioningBy`：二分割
 
-条件で、**真と偽の2つのグループ**に分けます（キーが、必ず両方ある）。
+条件で、**真と偽の2つのグループ**に分けます（キーが必ず両方ある）。
 
 ```java
 import java.util.*;
@@ -103,9 +103,9 @@ public class Partition {
 {false=7, true=3}
 ```
 
-## 3. `teeing`：1回の走査で、2つの集計（Java 12以降）
+## 3. `teeing`：1回の走査で2つの集計（Java 12以降）
 
-**同じStreamを、2通りに集計して、結果を合成**します（Streamは、1回しか使えないため便利）。
+**同じStreamを2通りに集計して、結果を合成**します（Streamは1回しか使えないため便利）。
 
 ```java
 import java.util.*;
@@ -137,9 +137,9 @@ Stat[count=4, average=25.0]
 1〜9
 ```
 
-## 4. `toMap`：キーの重複と、順序
+## 4. `toMap`：キーの重複と順序
 
-`toMap`は、**キーが重複すると、例外**になります。**マージ関数**を指定します。
+`toMap`は、**キーが重複すると例外**になります。**マージ関数**を指定します。
 
 ```java
 import java.util.*;
@@ -176,8 +176,8 @@ public class ToMap {
 
 | 操作 | 内容 |
 | --- | --- |
-| `flatMap` | 1つの要素を、**Stream**に展開して、平らにつなぐ |
-| `mapMulti`（Java 16以降） | 1つの要素から、**0個以上の要素を、コールバックで出力**する。**小さなStreamの生成を避けられる** |
+| `flatMap` | 1つの要素を**Stream**に展開して、平らにつなぐ |
+| `mapMulti`（Java 16以降） | 1つの要素から、**0個以上の要素をコールバックで出力**する。**小さなStreamの生成を避けられる** |
 
 ```java
 import java.util.*;
@@ -239,7 +239,7 @@ public class WhileOps {
 
 ## 7. 独自のCollector
 
-`Collector.of`で、**集約のロジックを、再利用できる部品**にできます。
+`Collector.of`で、**集約のロジックを再利用できる部品**にできます。
 
 ```java
 import java.util.*;
@@ -268,9 +268,9 @@ public class CustomCollector {
 [a, b, c]
 ```
 
-## 8. Streamの遅延評価と、短絡評価
+## 8. Streamの遅延評価と短絡評価
 
-中間操作は、**終端操作が呼ばれるまで、実行されません**。`findFirst`、`anyMatch`、`limit`などの**短絡操作**は、必要な分だけ処理します。
+中間操作は、**終端操作が呼ばれるまで実行されません**。`findFirst`、`anyMatch`、`limit`などの**短絡操作**は、必要な分だけ処理します。
 
 ```java
 import java.util.stream.*;
@@ -296,7 +296,7 @@ filter前: 2
 結果: 2
 ```
 
-要素1と2しか処理されません（3以降は、評価されない）。**`peek`は、デバッグ用**で、本番の処理には使いません。
+要素1と2しか処理されません（3以降は評価されない）。**`peek`は、デバッグ用**で、本番の処理には使いません。
 
 ## 9. 並列Stream（`parallel()`）の注意
 
@@ -382,7 +382,7 @@ public class CheckedInLambda {
 ## 使い分けの目安
 
 - 単純なループが読みやすいときは、**`for`のままでよい**。
-- **変換・絞り込み・集約が、パイプラインで表現できる**ときに、Streamを使う。
+- **変換・絞り込み・集約がパイプラインで表現できる**ときにStreamを使う。
 - **ラムダが長くなる**ときは、**メソッドに切り出して、メソッド参照**にする。
 {% endraw %}
 

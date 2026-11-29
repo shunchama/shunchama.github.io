@@ -10,7 +10,7 @@ date: 2026-11-28
 {% raw %}
 # Jackson（JSON処理）
 
-**JavaのJSONライブラリの、事実上の標準**です。Spring Bootの既定のJSON処理でもあります。**オブジェクトとJSONの相互変換**（データバインディング）、**ツリーモデル**、**ストリーミング**に対応します。
+**JavaのJSONライブラリの事実上の標準**です。Spring Bootの既定のJSON処理でもあります。**オブジェクトとJSONの相互変換**（データバインディング）、**ツリーモデル**、**ストリーミング**に対応します。
 
 | 項目 | 内容 |
 | --- | --- |
@@ -80,7 +80,7 @@ true
 2
 ```
 
-**`ObjectMapper`は、作成にコストがかかる**ため、**1つを作って、使い回します**（スレッドセーフ。ただし、設定の変更は、使い始める前に）。
+**`ObjectMapper`は、作成にコストがかかる**ため、**1つを作って、使い回します**（スレッドセーフ。ただし、設定の変更は使い始める前に）。
 
 ## 2. アノテーションによる制御
 
@@ -88,12 +88,12 @@ true
 | --- | --- |
 | `@JsonProperty("name")` | JSONのキー名を指定 |
 | `@JsonIgnore` | 出力・入力から除外 |
-| `@JsonIgnoreProperties(ignoreUnknown = true)` | **未知のキーを、無視**（APIの互換性のために重要） |
-| `@JsonInclude(NON_NULL)` | `null`のフィールドを、出力しない |
+| `@JsonIgnoreProperties(ignoreUnknown = true)` | **未知のキーを無視**（APIの互換性のために重要） |
+| `@JsonInclude(NON_NULL)` | `null`のフィールドを出力しない |
 | `@JsonFormat(pattern = "...")` | 日時や数値の書式 |
-| `@JsonCreator` | **コンストラクタ／ファクトリで、デシリアライズ** |
+| `@JsonCreator` | **コンストラクタ／ファクトリでデシリアライズ** |
 | `@JsonTypeInfo` / `@JsonSubTypes` | **多態性（型の判別）** |
-| `@JsonAlias` | 入力時に、別名も受け付ける |
+| `@JsonAlias` | 入力時に別名も受け付ける |
 
 ```java
 import com.fasterxml.jackson.annotation.*;
@@ -131,7 +131,7 @@ Book 900
 
 ## 3. 日時の扱い（`java.time`）
 
-**`JavaTimeModule`を登録**し、**日付を、タイムスタンプの数値ではなく、ISO形式の文字列**で出力します。
+**`JavaTimeModule`を登録**し、**日付をタイムスタンプの数値ではなく、ISO形式の文字列**で出力します。
 
 ```java
 import com.fasterxml.jackson.databind.*;
@@ -163,7 +163,7 @@ SATURDAY
 
 ## 4. ツリーモデル（`JsonNode`）
 
-**クラスを定義せずに**、JSONを、木構造として扱います。**構造が不定なJSON**や、**一部だけを取り出す**ときに便利です。
+**クラスを定義せずに**、JSONを木構造として扱います。**構造が不定なJSON**や、**一部だけを取り出す**ときに便利です。
 
 ```java
 import com.fasterxml.jackson.databind.*;
@@ -211,7 +211,7 @@ Item[id=1, price=100]
 
 ## 5. 多態性：型の判別
 
-**インターフェースや、親クラスのJSON**を、正しい子クラスに復元します。**`sealed`インターフェースと、相性が良い**です。
+**インターフェースや親クラスのJSON**を正しい子クラスに復元します。**`sealed`インターフェースと相性が良い**です。
 
 ```java
 import com.fasterxml.jackson.annotation.*;
@@ -256,9 +256,9 @@ public class PolymorphicDemo {
 長方形 2.0x3.0
 ```
 
-**ジェネリクスの落とし穴**：`List<Shape>`を書き出すときは、**`writerFor(new TypeReference<List<Shape>>() {})`で、要素の型を教える**必要があります（上の例）。教えないと、型の判別情報（`"type"`）が、出力されません。
+**ジェネリクスの落とし穴**：`List<Shape>`を書き出すときは、**`writerFor(new TypeReference<List<Shape>>() {})`で要素の型を教える**必要があります（上の例）。教えないと型の判別情報（`"type"`）が出力されません。
 
-**セキュリティ**：`@JsonTypeInfo(use = Id.CLASS)`のように、**JSONの中のクラス名で、任意のクラスをインスタンス化する**設定は、**脆弱性（デシリアライゼーション攻撃）**の原因になります。**`Id.NAME`と、許可する型の一覧**を使います。
+**セキュリティ**：`@JsonTypeInfo(use = Id.CLASS)`のように、**JSONの中のクラス名で、任意のクラスをインスタンス化する**設定は**脆弱性（デシリアライゼーション攻撃）**の原因になります。**`Id.NAME`と許可する型の一覧**を使います。
 
 ## 6. ストリーミングAPI：巨大なJSON
 
@@ -335,7 +335,7 @@ public class CustomDemo {
 Order[id=A-1, total=Money[amount=1000, currency=JPY]]
 ```
 
-## 8. エラーの扱いと、設定
+## 8. エラーの扱いと設定
 
 ```java
 import com.fasterxml.jackson.databind.*;
@@ -371,10 +371,10 @@ P[name=x, age=1]
 
 ## 使いどころの指針
 
-- **`ObjectMapper`は、使い回す**。設定は、起動時に行う。
+- **`ObjectMapper`は、使い回す**。設定は起動時に行う。
 - **外部APIを呼ぶとき**は、**`FAIL_ON_UNKNOWN_PROPERTIES`を無効**にする（相手が項目を追加しても、壊れない）。
 - **日時は、`JavaTimeModule` + ISO 8601**。
-- **入力のJSONを、信用しない**（サイズ上限、深さの制限：`StreamReadConstraints`）。
+- **入力のJSONを信用しない**（サイズ上限、深さの制限：`StreamReadConstraints`）。
 - **巨大なJSON**は、ストリーミングAPI。
 - **Gson**：シンプルだが、機能はJacksonより少ない。**JSON-B**：標準仕様。
 

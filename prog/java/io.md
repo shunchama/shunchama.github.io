@@ -57,7 +57,7 @@ public class FilesDemo {
 
 ## 大きなファイルを1行ずつ読む
 
-ファイル全体をメモリに載せたくないときは、**`BufferedReader`**か、`Files.lines`を使います。**try-with-resourcesで、必ず閉じます**。
+ファイル全体をメモリに載せたくないときは、**`BufferedReader`**か、`Files.lines`を使います。**try-with-resourcesで必ず閉じます**。
 
 ```java
 import java.io.*;

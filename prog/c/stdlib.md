@@ -10,7 +10,7 @@ date: 2026-11-28
 {% raw %}
 # 標準ライブラリ早見表
 
-よく使う関数を、ヘッダごとにまとめます。詳細は、`man 3 関数名`（Linux/macOS）で調べられます。
+よく使う関数をヘッダごとにまとめます。詳細は、`man 3 関数名`（Linux/macOS）で調べられます。
 
 ## `<stdio.h>`：入出力
 
@@ -39,7 +39,7 @@ date: 2026-11-28
 
 ## `<string.h>`：文字列とメモリ
 
-`strlen` `strcmp` `strncmp` `strcpy` `strncpy` `strcat` `strchr` `strrchr` `strstr` `strtok` `memcpy` `memmove` `memset` `memcmp`。詳細は、[文字列](./strings.html)を参照。
+`strlen` `strcmp` `strncmp` `strcpy` `strncpy` `strcat` `strchr` `strrchr` `strstr` `strtok` `memcpy` `memmove` `memset` `memcmp`。詳細は[文字列](./strings.html)を参照。
 
 ## `<math.h>`：数学（`-lm`でリンク）
 

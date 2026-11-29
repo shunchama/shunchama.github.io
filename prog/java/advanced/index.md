@@ -10,7 +10,7 @@ date: 2026-11-28
 {% raw %}
 # Java：中上級テクニック
 
-基礎（[Java：基礎](../group-basic.html)）を終えた人向けに、**実務で差がつく、設計と技法**をまとめます。すべてのコード例は、**JDK 21**で、実際に実行して確認しています。
+基礎（[Java：基礎](../group-basic.html)）を終えた人向けに**実務で差がつく、設計と技法**をまとめます。すべてのコード例は**JDK 21**で、実際に実行して確認しています。
 
 1. [Stream・Collectorの上級テクニック](./streams-advanced.html)：`groupingBy`の下流、`teeing`、`mapMulti`、独自のCollector、並列Streamの注意
 2. [java.util.concurrentの実践](./concurrency-advanced.html)：`BlockingQueue`、`Semaphore`、ロック、`CompletableFuture`の合成、Fork/Join、メモリモデル

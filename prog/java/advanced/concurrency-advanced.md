@@ -10,13 +10,13 @@ date: 2026-11-28
 {% raw %}
 # java.util.concurrentの実践
 
-基本は[並行処理](../concurrency.html)で扱っています。ここでは、**実務で使う道具と、設計の考え方**を紹介します。
+基本は[並行処理](../concurrency.html)で扱っています。ここでは、**実務で使う道具と設計の考え方**を紹介します。
 
 ## 方針
 
 1. **共有しない**（スレッドごとにデータを持つ、イミュータブルにする）。
 2. 共有するなら、**高水準のクラス**（`BlockingQueue`、`ConcurrentHashMap`、`Atomic*`）を使う。
-3. **`synchronized`や`Lock`を、直接使うのは最後**。
+3. **`synchronized`や`Lock`を直接使うのは最後**。
 
 ## 1. BlockingQueue：生産者・消費者
 
@@ -66,7 +66,7 @@ public class ProducerConsumer {
 | `CyclicBarrier` | **全員が揃うまで**待つ（繰り返し使える） |
 | `Semaphore` | **同時に実行できる数を制限**する（接続数の制限など） |
 | `Phaser` | 段階的に、参加者が入れ替わる同期 |
-| `Exchanger` | 2つのスレッドが、データを交換する |
+| `Exchanger` | 2つのスレッドがデータを交換する |
 
 ```java
 import java.util.concurrent.*;
@@ -159,11 +159,11 @@ public class Locks {
 ロックを取得
 ```
 
-**仮想スレッド（Java 21）と`synchronized`**：Java 21では、`synchronized`の中でブロックすると、仮想スレッドが、キャリアスレッドを固定（ピン留め）します。**長時間ブロックする処理には、`ReentrantLock`**が推奨されます。
+**仮想スレッド（Java 21）と`synchronized`**：Java 21では、`synchronized`の中でブロックすると仮想スレッドがキャリアスレッドを固定（ピン留め）します。**長時間ブロックする処理には、`ReentrantLock`**が推奨されます。
 
-## 4. ConcurrentHashMapの、アトミックな操作
+## 4. ConcurrentHashMapのアトミックな操作
 
-**「取得して、変更して、書き戻す」を、1つの操作**で行います（競合しない）。
+**「取得して、変更して、書き戻す」を1つの操作**で行います（競合しない）。
 
 ```java
 import java.util.*;
@@ -236,8 +236,8 @@ tick 3
 
 | メソッド | 内容 |
 | --- | --- |
-| `schedule` | 一定時間後に、1回実行 |
-| `scheduleAtFixedRate` | **開始時刻の間隔**を一定にする（処理が間隔より長いと、連続実行になる） |
+| `schedule` | 一定時間後に1回実行 |
+| `scheduleAtFixedRate` | **開始時刻の間隔**を一定にする（処理が間隔より長いと連続実行になる） |
 | `scheduleWithFixedDelay` | **前の終了から、次の開始まで**の間隔を一定にする |
 
 **定期タスクの中で例外が出ると、以降の実行が止まります**。必ず`try-catch`で包みます。
@@ -295,12 +295,12 @@ public class CfAdvanced {
 **`CompletableFuture`の注意点**
 
 - `supplyAsync`の既定は、**共通のForkJoinPool**。**ブロッキングI/O**は、専用の`Executor`を渡す（または、仮想スレッドを使う）。
-- **例外は、握りつぶされやすい**。`exceptionally`か`handle`で、必ず処理する。
-- **タイムアウト**（`orTimeout`、`completeOnTimeout`）を、設定する習慣をつける。
+- **例外は握りつぶされやすい**。`exceptionally`か`handle`で必ず処理する。
+- **タイムアウト**（`orTimeout`、`completeOnTimeout`）を設定する習慣をつける。
 
 ## 7. Fork/Join：再帰的な分割統治
 
-大きな問題を、**小さな問題に分割して並列に解き**、結果を結合します（並列Streamの内部でも使用）。
+大きな問題を**小さな問題に分割して並列に解き**、結果を結合します（並列Streamの内部でも使用）。
 
 ```java
 import java.util.concurrent.*;
@@ -341,7 +341,7 @@ public class ForkJoinDemo {
 
 ## 8. スレッドの中断（interrupt）
 
-スレッドを**強制終了する方法はありません**（`stop`は廃止）。**`interrupt()`で、中断を依頼**し、スレッド側が、**定期的に確認して終了**します。
+スレッドを**強制終了する方法はありません**（`stop`は廃止）。**`interrupt()`で中断を依頼**し、スレッド側が、**定期的に確認して終了**します。
 
 ```java
 public class Interrupt {
@@ -370,7 +370,7 @@ public class Interrupt {
 中断を受けて終了
 ```
 
-**`InterruptedException`を握りつぶさない**。捕まえたら、**終了処理をする**か、**`Thread.currentThread().interrupt()`で、状態を戻して**、上に伝えます。
+**`InterruptedException`を握りつぶさない**。捕まえたら、**終了処理をする**か、**`Thread.currentThread().interrupt()`で状態を戻して**、上に伝えます。
 
 ## 9. Javaメモリモデルの要点
 
@@ -385,11 +385,11 @@ public class Interrupt {
 
 ## 10. 設計の指針
 
-- **ロックの範囲を、小さく**する。**ロックを持ったまま、I/Oや外部呼び出しをしない**。
-- **ロックを取る順序を、統一**する（デッドロックを避ける）。
+- **ロックの範囲を小さく**する。**ロックを持ったまま、I/Oや外部呼び出しをしない**。
+- **ロックを取る順序を統一**する（デッドロックを避ける）。
 - **スレッドを直接作らず**、`ExecutorService`を使う。**使い終えたら、`shutdown`（または、`try-with-resources`）**。
-- **スレッドセーフかどうか**を、クラスのドキュメントに書く。
-- テストは、**繰り返し実行**して、**ストレスをかける**（再現しにくいため）。**jcstress**などのツールもある。
+- **スレッドセーフかどうか**をクラスのドキュメントに書く。
+- テストは**繰り返し実行**して、**ストレスをかける**（再現しにくいため）。**jcstress**などのツールもある。
 {% endraw %}
 
 ---

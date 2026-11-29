@@ -10,15 +10,15 @@ date: 2026-11-28
 {% raw %}
 # テスト（JUnit 5・AssertJ・Mockito）
 
-Javaのテストの、**標準的な3点セット**です。
+Javaのテストの**標準的な3点セット**です。
 
 | ライブラリ | 役割 |
 | --- | --- |
-| **JUnit 5**（Jupiter） | **テストの記述と実行**の、基盤 |
+| **JUnit 5**（Jupiter） | **テストの記述と実行**の基盤 |
 | **AssertJ** | **読みやすい、流れるようなアサーション** |
 | **Mockito** | **モック**（偽の依存オブジェクト）の作成 |
 
-動作確認：JUnit 5.12.2（Platform 1.12.2）、AssertJ 3.27.3、Mockito 5.17.0、JDK 21。**以下のテストは、すべて実際に実行して、成功することを確認**しています（JUnit Platform Console Launcherでの結果：1つ目は、14件中13件が成功・1件は`@Disabled`でスキップ、AssertJのテストは5件すべて成功、Mockitoのテストは4件すべて成功）。
+動作確認：JUnit 5.12.2（Platform 1.12.2）、AssertJ 3.27.3、Mockito 5.17.0、JDK 21。**以下のテストはすべて実際に実行して、成功することを確認**しています（JUnit Platform Console Launcherでの結果：1つ目は、14件中13件が成功・1件は`@Disabled`でスキップ、AssertJのテストは5件すべて成功、Mockitoのテストは4件すべて成功）。
 
 ## 導入（Maven）
 
@@ -126,7 +126,7 @@ public class JUnitBasicTest {
 }
 ```
 
-**実行方法**：Mavenでは`mvn test`、Gradleでは`./gradlew test`。IDEからは、クラスやメソッドを、右クリックして実行できます。
+**実行方法**：Mavenでは`mvn test`、Gradleでは`./gradlew test`。IDEからは、クラスやメソッドを右クリックして実行できます。
 
 **JUnit 5の主なアノテーション**
 
@@ -134,7 +134,7 @@ public class JUnitBasicTest {
 | --- | --- |
 | `@Test` | テストメソッド |
 | `@BeforeEach` / `@AfterEach` | 各テストの前後 |
-| `@BeforeAll` / `@AfterAll` | クラス全体で、1回（`static`） |
+| `@BeforeAll` / `@AfterAll` | クラス全体で1回（`static`） |
 | `@ParameterizedTest` + `@ValueSource` / `@CsvSource` / `@MethodSource` | **パラメータ化テスト** |
 | `@DisplayName` | レポートに表示する名前 |
 | `@Nested` | テストの階層化 |
@@ -145,7 +145,7 @@ public class JUnitBasicTest {
 
 ## 2. AssertJ：読みやすいアサーション
 
-`assertThat(実際の値).…`の形で、**メソッドを連鎖**させます。**IDEの補完**が効き、**失敗時のメッセージが、詳細**です。
+`assertThat(実際の値).…`の形で、**メソッドを連鎖**させます。**IDEの補完**が効き、**失敗時のメッセージが詳細**です。
 
 ```java
 import static org.assertj.core.api.Assertions.*;
@@ -209,7 +209,7 @@ public class AssertJTest {
 
 ## 3. Mockito：モックによる、依存の置き換え
 
-**外部サービス、データベース、時刻**などの、**テストしにくい依存を、偽物に置き換えます**。
+**外部サービス、データベース、時刻**などの**テストしにくい依存を偽物に置き換えます**。
 
 ```java
 import static org.assertj.core.api.Assertions.*;
@@ -301,18 +301,18 @@ public class MockitoTest {
 | **Arrange-Act-Assert** | **準備 → 実行 → 検証**の順に書く |
 | **1テスト1事柄** | テスト名で、**何を保証するか**が分かるように（`日本語`のテスト名も、実用的） |
 | **振る舞いをテストする** | 内部の実装ではなく、**外から見た結果**（リファクタリングに強くなる） |
-| **モックは、境界だけ** | **外部システム**（DB、HTTP、メール、時刻）に限る。**自分のクラスを、むやみにモックしない** |
-| **決定的にする** | 時刻（`Clock`）、乱数（シード）、並行処理（待ち合わせ）を、制御する |
-| **テストの独立性** | **実行順序に依存しない**。共有の状態を、持たない |
+| **モックは境界だけ** | **外部システム**（DB、HTTP、メール、時刻）に限る。**自分のクラスをむやみにモックしない** |
+| **決定的にする** | 時刻（`Clock`）、乱数（シード）、並行処理（待ち合わせ）を制御する |
+| **テストの独立性** | **実行順序に依存しない**。共有の状態を持たない |
 | **境界値・異常系** | 0、空、`null`、最大値、不正な入力 |
-| **速く** | 単体テストは、**数ミリ秒**。遅いテストは、実行されなくなる |
+| **速く** | 単体テストは**数ミリ秒**。遅いテストは実行されなくなる |
 
 ### テストの種類
 
 | 種類 | 内容 | 道具 |
 | --- | --- | --- |
 | **単体テスト** | クラス・メソッド単位 | JUnit、AssertJ、Mockito |
-| **結合テスト** | DB、HTTPなどを含む | **Testcontainers**（Dockerで、本物のDBなどを起動）、Spring Boot Test |
+| **結合テスト** | DB、HTTPなどを含む | **Testcontainers**（Dockerで本物のDBなどを起動）、Spring Boot Test |
 | **契約テスト** | サービス間のAPIの合意 | Pact、Spring Cloud Contract |
 | **E2Eテスト** | 画面を含む、全体 | Selenium、Playwright |
 | **性能テスト** | 負荷 | JMH、Gatling、k6 |
@@ -322,11 +322,11 @@ public class MockitoTest {
 | ツール | 内容 |
 | --- | --- |
 | **JaCoCo** | **コードカバレッジ**の計測 |
-| **PIT（Pitest）** | **ミューテーションテスト**（テストの質を、測る） |
-| **Awaitility** | **非同期処理**の、待ち合わせ（`await().until(...)`） |
+| **PIT（Pitest）** | **ミューテーションテスト**（テストの質を測る） |
+| **Awaitility** | **非同期処理**の待ち合わせ（`await().until(...)`） |
 | **WireMock** | **HTTP APIのモックサーバー** |
-| **Testcontainers** | **本物のDB・メッセージキューを、テスト中に起動** |
-| **ArchUnit** | **アーキテクチャのルール**（依存の方向など）を、テストで検証 |
+| **Testcontainers** | **本物のDB・メッセージキューをテスト中に起動** |
+| **ArchUnit** | **アーキテクチャのルール**（依存の方向など）をテストで検証 |
 | **jqwik** | **プロパティベーステスト** |
 
 公式：<https://junit.org/junit5/>、<https://assertj.github.io/doc/>、<https://site.mockito.org/>（リンクは記憶に基づく）

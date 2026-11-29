@@ -134,7 +134,7 @@ Invalid value for option '--mode': expected one of [SAFE, FORCE] (case-sensitive
 
 ## 3. サブコマンド
 
-`git commit`、`git push`のように、**コマンドの中に、サブコマンド**を持たせます。
+`git commit`、`git push`のように、**コマンドの中にサブコマンド**を持たせます。
 
 ```java
 import picocli.CommandLine;
@@ -191,12 +191,12 @@ public class TodoApp implements Runnable {
 | **型の自動変換** | `int`、`long`、`boolean`、`File`、`Path`、`enum`、`LocalDate`、`List<T>`など |
 | **必須オプション** | `@Option(required = true)` |
 | **複数値** | `List<String>`や配列のオプション（`-f a -f b`） |
-| **パスワード入力** | `@Option(interactive = true)`：**エコーなしで、入力を求める** |
+| **パスワード入力** | `@Option(interactive = true)`：**エコーなしで入力を求める** |
 | **相互排他のオプション** | `@ArgGroup(exclusive = true)` |
 | **検証** | `ParameterException`を投げて、エラーを返す |
-| **シェル補完** | **bash/zshの補完スクリプト**を、自動生成 |
-| **ANSIの色、スタイル** | ヘルプやエラーに、色を付ける |
-| **GraalVM** | **ネイティブイメージ**用の設定を、自動生成（起動が速い、単体で配布できる） |
+| **シェル補完** | **bash/zshの補完スクリプト**を自動生成 |
+| **ANSIの色、スタイル** | ヘルプやエラーに色を付ける |
+| **GraalVM** | **ネイティブイメージ**用の設定を自動生成（起動が速い、単体で配布できる） |
 | **環境変数・設定ファイルからの既定値** | `defaultValueProvider` |
 
 ## 5. CLIツールの設計の指針
@@ -204,19 +204,19 @@ public class TodoApp implements Runnable {
 | 指針 | 内容 |
 | --- | --- |
 | **終了コード** | **成功は`0`、失敗は非0**。スクリプトから、使えるようにする |
-| **標準出力と標準エラーを分ける** | **結果は`stdout`**、**ログ・エラーは`stderr`**（パイプで、結果だけを渡せる） |
+| **標準出力と標準エラーを分ける** | **結果は`stdout`**、**ログ・エラーは`stderr`**（パイプで結果だけを渡せる） |
 | **ヘルプを充実させる** | **例**も含める |
-| **既定値を、安全にする** | 破壊的な操作には、`--force`などを要求する |
-| **冪等性** | 同じコマンドを、繰り返しても、問題が起きない |
+| **既定値を安全にする** | 破壊的な操作には、`--force`などを要求する |
+| **冪等性** | 同じコマンドを繰り返しても、問題が起きない |
 | **機械が読める出力** | `--json`などのオプション |
 
 ## 6. 他の選択肢
 
 | ライブラリ | 内容 |
 | --- | --- |
-| **Apache Commons CLI** | 古典的。機能は、少なめ |
+| **Apache Commons CLI** | 古典的。機能は少なめ |
 | **JCommander** | アノテーションベース |
-| **Spring Shell** | Springアプリを、対話的なシェルにする |
+| **Spring Shell** | Springアプリを対話的なシェルにする |
 | **Clikt**（Kotlin） | Kotlin向け |
 
 公式：<https://picocli.info/>（リンクは記憶に基づく）
