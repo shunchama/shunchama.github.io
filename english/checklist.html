@@ -40,6 +40,19 @@ date: 2026-11-29
   .ck-tag { font-size: 11px; color: #555; border: 1px solid #aaa; border-radius: 3px; padding: 0 5px; margin-left: 6px; font-weight: normal; white-space: nowrap; }
   .ck-star { border: 0; background: none; font-size: 20px; cursor: pointer; color: #bbb; padding: 0; line-height: 1; }
   .ck-star.on { color: #f5a623; }
+  .ck-card { border: 1px solid #bbb; border-radius: 10px; padding: 18px 16px; margin: 14px 0; background: #fff; max-width: 640px; }
+  .ck-card-top { display: flex; justify-content: space-between; font-size: 13px; color: #555; margin-bottom: 10px; flex-wrap: wrap; gap: 6px; }
+  .ck-card-front { font-size: 22px; font-weight: bold; margin: 18px 0; min-height: 36px; word-break: break-word; }
+  .ck-card-back { margin: 8px 0 14px; padding: 12px; background: #f1f8f1; border-radius: 8px; }
+  .ck-card-back .a { font-size: 19px; font-weight: bold; }
+  .ck-card-back .e { color: #666; font-style: italic; margin-top: 6px; font-size: 14px; }
+  .ck-card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .ck-card-actions .ck-btn { padding: 8px 16px; font-size: 15px; }
+  .ck-btn.primary { background: #0000ee; color: #fff; border-color: #0000ee; }
+  .ck-btn.ok { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+  .ck-btn.ng { background: #fff; color: #c0392b; border-color: #c0392b; }
+  .ck-card[hidden], .ck-card-actions[hidden], .ck-card-back[hidden], .ck-list[hidden] { display: none !important; }
+  .ck-hint { font-size: 12px; color: #888; margin-top: 10px; }
   .ck-empty { color: #888; margin: 20px 0; }
   .ck-io textarea { width: 100%; min-height: 90px; font-family: monospace; font-size: 12px; }
 </style>
@@ -63,6 +76,7 @@ date: 2026-11-29
   <button class="ck-btn" data-h="ans" aria-pressed="false">意味・答えを隠す</button>
   <button class="ck-btn" data-h="head" aria-pressed="false">英語（見出し）を隠す</button>
   <button class="ck-btn" id="ck-shuffle" aria-pressed="false">ランダム順</button>
+  <button class="ck-btn" id="ck-cardmode" aria-pressed="false">カードで練習（押すと答えが出る）</button>
   <span id="ck-count" style="font-size:13px;color:#555"></span>
 </div>
 
@@ -71,6 +85,21 @@ date: 2026-11-29
   <div class="ck-cats" id="ck-cats"></div>
 </details>
 
+<div class="ck-card" id="ck-card" hidden>
+  <div class="ck-card-top">
+    <span id="ck-card-pos"></span>
+    <span>向き：
+      <button class="ck-btn" data-d="fwd" aria-pressed="true">英語→意味</button>
+      <button class="ck-btn" data-d="rev" aria-pressed="false">意味→英語</button>
+    </span>
+  </div>
+  <div class="ck-card-front" id="ck-card-front"></div>
+  <div id="ck-card-tag" style="font-size:12px;color:#777"></div>
+  <div class="ck-card-back" id="ck-card-back" hidden><div class="a" id="ck-card-a"></div><div class="e" id="ck-card-e"></div></div>
+  <div class="ck-card-actions" id="ck-card-act1"><button class="ck-btn primary" id="ck-reveal">答えを見る</button><button class="ck-btn" id="ck-skip">スキップ</button></div>
+  <div class="ck-card-actions" id="ck-card-act2" hidden><button class="ck-btn ok" id="ck-got">覚えた → 次へ</button><button class="ck-btn ng" id="ck-miss">まだ → 次へ（★苦手）</button></div>
+  <div class="ck-hint">キー操作：Space/Enter＝答えを見る・次へ、1＝覚えた、2＝まだ、←＝前へ。上の絞り込み（カテゴリ・未習得・★苦手・ランダム順）が対象になります。</div>
+</div>
 <ul class="ck-list" id="ck-list"></ul>
 <p><button class="ck-btn" id="ck-more" hidden>さらに表示</button></p>
 <p class="ck-empty" id="ck-empty" hidden>該当する項目はありません。</p>
@@ -203,8 +232,8 @@ date: 2026-11-29
       resetView();
     });
   });
-  el.cat.addEventListener('change', resetView);
-  el.q.addEventListener('input', resetView);
+  el.cat.addEventListener('change', function () { resetView(); });
+  el.q.addEventListener('input', function () { resetView(); });
   el.more.addEventListener('click', function () { shown += PAGE; render(); });
   document.querySelectorAll('.ck-btn[data-h]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -239,6 +268,84 @@ date: 2026-11-29
       state = {}; save(); progress(); render(); msg('リセットしました。');
     }
   });
+
+  /* ---- カードモード ---- */
+  var card = { on: false, deck: [], i: 0, dir: 'fwd', revealed: false, got: 0, miss: 0 };
+  var cEl = {
+    box: document.getElementById('ck-card'), pos: document.getElementById('ck-card-pos'),
+    front: document.getElementById('ck-card-front'), tag: document.getElementById('ck-card-tag'),
+    back: document.getElementById('ck-card-back'), a: document.getElementById('ck-card-a'), e: document.getElementById('ck-card-e'),
+    act1: document.getElementById('ck-card-act1'), act2: document.getElementById('ck-card-act2')
+  };
+  function startCard() {
+    card.deck = filtered().slice(); card.i = 0; card.got = 0; card.miss = 0; showCard();
+  }
+  function showCard() {
+    card.revealed = false;
+    cEl.back.hidden = true; cEl.act2.hidden = true; cEl.act1.hidden = false;
+    if (card.i >= card.deck.length) {
+      cEl.pos.textContent = '終了';
+      cEl.front.textContent = card.deck.length ? ('おつかれさまでした。覚えた ' + card.got + ' ／ まだ ' + card.miss) : '対象の項目がありません。絞り込みを変えてください。';
+      cEl.tag.textContent = '';
+      cEl.act1.innerHTML = '';
+      var again = document.createElement('button'); again.className = 'ck-btn primary'; again.textContent = 'もう一度（現在の絞り込みで）';
+      again.addEventListener('click', function () { rebuildCardActions(); startCard(); });
+      cEl.act1.appendChild(again);
+      return;
+    }
+    var d = card.deck[card.i];
+    cEl.pos.textContent = (card.i + 1) + ' / ' + card.deck.length;
+    cEl.front.textContent = card.dir === 'fwd' ? d.en : d.ja;
+    cEl.tag.textContent = d.catName;
+    cEl.a.textContent = card.dir === 'fwd' ? d.ja : d.en;
+    cEl.e.textContent = d.ex;
+  }
+  function rebuildCardActions() {
+    cEl.act1.innerHTML = '';
+    var r = document.createElement('button'); r.className = 'ck-btn primary'; r.id = 'ck-reveal'; r.textContent = '答えを見る'; r.addEventListener('click', reveal);
+    var k = document.createElement('button'); k.className = 'ck-btn'; k.id = 'ck-skip'; k.textContent = 'スキップ'; k.addEventListener('click', next);
+    cEl.act1.appendChild(r); cEl.act1.appendChild(k);
+  }
+  function reveal() {
+    if (card.i >= card.deck.length) return;
+    card.revealed = true; cEl.back.hidden = false; cEl.act1.hidden = true; cEl.act2.hidden = false;
+  }
+  function next() { card.i++; showCard(); }
+  function mark(ok) {
+    if (card.i >= card.deck.length) return;
+    var d = card.deck[card.i], s = state[d.id] || {};
+    if (ok) { s.d = 1; card.got++; } else { s.s = 1; card.miss++; }
+    s.t = Date.now(); state[d.id] = s; save(); progress(); next();
+  }
+  function setCardMode(on) {
+    card.on = on;
+    var b = document.getElementById('ck-cardmode'); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    cEl.box.hidden = !on; el.list.hidden = on; if (on) { el.more.hidden = true; el.empty.hidden = true; startCard(); } else { render(); }
+  }
+  document.getElementById('ck-cardmode').addEventListener('click', function () { setCardMode(!card.on); });
+  document.getElementById('ck-reveal').addEventListener('click', reveal);
+  document.getElementById('ck-skip').addEventListener('click', next);
+  document.getElementById('ck-got').addEventListener('click', function () { mark(true); });
+  document.getElementById('ck-miss').addEventListener('click', function () { mark(false); });
+  document.querySelectorAll('.ck-btn[data-d]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      card.dir = b.getAttribute('data-d');
+      document.querySelectorAll('.ck-btn[data-d]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      if (card.on) { showCard(); }
+    });
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (!card.on) return;
+    var t = ev.target && ev.target.tagName;
+    if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
+    if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); if (card.i >= card.deck.length) return; if (!card.revealed) reveal(); else next(); }
+    else if (ev.key === '1' && card.revealed) mark(true);
+    else if (ev.key === '2' && card.revealed) mark(false);
+    else if (ev.key === 'ArrowLeft') { if (card.i > 0) { card.i--; showCard(); } }
+  });
+  /* 絞り込みを変えたらカードも作り直す */
+  var _resetView = resetView;
+  resetView = function () { _resetView(); if (card.on) startCard(); };
 
   load();
   if (memoryOnly) msg('このブラウザでは保存が使えないため、ページを閉じると記録が消えます。');
