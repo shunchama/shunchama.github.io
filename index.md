@@ -54,7 +54,7 @@ nav_order: 1
   <tr><th><a href="{{ '/palestine/' | relative_url }}">パレスチナ問題</a></th><td class="hp-sub">歴史、1948年の戦争、和平の試み、ガザ、2023年以降、論点</td></tr>
   <tr><th><a href="{{ '/japan/' | relative_url }}">大日本帝国</a></th><td class="hp-sub">明治維新から敗戦まで、評価をめぐる議論</td></tr>
   <tr><td colspan="2" class="hp-group">■ 安全保障</td></tr>
-  <tr><th><a href="{{ '/defense/' | relative_url }}">日中防衛装備</a></th><td class="hp-sub"><a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、日本の装備、中国の装備、リンク集</td></tr>
+  <tr><th><a href="{{ '/defense/' | relative_url }}">日中防衛装備</a></th><td class="hp-sub"><a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、日本の装備、<a href="{{ '/defense/tech/' | relative_url }}">日本の防衛技術</a>、中国の装備、リンク集</td></tr>
   <tr><th><a href="{{ '/territory/' | relative_url }}">領海・領空</a></th><td class="hp-sub">情報源（海保・統合幕僚監部）、用語の整理</td></tr>
   <tr><td colspan="2" class="hp-group">■ 日本語</td></tr>
   <tr><th><a href="{{ '/japanese/' | relative_url }}">間違えやすい日本語</a></th><td class="hp-sub">意味の誤用、慣用句の混同、読み間違い、敬語</td></tr>
