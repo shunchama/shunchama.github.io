@@ -40,6 +40,7 @@ date: 2026-11-29
 - [検閲の事例](./cases.html)
 - [監視と取り締まり](./surveillance.html)
 - [禁止ワード](../internet/prohibited_word.html)
+- [中国用語集](../glossary/)（金盾、五毛党、社会信用システム、白紙運動、反スパイ法 など）
 - [天安門事件](../tiananmen/tiananmen.html)
 - [中国基礎知識（民族問題と人権）](../overview/minority.html)
 - [日中記者交換協定](../press/)
