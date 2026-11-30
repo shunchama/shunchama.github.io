@@ -1,0 +1,2576 @@
+[
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "IPアドレス",
+"en": "IP address",
+"short": "ネットワーク上の機器の「住所」",
+"detail": "IPv4は32ビット（例：192.168.0.1）、IPv6は128ビット。インターネットで使う**グローバルIP**と、社内LANなどで使う**プライベートIP**（10.0.0.0/8、172.16.0.0/12、192.168.0.0/16）がある。IPv4アドレスの枯渇により、NATとIPv6への移行が進んだ。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "サブネットマスク / CIDR",
+"en": "subnet mask / CIDR",
+"short": "ネットワーク部とホスト部の境界",
+"detail": "192.168.1.0/24 は、先頭24ビットがネットワーク部で、残り8ビットがホスト部（使えるホストは254台）。/24は255.255.255.0と同じ。ネットワーク設計では、必要な台数に合わせて/24・/16などを割り当てる。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "デフォルトゲートウェイ",
+"en": "default gateway",
+"short": "他のネットワークへ出る出口",
+"detail": "自分のサブネット外の宛先へのパケットを、まず渡す相手（通常はルーター）。設定を誤ると、同じLAN内の通信はできても、インターネットに出られない症状になる。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "MACアドレス",
+"en": "MAC address",
+"short": "NICに付く固有の物理アドレス（48ビット）",
+"detail": "同じネットワーク内（L2）の通信で使う。ARPでIPアドレスからMACアドレスを引く。ルーターを越えると、MACアドレスは付け替えられる。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "DNS",
+"en": "Domain Name System",
+"short": "ドメイン名をIPアドレスに変換する仕組み",
+"detail": "名前解決の問い合わせは、リゾルバ→ルート→TLD→権威DNSの順にたどる。主なレコード：**A**（IPv4）、**AAAA**（IPv6）、**CNAME**（別名）、**MX**（メール）、**TXT**（検証・SPFなど）、**NS**（委譲先）。**TTL**の間は結果がキャッシュされるため、変更の反映に時間がかかる。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "DHCP",
+"en": "Dynamic Host Configuration Protocol",
+"short": "IPアドレスなどを自動で割り当てる",
+"detail": "クライアントがDiscover→Offer→Request→Ackの流れで、IPアドレス、サブネットマスク、ゲートウェイ、DNSを受け取る。サーバーなどは**固定IP**にするか、DHCPの予約で割り当てる。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "NAT / NAPT",
+"en": "Network Address Translation",
+"short": "プライベートIPとグローバルIPを変換する",
+"detail": "社内の多数の端末が、1つのグローバルIPを共有してインターネットに出られる。ポート番号も変換するものを**NAPT（IPマスカレード）**という。外から内側へ直接つなぐには、**ポートフォワーディング**が必要。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "ポート番号",
+"en": "port number",
+"short": "通信相手のアプリケーションを区別する番号（0〜65535）",
+"detail": "IPアドレスが建物なら、ポート番号は部屋番号。主なもの：22（SSH）、25（SMTP）、53（DNS）、80（HTTP）、443（HTTPS）、3306（MySQL）、5432（PostgreSQL）。0〜1023は**ウェルノウンポート**。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "TCP / UDP",
+"en": "Transmission Control Protocol / User Datagram Protocol",
+"short": "トランスポート層の2大プロトコル",
+"detail": "**TCP**：接続を確立し、順序保証・再送・フロー制御をする（信頼性が高い、やや重い）。Web、メール、SSHなど。**UDP**：接続なしで送りっぱなし（軽量・低遅延）。DNS、動画・音声のストリーミング、ゲームなど。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "3ウェイハンドシェイク",
+"en": "three-way handshake",
+"short": "TCP接続の開始手順",
+"detail": "クライアントが**SYN**、サーバーが**SYN+ACK**、クライアントが**ACK**を送って接続を確立する。SYNを大量に送りつけて接続を使い果たす攻撃を**SYNフラッド**という。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "OSI参照モデル",
+"en": "OSI reference model",
+"short": "通信機能を7層に整理したモデル",
+"detail": "物理（1）、データリンク（2）、ネットワーク（3）、トランスポート（4）、セッション（5）、プレゼンテーション（6）、アプリケーション（7）。実務では、**L2＝スイッチ（MAC）、L3＝ルーター（IP）、L4＝TCP/UDP（ポート）、L7＝HTTPなど**という呼び方をよく使う。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "ルーティング",
+"en": "routing",
+"short": "パケットの経路を決める仕組み",
+"detail": "**静的ルーティング**は手動で経路を書く。**動的ルーティング**はルーター同士が経路を交換する（社内はOSPF、インターネットの組織間はBGP）。宛先が複数の経路に合致するときは、**最も長く一致する（ロンゲストマッチ）**経路を使う。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "VLAN",
+"en": "Virtual LAN",
+"short": "1台のスイッチを論理的に分割する",
+"detail": "物理的に同じスイッチでも、VLAN IDで別々のネットワークとして扱える（IEEE 802.1Q）。部署ごと・用途ごとの分離に使う。VLAN間の通信には、L3スイッチかルーターが必要。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "L2スイッチ / L3スイッチ / ルーター",
+"en": "switch / router",
+"short": "MACで転送する／IPで転送する機器",
+"detail": "L2スイッチはMACアドレスで同一ネットワーク内を転送する。L3スイッチは、スイッチの速度でVLAN間のルーティングもできる。ルーターは異なるネットワーク間を中継し、WAN接続やNATも担う。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "ロードバランサー",
+"en": "load balancer",
+"short": "通信を複数のサーバーに分散する",
+"detail": "**L4**はIPとポートで振り分け、**L7**はURLやヘッダーを見て振り分ける。方式：ラウンドロビン、最小接続数、IPハッシュなど。**ヘルスチェック**で、故障したサーバーを自動で切り離す。冗長化と水平スケールの基本部品。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "プロキシ / リバースプロキシ",
+"en": "proxy / reverse proxy",
+"short": "通信を中継するサーバー",
+"detail": "**フォワードプロキシ**は、クライアントの代理で外部へアクセスする（社内の閲覧制限など）。**リバースプロキシ**は、サーバーの手前で受け付けて裏のサーバーに渡す（nginx、HAProxyなど）。SSL終端、キャッシュ、負荷分散に使う。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "VPN",
+"en": "Virtual Private Network",
+"short": "公衆網の上に作る仮想の専用線",
+"detail": "**IPsec**（拠点間・L3）、**SSL-VPN**（リモートアクセス）、**WireGuard**などの方式がある。暗号化とトンネリングにより、インターネット越しに社内ネットワークへ安全に接続できる。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "ファイアウォール",
+"en": "firewall",
+"short": "通信を許可・拒否する仕組み",
+"detail": "送信元・宛先IP、ポート、プロトコルで制御する。**ステートフル**型は、戻りの通信を状態管理で自動許可する。クラウドでは、セキュリティグループやネットワークACLが相当する。基本は、**必要な通信だけを許可（デフォルト拒否）**。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "CDN",
+"en": "Content Delivery Network",
+"short": "利用者の近くから配信する仕組み",
+"detail": "世界各地のエッジサーバーにコンテンツをキャッシュして、**遅延と負荷を減らす**。静的ファイルが中心だが、DDoS防御やWAFを兼ねるものも多い（CloudFront、Cloudflare、Akamaiなど）。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "レイテンシ / スループット / 帯域",
+"en": "latency / throughput / bandwidth",
+"short": "遅延／実効の通信量／理論上の最大量",
+"detail": "**レイテンシ**は、要求から応答までの時間（ms）。**帯域**は回線の最大容量（bps）。**スループット**は実際に出ている通信量。帯域が広くても、レイテンシが大きいと、体感は遅い。パケットロスや**ジッタ**（遅延のばらつき）も品質に影響する。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "MTU / MSS",
+"en": "Maximum Transmission Unit / Maximum Segment Size",
+"short": "1回に送れる最大サイズ",
+"detail": "Ethernetで通常**MTU＝1500バイト**。経路上のMTUが小さいと**パケットの分割**や欠落が起き、「小さい通信は通るが、大きい通信だけ失敗する」という症状になる。VPNやトンネルでは特に注意。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "ARP / ICMP",
+"en": "Address Resolution Protocol / Internet Control Message Protocol",
+"short": "IPからMACを引く／疎通確認とエラー通知",
+"detail": "ARPは、同一LAN内で「このIPのMACは？」と問い合わせる。ICMPは、**pingやtraceroute**で使われ、到達不能などのエラーも通知する。pingが通らなくても、ファイアウォールがICMPを遮断しているだけのことがある。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "ネットワーク診断コマンド",
+"en": "ping / traceroute / nslookup / dig / curl / ss / tcpdump",
+"short": "トラブルシュートの基本道具",
+"detail": "**ping**（疎通）、**traceroute**（経路）、**nslookup／dig**（DNS）、**curl**（HTTPの確認）、**ss／netstat**（待受・接続状態）、**tcpdump／Wireshark**（パケットの採取と解析）。障害の切り分けは、**下位の層から順に確認**するのが基本。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "QoS",
+"en": "Quality of Service",
+"short": "通信の優先制御",
+"detail": "音声・ビデオ会議のように遅延に弱い通信を、優先して流す。帯域の予約、優先度付き（DSCP）、帯域制限（シェーピング）などで実現する。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "network",
+"catName": "ネットワーク",
+"term": "IPv6",
+"en": "Internet Protocol version 6",
+"short": "128ビットのIPアドレス",
+"detail": "アドレスが事実上枯渇しない。表記は 2001:db8::1 のように16進数でコロン区切り。NATを前提にしない設計だが、**ファイアウォールなどセキュリティの設計**はIPv4同様に必要。",
+"url": "/se-glossary/network.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "HTTPメソッド",
+"en": "GET / POST / PUT / PATCH / DELETE",
+"short": "リクエストの種類",
+"detail": "**GET**（取得）、**POST**（作成・処理）、**PUT**（全体の置換）、**PATCH**（部分更新）、**DELETE**（削除）。GET・PUT・DELETEは**冪等**（何回送っても結果が同じ）で、POSTは冪等とは限らない。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "冪等性",
+"en": "idempotency",
+"short": "同じ操作を何回行っても結果が同じ",
+"detail": "通信の失敗でリトライしても、二重に処理されないための性質。POSTで注文を作るAPIでは、**冪等キー**（Idempotency-Key）を使って重複登録を防ぐ。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "HTTPステータスコード",
+"en": "status code",
+"short": "応答の結果を表す3桁の数字",
+"detail": "**2xx**成功（200 OK、201 Created、204 No Content）／**3xx**リダイレクト（301恒久、302一時、304 Not Modified）／**4xx**クライアント側の問題（400不正な要求、401未認証、403権限なし、404未発見、409競合、429リクエスト過多）／**5xx**サーバー側の問題（500、502、503、504）。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "HTTPヘッダー",
+"en": "HTTP header",
+"short": "リクエスト・レスポンスの付帯情報",
+"detail": "**Content-Type**（データ形式）、**Authorization**（認証情報）、**Cache-Control**（キャッシュの指示）、**User-Agent**、**Cookie / Set-Cookie**、**Location**（リダイレクト先）など。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "REST / RESTful API",
+"en": "Representational State Transfer",
+"short": "リソースをURLで表し、HTTPメソッドで操作する設計",
+"detail": "例：`GET /users/123`、`POST /users`。**ステートレス**（サーバーがクライアントの状態を持たない）が原則。成熟度や設計の細かさは、チームごとの流儀に違いがある。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "OpenAPI / Swagger",
+"en": "OpenAPI Specification",
+"short": "REST APIの仕様を記述する標準形式",
+"detail": "YAMLやJSONでエンドポイント・パラメーター・レスポンスを定義し、**ドキュメントの自動生成**や、クライアント・サーバーのコード生成、モックサーバーに使える。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "JSON / XML / YAML",
+"en": "data formats",
+"short": "データのやり取りに使うテキスト形式",
+"detail": "**JSON**：軽量でWeb APIの標準。**XML**：タグ形式で、企業システムや設定に残る。**YAML**：インデントで構造を表し、設定ファイル（Kubernetes、CI）で多用。YAMLは**インデントの誤り**や型の暗黙変換（noがfalseになる等）に注意。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "GraphQL / gRPC / WebSocket",
+"en": "API・通信方式",
+"short": "REST以外の通信方式",
+"detail": "**GraphQL**：必要なフィールドだけをクライアントが指定して取得する。**gRPC**：Protocol Buffersを使う高速なRPC（サービス間通信）。**WebSocket**：サーバーとクライアントの双方向の常時接続（チャット、リアルタイム更新）。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "セッションとCookie",
+"en": "session / cookie",
+"short": "ログイン状態の保持",
+"detail": "サーバー側が状態を持つ**セッション**と、ブラウザが送る**Cookie**（セッションIDなど）の組み合わせが基本。詳しくは[Cookieとキャッシュの違い](../terms/cookie_cache.html)を参照。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "認証と認可",
+"en": "authentication / authorization",
+"short": "「誰か」の確認と、「何ができるか」の判定",
+"detail": "**認証**（AuthN）はユーザーが本人であることの確認、**認可**（AuthZ）はそのユーザーに操作の権限があるかの判定。両者の混同は、設計ミスや脆弱性の原因になる。401は未認証、403は認可の拒否。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "OAuth 2.0 / OpenID Connect",
+"en": "OAuth 2.0 / OIDC",
+"short": "権限委譲の標準／認証の標準",
+"detail": "**OAuth 2.0**は、パスワードを渡さずに第三者アプリへ**アクセス権限を委譲**する仕組み（認可）。**OIDC**はその上に認証（IDトークン）を載せたもの（「Googleでログイン」など）。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "JWT",
+"en": "JSON Web Token",
+"short": "署名付きのJSONトークン",
+"detail": "ヘッダー・ペイロード・署名の3部分をBase64URLで連結する。サーバーが状態を持たずに検証できるが、**発行後の失効が難しい**。ペイロードは暗号化されていない（誰でも読める）ので、**機密情報を入れない**。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "SSO / SAML",
+"en": "Single Sign-On / Security Assertion Markup Language",
+"short": "1回のログインで複数のサービスを使う",
+"detail": "企業のID基盤（Entra ID、Okta など）にログインして、各SaaSに入れる。SAMLはXMLベースの、OIDCはJSONベースの代表的な方式。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "CORS / 同一オリジンポリシー",
+"en": "Cross-Origin Resource Sharing",
+"short": "ブラウザが他のオリジンへの通信を制限する仕組み",
+"detail": "**オリジン**は「スキーム＋ホスト＋ポート」の組。別オリジンのAPIをブラウザのJavaScriptから呼ぶには、サーバーが `Access-Control-Allow-Origin` などで許可する必要がある。CORSは**ブラウザ側の制限**で、curlなどには効かない。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "TLS / SSL証明書",
+"en": "Transport Layer Security",
+"short": "通信の暗号化とサーバーの身元確認",
+"detail": "HTTPSの土台。サーバー証明書は、**認証局（CA）**が署名し、ブラウザが信頼する。**中間証明書**の設定漏れは、「一部の端末だけエラーになる」原因になる。有効期限切れは典型的な障害。SSLは旧称で、現在はTLS 1.2/1.3が主流。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "HSTS",
+"en": "HTTP Strict Transport Security",
+"short": "常にHTTPSでアクセスさせる指示",
+"detail": "`Strict-Transport-Security` ヘッダーで、一定期間はHTTP接続を拒否させる。**中間者攻撃（ダウングレード攻撃）**への対策。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "HTTP/2・HTTP/3",
+"en": "",
+"short": "HTTPの高速化版",
+"detail": "**HTTP/2**は、1接続で多重化（複数のやり取りを並行）、ヘッダー圧縮。**HTTP/3**は、TCPではなくUDPベースの**QUIC**を使い、接続の確立が速く、パケットロスに強い。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "SPA / SSR / CSR / SSG",
+"en": "rendering methods",
+"short": "画面の生成場所の違い",
+"detail": "**SPA**：1ページ内でJavaScriptが画面を切り替える。**CSR**：ブラウザで描画、**SSR**：サーバーで描画してHTMLを返す（初回表示とSEOに有利）、**SSG**：ビルド時にHTMLを生成する。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "Webhook / ポーリング",
+"en": "",
+"short": "イベントの通知方式",
+"detail": "**ポーリング**は、クライアントが定期的に問い合わせる。**Webhook**は、イベント発生時にサーバーが指定のURLへ通知する。受け側は、**署名の検証**と**重複・順序入れ替わりへの対応**が必要。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "レート制限",
+"en": "rate limiting",
+"short": "一定時間あたりのリクエスト数を制限",
+"detail": "過負荷や悪用を防ぐ。超えると**429 Too Many Requests**を返し、`Retry-After`で待ち時間を伝えることが多い。クライアント側は、**指数バックオフ**でリトライするのが定石。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "web",
+"catName": "Web・HTTP・API",
+"term": "ページネーション",
+"en": "pagination",
+"short": "大量のデータを分割して返す",
+"detail": "**オフセット方式**（`?page=2`）は単純だが、大きいオフセットで遅くなる。**カーソル方式**（前回の最後の位置を指定）は、データの追加・削除に強く、大規模データ向き。",
+"url": "/se-glossary/web.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "プロセスとスレッド",
+"en": "process / thread",
+"short": "プログラムの実行単位",
+"detail": "**プロセス**は独立したメモリ空間を持つ実行単位。**スレッド**は、同一プロセス内でメモリを共有する軽い実行単位。スレッドは、共有によりデータ競合が起き、排他制御が必要になる。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "カーネル / システムコール",
+"en": "kernel / system call",
+"short": "OSの中核と、その呼び出し口",
+"detail": "アプリは、ファイル操作・通信・メモリ確保などを、**システムコール**でカーネルに依頼する。ユーザー空間とカーネル空間は分離されている。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "仮想メモリ / スワップ",
+"en": "virtual memory / swap",
+"short": "メモリをディスクで補う仕組み",
+"detail": "各プロセスに仮想アドレス空間を与え、物理メモリが足りないと、ディスク（スワップ領域）へ追い出す。スワップが多発すると、**極端に遅くなる**（スラッシング）。**OOM Killer**は、メモリ枯渇時にプロセスを強制終了する。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "ファイルディスクリプタ",
+"en": "file descriptor",
+"short": "開いているファイルや接続の番号",
+"detail": "Unix系では、ファイル、ソケット、パイプを同じ番号（FD）で扱う。**上限（ulimit -n）**に達すると「Too many open files」エラーになる。接続のクローズ漏れ（リーク）が原因のことが多い。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "シグナル",
+"en": "signal",
+"short": "プロセスへの通知",
+"detail": "**SIGTERM**（終了の依頼、後処理が可能）、**SIGKILL**（強制終了、防げない）、**SIGHUP**（設定再読み込みに使うことも）、**SIGINT**（Ctrl+C）。まずSIGTERMを送り、だめならSIGKILLを送るのが基本。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "ゾンビプロセス",
+"en": "zombie process",
+"short": "終了したが、親が回収していないプロセス",
+"detail": "終了状態の情報だけがプロセステーブルに残る。数が増えると、プロセス数の上限に達する。親プロセスが `wait` で回収するか、親を終了させて解消する。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "パーミッション",
+"en": "file permission",
+"short": "ファイルの権限",
+"detail": "`rwxr-xr-x` のように、所有者・グループ・その他に、読み（r=4）・書き（w=2）・実行（x=1）を設定する。`chmod 755`は、所有者rwx、他はr-x。`chown`で所有者を変える。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "sudo / root",
+"en": "superuser",
+"short": "管理者権限",
+"detail": "rootはすべての操作ができる。普段は一般ユーザーで作業し、必要なときだけ**sudo**で昇格する（最小権限の原則）。rootでの直接ログインは、禁止するのが一般的。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "パイプ / リダイレクト",
+"en": "pipe / redirect",
+"short": "コマンドの入出力をつなぐ",
+"detail": "`cmd1 | cmd2`（出力を次の入力へ）、`> file`（上書き）、`>> file`（追記）、`2>&1`（標準エラーを標準出力に）。**grep、sort、uniq、awk、sed**と組み合わせて、ログ解析をする。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "cron / systemd",
+"en": "",
+"short": "定期実行とサービス管理",
+"detail": "**cron**は、`分 時 日 月 曜日`の書式で定期ジョブを実行する。cronの実行環境は、環境変数（PATHなど）が最小限なので、**フルパス指定**が必要。**systemd**は、サービスの起動・停止・自動起動・依存関係を管理する（`systemctl start/stop/status/enable`）。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "ログ",
+"en": "syslog / journald / logrotate",
+"short": "動作の記録",
+"detail": "アプリや OS のログは、`/var/log/` や journald（`journalctl`）で見る。**ログローテーション**（logrotate）を設定しないと、ディスクが満杯になる。レベル（DEBUG/INFO/WARN/ERROR）で出力を調整する。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "SSHと公開鍵認証",
+"en": "Secure Shell",
+"short": "安全なリモート接続",
+"detail": "パスワードの代わりに、**秘密鍵**（手元で保管）と**公開鍵**（サーバーの `~/.ssh/authorized_keys` に登録）で認証する。秘密鍵は**パスフレーズで保護**し、漏えいさせない。**ポート転送（トンネル）**にも使える。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "ロードアベレージ",
+"en": "load average",
+"short": "実行待ちのプロセスの平均数",
+"detail": "`uptime`の3つの数字（1分・5分・15分）。**CPUコア数を超えると、待ちが発生**している目安。CPU待ちだけでなく、I/O待ちも含むことがある（Linux）。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "ファイルシステムとinode",
+"en": "ext4 / xfs / inode",
+"short": "ディスク上のファイル管理方式",
+"detail": "ファイルの属性は**inode**に保存される。**inodeが枯渇**すると、容量が余っていても、新しいファイルを作れない（`df -i`で確認）。小さいファイルが大量にある環境で起こる。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "RAID",
+"en": "Redundant Array of Independent Disks",
+"short": "複数ディスクを束ねる方式",
+"detail": "**RAID0**（高速・冗長性なし）、**RAID1**（ミラーリング）、**RAID5**（パリティ・1台故障まで耐える）、**RAID6**（2台まで）、**RAID10**（ミラー＋ストライプ）。**RAIDはバックアップの代わりにならない**（誤削除やランサムウェアは防げない）。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "LVM",
+"en": "Logical Volume Manager",
+"short": "ディスク容量を柔軟に管理する",
+"detail": "物理ディスクをまとめて、論理ボリュームとして切り出す。容量の**拡張・縮小**や、**スナップショット**が可能。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "NFS / SMB",
+"en": "Network File System / Server Message Block",
+"short": "ネットワーク経由のファイル共有",
+"detail": "NFSはLinux/Unix系、SMB（CIFS）はWindowsで一般的。共有の性能、ロック、権限の扱いで、障害が起きやすい。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "環境変数 / シェル",
+"en": "environment variable / bash",
+"short": "プロセスの設定とコマンドの実行環境",
+"detail": "`PATH`、`HOME`、`LANG`など。アプリの設定（DB接続先など）を環境変数で渡すのは、**12-factor app**の考え方。**シェルスクリプト**は`set -euo pipefail`でエラーを検知しやすくする。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "正規表現",
+"en": "regular expression",
+"short": "文字列のパターンを記述する",
+"detail": "`.`（任意の1文字）、`*`（0回以上）、`+`（1回以上）、`^`、`$`、`[a-z]`、`\\d`など。**貪欲マッチ**と**最短マッチ**の違いや、**ReDoS**（複雑な正規表現による負荷攻撃）に注意。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "デッドロック",
+"en": "deadlock",
+"short": "互いに相手の資源を待ち続けて止まる",
+"detail": "AがXを持ってYを待ち、BがYを持ってXを待つ状態。ロックを取る**順序を統一**する、タイムアウトを設ける、などで防ぐ。DBでも発生する。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "os-server",
+"catName": "OS・サーバー・Linux",
+"term": "排他制御（mutex / セマフォ）",
+"en": "mutex / semaphore",
+"short": "共有資源への同時アクセスを制御",
+"detail": "**mutex**は同時に1つだけが入れる。**セマフォ**は同時にN個まで。ロックの範囲を広げすぎると遅くなり、狭すぎるとデータ競合が起きる。",
+"url": "/se-glossary/os-server.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "RDB / NoSQL",
+"en": "Relational Database / Not only SQL",
+"short": "表形式のDBと、それ以外のDB",
+"detail": "**RDB**（MySQL、PostgreSQL、Oracleなど）は、表と関係（JOIN）、SQL、トランザクションに強い。**NoSQL**は、KVS（Redis）、ドキュメント（MongoDB）、カラム指向（Cassandra）、グラフ（Neo4j）など。スケールや柔軟なスキーマに強い一方、トランザクションや結合には制約があることが多い。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "SQLの分類",
+"en": "DDL / DML / DCL / TCL",
+"short": "SQL文の種類",
+"detail": "**DDL**（CREATE、ALTER、DROP：構造の定義）、**DML**（SELECT、INSERT、UPDATE、DELETE：データ操作）、**DCL**（GRANT、REVOKE：権限）、**TCL**（COMMIT、ROLLBACK：トランザクション制御）。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "主キー / 外部キー",
+"en": "primary key / foreign key",
+"short": "行の識別と、表どうしの関連",
+"detail": "**主キー**は行を一意に識別する（NULL不可、重複不可）。**外部キー**は他の表の主キーを参照し、**参照整合性**（存在しない親を指さない）を保つ。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "正規化",
+"en": "normalization",
+"short": "データの重複をなくす表設計",
+"detail": "**第1正規形**（繰り返し項目の排除）→**第2正規形**（部分関数従属の排除）→**第3正規形**（推移的関数従属の排除）。更新時の不整合を防ぐ。性能のために、あえて崩す（**非正規化**）こともある。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "インデックス",
+"en": "index",
+"short": "検索を速くする索引",
+"detail": "多くは**B-tree**。検索・結合・並べ替えに効く一方、**更新時のコストと容量**が増える。複合インデックスは、**先頭の列から順に**使われる（左端一致）。関数をかけた列や、前方が不定の`LIKE '%abc'`では効かない。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "実行計画",
+"en": "execution plan / EXPLAIN",
+"short": "SQLの実行手順",
+"detail": "DBがどのインデックスを使い、どの順序で結合するかを表示する（`EXPLAIN`）。**フルスキャン**（全件走査）になっていないか、見積もり行数が大きく外れていないかを確認する。遅いSQLの調査の出発点。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "JOIN",
+"en": "INNER / LEFT / RIGHT / FULL JOIN",
+"short": "表を結合する",
+"detail": "**INNER JOIN**は、両方に存在する行。**LEFT JOIN**は、左の表をすべて残し、右がなければNULL。結合条件を書き忘れると**直積（CROSS JOIN）**になり、行数が爆発する。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "トランザクション / ACID",
+"en": "transaction / ACID",
+"short": "一連の処理をまとめて扱う",
+"detail": "**原子性（Atomicity）**：全部成功か全部取り消し。**一貫性（Consistency）**：制約を守る。**独立性（Isolation）**：同時実行が互いに影響しない。**永続性（Durability）**：コミット後は失われない。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "分離レベル",
+"en": "isolation level",
+"short": "同時実行の独立性の度合い",
+"detail": "**READ UNCOMMITTED**（ダーティリード可）→**READ COMMITTED**→**REPEATABLE READ**→**SERIALIZABLE**（最も厳密、遅い）。ノンリピータブルリード、ファントムリードなどの**異常**を、どこまで許すかの違い。既定値はDBによって異なる。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "ロック / デッドロック",
+"en": "lock / deadlock",
+"short": "更新の競合を制御する",
+"detail": "**共有ロック**（読み）と**排他ロック**（書き）。複数トランザクションが互いのロックを待ち合うと**デッドロック**になり、DBがどちらかを強制ロールバックする。**更新順序を統一**し、トランザクションを短くして防ぐ。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "悲観ロック / 楽観ロック",
+"en": "pessimistic / optimistic lock",
+"short": "競合への備え方",
+"detail": "**悲観ロック**は、先にロックしてから更新する（`SELECT ... FOR UPDATE`）。**楽観ロック**は、バージョン番号などで、更新時に競合を検出して失敗させる。競合が少なければ楽観ロックが有利。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "MVCC",
+"en": "Multi-Version Concurrency Control",
+"short": "複数世代のデータで読み書きを両立",
+"detail": "読み取りは古い版、書き込みは新しい版を使い、**読みが書きをブロックしない**。PostgreSQL、MySQL（InnoDB）などが採用している。古い版の掃除（VACUUMなど）が運用上の課題になる。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "N+1問題",
+"en": "N+1 problem",
+"short": "1回のはずが、N+1回のSQLを発行してしまう",
+"detail": "一覧を取得（1回）し、各行の関連データを個別に取得（N回）するコード。**ORMで起きやすい**。JOINや`IN`でのまとめ取得（Eager Loading）で解消する。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "コネクションプール",
+"en": "connection pool",
+"short": "DB接続を使い回す",
+"detail": "接続の確立は重い。あらかじめ接続を持っておき、貸し借りする。**プールサイズ**が小さいと待ちが発生し、大きすぎるとDBの接続上限を超える。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "レプリケーション",
+"en": "replication",
+"short": "データを別のDBへ複製する",
+"detail": "**プライマリ（マスター）**が書き込み、**レプリカ（スレーブ）**が読み取りを担う。読み取りの分散と、障害時の切り替え（フェイルオーバー）に使う。**レプリケーション遅延**により、書いた直後に読むと古い値が返ることがある。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "シャーディング / パーティション",
+"en": "sharding / partitioning",
+"short": "データを分割して持つ",
+"detail": "**パーティション**は、1つのDB内で表を分割する（日付ごとなど）。**シャーディング**は、複数のDBサーバーにデータを分散する。分散により、**JOINやトランザクションが難しくなる**。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "バックアップとPITR",
+"en": "backup / Point In Time Recovery",
+"short": "データの保全と復元",
+"detail": "**フルバックアップ**、**差分／増分**。**PITR**は、バックアップ＋ログ（WAL、バイナリログ）で、任意の時点に戻す。**「リストアできること」を定期的に検証**しないと、バックアップは意味がない。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "CAP定理 / 結果整合性",
+"en": "CAP theorem / eventual consistency",
+"short": "分散DBのトレードオフ",
+"detail": "分散システムでは、**一貫性（C）、可用性（A）、分断耐性（P）**のうち、ネットワーク分断時に、CとAを両立できない。**結果整合性**は、「しばらくすると全ノードが同じ値になる」という緩い保証。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "ORM",
+"en": "Object-Relational Mapping",
+"short": "オブジェクトとテーブルの対応付け",
+"detail": "Hibernate、JPA、SQLAlchemy、ActiveRecordなど。SQLを書かずに操作できるが、**発行されるSQLを確認**しないと、N+1や非効率なクエリになる。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "スロークエリ",
+"en": "slow query",
+"short": "実行に時間のかかるSQL",
+"detail": "**スロークエリログ**で一定時間以上かかったSQLを記録する。インデックス不足、全件走査、結合の順序、取得件数の過多などが原因。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "NULL",
+"en": "NULL",
+"short": "値がないことを表す",
+"detail": "**`= NULL`では比較できず、`IS NULL`を使う**。NULLを含む計算結果はNULLになり、`NOT IN`にNULLが含まれると意図しない結果になる。**3値論理**（真・偽・不明）に注意。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "マイグレーション",
+"en": "migration",
+"short": "DBのスキーマ変更を管理する",
+"detail": "変更をスクリプト（バージョン付き）で管理し、環境間で同期する（Flyway、Liquibaseなど）。**大きいテーブルのALTER**は、ロックでサービスが止まる恐れがあり、手順を工夫する。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "Redis（KVS）",
+"en": "Redis / key-value store",
+"short": "高速なメモリ上のKVS",
+"detail": "キャッシュ、セッション、ランキング、キュー、分散ロックなど。データはメモリ上にあり高速だが、**永続化の設定**と**メモリ上限と追い出し（eviction）**の設計が必要。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "database",
+"catName": "データベース",
+"term": "データウェアハウス / ETL",
+"en": "DWH / ETL",
+"short": "分析用のデータ基盤と加工処理",
+"detail": "**DWH**は、業務データを集めて分析する（BigQuery、Redshift、Snowflake）。**ETL**は抽出→変換→格納、**ELT**は先に格納してから変換する。",
+"url": "/se-glossary/database.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "CIA（情報セキュリティの3要素）",
+"en": "Confidentiality / Integrity / Availability",
+"short": "守るべき3つの性質",
+"detail": "**機密性**（許可された人だけが見られる）、**完全性**（改ざんされない）、**可用性**（必要なときに使える）。ほかに、真正性、責任追跡性、信頼性などを加える場合もある。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "脆弱性 / CVE / CVSS",
+"en": "vulnerability / Common Vulnerabilities and Exposures",
+"short": "弱点の識別と評価",
+"detail": "**CVE**は脆弱性に付く識別番号（CVE-2024-xxxx）。**CVSS**は深刻度のスコア（0〜10）。スコアだけでなく、**自社の環境で悪用されうるか**で優先度を決める。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "ゼロデイ",
+"en": "zero-day",
+"short": "対策が出る前に悪用される脆弱性",
+"detail": "修正パッチが存在しない状態での攻撃。**WAFやIPS、権限の絞り込み、監視**などの多層防御で被害を減らす。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "SQLインジェクション",
+"en": "SQL injection",
+"short": "入力でSQLを書き換える攻撃",
+"detail": "入力値をSQL文字列に直接連結すると、`' OR '1'='1`のような入力で意図しないSQLが実行される。**プリペアドステートメント（バインド変数）**を使うのが基本の対策。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "XSS",
+"en": "Cross-Site Scripting",
+"short": "ページに悪意あるスクリプトを埋め込む",
+"detail": "入力値をそのまま画面に出力すると、閲覧者のブラウザで実行される。対策：**出力時のエスケープ**、`Content-Security-Policy`、Cookieの`HttpOnly`。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "CSRF",
+"en": "Cross-Site Request Forgery",
+"short": "ログイン中の利用者に、意図しない操作をさせる",
+"detail": "悪意あるサイトから、ログイン済みのサイトへリクエストを送らせる。対策：**CSRFトークン**、Cookieの**SameSite**属性。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "SSRF",
+"en": "Server-Side Request Forgery",
+"short": "サーバーに、内部へのリクエストを送らせる",
+"detail": "外部から与えたURLをサーバーが取得する機能で、**内部ネットワークやクラウドのメタデータ（169.254.169.254）**にアクセスさせる。URLの許可リスト、内部アドレスの拒否で対策する。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "OSコマンドインジェクション / パストラバーサル",
+"en": "command injection / path traversal",
+"short": "外部入力でコマンドやパスを操作",
+"detail": "シェル経由のコマンドに入力を連結すると、任意のコマンドが実行される。`../`でディレクトリを遡る攻撃もある。**シェルを使わないAPI**を使い、パスを正規化・検証する。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "DoS / DDoS",
+"en": "(Distributed) Denial of Service",
+"short": "サービスを使えなくする攻撃",
+"detail": "大量のリクエストでリソースを枯渇させる。**DDoS**は多数の端末から行う。対策：CDN・WAF・DDoS対策サービス、レート制限、スケールアウト。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "ブルートフォース / パスワードスプレー / クレデンシャルスタッフィング",
+"en": "",
+"short": "認証への総当たり攻撃",
+"detail": "**ブルートフォース**：1つのIDに多数のパスワードを試す。**パスワードスプレー**：多数のIDに少数の一般的なパスワードを試す。**クレデンシャルスタッフィング**：流出したID/パスワードの使い回しを試す。対策：多要素認証、ロック・遅延、漏えいパスワードの拒否。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "多要素認証",
+"en": "MFA / 2FA",
+"short": "複数の要素を組み合わせる認証",
+"detail": "知識（パスワード）、所持（スマホ・セキュリティキー）、生体（指紋）のうち2つ以上。**FIDO2/パスキー**は、フィッシングに強い。SMSの認証コードは、SIMスワップ等のリスクがある。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "ハッシュ / ソルト / ストレッチング",
+"en": "hash / salt",
+"short": "パスワードの安全な保存",
+"detail": "パスワードは平文で保存せず、**ソルト付きで、遅いハッシュ関数**（bcrypt、scrypt、Argon2）で保存する。MD5やSHA-1の単純なハッシュは、不十分。**ハッシュは暗号化と違い、元に戻せない**。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "共通鍵暗号 / 公開鍵暗号",
+"en": "symmetric / asymmetric encryption",
+"short": "暗号の2方式",
+"detail": "**共通鍵**（AES）は、同じ鍵で暗号化・復号する（高速）。**公開鍵**（RSA、楕円曲線）は、鍵のペアを使う（鍵配送が楽、遅い）。TLSでは、公開鍵で鍵を交換して、共通鍵で通信を暗号化する。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "電子署名 / PKI",
+"en": "digital signature / Public Key Infrastructure",
+"short": "改ざんと本人性の検証",
+"detail": "秘密鍵で署名し、公開鍵で検証する。**PKI**は、認証局（CA）が公開鍵の持ち主を保証する仕組み（サーバー証明書、コード署名）。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "最小権限の原則",
+"en": "principle of least privilege",
+"short": "必要最小限の権限だけを与える",
+"detail": "ユーザー、アプリ、IAMロールのすべてに適用する。侵害されたときの影響範囲（**ブラスト半径**）を小さくする。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "ゼロトラスト",
+"en": "zero trust",
+"short": "「社内だから安全」と考えない",
+"detail": "ネットワークの内外を問わず、**常に認証・認可・検証**する。ID、端末の状態、アクセスのコンテキストで判断する。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "WAF / IDS / IPS",
+"en": "Web Application Firewall / Intrusion Detection (Prevention) System",
+"short": "攻撃の検知・防御",
+"detail": "**WAF**：Webアプリへの攻撃（SQLi、XSS）をHTTPレベルで遮断。**IDS**：不正な通信を検知して通知。**IPS**：検知して自動遮断。誤検知の調整（チューニング）が運用の鍵。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "SIEM / SOC",
+"en": "Security Information and Event Management / Security Operation Center",
+"short": "ログを集めて脅威を検知する",
+"detail": "各種ログを集約・相関分析する基盤が**SIEM**、24時間監視する組織が**SOC**。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "OWASP Top 10",
+"en": "",
+"short": "Webアプリの代表的な脆弱性リスト",
+"detail": "OWASPが公開する、重要なリスクの一覧（アクセス制御の不備、暗号化の失敗、インジェクション、安全でない設計、設定ミスなど）。**脆弱性診断やコードレビューの観点**として使う。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "サプライチェーン攻撃 / SBOM",
+"en": "supply chain attack / Software Bill of Materials",
+"short": "部品（依存ライブラリ）経由の攻撃",
+"detail": "悪意のあるパッケージや、乗っ取られたライブラリが混入する。**SBOM**は、ソフトウェアの構成部品の一覧で、脆弱性が出たときの影響調査に使う。依存関係のバージョン固定と、定期的な更新が必要。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "ペネトレーションテスト / 脆弱性診断",
+"en": "penetration test / vulnerability assessment",
+"short": "実際に攻撃を試して弱点を探す",
+"detail": "**脆弱性診断**は、網羅的に脆弱性を探す。**ペネトレーションテスト**は、侵入して到達できる範囲を示す。事前に**許可を得て**実施する。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "暗号化（保存時・通信時）",
+"en": "at rest / in transit",
+"short": "データの守り方",
+"detail": "**通信時**はTLS、**保存時**はディスク・DB・ストレージの暗号化。**鍵の管理（KMS）**と、アクセス権限の分離が重要。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "インシデントレスポンス",
+"en": "incident response",
+"short": "事故への対応",
+"detail": "検知→初動（封じ込め）→調査→復旧→再発防止、の流れ。**連絡体制、手順、ログの保全**をあらかじめ決めておく。**CSIRT**は、そのための組織。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "security",
+"catName": "セキュリティ",
+"term": "ISMS / ISO 27001",
+"en": "Information Security Management System",
+"short": "情報セキュリティの管理体制の認証",
+"detail": "組織としてリスクを管理する仕組み。日本では**プライバシーマーク**（個人情報の取り扱い）もある。",
+"url": "/se-glossary/security.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "IaaS / PaaS / SaaS",
+"en": "",
+"short": "クラウドの提供形態",
+"detail": "**IaaS**：仮想サーバーやネットワークを借りる（EC2など）。**PaaS**：実行環境まで提供される（App Engineなど）。**SaaS**：アプリそのものを利用する（Microsoft 365など）。**責任共有モデル**により、利用者が責任を負う範囲が変わる。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "リージョン / アベイラビリティゾーン",
+"en": "region / availability zone",
+"short": "クラウドの地理的な単位",
+"detail": "**リージョン**は地域（東京など）、**AZ**はリージョン内の独立したデータセンター群。**複数のAZに分散**して、データセンター障害に備える。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "VPC / サブネット / セキュリティグループ",
+"en": "Virtual Private Cloud",
+"short": "クラウド上の仮想ネットワーク",
+"detail": "VPCの中を、**パブリックサブネット**（インターネットに出られる）と**プライベートサブネット**に分ける。**セキュリティグループ**は、インスタンス単位の仮想ファイアウォールで、デフォルトは受信拒否。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "スケールアップ / スケールアウト",
+"en": "scale up / scale out",
+"short": "性能の増やし方",
+"detail": "**スケールアップ**は、1台を大きくする（上限あり）。**スケールアウト**は、台数を増やす（ロードバランサーが前提）。**オートスケーリング**は、負荷に応じて自動で増減する。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "仮想化 / ハイパーバイザー",
+"en": "virtualization / hypervisor",
+"short": "1台の物理機を複数のサーバーに見せる",
+"detail": "VMware、KVM、Hyper-Vなど。**VM**は、OSごと仮想化するため、起動が遅くリソースを多く使う。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "コンテナ / Docker",
+"en": "container",
+"short": "アプリと依存物をまとめて動かす",
+"detail": "**Docker**は、OSのカーネルを共有して、プロセスを隔離する。**イメージ**（実行に必要なファイルの束）から**コンテナ**を起動する。VMより軽く、起動が速い。**Dockerfile**でイメージの作り方を定義する。「手元では動くが本番で動かない」を減らせる。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "Docker のレイヤ / レジストリ",
+"en": "image layer / registry",
+"short": "イメージの構造と保管場所",
+"detail": "Dockerfileの各命令が**レイヤ**になり、キャッシュされる。変更の少ない命令を先に書くと、ビルドが速くなる。**レジストリ**（Docker Hub、ECR）でイメージを保管・配布する。**latestタグ**の固定を避け、バージョンを明示する。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "Kubernetes",
+"en": "k8s",
+"short": "コンテナの運用基盤",
+"detail": "**Pod**（コンテナの最小単位）、**Deployment**（Podの台数・更新を管理）、**Service**（Podへの安定した接続先）、**Ingress**（外部からのHTTPの入口）、**Namespace**（環境の分割）、**ConfigMap / Secret**（設定と機密）。宣言した状態に、自動で収束させる。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "IaC",
+"en": "Infrastructure as Code",
+"short": "インフラをコードで管理する",
+"detail": "**Terraform**（宣言的・マルチクラウド）、**CloudFormation**、**Ansible**（構成管理）。手作業の設定ミスや環境差異を減らし、**レビューと履歴管理**ができる。**ドリフト**（手作業による差異）に注意。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "サーバーレス / FaaS",
+"en": "serverless / Function as a Service",
+"short": "サーバー管理なしで関数を動かす",
+"detail": "AWS Lambdaなど。リクエスト数に応じて自動で拡張し、課金も実行時間単位。**コールドスタート**（初回の起動遅延）、実行時間の上限、ステートレス設計が必要。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "オブジェクトストレージ",
+"en": "object storage",
+"short": "大量のファイルを保存する",
+"detail": "S3など。耐久性が高く、容量が事実上無制限。**ファイルシステムではない**ので、部分更新や頻繁な小さい書き込みには向かない。**公開設定のミス**による情報漏えい事故が多い。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "可用性 / SLA",
+"en": "availability / Service Level Agreement",
+"short": "止まらない度合い",
+"detail": "稼働率：99%（年間約3.65日停止）、99.9%（約8.76時間）、99.99%（約52.6分）、99.999%（約5.26分）。複数の部品を**直列**につなぐと全体の可用性は下がり、**並列（冗長化）**にすると上がる。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "冗長化 / フェイルオーバー",
+"en": "redundancy / failover",
+"short": "故障に備えて余分に持つ",
+"detail": "**Active-Standby**（待機系を持つ）、**Active-Active**（複数が同時稼働）。故障時に自動で切り替えるのが**フェイルオーバー**。切り替え時間とデータの欠落を、事前に設計する。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "RPO / RTO",
+"en": "Recovery Point / Time Objective",
+"short": "障害復旧の目標",
+"detail": "**RPO**：データをどの時点まで戻せればよいか（許容できるデータ損失の時間）。**RTO**：何時間以内に復旧するか。**DR（災害復旧）**の設計で、コストとトレードオフになる。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "監視（メトリクス・ログ・トレース）",
+"en": "observability",
+"short": "システムの状態を把握する",
+"detail": "**メトリクス**（CPU、メモリ、レイテンシ、エラー率）、**ログ**（出来事の記録）、**トレース**（リクエストが通った経路）。この3つを合わせて**オブザーバビリティ**と呼ぶ。アラートは、**意味のあるものだけ**に絞る。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "SLI / SLO / SLA / エラーバジェット",
+"en": "",
+"short": "信頼性の指標と目標",
+"detail": "**SLI**：測る指標（成功率、レイテンシ）。**SLO**：内部の目標（99.9%など）。**SLA**：顧客との契約。**エラーバジェット**：SLOから許される失敗の量で、使い切ったら新機能より安定化を優先する。**SRE**の考え方。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "キャパシティプランニング",
+"en": "capacity planning",
+"short": "必要な資源量の見積り",
+"detail": "トラフィックの増加予測に基づき、サーバー台数、DB、帯域を計画する。**負荷テスト**の結果とピーク時の倍率を使う。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "マネージドサービス",
+"en": "managed service",
+"short": "運用をクラウド事業者に任せる",
+"detail": "RDS、マネージドKubernetesなど。パッチ適用やバックアップは任せられるが、**仕様の制約**と**ロックイン**、コストを考慮する。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "FinOps / コスト管理",
+"en": "FinOps",
+"short": "クラウド費用を最適化する",
+"detail": "タグ付けによる費用の可視化、使っていないリソースの削除、**リザーブドインスタンス／Savings Plans**による割引、適切なサイズ選定。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "cloud",
+"catName": "クラウド・インフラ・コンテナ",
+"term": "イミュータブルインフラ",
+"en": "immutable infrastructure",
+"short": "サーバーを変更せず、入れ替える",
+"detail": "稼働中のサーバーを手作業で変更せず、新しいイメージで作り直して置き換える。**構成のばらつき**を防ぎ、ロールバックが容易。",
+"url": "/se-glossary/cloud.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "オブジェクト指向",
+"en": "OOP",
+"short": "データと処理をオブジェクトにまとめる",
+"detail": "**カプセル化**（内部を隠す）、**継承**（親の性質を引き継ぐ）、**ポリモーフィズム**（同じ呼び出しで、実体ごとに違う動作）、**抽象化**。継承は強い結合を生むので、**継承より委譲（コンポジション）**が推奨されることが多い。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "SOLID原則",
+"en": "",
+"short": "設計の5原則",
+"detail": "**S**：単一責任、**O**：開放閉鎖（拡張に開き修正に閉じる）、**L**：リスコフの置換、**I**：インターフェース分離、**D**：依存性逆転。保守しやすい設計の指針。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "DRY / KISS / YAGNI",
+"en": "",
+"short": "コーディングの心得",
+"detail": "**DRY**：同じことを繰り返さない。**KISS**：単純に保つ。**YAGNI**：今必要でない機能は作らない。ただし、**早すぎる共通化**は、かえって保守を難しくする。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "デザインパターン",
+"en": "design pattern",
+"short": "よくある設計の型",
+"detail": "**Singleton**（インスタンスを1つに）、**Factory**（生成の切り出し）、**Strategy**（アルゴリズムの差し替え）、**Observer**（変更の通知）、**Adapter**（インターフェースの変換）、**Decorator**（機能の追加）。名前を共通言語として使う。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "依存性注入",
+"en": "DI / Dependency Injection",
+"short": "必要なオブジェクトを外から渡す",
+"detail": "クラスの中で`new`せず、コンストラクタなどで受け取る。**テスト時にモックへ差し替えやすく**、結合度が下がる（Spring、.NETなど）。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "MVC / レイヤードアーキテクチャ",
+"en": "",
+"short": "責務で分割する構造",
+"detail": "**MVC**：Model・View・Controller。**レイヤード**：プレゼンテーション層・アプリケーション層・ドメイン層・インフラ層。上位が下位に依存し、**逆方向に依存させない**。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "モノリス / マイクロサービス",
+"en": "monolith / microservices",
+"short": "1つにまとめるか、小さく分けるか",
+"detail": "**モノリス**は、デプロイや調査が単純。**マイクロサービス**は、独立にデプロイ・スケールできるが、**分散システムの難しさ**（通信障害、トランザクション、監視）が増える。最初から分けるのは慎重に。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "メッセージキュー / イベント駆動",
+"en": "message queue / event-driven",
+"short": "非同期の連携",
+"detail": "Kafka、RabbitMQ、SQSなど。送り手と受け手を**疎結合**にし、負荷の平準化もできる。**少なくとも1回（at-least-once）**の配信が多く、受け手側の**冪等性**が必要。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "同期 / 非同期",
+"en": "synchronous / asynchronous",
+"short": "結果を待つか、待たないか",
+"detail": "非同期は、待ち時間に別の処理ができる。**async/await**、コールバック、Promise、キュー。非同期は、**エラー処理とデバッグ**が難しくなる。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "例外処理 / ログ設計",
+"en": "exception / logging",
+"short": "異常時の扱い",
+"detail": "握りつぶさず、**原因と文脈を含めて**記録する。ログにパスワードや個人情報を出さない。**ログレベル**を使い分け、ID（リクエストID）で追跡できるようにする。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "リファクタリング / 技術的負債",
+"en": "refactoring / technical debt",
+"short": "外から見た動作を変えずに、内部を整える",
+"detail": "テストがある状態で、小さく安全に進める。**技術的負債**は、短期の都合で選んだ設計・実装のツケで、放置すると変更コストが雪だるま式に増える。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "コードレビュー",
+"en": "code review",
+"short": "他人による確認",
+"detail": "バグ、設計、可読性、セキュリティを見る。**小さい変更**ほどレビューしやすい。人格ではなくコードについて話す。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "Gitの基本",
+"en": "commit / branch / merge / rebase",
+"short": "変更履歴の管理",
+"detail": "**commit**（記録）、**branch**（枝分かれ）、**merge**（統合）、**rebase**（履歴を付け替える）、**cherry-pick**（特定のコミットだけ取り込む）。共有済みのブランチに対して、**履歴を書き換えるrebase／force pushは避ける**。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "ブランチ戦略",
+"en": "Git flow / GitHub flow / trunk-based",
+"short": "ブランチの運用ルール",
+"detail": "**Git flow**：develop・release・hotfixなど多数。**GitHub flow**：mainと短命の機能ブランチ。**trunk-based**：ほぼmainに直接、頻繁に統合（CI/CDと相性がよい）。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "コンフリクト / プルリクエスト",
+"en": "conflict / pull request",
+"short": "統合時の衝突と、レビュー依頼",
+"detail": "同じ箇所を別々に変更すると**コンフリクト**になり、手動で解決する。**プルリクエスト（マージリクエスト）**は、変更の説明・レビュー・CIの確認を行う場。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "セマンティックバージョニング",
+"en": "semantic versioning",
+"short": "バージョン番号の規則",
+"detail": "**MAJOR.MINOR.PATCH**。互換性のない変更でMAJOR、互換性のある機能追加でMINOR、バグ修正でPATCHを上げる。依存関係の更新リスクを判断できる。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "UML / ER図 / シーケンス図",
+"en": "",
+"short": "設計を図で表す",
+"detail": "**クラス図**（構造）、**シーケンス図**（時間順のやり取り）、**状態遷移図**、**ER図**（エンティティとリレーション、DB設計）。目的に合わせ、細かすぎないよう描く。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "DDD",
+"en": "Domain-Driven Design",
+"short": "業務知識を中心に設計する",
+"detail": "**ユビキタス言語**（業務と開発で共通の用語）、**境界づけられたコンテキスト**、**エンティティ／値オブジェクト／集約**。複雑な業務システムで有効だが、単純なCRUDには過剰なこともある。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "計算量 / Big-O",
+"en": "time complexity",
+"short": "処理量の増え方",
+"detail": "O(1)（一定）、O(log n)、O(n)、O(n log n)、O(n²)。データ量が増えたときの**スケーラビリティ**の目安。詳しくは[アルゴリズム](../prog/algo/)を参照。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "文字コード",
+"en": "UTF-8 / Shift_JIS",
+"short": "文字を数値で表す規則",
+"detail": "現在の標準は**UTF-8**。Windowsの古いシステムはShift_JIS（CP932）が残る。**文字化け**は、符号化と復号の食い違い。DBの文字セット（`utf8mb4`）や、ファイルのBOMにも注意。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "日時とタイムゾーン",
+"en": "UTC / JST / ISO 8601",
+"short": "日時の扱いの落とし穴",
+"detail": "内部では**UTC**で保存し、表示時にタイムゾーンへ変換するのが定石。形式は`2026-11-30T09:00:00+09:00`（ISO 8601）。**夏時間**や、月末・うるう年の計算でバグが出やすい。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "浮動小数点の誤差",
+"en": "floating point",
+"short": "小数を2進数で近似する",
+"detail": "`0.1 + 0.2`が`0.3`にならない。金額は**整数（最小単位）**か**固定小数点（BigDecimal）**で扱う。等価比較ではなく、許容誤差で比較する。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "dev",
+"catName": "ソフトウェア開発・設計",
+"term": "API設計の原則",
+"en": "API design",
+"short": "使いやすく壊れにくいAPI",
+"detail": "名前の一貫性、**後方互換性の維持**、バージョニング、エラー形式の統一、ページネーション、冪等性。**公開したAPIは、簡単に変えられない**。",
+"url": "/se-glossary/dev.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "ウォーターフォール",
+"en": "waterfall",
+"short": "工程を順に進める開発手法",
+"detail": "要件定義→設計→実装→テスト→運用。**計画しやすい**が、後工程で変更が出ると**手戻りが大きい**。要件が固まっている大規模案件や、契約形態（請負）と相性がよい。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "アジャイル",
+"en": "agile",
+"short": "短い反復で、変化に対応する",
+"detail": "小さく作って、フィードバックを得て改善する。顧客との協働と、動くソフトウェアを重視する。**要件の変更を歓迎**するが、契約・見積りの調整が課題。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "スクラム",
+"en": "Scrum",
+"short": "代表的なアジャイルの枠組み",
+"detail": "**PO**（優先順位を決める）、**スクラムマスター**（進め方を支援）、**開発チーム**。**スプリント**（1〜4週間）、**バックログ**、**デイリースクラム**、**レビュー**、**レトロスペクティブ**。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "カンバン",
+"en": "kanban",
+"short": "作業の流れを可視化する",
+"detail": "「ToDo→進行中→完了」のボードで、**WIP（進行中の数）を制限**し、滞留を見つける。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "DevOps",
+"en": "",
+"short": "開発と運用の協働",
+"detail": "自動化（CI/CD、IaC）、監視、短いリリースサイクルで、価値を素早く安全に届ける。**文化**と**ツール**の両方の話。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "CI / CD",
+"en": "Continuous Integration / Delivery (Deployment)",
+"short": "自動でビルド・テスト・デプロイ",
+"detail": "**CI**：コミットのたびに、ビルドと自動テストを行う。**継続的デリバリー**：いつでもリリースできる状態に。**継続的デプロイ**：自動で本番へ。GitHub Actions、GitLab CI、Jenkinsなど。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "デプロイ方式",
+"en": "blue-green / canary / rolling",
+"short": "安全なリリースの方法",
+"detail": "**ローリング**：台数を少しずつ入れ替える。**ブルーグリーン**：新旧の環境を並べて切り替える（すぐ戻せる）。**カナリア**：一部の利用者だけに新版を出して確認。**フィーチャーフラグ**で、機能を段階的に有効化する。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "環境（本番・ステージング・開発）",
+"en": "production / staging / development",
+"short": "目的別の環境",
+"detail": "**本番**に近い**ステージング**で最終確認する。環境差異（設定、データ量、権限）が、「テストでは通ったが本番で失敗」の原因になる。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "ホットフィックス",
+"en": "hotfix",
+"short": "緊急の修正",
+"detail": "本番の重大な不具合に対する、通常のリリースサイクルを外れた修正。**影響範囲を絞り、テストと戻し手順**を確認する。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "インシデント / ポストモーテム",
+"en": "incident / postmortem",
+"short": "障害の対応と振り返り",
+"detail": "検知→トリアージ→暫定対処（復旧優先）→恒久対策。**ポストモーテム**は、**責める目的ではなく、原因と再発防止策**を共有する振り返り（ブレームレス）。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "ITIL",
+"en": "",
+"short": "ITサービス管理のベストプラクティス",
+"detail": "**インシデント管理**（復旧）、**問題管理**（根本原因の解消）、**変更管理**（変更のリスク管理）、**リリース管理**、**構成管理**。**インシデントと問題は別**、という整理が重要。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "変更管理",
+"en": "change management",
+"short": "本番変更の統制",
+"detail": "変更内容、影響、リスク、**戻し手順（ロールバック）**、実施時間、承認者を明確にする。事前のレビューと、実施後の確認が基本。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "テストの種類",
+"en": "unit / integration / system / acceptance",
+"short": "段階ごとのテスト",
+"detail": "**単体**（関数・クラス）、**結合**（モジュール間）、**システム**（全体・非機能）、**受入**（利用者側の確認）。ウォーターフォールの**V字モデル**では、各設計工程と対応づける。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "テスト技法",
+"en": "equivalence partitioning / boundary value",
+"short": "効率よくケースを選ぶ",
+"detail": "**同値分割**：同じ動作をする入力をグループ化して代表値を試す。**境界値分析**：境界（0、1、最大値、最大値+1）を試す。バグは境界に集まりやすい。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "回帰テスト / E2Eテスト",
+"en": "regression / end-to-end",
+"short": "変更の影響確認と、通しの確認",
+"detail": "**回帰テスト**：修正で既存の機能が壊れていないか。**E2E**：画面から入力して、結果まで通しで確認（Selenium、Playwrightなど）。壊れやすく遅いので、**数を絞る**。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "テストピラミッド",
+"en": "test pyramid",
+"short": "テストの理想的な比率",
+"detail": "下層の**単体テスト**を多く、中間の結合テスト、上層のE2Eを少なく。上に行くほど遅く、壊れやすく、コストが高い。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "TDD / BDD",
+"en": "Test-Driven / Behavior-Driven Development",
+"short": "テストを先に書く",
+"detail": "**TDD**：失敗するテストを書く→通す→整える（Red→Green→Refactor）。**BDD**：振る舞いを、業務の言葉（Given/When/Then）で記述する。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "モック / スタブ",
+"en": "mock / stub",
+"short": "テスト用の代役",
+"detail": "外部サービスやDBの代わりに、決められた応答を返す。**スタブ**は戻り値を固定、**モック**は呼び出しの検証もする。モックしすぎると、実際との乖離でバグを見逃す。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "負荷テスト / 性能テスト",
+"en": "load test / performance test",
+"short": "性能の確認",
+"detail": "想定のピーク負荷で、**応答時間・スループット・エラー率・リソース使用率**を測る（JMeter、k6）。限界を知る**ストレステスト**、長時間の**耐久テスト（ソークテスト）**もある。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "バグの重要度と優先度",
+"en": "severity / priority",
+"short": "バグ管理の2つの軸",
+"detail": "**重要度**：影響の大きさ（システム停止など）。**優先度**：いつ直すか。重要度が低くても、顧客の目に付く不具合は優先度が高いことがある。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "要件定義 / 非機能要件",
+"en": "requirements definition / non-functional requirements",
+"short": "作るものを決める",
+"detail": "**機能要件**（何ができるか）と**非機能要件**（性能、可用性、セキュリティ、運用性、拡張性）。**非機能要件の見落とし**が、本番障害の典型的な原因。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "見積り",
+"en": "estimation",
+"short": "工数や期間の予測",
+"detail": "**人月**（1人が1か月でできる量）、**ファンクションポイント法**、**ストーリーポイント**（アジャイルの相対見積り）。**不確実性**の高い初期は幅を持たせる。**人月の神話**：人を増やしても遅れは取り戻せない。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "WBS / ガントチャート / クリティカルパス",
+"en": "",
+"short": "計画のための道具",
+"detail": "**WBS**：作業を分解した一覧。**ガントチャート**：期間を横棒で表現。**クリティカルパス**：遅れると全体が遅れる、最長の経路。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "PoC / MVP",
+"en": "Proof of Concept / Minimum Viable Product",
+"short": "小さく試す",
+"detail": "**PoC**は、技術的に実現できるかの検証。**MVP**は、価値を検証できる最小限の製品。どちらも、**学ぶために作る**。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "ふりかえり（レトロスペクティブ）",
+"en": "retrospective",
+"short": "改善のための振り返り",
+"detail": "**KPT**（Keep・Problem・Try）などの形式。**個人を責めず、仕組みを改善する**。出た改善案を、次のスプリントで実行する。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "process",
+"catName": "開発プロセス・運用・テスト",
+"term": "RFP / SLA / SOW",
+"en": "Request for Proposal",
+"short": "調達と契約の文書",
+"detail": "**RFP**（提案依頼書）：発注側が要件を示す。**SOW**（作業範囲記述書）：委託範囲の明確化。**SLA**：サービス水準の合意。範囲の曖昧さがトラブルの元。",
+"url": "/se-glossary/process.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "機械学習",
+"en": "machine learning",
+"short": "データからパターンを学ぶ",
+"detail": "**教師あり学習**（正解付きデータ：分類・回帰）、**教師なし学習**（正解なし：クラスタリング）、**強化学習**（報酬を最大化）。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "学習・検証・テストデータ",
+"en": "train / validation / test",
+"short": "データの分け方",
+"detail": "**学習**でモデルを作り、**検証**でパラメーターを調整し、**テスト**で最終の性能を評価する。テストデータを学習に混ぜる（**データリーク**）と、性能を過大評価する。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "過学習",
+"en": "overfitting",
+"short": "学習データに合わせすぎる",
+"detail": "学習データでは高精度でも、未知のデータで精度が落ちる。対策：データを増やす、正則化、モデルを単純にする、早期終了、交差検証。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "評価指標",
+"en": "accuracy / precision / recall / F1",
+"short": "分類の性能を測る",
+"detail": "**正解率**、**適合率（precision）**：陽性と予測したうち、本当に陽性の割合。**再現率（recall）**：本当の陽性のうち、見つけられた割合。**F1**：その調和平均。**不均衡データ**では、正解率だけでは不十分。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "LLM",
+"en": "Large Language Model",
+"short": "大規模言語モデル",
+"detail": "大量のテキストで学習した、文章を生成・理解するモデル。**トークン**（文字・単語の断片）単位で処理し、入力できる量には**コンテキスト長**の上限がある。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "プロンプト / プロンプトエンジニアリング",
+"en": "prompt",
+"short": "モデルへの指示",
+"detail": "目的、前提、出力形式、例を明確に書く。**Few-shot**（例を示す）、**Chain of Thought**（段階的な思考）、**システムプロンプト**（役割や制約の指定）。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "ハルシネーション",
+"en": "hallucination",
+"short": "もっともらしい誤りを生成する",
+"detail": "事実でないことを、自信ありげに出力する。**出典の確認**、RAGによる根拠の提示、重要な用途での人間の検証が必要。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "RAG",
+"en": "Retrieval-Augmented Generation",
+"short": "外部情報を検索して生成に使う",
+"detail": "質問に関連する文書を検索し、プロンプトに含めて回答させる。**最新情報・社内文書**に対応でき、ハルシネーションを減らせる。検索の質が全体の品質を左右する。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "埋め込み / ベクトルDB",
+"en": "embedding / vector database",
+"short": "意味を数値ベクトルで表す",
+"detail": "文章を**ベクトル**に変換し、**意味が近いものを検索**する（類似度検索）。pgvector、Pinecone、Chromaなど。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "ファインチューニング",
+"en": "fine-tuning",
+"short": "追加学習で特定の用途に適応させる",
+"detail": "専用データでモデルを再学習する。コストとデータの用意が必要。**まずプロンプトとRAGで試す**のが一般的。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "MLOps",
+"en": "",
+"short": "機械学習の運用",
+"detail": "学習・評価・デプロイ・監視を自動化・標準化する。**データやモデルのバージョン管理**、**ドリフト**（本番のデータ傾向の変化）の検知。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "データパイプライン / ETL",
+"en": "data pipeline",
+"short": "データを集めて加工する流れ",
+"detail": "収集→変換→格納→提供。**バッチ**（定期）と**ストリーミング**（リアルタイム）。再実行しても結果が同じになる**冪等性**が重要。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "データレイク / DWH / レイクハウス",
+"en": "data lake / data warehouse",
+"short": "データ基盤の種類",
+"detail": "**データレイク**：生データをそのまま大量に保存。**DWH**：整理された分析用データ。**レイクハウス**：両方の特長を合わせた構成。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "BI",
+"en": "Business Intelligence",
+"short": "データの可視化と分析",
+"detail": "ダッシュボードで業績・KPIを見る（Tableau、Power BI、Looker）。**指標の定義を統一**しないと、部署ごとに数字が食い違う。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "data-ai",
+"catName": "データ・AI",
+"term": "A/Bテスト",
+"en": "A/B testing",
+"short": "2案を比較して効果を測る",
+"detail": "ランダムに2グループへ分け、指標の差を統計的に検証する。**十分なサンプル数**と、期間の設定が必要。",
+"url": "/se-glossary/data-ai.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "ビット / バイト / 進数",
+"en": "bit / byte",
+"short": "情報の最小単位",
+"detail": "1バイト＝8ビット。2進数、**16進数**（0〜9とA〜F。1桁＝4ビット）。**1KB＝1,000バイト（SI）**だが、**1KiB＝1,024バイト**（2進接頭辞）。OSやメーカーで表記が違い、容量の食い違いの原因。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "CPU（コア・クロック・キャッシュ）",
+"en": "",
+"short": "計算を担う部品",
+"detail": "**コア**数、**クロック周波数**（GHz）、**キャッシュ**（L1・L2・L3、高速な小容量メモリ）。マルチコアでも、**ソフトが並列化されていないと**、速くならない。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "メモリ / ストレージ",
+"en": "RAM / SSD / HDD / NVMe",
+"short": "作業領域と保存領域",
+"detail": "**メモリ（DRAM）**は高速だが、電源を切ると消える。**ストレージ**は保存用で、SSDはHDDより高速。**NVMe**は高速なSSD接続規格。速度は、**メモリ＞SSD＞HDD**。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "スタックとヒープ",
+"en": "stack / heap",
+"short": "メモリの2つの領域",
+"detail": "**スタック**：関数の呼び出しと局所変数（自動で解放、サイズ小）。**ヒープ**：動的に確保するオブジェクト（GCや手動で解放）。再帰が深すぎると**スタックオーバーフロー**。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "ガベージコレクション",
+"en": "GC",
+"short": "不要なメモリの自動解放",
+"detail": "JavaやGoなどで、使われなくなったオブジェクトを自動回収する。GC中に処理が止まる（**Stop-the-World**）ことがあり、性能調整の対象。**メモリリーク**は、参照が残って回収されない状態。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "コンパイラ / インタプリタ",
+"en": "compiler / interpreter",
+"short": "コードの実行方式",
+"detail": "**コンパイラ**：事前に機械語（またはバイトコード）に変換（C、Go、Rust）。**インタプリタ**：実行時に解釈（Python、Ruby）。**JVM**は、バイトコードをJITコンパイルして実行する。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "静的型付け / 動的型付け",
+"en": "static / dynamic typing",
+"short": "型を調べる時期",
+"detail": "**静的**（Java、TypeScript）：コンパイル時にエラーを検出。**動的**（Python、JavaScript）：実行時に決まり、柔軟だが、実行して初めてエラーに気づく。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "並行と並列",
+"en": "concurrency / parallelism",
+"short": "同時に進める2つの意味",
+"detail": "**並行**：複数の処理を、交互に切り替えて進める（1コアでも可能）。**並列**：実際に同時に実行する（複数コア）。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "参照渡し / 値渡し",
+"en": "pass by reference / value",
+"short": "引数の渡し方",
+"detail": "値渡しは**コピー**を渡す。参照渡しは**元のオブジェクトを指す**。Javaは、参照の値を渡す（参照のコピー）ので、オブジェクトの中身は変えられるが、変数の付け替えは呼び出し元に影響しない。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "ハッシュ関数 / ハッシュテーブル",
+"en": "hash",
+"short": "高速な検索",
+"detail": "データを固定長の値に変換する。**ハッシュテーブル**は、平均O(1)で検索・挿入できる（HashMap、dict）。**衝突**の処理が実装上の要点。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "再帰",
+"en": "recursion",
+"short": "自分自身を呼び出す",
+"detail": "終了条件（基底ケース）が必須。深すぎる再帰は、スタックオーバーフローを起こす。**ループに書き換えられる**ことも多い。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "正規化・2の補数",
+"en": "two's complement",
+"short": "負の数の表し方",
+"detail": "コンピュータは、負の数を**2の補数**で表す（8ビットなら−128〜127）。**オーバーフロー**（範囲を超えると反対側へ回る）に注意。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "稼働率の計算",
+"en": "availability",
+"short": "システムの止まらなさ",
+"detail": "**稼働率＝MTBF÷(MTBF＋MTTR)**。**MTBF**：平均故障間隔、**MTTR**：平均修復時間。2つの装置を**直列**にすると、稼働率は掛け算（下がる）、**並列**だと、1−(1−a)(1−b)（上がる）。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "basics",
+"catName": "コンピュータ基礎・単位",
+"term": "ボトルネック",
+"en": "bottleneck",
+"short": "全体の性能を決める最も遅い部分",
+"detail": "CPU・メモリ・ディスクI/O・ネットワーク・DB・ロックなど。**測定して特定**し、そこから改善する（推測で最適化しない）。**アムダールの法則**：全体のうち改善できる割合に、性能向上は制限される。",
+"url": "/se-glossary/basics.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "API",
+"en": "Application Programming Interface",
+"short": "アプリ同士のやり取りの窓口",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SDK",
+"en": "Software Development Kit",
+"short": "開発用の部品一式",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "IDE",
+"en": "Integrated Development Environment",
+"short": "統合開発環境（IntelliJ、VS Codeなど）",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "CLI / GUI",
+"en": "Command Line / Graphical User Interface",
+"short": "コマンド操作／画面操作",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SLA / SLO / SLI",
+"en": "Service Level Agreement / Objective / Indicator",
+"short": "サービス水準の契約／目標／指標",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "RPO / RTO",
+"en": "Recovery Point / Time Objective",
+"short": "復旧時点／復旧時間の目標",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "MTBF / MTTR",
+"en": "Mean Time Between Failures / To Repair",
+"short": "平均故障間隔／平均修復時間",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "CRUD",
+"en": "Create / Read / Update / Delete",
+"short": "データ操作の基本4つ",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "ACID",
+"en": "Atomicity / Consistency / Isolation / Durability",
+"short": "トランザクションの性質",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "ORM",
+"en": "Object-Relational Mapping",
+"short": "オブジェクトとテーブルの対応付け",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "DDL / DML",
+"en": "Data Definition / Manipulation Language",
+"short": "SQLの定義系／操作系",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "CI / CD",
+"en": "Continuous Integration / Delivery",
+"short": "継続的な統合／提供",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "IaC",
+"en": "Infrastructure as Code",
+"short": "インフラのコード管理",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "PoC / MVP",
+"en": "Proof of Concept / Minimum Viable Product",
+"short": "検証／最小限の製品",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "QA / QC",
+"en": "Quality Assurance / Control",
+"short": "品質保証／品質管理",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "UAT",
+"en": "User Acceptance Test",
+"short": "受入テスト",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "WBS",
+"en": "Work Breakdown Structure",
+"short": "作業分解構成図",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "PM / PL / PMO",
+"en": "Project Manager / Leader / Management Office",
+"short": "管理者／リーダー／管理組織",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SE / PG",
+"en": "System Engineer / Programmer",
+"short": "システムエンジニア／プログラマー",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "PO / SM",
+"en": "Product Owner / Scrum Master",
+"short": "スクラムの役割",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "KPI / KGI",
+"en": "Key Performance / Goal Indicator",
+"short": "重要業績評価指標／重要目標達成指標",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "ROI",
+"en": "Return on Investment",
+"short": "投資対効果",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "TCO",
+"en": "Total Cost of Ownership",
+"short": "総保有コスト",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "BCP / DR",
+"en": "Business Continuity Plan / Disaster Recovery",
+"short": "事業継続計画／災害復旧",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "RFP / RFI",
+"en": "Request for Proposal / Information",
+"short": "提案依頼書／情報提供依頼書",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "NDA",
+"en": "Non-Disclosure Agreement",
+"short": "秘密保持契約",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "OS / VM",
+"en": "Operating System / Virtual Machine",
+"short": "基本ソフト／仮想マシン",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "CPU / GPU",
+"en": "Central / Graphics Processing Unit",
+"short": "演算装置／画像・並列演算装置",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "RAM / ROM",
+"en": "Random Access / Read Only Memory",
+"short": "主記憶／読み出し専用メモリ",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SSD / HDD",
+"en": "Solid State / Hard Disk Drive",
+"short": "半導体ストレージ／磁気ディスク",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "NIC",
+"en": "Network Interface Card",
+"short": "ネットワークの接続部品",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "LAN / WAN",
+"en": "Local / Wide Area Network",
+"short": "構内網／広域網",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "DNS / DHCP / NAT",
+"en": "Domain Name System / Dynamic Host Configuration Protocol / Network Address Translation",
+"short": "名前解決／自動割り当て／アドレス変換",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "HTTP / HTTPS",
+"en": "HyperText Transfer Protocol (Secure)",
+"short": "Webの通信規約（暗号化版）",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "TCP / UDP / ICMP",
+"en": "Transmission Control / User Datagram / Internet Control Message Protocol",
+"short": "主な通信プロトコル",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SMTP / IMAP / POP3",
+"en": "Simple Mail Transfer / Internet Message Access / Post Office Protocol",
+"short": "メールの送信／受信",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SSH / FTP / SFTP",
+"en": "Secure Shell / File Transfer Protocol",
+"short": "リモート接続／ファイル転送",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "TLS / SSL",
+"en": "Transport Layer Security / Secure Sockets Layer",
+"short": "通信の暗号化",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "VPN / VPC",
+"en": "Virtual Private Network / Cloud",
+"short": "仮想専用網／クラウド上の仮想網",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "CDN",
+"en": "Content Delivery Network",
+"short": "コンテンツ配信網",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "WAF / IDS / IPS",
+"en": "Web Application Firewall / Intrusion Detection / Prevention System",
+"short": "Web防御／侵入検知／侵入防止",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SIEM / SOC / CSIRT",
+"en": "Security Information and Event Management / Operation Center / Computer Security Incident Response Team",
+"short": "ログ分析基盤／監視組織／対応チーム",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "MFA / 2FA",
+"en": "Multi-Factor / Two-Factor Authentication",
+"short": "多要素認証／二要素認証",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SSO",
+"en": "Single Sign-On",
+"short": "シングルサインオン",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "IAM",
+"en": "Identity and Access Management",
+"short": "IDとアクセス権限の管理",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "XSS / CSRF / SSRF",
+"en": "Cross-Site Scripting / Request Forgery / Server-Side Request Forgery",
+"short": "代表的なWeb攻撃",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "DoS / DDoS",
+"en": "(Distributed) Denial of Service",
+"short": "サービス妨害攻撃",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "CVE / CVSS",
+"en": "Common Vulnerabilities and Exposures / Scoring System",
+"short": "脆弱性の識別番号／深刻度評価",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "JSON / XML / YAML / CSV",
+"en": "",
+"short": "データ形式",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "REST / SOAP / gRPC",
+"en": "",
+"short": "API方式",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SPA / SSR / CSR",
+"en": "Single Page Application / Server-Side / Client-Side Rendering",
+"short": "画面生成の方式",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "DI / IoC",
+"en": "Dependency Injection / Inversion of Control",
+"short": "依存性の注入／制御の反転",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "MVC / MVVM",
+"en": "Model View Controller / ViewModel",
+"short": "画面アプリの設計パターン",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "DDD",
+"en": "Domain-Driven Design",
+"short": "ドメイン駆動設計",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "TDD / BDD",
+"en": "Test / Behavior-Driven Development",
+"short": "テスト駆動／振る舞い駆動開発",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "FaaS / PaaS / IaaS / SaaS",
+"en": "Function / Platform / Infrastructure / Software as a Service",
+"short": "クラウドの提供形態",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "EC2 / S3 / RDS / IAM / VPC",
+"en": "AWSの主なサービス名",
+"short": "仮想サーバー／ストレージ／マネージドDB／権限管理／仮想網",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "k8s",
+"en": "Kubernetes（8は途中の文字数）",
+"short": "コンテナ運用基盤",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "LLM / RAG / MLOps",
+"en": "Large Language Model / Retrieval-Augmented Generation / ML Operations",
+"short": "大規模言語モデル／検索拡張生成／機械学習運用",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "ETL / ELT / DWH / BI",
+"en": "Extract Transform Load / Data Warehouse / Business Intelligence",
+"short": "データ加工／データ基盤／分析",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "KVS",
+"en": "Key-Value Store",
+"short": "キーと値のデータストア",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "OLTP / OLAP",
+"en": "Online Transaction / Analytical Processing",
+"short": "取引処理／分析処理",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "RDBMS / NoSQL",
+"en": "Relational DBMS / Not only SQL",
+"short": "関係DB／非関係DB",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "ASAP / FYI / TBD / WIP",
+"en": "as soon as possible / for your information / to be determined / work in progress",
+"short": "できるだけ早く／参考まで／未定／作業中",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "LGTM",
+"en": "Looks Good To Me",
+"short": "レビューで「問題なし」",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "PR / MR",
+"en": "Pull Request / Merge Request",
+"short": "変更の取り込み依頼",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "OOM",
+"en": "Out Of Memory",
+"short": "メモリ不足",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "GC",
+"en": "Garbage Collection",
+"short": "不要なメモリの回収",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "FW / MW",
+"en": "Firmware / Middleware",
+"short": "組込みソフト／ミドルウェア",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "IT / ICT / DX",
+"en": "Information (and Communication) Technology / Digital Transformation",
+"short": "情報（通信）技術／デジタル変革",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "SIer / SES",
+"en": "System Integrator / System Engineering Service",
+"short": "システム開発会社／技術者派遣型契約",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "ISMS / ISO 27001",
+"en": "Information Security Management System",
+"short": "情報セキュリティ管理の認証",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+},
+{
+"cat": "abbr",
+"catName": "略語早見表",
+"term": "GDPR / APPI",
+"en": "General Data Protection Regulation / 個人情報保護法（日本）",
+"short": "EU個人データ保護規則／日本の個人情報保護法",
+"detail": "",
+"url": "/se-glossary/abbr.html"
+}
+]
