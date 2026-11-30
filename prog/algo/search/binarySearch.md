@@ -4,7 +4,7 @@ title: 二分探索
 parent: 探索
 grand_parent: アルゴリズムとデータ構造
 nav_order: 2
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

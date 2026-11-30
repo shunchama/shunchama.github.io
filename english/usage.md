@@ -3,7 +3,7 @@ layout: default
 title: 使い方と覚え方
 parent: 英語の慣用句集
 nav_order: 11
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 使い方と覚え方

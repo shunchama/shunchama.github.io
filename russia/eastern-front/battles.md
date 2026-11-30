@@ -4,7 +4,7 @@ title: 主要な戦い
 parent: 独ソ戦
 grand_parent: ロシア・ソ連
 nav_order: 3
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 主要な戦い

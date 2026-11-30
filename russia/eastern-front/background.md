@@ -4,7 +4,7 @@ title: 背景と開戦
 parent: 独ソ戦
 grand_parent: ロシア・ソ連
 nav_order: 1
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 背景と開戦

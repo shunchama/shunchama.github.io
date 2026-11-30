@@ -4,7 +4,7 @@ title: 債券・金利・マクロ経済
 parent: 投資用語集
 grand_parent: 投資情報
 nav_order: 4
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 債券・金利・マクロ経済

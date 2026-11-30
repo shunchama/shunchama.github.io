@@ -4,7 +4,7 @@ title: 評価と論点
 parent: 日中記者交換協定
 grand_parent: 中国
 nav_order: 4
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 評価と論点

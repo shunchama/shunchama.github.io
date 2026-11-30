@@ -3,7 +3,7 @@ layout: default
 title: 会話のひとこと
 parent: 英語の慣用句集
 nav_order: 8
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 会話のひとこと

@@ -3,7 +3,7 @@ layout: default
 title: ゲーム英語①：TPS・シューターの基本用語
 parent: 英語の慣用句集
 nav_order: 12
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # ゲーム英語①：TPS・シューターの基本用語

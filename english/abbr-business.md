@@ -3,7 +3,7 @@ layout: default
 title: 略語③：ビジネス・メール（EOD、ETA、OOO など）
 parent: 英語の慣用句集
 nav_order: 26
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 略語③：ビジネス・メール（EOD、ETA、OOO など）

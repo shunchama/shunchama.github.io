@@ -4,7 +4,7 @@ title: 配列
 parent: C言語：基礎
 grand_parent: C言語
 nav_order: 5
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

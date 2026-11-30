@@ -4,7 +4,7 @@ title: 地域コードの読み方
 parent: GeoGuessr ヨーロッパ攻略
 grand_parent: 地理
 nav_order: 3.2
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 地域コードの読み方

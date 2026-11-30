@@ -3,7 +3,7 @@ layout: default
 title: 日本語→英語①：あいさつ・お礼・謝罪
 parent: 英語の慣用句集
 nav_order: 19
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 日本語→英語①：あいさつ・お礼・謝罪

@@ -3,7 +3,7 @@ layout: default
 title: 英語の慣用句集
 nav_order: 20
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 英語の慣用句集

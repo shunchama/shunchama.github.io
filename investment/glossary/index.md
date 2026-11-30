@@ -4,7 +4,7 @@ title: 投資用語集
 parent: 投資情報
 nav_order: 10
 has_children: true
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 投資用語集

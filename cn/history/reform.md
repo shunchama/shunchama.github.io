@@ -4,7 +4,7 @@ title: 改革開放と天安門
 parent: 中国近現代史
 grand_parent: 中国
 nav_order: 3
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 改革開放と天安門

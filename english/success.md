@@ -3,7 +3,7 @@ layout: default
 title: 成功・失敗・挑戦
 parent: 英語の慣用句集
 nav_order: 5
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 成功・失敗・挑戦

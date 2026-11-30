@@ -4,7 +4,7 @@ title: 日米同盟と在日米軍
 parent: 日本の防衛装備
 grand_parent: 軍事・安全保障
 nav_order: 7
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 日米同盟と在日米軍

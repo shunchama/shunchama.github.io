@@ -4,7 +4,7 @@ title: 時代区分と指導者
 parent: ソ連の歴史
 grand_parent: ロシア・ソ連
 nav_order: 4
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 時代区分と指導者

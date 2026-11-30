@@ -4,7 +4,7 @@ title: 中国用語集
 parent: 中国
 nav_order: 9
 has_children: true
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 中国用語集

@@ -4,7 +4,7 @@ title: Resilience4j（リトライ・サーキットブレーカー）
 parent: Java：ライブラリ紹介
 grand_parent: Java
 nav_order: 11
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

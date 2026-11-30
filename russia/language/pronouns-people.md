@@ -4,7 +4,7 @@ title: 代名詞・疑問詞・家族
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 6
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 代名詞・疑問詞・家族

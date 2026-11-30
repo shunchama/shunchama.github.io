@@ -3,7 +3,7 @@ layout: default
 title: Cookieとキャッシュの違い
 parent: 調べた用語
 nav_order: 7
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # Cookieとキャッシュの違い

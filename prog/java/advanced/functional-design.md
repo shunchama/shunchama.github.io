@@ -4,7 +4,7 @@ title: 関数型スタイルと設計のテクニック
 parent: Java：中上級テクニック
 grand_parent: Java
 nav_order: 3
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

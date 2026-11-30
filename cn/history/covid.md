@@ -4,7 +4,7 @@ title: 新型コロナと情報統制
 parent: 中国近現代史
 grand_parent: 中国
 nav_order: 4
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 新型コロナと情報統制

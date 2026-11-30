@@ -4,7 +4,7 @@ title: データベース（JDBC・H2・HikariCP）
 parent: Java：ライブラリ紹介
 grand_parent: Java
 nav_order: 8
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

@@ -4,7 +4,7 @@ title: 民族問題と人権
 parent: 中国基礎知識
 grand_parent: 中国
 nav_order: 5
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 民族問題と人権

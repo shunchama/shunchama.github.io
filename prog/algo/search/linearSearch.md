@@ -4,7 +4,7 @@ title: 全探索（線形探索）
 parent: 探索
 grand_parent: アルゴリズムとデータ構造
 nav_order: 1
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

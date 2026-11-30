@@ -4,7 +4,7 @@ title: 同盟と地理の比較
 parent: 日中の比較
 grand_parent: 軍事・安全保障
 nav_order: 5
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 同盟と地理の比較

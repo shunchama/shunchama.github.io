@@ -3,7 +3,7 @@ layout: default
 title: 日本語→英語④：よく使う文型
 parent: 英語の慣用句集
 nav_order: 22
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 日本語→英語④：よく使う文型

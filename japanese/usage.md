@@ -3,7 +3,7 @@ layout: default
 title: 意味の使い方を間違えやすい言葉
 parent: 間違えやすい日本語
 nav_order: 1
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 意味の使い方を間違えやすい言葉

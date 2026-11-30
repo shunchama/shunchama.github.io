@@ -3,7 +3,7 @@ layout: default
 title: 感情表現④：日本語特有の気持ちを英語で
 parent: 英語の慣用句集
 nav_order: 18
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 感情表現④：日本語特有の気持ちを英語で

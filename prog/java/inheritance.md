@@ -4,7 +4,7 @@ title: 継承とインターフェース
 parent: Java：基礎
 grand_parent: Java
 nav_order: 7
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

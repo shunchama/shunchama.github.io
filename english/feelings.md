@@ -3,7 +3,7 @@ layout: default
 title: 気持ち・体調
 parent: 英語の慣用句集
 nav_order: 1
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 気持ち・体調

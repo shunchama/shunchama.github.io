@@ -4,7 +4,7 @@ title: デリバティブ・信用取引
 parent: 投資用語集
 grand_parent: 投資情報
 nav_order: 8
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # デリバティブ・信用取引

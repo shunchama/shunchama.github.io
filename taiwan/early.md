@@ -3,7 +3,7 @@ layout: default
 title: 先住民・大航海時代・清朝統治
 parent: 台湾
 nav_order: 2
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 先住民・大航海時代・清朝統治

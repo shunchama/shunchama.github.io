@@ -4,7 +4,7 @@ title: 動詞・形容詞・色
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 8
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 動詞・形容詞・色

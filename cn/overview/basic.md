@@ -4,7 +4,7 @@ title: 基本データ
 parent: 中国基礎知識
 grand_parent: 中国
 nav_order: 1
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 基本データ

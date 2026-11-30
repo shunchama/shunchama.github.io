@@ -4,7 +4,7 @@ title: 被害・占領と戦争犯罪
 parent: 独ソ戦
 grand_parent: ロシア・ソ連
 nav_order: 5
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 被害・占領と戦争犯罪

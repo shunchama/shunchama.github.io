@@ -3,7 +3,7 @@ layout: default
 title: 仕事・ビジネス
 parent: 英語の慣用句集
 nav_order: 3
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 仕事・ビジネス

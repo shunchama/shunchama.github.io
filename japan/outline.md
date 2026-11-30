@@ -3,7 +3,7 @@ layout: default
 title: 概要と国家体制
 parent: 大日本帝国
 nav_order: 1
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 概要と国家体制

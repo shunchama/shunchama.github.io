@@ -4,7 +4,7 @@ title: ロシアの技術
 parent: ロシア・ソ連
 nav_order: 6
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # ロシアの技術

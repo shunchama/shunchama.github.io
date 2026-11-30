@@ -3,7 +3,7 @@ layout: default
 title: 緊張緩和と新冷戦
 parent: 冷戦
 nav_order: 5
-date: 2026-11-29
+date: 2026-11-30
 grand_parent: 軍事・安全保障
 ---
 

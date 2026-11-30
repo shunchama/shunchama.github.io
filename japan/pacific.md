@@ -3,7 +3,7 @@ layout: default
 title: 太平洋戦争と敗戦
 parent: 大日本帝国
 nav_order: 6
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 太平洋戦争と敗戦

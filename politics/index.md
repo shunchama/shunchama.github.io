@@ -3,7 +3,7 @@ layout: default
 title: 日本の政党・労組・メディア
 nav_order: 19
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 日本の政党・労組・メディア

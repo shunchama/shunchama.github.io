@@ -4,7 +4,7 @@ title: 読み方のルール
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 2
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 読み方のルール

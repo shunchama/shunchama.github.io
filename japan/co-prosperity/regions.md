@@ -4,7 +4,7 @@ title: 各地域の動き（独立・軍政）
 parent: 大東亜共栄圏
 grand_parent: 大日本帝国
 nav_order: 3
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 各地域の動き（独立・軍政）

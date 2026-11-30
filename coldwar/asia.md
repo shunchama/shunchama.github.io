@@ -3,7 +3,7 @@ layout: default
 title: アジアでの戦争（朝鮮戦争・ベトナム戦争）
 parent: 冷戦
 nav_order: 3
-date: 2026-11-29
+date: 2026-11-30
 grand_parent: 軍事・安全保障
 ---
 

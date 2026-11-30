@@ -3,7 +3,7 @@ layout: default
 title: 大正デモクラシー
 parent: 大日本帝国
 nav_order: 4
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 大正デモクラシー

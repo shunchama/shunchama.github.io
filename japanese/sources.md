@@ -3,7 +3,7 @@ layout: default
 title: 出典・参考
 parent: 間違えやすい日本語
 nav_order: 5
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 出典・参考

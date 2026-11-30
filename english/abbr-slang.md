@@ -3,7 +3,7 @@ layout: default
 title: 略語②：ネットスラング・新しい言い回し
 parent: 英語の慣用句集
 nav_order: 25
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 略語②：ネットスラング・新しい言い回し

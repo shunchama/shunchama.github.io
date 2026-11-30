@@ -4,7 +4,7 @@ title: ロシア語の読み方
 parent: ロシア・ソ連
 nav_order: 5
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # ロシア語の読み方

@@ -3,7 +3,7 @@ layout: default
 title: 感情表現②：悲しい・怒り・不安・疲れ
 parent: 英語の慣用句集
 nav_order: 16
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 感情表現②：悲しい・怒り・不安・疲れ

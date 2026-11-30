@@ -4,7 +4,7 @@ title: 海警・海上民兵
 parent: 中国の防衛装備
 grand_parent: 軍事・安全保障
 nav_order: 7
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 海警・海上民兵

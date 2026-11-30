@@ -4,7 +4,7 @@ title: 株式の基本
 parent: 投資用語集
 grand_parent: 投資情報
 nav_order: 1
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 株式の基本

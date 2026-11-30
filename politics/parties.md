@@ -3,7 +3,7 @@ layout: default
 title: 政党の立ち位置
 parent: 日本の政党・労組・メディア
 nav_order: 2
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 政党の立ち位置

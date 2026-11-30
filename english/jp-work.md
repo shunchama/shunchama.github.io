@@ -3,7 +3,7 @@ layout: default
 title: 日本語→英語③：仕事・メール・電話
 parent: 英語の慣用句集
 nav_order: 21
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 日本語→英語③：仕事・メール・電話

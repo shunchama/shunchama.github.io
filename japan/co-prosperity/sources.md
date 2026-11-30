@@ -4,7 +4,7 @@ title: 出典・参考
 parent: 大東亜共栄圏
 grand_parent: 大日本帝国
 nav_order: 5
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 出典・参考

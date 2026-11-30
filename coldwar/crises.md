@@ -3,7 +3,7 @@ layout: default
 title: 危機の時代（ベルリンの壁・キューバ危機）
 parent: 冷戦
 nav_order: 4
-date: 2026-11-29
+date: 2026-11-30
 grand_parent: 軍事・安全保障
 ---
 

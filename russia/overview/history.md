@@ -4,7 +4,7 @@ title: 歴史の流れ（ごく簡単に）
 parent: ロシア基礎知識
 grand_parent: ロシア・ソ連
 nav_order: 4
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 歴史の流れ（ごく簡単に）

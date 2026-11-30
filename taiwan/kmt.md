@@ -3,7 +3,7 @@ layout: default
 title: 戦後と国民党統治
 parent: 台湾
 nav_order: 4
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 戦後と国民党統治

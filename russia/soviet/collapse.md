@@ -4,7 +4,7 @@ title: 崩壊の要因（主な説明）
 parent: ソ連の歴史
 grand_parent: ロシア・ソ連
 nav_order: 7
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 崩壊の要因（主な説明）

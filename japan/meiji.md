@@ -3,7 +3,7 @@ layout: default
 title: 明治維新と近代国家の建設
 parent: 大日本帝国
 nav_order: 2
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 明治維新と近代国家の建設

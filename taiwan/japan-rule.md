@@ -3,7 +3,7 @@ layout: default
 title: 日本統治時代（1895〜1945）
 parent: 台湾
 nav_order: 3
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 日本統治時代（1895〜1945）

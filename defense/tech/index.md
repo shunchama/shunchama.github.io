@@ -4,7 +4,7 @@ title: 日本の防衛技術
 parent: 軍事・安全保障
 nav_order: 4
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 日本の防衛技術

@@ -3,7 +3,7 @@ layout: default
 title: 日本はなぜ核を持たないのか
 parent: 冷戦
 nav_order: 13
-date: 2026-11-29
+date: 2026-11-30
 grand_parent: 軍事・安全保障
 ---
 

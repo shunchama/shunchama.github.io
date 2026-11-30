@@ -3,7 +3,7 @@ layout: default
 title: 労働組合・団体と政党の関係
 parent: 日本の政党・労組・メディア
 nav_order: 3
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 労働組合・団体と政党の関係

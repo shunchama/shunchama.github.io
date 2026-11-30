@@ -3,7 +3,7 @@ layout: default
 title: ことわざ・助言
 parent: 英語の慣用句集
 nav_order: 7
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # ことわざ・助言

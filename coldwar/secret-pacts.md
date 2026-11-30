@@ -3,7 +3,7 @@ layout: default
 title: 核の持ち込みと密約
 parent: 冷戦
 nav_order: 11
-date: 2026-11-29
+date: 2026-11-30
 grand_parent: 軍事・安全保障
 ---
 

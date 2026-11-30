@@ -3,7 +3,7 @@ layout: default
 title: 時間・頻度・程度
 parent: 英語の慣用句集
 nav_order: 6
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 時間・頻度・程度

@@ -3,7 +3,7 @@ layout: default
 title: 日清・日露戦争と帝国の拡大
 parent: 大日本帝国
 nav_order: 3
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 日清・日露戦争と帝国の拡大

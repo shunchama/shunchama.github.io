@@ -4,7 +4,7 @@ title: 構造体・共用体・列挙型
 parent: C言語：基礎
 grand_parent: C言語
 nav_order: 8
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

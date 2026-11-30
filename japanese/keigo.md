@@ -3,7 +3,7 @@ layout: default
 title: 敬語・言い回しの誤り
 parent: 間違えやすい日本語
 nav_order: 4
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 敬語・言い回しの誤り

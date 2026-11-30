@@ -3,7 +3,7 @@ layout: default
 title: 慣用句・ことわざの混同
 parent: 間違えやすい日本語
 nav_order: 2
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 慣用句・ことわざの混同

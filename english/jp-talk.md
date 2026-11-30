@@ -3,7 +3,7 @@ layout: default
 title: 日本語→英語②：相づち・婉曲・日常会話
 parent: 英語の慣用句集
 nav_order: 20
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 日本語→英語②：相づち・婉曲・日常会話

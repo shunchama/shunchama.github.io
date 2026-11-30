@@ -3,7 +3,7 @@ layout: default
 title: 間違えやすい日本語
 nav_order: 17
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 間違えやすい日本語

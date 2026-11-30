@@ -3,7 +3,7 @@ layout: default
 title: 昭和戦前期と日中戦争
 parent: 大日本帝国
 nav_order: 5
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 昭和戦前期と日中戦争

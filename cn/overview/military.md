@@ -4,7 +4,7 @@ title: 軍事・安全保障
 parent: 中国基礎知識
 grand_parent: 中国
 nav_order: 4
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 軍事・安全保障

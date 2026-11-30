@@ -3,7 +3,7 @@ layout: default
 title: 年表
 parent: 大日本帝国
 nav_order: 9
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 年表

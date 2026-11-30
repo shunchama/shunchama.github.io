@@ -4,7 +4,7 @@ title: 投資信託・ETF・NISA・税金
 parent: 投資用語集
 grand_parent: 投資情報
 nav_order: 5
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 投資信託・ETF・NISA・税金

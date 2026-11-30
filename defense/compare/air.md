@@ -4,7 +4,7 @@ title: 空軍力の比較
 parent: 日中の比較
 grand_parent: 軍事・安全保障
 nav_order: 3
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 空軍力の比較

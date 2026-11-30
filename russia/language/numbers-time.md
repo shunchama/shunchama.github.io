@@ -4,7 +4,7 @@ title: 数字・曜日・月・時間
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 5
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 数字・曜日・月・時間

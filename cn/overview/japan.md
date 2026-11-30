@@ -4,7 +4,7 @@ title: 日本との関係
 parent: 中国基礎知識
 grand_parent: 中国
 nav_order: 7
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 日本との関係

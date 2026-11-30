@@ -4,7 +4,7 @@ title: 制裁と課題
 parent: ロシアの技術
 grand_parent: ロシア・ソ連
 nav_order: 7
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 制裁と課題

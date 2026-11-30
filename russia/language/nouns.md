@@ -4,7 +4,7 @@ title: 名詞（場所・物）
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 7
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 名詞（場所・物）

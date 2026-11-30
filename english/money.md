@@ -3,7 +3,7 @@ layout: default
 title: お金・買い物
 parent: 英語の慣用句集
 nav_order: 4
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # お金・買い物

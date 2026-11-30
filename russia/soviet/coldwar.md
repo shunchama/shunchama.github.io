@@ -4,7 +4,7 @@ title: 冷戦
 parent: ソ連の歴史
 grand_parent: ロシア・ソ連
 nav_order: 5
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 冷戦

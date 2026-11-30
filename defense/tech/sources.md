@@ -4,7 +4,7 @@ title: 出典・参考
 parent: 日本の防衛技術
 grand_parent: 軍事・安全保障
 nav_order: 8
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 出典・参考

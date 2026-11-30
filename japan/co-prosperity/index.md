@@ -4,7 +4,7 @@ title: 大東亜共栄圏
 parent: 大日本帝国
 nav_order: 7.5
 has_children: true
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 大東亜共栄圏

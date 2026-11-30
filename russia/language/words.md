@@ -4,7 +4,7 @@ title: 単語とカタカナ読み
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 3
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 単語とカタカナ読み

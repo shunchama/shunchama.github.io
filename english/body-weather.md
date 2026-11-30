@@ -3,7 +3,7 @@ layout: default
 title: 体・天気・自然のイディオム
 parent: 英語の慣用句集
 nav_order: 10
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 体・天気・自然のイディオム

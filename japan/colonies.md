@@ -3,7 +3,7 @@ layout: default
 title: 植民地・勢力圏
 parent: 大日本帝国
 nav_order: 7
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 植民地・勢力圏

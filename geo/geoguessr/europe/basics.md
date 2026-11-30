@@ -4,7 +4,7 @@ title: 基本の考え方
 parent: GeoGuessr ヨーロッパ攻略
 grand_parent: 地理
 nav_order: 1
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 # 基本の考え方

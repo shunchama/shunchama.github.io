@@ -4,7 +4,7 @@ title: 中国の防衛装備
 parent: 軍事・安全保障
 nav_order: 2
 has_children: true
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 中国の防衛装備

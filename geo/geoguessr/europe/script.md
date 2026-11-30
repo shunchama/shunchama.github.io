@@ -4,7 +4,7 @@ title: 文字と言語
 parent: GeoGuessr ヨーロッパ攻略
 grand_parent: 地理
 nav_order: 5
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 # 文字と言語

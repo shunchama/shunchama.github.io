@@ -4,7 +4,7 @@ title: 経緯（年表）
 parent: 日中記者交換協定
 grand_parent: 中国
 nav_order: 2
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 経緯（年表）

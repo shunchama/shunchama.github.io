@@ -3,7 +3,7 @@ layout: default
 title: 冷戦
 nav_order: 6
 has_children: true
-date: 2026-11-29
+date: 2026-11-30
 parent: 軍事・安全保障
 ---
 

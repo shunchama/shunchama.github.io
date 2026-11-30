@@ -3,7 +3,7 @@ layout: default
 title: 出典・参考
 parent: 冷戦
 nav_order: 14
-date: 2026-11-29
+date: 2026-11-30
 grand_parent: 軍事・安全保障
 ---
 

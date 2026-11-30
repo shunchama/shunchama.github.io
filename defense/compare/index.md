@@ -4,7 +4,7 @@ title: 日中の比較
 parent: 軍事・安全保障
 nav_order: 3
 has_children: true
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 日中の比較

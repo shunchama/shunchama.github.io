@@ -4,7 +4,7 @@ title: 双方向リスト(DoublyLinkedList)
 parent: データ構造
 grand_parent: アルゴリズムとデータ構造
 nav_order: 3
-date: 2026-11-28
+date: 2026-11-29
 ---
 
 {% raw %}

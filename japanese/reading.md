@@ -3,7 +3,7 @@ layout: default
 title: 読み間違えやすい漢字
 parent: 間違えやすい日本語
 nav_order: 3
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # 読み間違えやすい漢字

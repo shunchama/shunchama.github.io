@@ -3,7 +3,7 @@ layout: default
 title: 評価をめぐる議論
 parent: 大日本帝国
 nav_order: 8
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 評価をめぐる議論

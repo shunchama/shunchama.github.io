@@ -3,7 +3,7 @@ layout: default
 title: 略語④：文書・記号（e.g. と i.e. の違いなど）
 parent: 英語の慣用句集
 nav_order: 27
-date: 2026-11-30
+date: 2026-12-01
 ---
 
 # 略語④：文書・記号（e.g. と i.e. の違いなど）

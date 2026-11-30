@@ -4,7 +4,7 @@ title: あいさつ・基本の表現
 parent: ロシア語の読み方
 grand_parent: ロシア・ソ連
 nav_order: 4
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 # あいさつ・基本の表現

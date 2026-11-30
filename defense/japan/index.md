@@ -4,7 +4,7 @@ title: 日本の防衛装備
 parent: 軍事・安全保障
 nav_order: 1
 has_children: true
-date: 2026-11-27
+date: 2026-11-28
 ---
 
 # 日本の防衛装備

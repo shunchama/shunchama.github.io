@@ -3,7 +3,7 @@ layout: default
 title: 基本データ
 parent: 台湾
 nav_order: 1
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 基本データ

@@ -4,7 +4,7 @@ title: 日本との関係
 parent: ロシア基礎知識
 grand_parent: ロシア・ソ連
 nav_order: 9
-date: 2026-11-26
+date: 2026-11-27
 ---
 
 # 日本との関係
