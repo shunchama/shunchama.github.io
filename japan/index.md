@@ -16,6 +16,7 @@ has_children: true
 - [昭和戦前期と日中戦争](./showa.html)
 - [太平洋戦争と敗戦](./pacific.html)
 - [植民地・勢力圏](./colonies.html)
+- [大東亜共栄圏](./co-prosperity/)：構想の成立、大東亜会議、各地域の動き、評価の論点
 - [評価をめぐる議論](./debate.html)
 - [年表](./timeline.html)
 
