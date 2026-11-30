@@ -1,0 +1,68 @@
+---
+layout: default
+title: 投資用語を検索
+parent: 投資用語集
+grand_parent: 投資情報
+nav_order: 0
+date: 2026-11-30
+---
+
+<h1>投資用語を検索</h1>
+<p>用語・英語・説明文から検索できます（<b id="se-n"></b>項目）。</p>
+<style>
+  .se-q { width: 100%; max-width: 420px; padding: 8px 10px; border: 1px solid #999; border-radius: 4px; font-size: 16px; background: #fff; color: #222; }
+  .se-cats { margin: 10px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .se-cats button { padding: 3px 10px; border: 1px solid #999; border-radius: 14px; background: #fff; color: #333; cursor: pointer; font-size: 13px; }
+  .se-cats button[aria-pressed="true"] { background: #0000ee; color: #fff; border-color: #0000ee; }
+  .se-item { padding: 10px 0; border-bottom: 1px solid #e3e3e3; }
+  .se-term { font-weight: bold; font-size: 16px; }
+  .se-en { color: #777; font-size: 12px; margin-left: 6px; }
+  .se-tag { font-size: 11px; border: 1px solid #aaa; border-radius: 3px; padding: 0 5px; margin-left: 6px; color: #555; }
+  .se-short { color: #333; margin-top: 2px; }
+  .se-detail { color: #555; font-size: 14px; margin-top: 4px; }
+</style>
+<input id="se-q" class="se-q" type="search" placeholder="例：PER、NISA、イールドカーブ" aria-label="検索">
+<div class="se-cats" id="se-cats"></div>
+<p id="se-count" style="font-size:13px;color:#666"></p>
+<div id="se-list"></div>
+<script>
+(function () {
+  var DATA = {{ site.data.invest_terms | jsonify }};
+  var base = {{ '/' | relative_url | jsonify }};
+  var cat = 'all', q = '', LIMIT = 60;
+  document.getElementById('se-n').textContent = DATA.length;
+  var names = {}, order = [];
+  DATA.forEach(function (d) { if (!(d.cat in names)) { names[d.cat] = d.catName; order.push(d.cat); } });
+  var box = document.getElementById('se-cats');
+  function mk(c, label) {
+    var b = document.createElement('button'); b.textContent = label; b.setAttribute('aria-pressed', c === cat ? 'true' : 'false');
+    b.addEventListener('click', function () { cat = c; Array.prototype.forEach.call(box.children, function (x) { x.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true'); render(); });
+    box.appendChild(b);
+  }
+  mk('all', 'すべて'); order.forEach(function (c) { mk(c, names[c]); });
+  function render() {
+    var s = q.trim().toLowerCase();
+    var list = DATA.filter(function (d) {
+      if (cat !== 'all' && d.cat !== cat) return false;
+      if (!s) return true;
+      return (d.term + ' ' + d.en + ' ' + d.short + ' ' + d.detail).toLowerCase().indexOf(s) >= 0;
+    });
+    var out = document.getElementById('se-list'); out.innerHTML = '';
+    document.getElementById('se-count').textContent = list.length + ' 件' + (list.length > LIMIT ? '（先頭' + LIMIT + '件を表示。絞り込んでください）' : '');
+    list.slice(0, LIMIT).forEach(function (d) {
+      var w = document.createElement('div'); w.className = 'se-item';
+      var t = document.createElement('div');
+      var a = document.createElement('a'); a.className = 'se-term'; a.href = base.replace(/\/$/, '') + d.url; a.textContent = d.term; t.appendChild(a);
+      if (d.en) { var e = document.createElement('span'); e.className = 'se-en'; e.textContent = d.en; t.appendChild(e); }
+      var g = document.createElement('span'); g.className = 'se-tag'; g.textContent = d.catName; t.appendChild(g);
+      var sh = document.createElement('div'); sh.className = 'se-short'; sh.textContent = d.short;
+      w.appendChild(t); w.appendChild(sh);
+      if (d.detail) { var de = document.createElement('div'); de.className = 'se-detail'; de.textContent = d.detail; w.appendChild(de); }
+      out.appendChild(w);
+    });
+  }
+  document.getElementById('se-q').addEventListener('input', function (ev) { q = ev.target.value; render(); });
+  render();
+})();
+</script>
+<p><a href="{{ '/investment/glossary/' | relative_url }}">← 投資用語集に戻る</a></p>

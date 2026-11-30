@@ -1,0 +1,1217 @@
+[
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "株式",
+"en": "stock / share",
+"short": "会社の所有権を細かく分けたもの",
+"detail": "株主は、**配当**を受け取る権利、**株主総会での議決権**、会社の資産への権利（残余財産分配）を持つ。会社が倒産した場合は、債権者への支払いが先で、**株主の取り分は最後**になるため、投資額を失うリスクがある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "株価",
+"en": "share price",
+"short": "市場で売買される1株の価格",
+"detail": "**需要と供給**で決まる。業績、金利、為替、市場の雰囲気（センチメント）、需給（大口の売買）など、多くの要因で動く。短期の値動きは**予測が難しい**。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "時価総額",
+"en": "market capitalization",
+"short": "会社全体の市場価値",
+"detail": "**時価総額＝株価×発行済株式数**。企業の規模を表す。**大型株**（数兆円〜）、**中型株**、**小型株**に分ける。株価が高い会社が、必ずしも大きい会社とは限らない。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "単元株・最低投資額",
+"en": "unit share",
+"short": "売買の最小単位",
+"detail": "日本株は、原則**100株が1単元**。株価1,000円なら、最低10万円が必要。**単元未満株（ミニ株、S株）**は、1株から買える証券会社がある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "板",
+"en": "order book",
+"short": "売り注文と買い注文の一覧",
+"detail": "価格ごとの**売り（気配）と買い（気配）の数量**が並ぶ。厚い板は、その価格で売買が成立しやすい。**板が薄い**銘柄は、少しの注文で価格が大きく動く。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "成行注文・指値注文",
+"en": "market order / limit order",
+"short": "注文の方法",
+"detail": "**成行**：価格を指定せず、すぐに約定させたい（約定しやすいが、思わぬ価格になることも）。**指値**：「この価格で」と指定する（価格は守れるが、約定しないことがある）。**逆指値**：指定価格に達したら発注する（損切りなど）。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "約定",
+"en": "execution",
+"short": "注文が成立すること",
+"detail": "売り注文と買い注文がマッチして、取引が成立した状態。**約定日**と**受渡日**は別（日本株は**約定の2営業日後**に受渡し、T+2）。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "出来高・売買代金",
+"en": "volume / trading value",
+"short": "取引量の指標",
+"detail": "**出来高**：売買された株数。**売買代金**：売買された金額。出来高が増えると、**注目度の上昇**を示すことが多い。**流動性**（売買のしやすさ）の目安でもある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "流動性",
+"en": "liquidity",
+"short": "売買のしやすさ",
+"detail": "出来高が多く板が厚い銘柄は、**狙った価格で売買しやすい**。流動性が低いと、**売りたいときに売れない**リスクがある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "配当",
+"en": "dividend",
+"short": "利益の一部を株主に分配",
+"detail": "**配当金**は、会社が株主に払う。**配当利回り**（1株配当÷株価）、**配当性向**（配当÷純利益）、**増配・減配・無配**が注目点。**配当は保証されない**。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "権利確定日・権利落ち日",
+"en": "record date / ex-dividend date",
+"short": "配当や優待をもらう権利の日",
+"detail": "権利を得るには、**権利付最終日（権利確定日の2営業日前）**までに株を持つ。**権利落ち日**には、配当相当額だけ株価が調整される（下がる）ことが多い。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "株主優待",
+"en": "shareholder benefit",
+"short": "株主に提供される自社製品・サービスなど",
+"detail": "日本独自の仕組みが目立つ。**優待の内容は会社の判断で変更・廃止される**。優待目当てで買い、権利確定後に売る人が多く、権利落ち後に株価が下がることがある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "信用取引",
+"en": "margin trading",
+"short": "証券会社から資金や株を借りて売買",
+"detail": "手持ち資金の**約3.3倍まで**の取引ができる（証券会社の制度による）。**レバレッジ**により、利益も損失も大きくなる。**追証**（追加の担保）が必要になることがある。**制度信用**は返済期限が**6か月**。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "空売り",
+"en": "short selling",
+"short": "株を借りて売り、後で買い戻す",
+"detail": "株価が**下がると利益**になる取引。**株価が上がると損失は理論上無限**。**逆日歩**（貸株の需給が逼迫したときの追加コスト）がかかることがある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "ストップ高・ストップ安",
+"en": "limit up / limit down",
+"short": "1日の値幅の上限・下限",
+"detail": "日本株は、**前日終値に応じて、1日の値幅に制限**がある。上限に達するとストップ高、下限でストップ安。**売買が成立せず、動かせなくなる**ことがある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "サーキットブレーカー",
+"en": "circuit breaker",
+"short": "急変時に取引を止める仕組み",
+"detail": "市場が急落したときに、**一時的に売買を停止**して、冷静になる時間を作る。**個別銘柄**の値幅制限と、**指数全体**の制度（米国など）がある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "東証の市場区分",
+"en": "Prime / Standard / Growth",
+"short": "東京証券取引所の3区分",
+"detail": "**プライム**（大型・グローバル向け）、**スタンダード**（中堅）、**グロース**（成長企業）。2022年4月に、旧来の1部・2部・マザーズ・JASDAQから再編された。上場維持の基準が区分ごとに異なる。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "ADR / 外国株",
+"en": "ADR / foreign stock",
+"short": "海外企業の株式",
+"detail": "**ADR**は、米国で取引される外国企業の預託証券。外国株は、**為替**、**税の取り扱い**（外国税額控除など）、**取引時間**の違いに注意。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "IPO",
+"en": "Initial Public Offering",
+"short": "新規上場",
+"detail": "会社が、株式を**初めて公開**して、市場で売買できるようにすること。**公募価格**と**初値**の差（初値がつく日の値上がり）が注目される。**抽選**で当たらないと、公募価格では買えない。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "株式分割・併合",
+"en": "stock split / reverse split",
+"short": "株数を増やす／減らす",
+"detail": "**分割**：1株を複数に分け、株価を下げて**買いやすく**する（企業価値は変わらない）。**併合**：逆に、株数を減らす。**分割＝利益ではない**が、需給改善の期待で上がることがある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "自社株買い",
+"en": "share buyback",
+"short": "会社が自社の株を市場で買う",
+"detail": "**株主還元**の手段。発行済み株数が減るため、**1株あたりの価値（EPS）が上がる**。株価の下支え効果への期待がある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "増資・希薄化",
+"en": "capital increase / dilution",
+"short": "新株を発行して資金を調達",
+"detail": "**公募増資**などで株数が増えると、**1株あたりの価値が薄まる**（希薄化）ため、株価は下がりやすい。成長のための資金調達なら、中長期ではプラスの場合もある。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "stock",
+"catName": "株式の基本",
+"term": "TOB・MBO",
+"en": "Tender Offer / Management Buyout",
+"short": "株式の公開買付・経営陣による買収",
+"detail": "**TOB**：期間・価格・数量を公表して、株主から**市場外で**買い集める。**MBO**：経営陣が株を買い取って、**上場廃止**にする。通常、**市場価格にプレミアムを上乗せ**した価格が提示される。",
+"url": "/investment/glossary/stock.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "決算短信・有価証券報告書",
+"en": "earnings release / securities report",
+"short": "決算の公式な開示資料",
+"detail": "**決算短信**は速報（四半期ごと）、**有価証券報告書**は年1回の詳細な報告。いずれも**EDINET（金融庁）**や**TDnet（適時開示）**、企業のIRサイトで入手できる。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "損益計算書（PL）",
+"en": "P&L / Income statement",
+"short": "1年間の儲けを表す",
+"detail": "**売上高→売上総利益→営業利益→経常利益→税引前利益→純利益**の順に、費用を差し引いて計算する。企業の**稼ぐ力**を見る。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "貸借対照表（BS）",
+"en": "Balance Sheet",
+"short": "ある時点の資産と負債・純資産",
+"detail": "左側が**資産**、右側が**負債と純資産**で、左右が等しい。**自己資本比率**など、財務の安全性を見る。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "キャッシュフロー計算書（CF）",
+"en": "Cash Flow Statement",
+"short": "お金の出入りを表す",
+"detail": "**営業CF**（本業の現金収支）、**投資CF**（設備投資・買収など）、**財務CF**（借入・返済・配当など）。**利益は出ていても、現金が足りなくて倒産する**ことがあるため重要。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "売上高・営業利益・経常利益・純利益",
+"en": "",
+"short": "利益の種類",
+"detail": "**営業利益**＝本業の儲け（売上総利益−販管費）。**経常利益**＝営業利益に、利息など**本業以外の損益**を加えたもの。**純利益**＝税金等を引いたあとの最終利益。**特別損益**は、一時的な損益。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "営業利益率",
+"en": "operating margin",
+"short": "売上に対する本業の利益の割合",
+"detail": "**営業利益率＝営業利益÷売上高**。**業種ごとに水準が違う**ため、同業他社と比べる。**高い**と、収益力や価格決定力がある。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "EPS",
+"en": "Earnings Per Share",
+"short": "1株あたり純利益",
+"detail": "**EPS＝純利益÷発行済株式数**。株価の水準を評価する、PERの基になる。**増益**かつ**自社株買い**で上昇する。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "BPS",
+"en": "Book value Per Share",
+"short": "1株あたり純資産",
+"detail": "**BPS＝純資産÷発行済株式数**。株価と比べて、**資産面の割安さ**（PBR）を見る。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "PER",
+"en": "Price Earnings Ratio",
+"short": "株価が1株利益の何倍か",
+"detail": "**PER＝株価÷EPS**。**低い**と、利益に対して割安に見える。ただし、**成長企業は高く評価される**、一時的な利益で低く見える、などがある。**同業他社や過去の水準と比較**する。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "PBR",
+"en": "Price Book-value Ratio",
+"short": "株価が1株純資産の何倍か",
+"detail": "**PBR＝株価÷BPS**。**1倍割れ**は、理論上、会社を清算したほうが価値が高いことを示すため、**割安**とされる。東証が、**PBR1倍割れの改善**を企業に要請している（2023年）。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "ROE",
+"en": "Return On Equity",
+"short": "自己資本に対する利益率",
+"detail": "**ROE＝純利益÷自己資本**。株主のお金をどれだけ効率よく使ったか。**8%以上**が目安とされることが多い。**借入で自己資本を減らして**も上がるため、**財務の健全性**と合わせて見る。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "ROA",
+"en": "Return On Assets",
+"short": "総資産に対する利益率",
+"detail": "**ROA＝純利益÷総資産**。借入を含めた全資産の効率。ROEが高くてもROAが低い会社は、**借入が多い**可能性。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "自己資本比率",
+"en": "equity ratio",
+"short": "総資産に占める自己資本の割合",
+"detail": "**自己資本比率＝自己資本÷総資産**。**高いほど財務は安定**。業種で水準が違う（銀行・商社などは低め）。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "配当利回り",
+"en": "dividend yield",
+"short": "株価に対する配当の割合",
+"detail": "**配当利回り＝1株配当÷株価**。株価が下がると、利回りは上がる（**配当が減る**リスクに注意）。**配当性向**が高すぎると、減配の可能性がある。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "配当性向・総還元性向",
+"en": "payout ratio",
+"short": "利益のうち株主に還元する割合",
+"detail": "**配当性向＝配当総額÷純利益**。**総還元性向**は、自社株買いも含めた割合。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "EBITDA",
+"en": "EBITDA",
+"short": "利息・税・償却前の利益",
+"detail": "**営業利益＋減価償却費**に近い。会社の**稼ぐ力**を、**会計処理の違い（償却）**に左右されずに比べる。**EV/EBITDA倍率**でM&Aの評価などに使う。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "フリーキャッシュフロー",
+"en": "Free Cash Flow",
+"short": "自由に使えるお金",
+"detail": "**営業CF−設備投資**（投資CFのうち設備投資）。**配当・自社株買い・借入返済**に使える原資。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "増収増益・減収減益",
+"en": "",
+"short": "売上と利益の増減",
+"detail": "前期（前年同期）と比べて、売上と利益がともに増えれば**増収増益**。**決算の予想との差（サプライズ）**で株価が大きく動く。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "業績予想の修正",
+"en": "earnings forecast revision",
+"short": "会社が出した予想の見直し",
+"detail": "**上方修正**（予想より好調）、**下方修正**（予想より不調）。**修正が発表されると、株価が大きく動く**ことが多い。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "四半期決算",
+"en": "quarterly results",
+"short": "3か月ごとの決算",
+"detail": "日本では、2024年4月から、**四半期報告書が廃止**され、**第1・第3四半期**は、**決算短信**のみで開示する形になった。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "適時開示",
+"en": "timely disclosure",
+"short": "投資判断に重要な情報の速報",
+"detail": "決算、業績修正、M&A、自社株買い、不祥事などを、**取引所（TDnet）**を通じて**すぐに**公表する制度。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "格付け・アナリスト評価",
+"en": "rating",
+"short": "専門家による企業・株式の評価",
+"detail": "**目標株価**、**レーティング（買い・中立・売り）**がある。**アナリストの予想は外れる**ことも多く、**利益相反**の可能性もあるため、参考にとどめる。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "ファンダメンタルズ分析",
+"en": "fundamental analysis",
+"short": "企業の価値から株を評価",
+"detail": "決算・財務・事業・競争力から、**本来の価値**を判断する。**長期投資**に向く。**テクニカル分析**（チャート）とは対比される。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "バリュー株・グロース株",
+"en": "value / growth stock",
+"short": "割安株／成長株",
+"detail": "**バリュー株**：PER・PBRが低い割安な株。**グロース株**：売上・利益の成長率が高い株（PERが高め）。**どちらが有利かは、相場の局面で変わる**。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "financials",
+"catName": "決算・企業分析",
+"term": "景気敏感株・ディフェンシブ株",
+"en": "cyclical / defensive",
+"short": "景気との連動度",
+"detail": "**景気敏感株**：景気に業績が連動（鉄鋼、自動車、海運など）。**ディフェンシブ株**：景気に左右されにくい（食品、医薬、電力、通信など）。",
+"url": "/investment/glossary/financials.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "日経平均株価",
+"en": "Nikkei 225",
+"short": "日本の代表的な株価指数",
+"detail": "東証プライムの**225銘柄**の**株価平均**。**値がさ株**（株価が高い銘柄）の影響が大きい。**日本経済新聞社**が算出。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "TOPIX",
+"en": "Tokyo Stock Price Index",
+"short": "東証の時価総額加重の指数",
+"detail": "**時価総額が大きい銘柄の影響が大きい**。市場全体の動きを反映する。**日経平均とは、構成と計算方法が違う**。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "S&P500・ダウ・ナスダック",
+"en": "S&P 500 / DJIA / NASDAQ",
+"short": "米国の主な指数",
+"detail": "**S&P500**：米国の大型株500社（時価総額加重）。**ダウ**：30銘柄の株価平均。**NASDAQ総合**：ハイテク・成長株が多い。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "VIX指数",
+"en": "VIX",
+"short": "市場の不安度を示す指数",
+"detail": "**S&P500のオプション価格**から算出する、将来の変動の予想。**「恐怖指数」**と呼ばれ、**急上昇＝不安の高まり**。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "騰落レシオ",
+"en": "advance/decline ratio",
+"short": "値上がり銘柄数÷値下がり銘柄数",
+"detail": "**25日間**で計算することが多い。**120%以上は買われすぎ、70%以下は売られすぎ**の目安。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "信用倍率・信用残",
+"en": "margin ratio",
+"short": "信用取引の買い残÷売り残",
+"detail": "**信用買い残が多い**と、**将来の売り圧力**（返済売り）が溜まっている、と見られる。**倍率が低い**と、**買い戻し**の期待。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "強気相場・弱気相場",
+"en": "bull / bear market",
+"short": "上昇相場／下落相場",
+"detail": "**ブル（強気）**＝上昇、**ベア（弱気）**＝下落。**高値から20%下落**を、弱気相場とみなす目安がある。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "調整・押し目・戻り",
+"en": "correction / pullback",
+"short": "相場の一時的な逆行",
+"detail": "**押し目**：上昇の途中の一時的な下落。**調整**：10%程度の下落。**戻り**：下落の途中の一時的な反発。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "アノマリー",
+"en": "anomaly",
+"short": "理由が説明しにくい経験則",
+"detail": "**1月効果**、**「Sell in May」**（5月に売れ）など。**統計的に確実とは限らず**、あくまで参考。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "バブル・暴落",
+"en": "bubble / crash",
+"short": "実体と離れた上昇と、その崩壊",
+"detail": "**日本の1980年代後半のバブル**、**2000年のITバブル**、**2008年のリーマン・ショック**など。**過熱の後の急落**。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "セクター・業種",
+"en": "sector",
+"short": "企業の分類",
+"detail": "**TOPIX-17業種**、**GICS**などで分ける。**セクターローテーション**は、景気局面で、**資金が移るセクターが変わる**こと。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "決算発表シーズン",
+"en": "earnings season",
+"short": "決算が集中する時期",
+"detail": "日本は**4〜5月（通期）、8月、11月、2月**ごろ。**決算の内容と予想の差**で、個別株の動きが大きくなる。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "market",
+"catName": "市場・指数",
+"term": "SQ・メジャーSQ",
+"en": "Special Quotation",
+"short": "先物・オプションの清算日",
+"detail": "**毎月第2金曜日**。**3月・6月・9月・12月**は**メジャーSQ**。**SQ前後は売買が増え、値動きが荒く**なることがある。",
+"url": "/investment/glossary/market.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "債券",
+"en": "bond",
+"short": "お金を貸した証書",
+"detail": "**国債**（国が発行）、**社債**（企業が発行）。**満期まで持てば、利息（クーポン）と元本が戻る**（発行体が破綻しなければ）。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "利回り",
+"en": "yield",
+"short": "投資額に対する年間の収益率",
+"detail": "**表面利率（クーポン）**と、**利回り（購入価格や期間を考慮）**は違う。**債券価格が下がると、利回りは上がる**。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "債券価格と金利の関係",
+"en": "bond price vs. yield",
+"short": "金利が上がると、債券価格は下がる",
+"detail": "既発債の利率が低いほど、新発債（高い利率）に比べて魅力が下がり、**価格が下がる**。**金利が1%上がったときの価格の下落率**は、**デュレーション**で見る。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "デュレーション",
+"en": "duration",
+"short": "金利変動に対する債券価格の感応度",
+"detail": "**デュレーション5年**なら、**金利が1%上昇すると、価格が約5%下落**するという目安。**期間が長いほど、金利変動の影響が大きい**。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "国債・長期金利",
+"en": "government bond / long-term rate",
+"short": "国が借りるお金の金利",
+"detail": "**日本の長期金利**は、**10年物国債の利回り**。住宅ローン、企業の借入、株価などの**基準**になる。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "イールドカーブ",
+"en": "yield curve",
+"short": "期間ごとの金利を結んだ線",
+"detail": "通常は、**期間が長いほど金利が高い（右上がり）**。**逆イールド**（短期が長期より高い）は、**景気後退の前兆**とされることがある。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "信用格付け",
+"en": "credit rating",
+"short": "発行体の返済能力の評価",
+"detail": "**S&P、ムーディーズ、フィッチ**などが付ける。**AAA〜BBB-は投資適格**、それ以下は**投機的（ハイイールド債）**。**格下げ**で、金利が上がり、価格が下がることがある。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "クレジットスプレッド",
+"en": "credit spread",
+"short": "国債との利回りの差",
+"detail": "**信用リスクの大きさ**を示す。**景気悪化や不安が高まると、スプレッドが拡大**する。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "政策金利",
+"en": "policy rate",
+"short": "中央銀行が決める基準金利",
+"detail": "日本は**日銀の短期金利（無担保コールレート）**、米国は**FFレート（FOMC）**。**景気・物価の調整**に使う。日銀は**2024年3月に、マイナス金利政策とYCCを解除**した。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "FOMC",
+"en": "Federal Open Market Committee",
+"short": "米国の金融政策を決める会合",
+"detail": "**年8回**開かれ、**FFレートの目標**を決める。**政策金利の見通し（ドット・プロット）**、**議長の記者会見**が、**世界の市場に影響**する。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "日銀・金融政策決定会合",
+"en": "Bank of Japan / MPM",
+"short": "日本の金融政策",
+"detail": "**年8回**の会合で、**政策金利や国債の購入方針**を決める。**総裁の発言・展望レポート**も注目される。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "量的緩和・量的引き締め",
+"en": "QE / QT",
+"short": "中央銀行の資産の増減",
+"detail": "**QE**：国債などを買って、市場にお金を供給する。**QT**：保有資産を減らして、市場の資金を吸収する。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "インフレ・デフレ",
+"en": "inflation / deflation",
+"short": "物価の上昇／下落",
+"detail": "**インフレ**：物価が上がり、お金の価値が下がる。**デフレ**：物価が下がり続ける。中央銀行は、**2%程度の物価上昇**を目標とする国が多い。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "CPI",
+"en": "Consumer Price Index",
+"short": "消費者物価指数",
+"detail": "**消費者が買うモノ・サービスの価格の変化**。**コアCPI**は生鮮食品を除く。**米国のCPIは、利上げ・利下げの判断に大きく影響**する。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "GDP",
+"en": "Gross Domestic Product",
+"short": "国内総生産",
+"detail": "一定期間に、国内で生み出された**付加価値の合計**。**名目GDP**（物価を含む）と**実質GDP**（物価の影響を除く）。**成長率**が景気の指標。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "雇用統計",
+"en": "Non-Farm Payrolls",
+"short": "米国の雇用の月次統計",
+"detail": "**毎月第1金曜日**ごろに発表。**非農業部門雇用者数、失業率、賃金の伸び**。**米国の金融政策の見通し**に影響が大きい。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "PMI",
+"en": "Purchasing Managers' Index",
+"short": "購買担当者景気指数",
+"detail": "**50が景気の拡大・縮小の分かれ目**。企業へのアンケートで作る、**景気の先行指標**。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "為替レート・円高・円安",
+"en": "exchange rate",
+"short": "通貨の交換比率",
+"detail": "**円安**（1ドル=150円など）は、**輸出企業にプラス、輸入物価の上昇**につながる。**円高**は逆。**日米の金利差**が、為替に大きく影響する。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "為替介入",
+"en": "FX intervention",
+"short": "政府・中央銀行による為替の売買",
+"detail": "急激な円安・円高を抑えるために、**財務省が指示し、日銀が実行**する。**効果は一時的**なことも多い。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "リセッション・スタグフレーション",
+"en": "recession / stagflation",
+"short": "景気後退／不況下の物価上昇",
+"detail": "**リセッション**：景気が後退（2四半期連続のマイナス成長が目安とされる）。**スタグフレーション**：**景気の停滞とインフレが同時に起きる**。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "bond-macro",
+"catName": "債券・金利・マクロ経済",
+"term": "財政赤字・国債残高",
+"en": "fiscal deficit / national debt",
+"short": "国の収支と借金",
+"detail": "**日本の政府債務は、GDPの約2倍**（世界でも高い水準）。**国債の格付けや金利、為替**への影響が議論される（[G7の財政状況](../g7/)を参照）。",
+"url": "/investment/glossary/bond-macro.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "投資信託",
+"en": "investment trust / mutual fund",
+"short": "多くの人のお金をまとめて運用",
+"detail": "**運用の専門家**が、株式・債券などに分散投資する。**少額（100円〜）**から始められる。**手数料（信託報酬など）**に注意。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "基準価額",
+"en": "NAV",
+"short": "投資信託の1口あたりの価格",
+"detail": "**純資産総額÷総口数**で毎日計算される。売買は、**その日の基準価額**で行う（**申込後に確定**）。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "インデックスファンド・アクティブファンド",
+"en": "index / active fund",
+"short": "市場平均を目指すか、上回りを目指すか",
+"detail": "**インデックス**：**日経平均・S&P500など**に連動。**手数料が低い**。**アクティブ**：運用者が銘柄を選ぶ。**手数料が高く、長期で指数に勝つのは難しい**とする研究が多い。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "信託報酬",
+"en": "expense ratio",
+"short": "運用中、毎日かかる手数料",
+"detail": "年率で**0.1%〜2%**程度。**長期になるほど、運用成績に大きく影響**する。**購入時手数料（ノーロードは0円）**、**信託財産留保額**もある。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "ETF",
+"en": "Exchange Traded Fund",
+"short": "証券取引所で売買できる投資信託",
+"detail": "株のように**リアルタイムで売買**できる。**信託報酬が低め**のものが多い。**日経225連動型、TOPIX連動型、S&P500連動型**などがある。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "REIT",
+"en": "Real Estate Investment Trust",
+"short": "不動産に投資する投資信託",
+"detail": "オフィス・商業施設・物流施設などの**賃料収入**を、投資家に分配する。**分配金の利回りが高い傾向**。**金利上昇**に弱いとされる。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "分配金",
+"en": "distribution",
+"short": "投資信託が払い出すお金",
+"detail": "**元本払戻金（特別分配金）**は、運用益ではなく**元本の一部**。**高い分配金が、良い運用成績とは限らない**。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "為替ヘッジ",
+"en": "currency hedge",
+"short": "為替変動のリスクを抑える",
+"detail": "外貨建て資産で、**円との為替の影響**を打ち消す。**ヘッジコスト**（金利差）がかかる。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "新NISA",
+"en": "NISA (2024年〜)",
+"short": "運用益が非課税になる制度",
+"detail": "**つみたて投資枠（年120万円）**と**成長投資枠（年240万円）**を併用でき、**年間360万円**まで。**非課税保有限度額は、生涯1,800万円**（うち成長投資枠は1,200万円まで）。**非課税期間は無期限**。**売却した分の枠は、翌年以降に再利用**できる。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "iDeCo",
+"en": "individual-type DC",
+"short": "私的年金（個人型確定拠出年金）",
+"detail": "**掛金が全額所得控除**され、**運用益も非課税**。**原則、60歳まで引き出せない**。**加入できる期間、掛金の上限**は、立場（会社員・自営業など）で違う。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "特定口座・一般口座",
+"en": "tax account types",
+"short": "証券口座の税の扱い",
+"detail": "**特定口座（源泉徴収あり）**は、**証券会社が税を計算し、納税まで代行**。**一般口座**は、**自分で確定申告**する。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "譲渡益・配当の税金",
+"en": "capital gains / dividend tax",
+"short": "投資にかかる税",
+"detail": "国内の株式・投資信託の**利益や配当**は、**約20.315%**（所得税15%＋復興特別所得税0.315%＋住民税5%）。**NISA口座では非課税**。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "損益通算・繰越控除",
+"en": "loss offset / carry-forward",
+"short": "損失を利益と相殺",
+"detail": "**特定口座の損失は、他の譲渡益や配当と通算**できる。**確定申告で、損失を3年間繰り越せる**。**NISA内の損失は通算できない**。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "ドルコスト平均法",
+"en": "dollar-cost averaging",
+"short": "一定額を定期的に買う",
+"detail": "**毎月一定額**を買い続ける。**価格が高いときは少なく、安いときは多く買う**ため、**平均の取得単価がならされる**。**値上がり一辺倒の相場では、一括投資のほうが有利**なこともある。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "つみたて投資",
+"en": "accumulation investing",
+"short": "少額を継続して積み立てる",
+"detail": "**長期・分散・低コスト**が基本。**新NISAのつみたて投資枠**の対象は、**金融庁が条件を満たした投資信託**に限られる。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "funds-tax",
+"catName": "投資信託・ETF・NISA・税金",
+"term": "複利",
+"en": "compound interest",
+"short": "利益にも利益がつく",
+"detail": "**元本＋利益**にさらに利息がつく。**期間が長いほど効果が大きい**。**72の法則**：72÷年利（%）＝元本が2倍になる年数の目安。",
+"url": "/investment/glossary/funds-tax.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "テクニカル分析",
+"en": "technical analysis",
+"short": "値動きのパターンから将来を探る",
+"detail": "過去の**価格・出来高**から、**トレンド**や**売買のタイミング**を判断する。**短期売買**に使われる。**未来を保証するものではない**。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "ローソク足",
+"en": "candlestick",
+"short": "1つの期間の値動きを表す図",
+"detail": "**始値・高値・安値・終値（四本値）**を表す。**陽線**（終値＞始値、日本では赤・白など）、**陰線**。**実体**と**ヒゲ**で、力関係を読む。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "トレンド・トレンドライン",
+"en": "trend",
+"short": "相場の方向",
+"detail": "**上昇トレンド**（高値・安値が切り上がる）、**下降トレンド**、**横ばい（レンジ）**。**トレンドラインを割り込む**と、転換の可能性。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "支持線・抵抗線",
+"en": "support / resistance",
+"short": "下値と上値のめど",
+"detail": "**支持線**：下げが止まりやすい価格帯。**抵抗線**：上昇が止まりやすい価格帯。**突き抜けると、役割が入れ替わる**ことがある。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "移動平均線",
+"en": "moving average",
+"short": "一定期間の平均値をつないだ線",
+"detail": "**5日・25日・75日・200日**などがよく使われる。**単純移動平均（SMA）**と、**直近を重視する指数平滑移動平均（EMA）**。**傾きと、株価との位置関係**でトレンドを見る。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "ゴールデンクロス・デッドクロス",
+"en": "golden cross / dead cross",
+"short": "短期線と長期線の交差",
+"detail": "**短期線が長期線を下から上に抜ける**のが**ゴールデンクロス**（買いの目安）、**上から下に抜ける**のが**デッドクロス**（売りの目安）。**だましも多い**。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "RSI",
+"en": "Relative Strength Index",
+"short": "買われすぎ・売られすぎの指標",
+"detail": "**14日**で計算することが多い。**70以上は買われすぎ、30以下は売られすぎ**の目安。**強いトレンドでは、張り付いたまま**になることがある。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "MACD",
+"en": "MACD",
+"short": "移動平均の差から勢いを見る",
+"detail": "**短期EMAと長期EMAの差**（MACD）と、その**平均（シグナル）**の**交差**で、トレンドの転換を探る。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "ボリンジャーバンド",
+"en": "Bollinger Bands",
+"short": "値動きの幅を表すバンド",
+"detail": "**移動平均線の上下に、標準偏差の±1σ・±2σ**の線を引く。**±2σの範囲に、約95%の値動きが収まる**とされる。**バンドの幅（拡大・収縮）**でボラティリティを見る。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "出来高の分析",
+"en": "volume analysis",
+"short": "取引量を併せて見る",
+"detail": "**価格の上昇＋出来高の増加**は、**勢いが強い**サイン。**上昇しても出来高が減る**と、**勢いの低下**を示す。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "ギャップ",
+"en": "gap",
+"short": "前日の終値と翌日の始値の間の空白",
+"detail": "**決算や材料**で、**寄り付きから大きく上下**すると発生する。**窓を埋める**動きが、**相場の目安**になることがある。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "technical",
+"catName": "テクニカル分析",
+"term": "ダマシ",
+"en": "false signal",
+"short": "サインが外れること",
+"detail": "**ゴールデンクロスのあと下落**するなど。**複数の指標・時間軸を確認**し、**損切りのルール**を決める。",
+"url": "/investment/glossary/technical.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "リスクとリターン",
+"en": "risk and return",
+"short": "リターンの期待とバラツキ",
+"detail": "投資の**リスク＝リターンの振れ幅**（損失だけでなく、上振れも含む）。**一般に、高いリターンを狙うほど、リスクも大きい**。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "標準偏差・ボラティリティ",
+"en": "standard deviation / volatility",
+"short": "価格のバラツキの大きさ",
+"detail": "**年率の標準偏差**で表すことが多い。**ボラティリティが高いほど、値動きが激しい**。**ヒストリカル**（過去）と**インプライド**（オプション価格から）がある。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "分散投資",
+"en": "diversification",
+"short": "値動きの違う資産に分ける",
+"detail": "**複数の資産・地域・業種**に分けることで、**全体のリスクを下げる**。**「卵を1つのカゴに盛るな」**。**相関が高い資産**ばかりでは、分散の効果が小さい。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "相関",
+"en": "correlation",
+"short": "2つの資産の連動の度合い",
+"detail": "**-1〜+1**。**相関が低い（または負）**資産を組み合わせると、分散効果が高い。**危機時は、相関が高くなる**傾向がある。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "アセットアロケーション",
+"en": "asset allocation",
+"short": "資産の配分",
+"detail": "**株式・債券・不動産・現金・コモディティ**などの比率を決める。**長期の運用成績の大部分は、配分で決まる**とする研究がある。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "リバランス",
+"en": "rebalancing",
+"short": "崩れた比率を元に戻す",
+"detail": "値動きで資産の比率が変わったとき、**目標の比率に戻す**。**高くなった資産を売り、安い資産を買う**動きになる。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "ベータ・アルファ",
+"en": "beta / alpha",
+"short": "市場との連動と、超過リターン",
+"detail": "**ベータ**：市場全体の動きに対する感応度（1より大きいと市場より大きく動く）。**アルファ**：市場の動きでは説明できない**超過リターン**。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "シャープレシオ",
+"en": "Sharpe ratio",
+"short": "リスクあたりのリターン",
+"detail": "**（リターン−無リスク金利）÷標準偏差**。**値が大きいほど、リスクに見合うリターンが高い**。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "ドローダウン",
+"en": "drawdown",
+"short": "高値からの下落率",
+"detail": "**最大ドローダウン**は、**過去の最大の下落幅**。**投資家が耐えられる損失**の目安に使う。**50%下落からの回復には、100%の上昇が必要**。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "損切り・利確",
+"en": "stop loss / take profit",
+"short": "損失を限定する／利益を確定する",
+"detail": "**損切りのルールを、買う前に決める**。**逆指値**で自動化できる。**損切りしない**と、**損失が膨らむ**ことがある。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "機会損失",
+"en": "opportunity cost",
+"short": "選ばなかった選択肢の利益",
+"detail": "**現金で持ち続ける**と、**インフレ**で購買力が下がる一方、**投資のリスク**を避けられる。**どちらにもコスト**がある。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "長期・積立・分散",
+"en": "",
+"short": "個人投資の基本の考え方",
+"detail": "**手数料が低いインデックス**を、**長期**で、**積立**・**分散**して持つ、という考え方が広く紹介される。**結果は保証されない**。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "行動経済学・投資の心理",
+"en": "behavioral finance",
+"short": "人が陥りやすい判断の偏り",
+"detail": "**損失回避**（損失の痛みが大きい）、**確証バイアス**、**群集心理**（バブル・パニック）、**自信過剰**。**ルールを先に決める**ことで、感情的な売買を減らす。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "risk",
+"catName": "リスク管理・ポートフォリオ",
+"term": "詐欺・リスクのある商品",
+"en": "fraud / high-risk",
+"short": "注意すべき勧誘",
+"detail": "**「必ず儲かる」「元本保証」「高配当を約束」**は、**詐欺の典型**。**金融庁の登録業者**かを確認する。**SNSの投資勧誘・ポンジ・スキーム**に注意。",
+"url": "/investment/glossary/risk.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "デリバティブ",
+"en": "derivatives",
+"short": "元になる資産から派生した取引",
+"detail": "**先物、オプション、スワップ**など。**価格変動のヘッジ**にも、**投機**にも使われる。**レバレッジが大きく、損失が拡大**しやすい。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "先物取引",
+"en": "futures",
+"short": "将来の期日に売買する約束",
+"detail": "**日経225先物、国債先物、商品先物（原油・金）**など。**証拠金**で取引でき、**買い・売りどちらからも**始められる。**期限（限月）**がある。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "オプション取引",
+"en": "options",
+"short": "売買する権利の取引",
+"detail": "**コール（買う権利）**と**プット（売る権利）**。**プレミアム（権利の価格）**を支払う。**買い手の損失はプレミアムまで**、**売り手の損失は大きくなりうる**。**行使価格・満期日**がある。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "レバレッジ",
+"en": "leverage",
+"short": "てこの原理で取引を拡大",
+"detail": "**証拠金の何倍もの取引**ができる。**利益も損失も拡大**する。**レバレッジ10倍**なら、**価格が10%逆行**すると、**証拠金がゼロ**になる。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "証拠金・追証・ロスカット",
+"en": "margin / margin call / stop out",
+"short": "担保と、不足時の対応",
+"detail": "**証拠金**：取引の担保。**追証**：損失で担保が不足したときの**追加入金**。**ロスカット**：一定水準で**強制決済**される。**ロスカットでも、損失が証拠金を超える**ことがある。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "FX",
+"en": "foreign exchange margin trading",
+"short": "外国為替証拠金取引",
+"detail": "通貨ペア（ドル円など）を、**レバレッジをかけて**売買する。**スワップポイント**（金利差による受け取り・支払い）がある。**日本の個人は、最大レバレッジ25倍**（規制）。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "CFD",
+"en": "Contract For Difference",
+"short": "差金決済取引",
+"detail": "株価指数、個別株、商品などの**価格差**だけを決済する。**レバレッジ**があり、**売りからも入れる**。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "ヘッジ",
+"en": "hedge",
+"short": "リスクを打ち消す取引",
+"detail": "**現物の保有リスク**を、**先物・オプションの反対売買**で抑える。**コスト**がかかり、**利益も抑えられる**。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "信用取引の金利・貸株料",
+"en": "margin interest",
+"short": "借りたお金・株のコスト",
+"detail": "**信用買い**には**金利**、**信用売り**には**貸株料**がかかる。**長期保有**では、**コストが積み上がる**。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "両建て",
+"en": "hedged position",
+"short": "同じ銘柄の買いと売りを同時に持つ",
+"detail": "**損益を固定**するが、**手数料・金利**がかかる。**戦略として推奨しにくい**とされることが多い。",
+"url": "/investment/glossary/derivatives.html"
+},
+{
+"cat": "derivatives",
+"catName": "デリバティブ・信用取引",
+"term": "仮想通貨（暗号資産）",
+"en": "crypto assets",
+"short": "ブロックチェーン上の資産",
+"detail": "**価格変動が非常に大きい**。**日本の税は、原則として総合課税（雑所得）**で、**最大55%**の税率になる。**取引所の破綻・ハッキング**のリスクもある。",
+"url": "/investment/glossary/derivatives.html"
+}
+]

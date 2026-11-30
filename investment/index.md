@@ -17,6 +17,10 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 - [マーケットビューア（別サイト）](https://shunchama.github.io/market_viewer/index.html){:target="_blank" rel="noopener"}
 - [投資日記(準備中)](#)
 
+### 用語集
+
+- [投資用語集](./glossary/index.md)：株式・決算・指数・債券・NISA・税金・テクニカル・リスク・デリバティブ（検索付き）
+
 ### 半導体・メモリ
 
 - [メモリ価格の推移](./memory/index.md)：DRAM・NAND価格の急騰、原因、見通し、影響
