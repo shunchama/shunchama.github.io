@@ -8782,5 +8782,1357 @@
 "en": "〜に違いない",
 "ja": "must be ...",
 "ex": "確信"
+},
+{
+"id": "abbr:abbr-chat:wdym-0",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "wdym",
+"ja": "どういう意味？（what do you mean?）",
+"ex": "wdym by that?"
+},
+{
+"id": "abbr:abbr-chat:idk-1",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "idk",
+"ja": "わからない（I don't know）",
+"ex": "idk what to do."
+},
+{
+"id": "abbr:abbr-chat:idc-2",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "idc",
+"ja": "どうでもいい（I don't care）",
+"ex": "idc where we eat."
+},
+{
+"id": "abbr:abbr-chat:idek-3",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "idek",
+"ja": "もう何がなんだか（I don't even know）",
+"ex": "idek what happened."
+},
+{
+"id": "abbr:abbr-chat:imo-4",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "imo",
+"ja": "私の意見では（in my opinion）",
+"ex": "imo it's too expensive."
+},
+{
+"id": "abbr:abbr-chat:imho-5",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "imho",
+"ja": "個人的には（控えめに）（in my humble/honest opinion）",
+"ex": "imho, we should wait."
+},
+{
+"id": "abbr:abbr-chat:tbh-6",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "tbh",
+"ja": "正直に言うと（to be honest）",
+"ex": "tbh I didn't like it."
+},
+{
+"id": "abbr:abbr-chat:ngl-7",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ngl",
+"ja": "正直言って（not gonna lie）",
+"ex": "ngl that was good."
+},
+{
+"id": "abbr:abbr-chat:tbf-8",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "tbf",
+"ja": "公平に言えば（to be fair）",
+"ex": "tbf he tried."
+},
+{
+"id": "abbr:abbr-chat:btw-9",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "btw",
+"ja": "ところで（by the way）",
+"ex": "btw, are you free?"
+},
+{
+"id": "abbr:abbr-chat:fyi-10",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "fyi",
+"ja": "ご参考までに（for your information）",
+"ex": "fyi, it's closed today."
+},
+{
+"id": "abbr:abbr-chat:fwiw-11",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "fwiw",
+"ja": "参考になるか分からないけど（for what it's worth）",
+"ex": "fwiw, I liked it."
+},
+{
+"id": "abbr:abbr-chat:afaik-12",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "afaik",
+"ja": "私の知る限り（as far as I know）",
+"ex": "afaik, it's free."
+},
+{
+"id": "abbr:abbr-chat:iirc-13",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "iirc",
+"ja": "記憶が正しければ（if I recall/remember correctly）",
+"ex": "iirc, it starts at 7."
+},
+{
+"id": "abbr:abbr-chat:iow-14",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "iow",
+"ja": "言い換えると（in other words）",
+"ex": "iow, we're late."
+},
+{
+"id": "abbr:abbr-chat:ikr-15",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ikr",
+"ja": "だよね！（I know, right?）",
+"ex": "That movie was so long. ikr!"
+},
+{
+"id": "abbr:abbr-chat:ik-16",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ik",
+"ja": "知ってる（I know）",
+"ex": "ik, I'm sorry."
+},
+{
+"id": "abbr:abbr-chat:jk-17",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "jk",
+"ja": "冗談だよ（just kidding）",
+"ex": "I hate you. jk!"
+},
+{
+"id": "abbr:abbr-chat:nvm-18",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "nvm",
+"ja": "気にしないで（never mind）",
+"ex": "nvm, I found it."
+},
+{
+"id": "abbr:abbr-chat:brb-19",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "brb",
+"ja": "すぐ戻る（be right back）",
+"ex": "brb, grabbing coffee."
+},
+{
+"id": "abbr:abbr-chat:bbl-20",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "bbl",
+"ja": "あとで戻る（be back later）",
+"ex": "bbl, dinner time."
+},
+{
+"id": "abbr:abbr-chat:gtg-g2g-21",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "gtg / g2g",
+"ja": "もう行かなきゃ（got to go）",
+"ex": "gtg, bye!"
+},
+{
+"id": "abbr:abbr-chat:ttyl-22",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ttyl",
+"ja": "またあとで話そう（talk to you later）",
+"ex": "ttyl!"
+},
+{
+"id": "abbr:abbr-chat:cya-23",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "cya",
+"ja": "じゃあね（see you）",
+"ex": "cya tomorrow."
+},
+{
+"id": "abbr:abbr-chat:afk-24",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "afk",
+"ja": "席を外す（away from keyboard）",
+"ex": "afk for 5 min."
+},
+{
+"id": "abbr:abbr-chat:omg-25",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "omg",
+"ja": "うわあ！（oh my god）",
+"ex": "omg, I can't believe it."
+},
+{
+"id": "abbr:abbr-chat:lol-26",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "lol",
+"ja": "（笑）（laughing out loud）",
+"ex": "lol that's funny."
+},
+{
+"id": "abbr:abbr-chat:lmao-27",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "lmao",
+"ja": "大笑い（くだけた）（laughing my ass off）",
+"ex": "lmao that video."
+},
+{
+"id": "abbr:abbr-chat:rofl-28",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "rofl",
+"ja": "転げ回って笑う（rolling on the floor laughing）",
+"ex": "rofl"
+},
+{
+"id": "abbr:abbr-chat:smh-29",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "smh",
+"ja": "呆れた（shaking my head）",
+"ex": "smh, he did it again."
+},
+{
+"id": "abbr:abbr-chat:tmi-30",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "tmi",
+"ja": "そこまで聞きたくない（too much information）",
+"ex": "tmi!"
+},
+{
+"id": "abbr:abbr-chat:rn-31",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "rn",
+"ja": "今すぐ・今（right now）",
+"ex": "I'm busy rn."
+},
+{
+"id": "abbr:abbr-chat:ofc-32",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ofc",
+"ja": "もちろん（of course）",
+"ex": "ofc I'll come."
+},
+{
+"id": "abbr:abbr-chat:np-33",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "np",
+"ja": "どういたしまして・問題ない（no problem）",
+"ex": "np!"
+},
+{
+"id": "abbr:abbr-chat:thx-ty-tysm-34",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "thx / ty / tysm",
+"ja": "ありがとう（thanks / thank you / thank you so much）",
+"ex": "ty for your help."
+},
+{
+"id": "abbr:abbr-chat:yw-35",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "yw",
+"ja": "どういたしまして（you're welcome）",
+"ex": "yw!"
+},
+{
+"id": "abbr:abbr-chat:pls-plz-36",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "pls / plz",
+"ja": "お願い（please）",
+"ex": "pls help."
+},
+{
+"id": "abbr:abbr-chat:sry-37",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "sry",
+"ja": "ごめん（sorry）",
+"ex": "sry I'm late."
+},
+{
+"id": "abbr:abbr-chat:hmu-38",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "hmu",
+"ja": "連絡して（hit me up）",
+"ex": "hmu if you're free."
+},
+{
+"id": "abbr:abbr-chat:hbu-wbu-39",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "hbu / wbu",
+"ja": "あなたはどう？（how/what about you?）",
+"ex": "I'm good, hbu?"
+},
+{
+"id": "abbr:abbr-chat:wyd-40",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "wyd",
+"ja": "何してる？（what are you doing?）",
+"ex": "hey, wyd?"
+},
+{
+"id": "abbr:abbr-chat:wya-41",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "wya",
+"ja": "今どこ？（where you at?）",
+"ex": "wya? I'm outside."
+},
+{
+"id": "abbr:abbr-chat:gm-gn-42",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "gm / gn",
+"ja": "おはよう／おやすみ（good morning / good night）",
+"ex": "gn!"
+},
+{
+"id": "abbr:abbr-chat:ily-ilu-43",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ily / ilu",
+"ja": "大好き（I love you）",
+"ex": "ily!"
+},
+{
+"id": "abbr:abbr-chat:imy-44",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "imy",
+"ja": "会いたい（I miss you）",
+"ex": "imy so much."
+},
+{
+"id": "abbr:abbr-chat:bff-45",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "bff",
+"ja": "親友（best friends forever）",
+"ex": "she's my bff."
+},
+{
+"id": "abbr:abbr-chat:bf-gf-46",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "bf / gf",
+"ja": "彼氏／彼女（boyfriend / girlfriend）",
+"ex": "my gf is coming."
+},
+{
+"id": "abbr:abbr-chat:irl-47",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "irl",
+"ja": "現実で（in real life）",
+"ex": "we met irl."
+},
+{
+"id": "abbr:abbr-chat:dm-48",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "dm",
+"ja": "個別メッセージ（direct message）",
+"ex": "dm me."
+},
+{
+"id": "abbr:abbr-chat:tl-dr-49",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "tl;dr",
+"ja": "長すぎて読んでない／要約（too long; didn't read）",
+"ex": "tl;dr: it's fine."
+},
+{
+"id": "abbr:abbr-chat:eli5-50",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "eli5",
+"ja": "5歳児にもわかるように（explain like I'm five）",
+"ex": "eli5 how DNS works."
+},
+{
+"id": "abbr:abbr-chat:ama-51",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ama",
+"ja": "何でも聞いて（ask me anything）",
+"ex": "I'm doing an AMA."
+},
+{
+"id": "abbr:abbr-chat:til-52",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "til",
+"ja": "今日知ったこと（today I learned）",
+"ex": "TIL cats sleep 15 hours."
+},
+{
+"id": "abbr:abbr-chat:op-53",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "op",
+"ja": "元の投稿者（original poster）",
+"ex": "OP is right."
+},
+{
+"id": "abbr:abbr-chat:fomo-54",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "fomo",
+"ja": "取り残される不安（fear of missing out）",
+"ex": "I have FOMO."
+},
+{
+"id": "abbr:abbr-chat:yolo-55",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "yolo",
+"ja": "人生は一度きり（you only live once）",
+"ex": "yolo, let's go!"
+},
+{
+"id": "abbr:abbr-chat:ftw-56",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ftw",
+"ja": "最高！（for the win）",
+"ex": "coffee ftw."
+},
+{
+"id": "abbr:abbr-chat:tfw-mfw-57",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "tfw / mfw",
+"ja": "〜のときの気持ち／顔（that feeling when / my face when）",
+"ex": "tfw you finish work."
+},
+{
+"id": "abbr:abbr-chat:pov-58",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "pov",
+"ja": "〜の視点で（point of view）",
+"ex": "pov: it's Monday."
+},
+{
+"id": "abbr:abbr-chat:ootd-59",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ootd",
+"ja": "今日のコーデ（outfit of the day）",
+"ex": "ootd"
+},
+{
+"id": "abbr:abbr-chat:bc-cuz-60",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "bc / cuz",
+"ja": "なぜなら（because）",
+"ex": "I'm tired bc I worked late."
+},
+{
+"id": "abbr:abbr-chat:w-w-o-61",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "w/ / w/o",
+"ja": "〜と一緒に／〜なしで（with / without）",
+"ex": "coffee w/ milk."
+},
+{
+"id": "abbr:abbr-chat:ur-u-r-62",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "ur / u / r",
+"ja": "あなたの／あなた／〜です（your (you're) / you / are）",
+"ex": "u r late."
+},
+{
+"id": "abbr:abbr-chat:tho-63",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "tho",
+"ja": "でも（though）",
+"ex": "it's good tho."
+},
+{
+"id": "abbr:abbr-chat:xoxo-64",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "xoxo",
+"ja": "ハグとキス（hugs and kisses）",
+"ex": "xoxo"
+},
+{
+"id": "abbr:abbr-chat:wtf-stfu-af-65",
+"cat": "abbr-chat",
+"catName": "略語：チャット",
+"en": "wtf / stfu / af",
+"ja": "驚き・怒り・強調（注意）（(下品な表現)）",
+"ex": "使い方に注意。目上や仕事では使わない"
+},
+{
+"id": "abbr:abbr-slang:no-cap-cap-66",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "no cap / cap",
+"ja": "cap＝嘘。no cap＝本当に",
+"ex": "no cap, that was amazing."
+},
+{
+"id": "abbr:abbr-slang:bet-67",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "bet",
+"ja": "了解・いいよ",
+"ex": "Dinner at 7? Bet."
+},
+{
+"id": "abbr:abbr-slang:slay-68",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "slay",
+"ja": "最高にキメる・やってのける",
+"ex": "You slayed that presentation."
+},
+{
+"id": "abbr:abbr-slang:sus-69",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "sus",
+"ja": "怪しい（suspicious）",
+"ex": "That email looks sus."
+},
+{
+"id": "abbr:abbr-slang:simp-70",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "simp",
+"ja": "好きな相手に尽くしすぎる人（やや軽蔑）",
+"ex": "He's such a simp."
+},
+{
+"id": "abbr:abbr-slang:rizz-71",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "rizz",
+"ja": "口説き・魅力",
+"ex": "He's got rizz."
+},
+{
+"id": "abbr:abbr-slang:mid-72",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "mid",
+"ja": "微妙・平凡",
+"ex": "The movie was mid."
+},
+{
+"id": "abbr:abbr-slang:cringe-73",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "cringe",
+"ja": "見ていて恥ずかしい",
+"ex": "That video is so cringe."
+},
+{
+"id": "abbr:abbr-slang:ghost-ghosting-74",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "ghost / ghosting",
+"ja": "突然連絡を絶つ",
+"ex": "She ghosted me."
+},
+{
+"id": "abbr:abbr-slang:salty-75",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "salty",
+"ja": "悔しくてふてくされた",
+"ex": "He's salty about losing."
+},
+{
+"id": "abbr:abbr-slang:lit-76",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "lit",
+"ja": "盛り上がっている",
+"ex": "The party was lit."
+},
+{
+"id": "abbr:abbr-slang:goat-77",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "GOAT",
+"ja": "Greatest Of All Time（史上最高）",
+"ex": "Messi is the GOAT."
+},
+{
+"id": "abbr:abbr-slang:flex-78",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "flex",
+"ja": "見せびらかす",
+"ex": "He's flexing his new car."
+},
+{
+"id": "abbr:abbr-slang:stan-79",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "stan",
+"ja": "熱狂的に応援する（ファン）",
+"ex": "I stan this band."
+},
+{
+"id": "abbr:abbr-slang:tea-spill-the-tea-80",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "tea / spill the tea",
+"ja": "ゴシップ・噂話／暴露する",
+"ex": "Spill the tea!"
+},
+{
+"id": "abbr:abbr-slang:low-key-high-key-81",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "low-key / high-key",
+"ja": "ちょっと・内心／めちゃくちゃ",
+"ex": "I'm low-key tired."
+},
+{
+"id": "abbr:abbr-slang:touch-grass-82",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "touch grass",
+"ja": "ネットから離れて外に出ろ（皮肉）",
+"ex": "You need to touch grass."
+},
+{
+"id": "abbr:abbr-slang:delulu-83",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "delulu",
+"ja": "妄想気味（delusional）",
+"ex": "She's delulu about him."
+},
+{
+"id": "abbr:abbr-slang:yeet-84",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "yeet",
+"ja": "勢いよく投げる",
+"ex": "I yeeted the box."
+},
+{
+"id": "abbr:abbr-slang:vibe-vibes-85",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "vibe / vibes",
+"ja": "雰囲気・波長",
+"ex": "Good vibes only."
+},
+{
+"id": "abbr:abbr-slang:ick-86",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "ick",
+"ja": "急に冷める点",
+"ex": "He chewed loudly. Total ick."
+},
+{
+"id": "abbr:abbr-slang:npc-87",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "NPC",
+"ja": "個性がなく見える人（ゲーム由来）",
+"ex": "He's acting like an NPC."
+},
+{
+"id": "abbr:abbr-slang:w-l-88",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "W / L",
+"ja": "勝ち／負け（take an L＝負ける）",
+"ex": "That's a W."
+},
+{
+"id": "abbr:abbr-slang:ratio-89",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "ratio",
+"ja": "返信が元の投稿より多い＝批判された",
+"ex": "He got ratioed."
+},
+{
+"id": "abbr:abbr-slang:fr-fr-fr-90",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "fr / fr fr",
+"ja": "for real（本当に）",
+"ex": "fr, it's good."
+},
+{
+"id": "abbr:abbr-slang:iykyk-91",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "IYKYK",
+"ja": "if you know, you know（知ってる人は知ってる）",
+"ex": "IYKYK."
+},
+{
+"id": "abbr:abbr-slang:nsfw-92",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "NSFW",
+"ja": "not safe for work（職場で見ない方がいい）",
+"ex": "NSFW link."
+},
+{
+"id": "abbr:abbr-slang:slaps-93",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "slaps",
+"ja": "（音楽・食べ物が）最高",
+"ex": "This song slaps."
+},
+{
+"id": "abbr:abbr-slang:extra-94",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "extra",
+"ja": "大げさ・やりすぎ",
+"ex": "She's so extra."
+},
+{
+"id": "abbr:abbr-slang:shook-95",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "shook",
+"ja": "驚いて動揺した",
+"ex": "I'm shook."
+},
+{
+"id": "abbr:abbr-slang:snack-96",
+"cat": "abbr-slang",
+"catName": "略語：スラング",
+"en": "snack",
+"ja": "魅力的な人",
+"ex": "He's a snack."
+},
+{
+"id": "abbr:abbr-biz:eod-97",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "EOD",
+"ja": "今日中（end of day）",
+"ex": "Please send it by EOD."
+},
+{
+"id": "abbr:abbr-biz:cob-98",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "COB",
+"ja": "終業まで（close of business）",
+"ex": "reply by COB."
+},
+{
+"id": "abbr:abbr-biz:eow-99",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "EOW",
+"ja": "週末まで（end of week）",
+"ex": "due EOW."
+},
+{
+"id": "abbr:abbr-biz:eta-100",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "ETA",
+"ja": "到着・完了の予定（estimated time of arrival）",
+"ex": "What's the ETA?"
+},
+{
+"id": "abbr:abbr-biz:asap-101",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "ASAP",
+"ja": "できるだけ早く（as soon as possible）",
+"ex": "reply ASAP."
+},
+{
+"id": "abbr:abbr-biz:ooo-102",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "OOO",
+"ja": "外出・休暇中（out of office）",
+"ex": "I'm OOO until Monday."
+},
+{
+"id": "abbr:abbr-biz:pto-103",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "PTO",
+"ja": "有給休暇（paid time off）",
+"ex": "I'm on PTO."
+},
+{
+"id": "abbr:abbr-biz:wfh-104",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "WFH",
+"ja": "在宅勤務（work from home）",
+"ex": "I'll WFH tomorrow."
+},
+{
+"id": "abbr:abbr-biz:rsvp-105",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "RSVP",
+"ja": "出欠の返事をください（répondez s'il vous plaît）",
+"ex": "Please RSVP by Friday."
+},
+{
+"id": "abbr:abbr-biz:tbd-tba-106",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "TBD / TBA",
+"ja": "未定／後日発表（to be determined / announced）",
+"ex": "Date: TBD."
+},
+{
+"id": "abbr:abbr-biz:n-a-107",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "N/A",
+"ja": "該当なし（not applicable / not available）",
+"ex": "Notes: N/A"
+},
+{
+"id": "abbr:abbr-biz:faq-108",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "FAQ",
+"ja": "よくある質問（frequently asked questions）",
+"ex": "See the FAQ."
+},
+{
+"id": "abbr:abbr-biz:q-a-109",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "Q&A",
+"ja": "質疑応答（questions and answers）",
+"ex": "Q&A session."
+},
+{
+"id": "abbr:abbr-biz:kpi-110",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "KPI",
+"ja": "重要業績評価指標（key performance indicator）",
+"ex": "Track KPIs."
+},
+{
+"id": "abbr:abbr-biz:roi-111",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "ROI",
+"ja": "投資対効果（return on investment）",
+"ex": "What's the ROI?"
+},
+{
+"id": "abbr:abbr-biz:b2b-b2c-112",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "B2B / B2C",
+"ja": "企業向け／消費者向け（business to business / consumer）",
+"ex": "We're a B2B company."
+},
+{
+"id": "abbr:abbr-biz:ceo-cfo-cto-coo-113",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "CEO / CFO / CTO / COO",
+"ja": "最高経営／財務／技術／執行責任者（chief executive / financial / technology / operating officer）",
+"ex": "The CTO joined."
+},
+{
+"id": "abbr:abbr-biz:hr-114",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "HR",
+"ja": "人事（human resources）",
+"ex": "Contact HR."
+},
+{
+"id": "abbr:abbr-biz:r-d-115",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "R&D",
+"ja": "研究開発（research and development）",
+"ex": "R&D team."
+},
+{
+"id": "abbr:abbr-biz:pr-116",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "PR",
+"ja": "広報／プルリクエスト（IT）（public relations / pull request）",
+"ex": "文脈で意味が違う"
+},
+{
+"id": "abbr:abbr-biz:pfa-117",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "PFA",
+"ja": "添付をご確認ください（please find attached）",
+"ex": "PFA the report."
+},
+{
+"id": "abbr:abbr-biz:cc-bcc-118",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "cc / bcc",
+"ja": "写し／見えない写し（carbon copy / blind carbon copy）",
+"ex": "cc: Tom"
+},
+{
+"id": "abbr:abbr-biz:re-fwd-119",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "Re: / Fwd:",
+"ja": "〜について（返信）／転送（regarding / forwarded）",
+"ex": "Re: Meeting"
+},
+{
+"id": "abbr:abbr-biz:attn-120",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "Attn",
+"ja": "〜宛て（attention）",
+"ex": "Attn: Sales"
+},
+{
+"id": "abbr:abbr-biz:aka-121",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "aka",
+"ja": "別名（also known as）",
+"ex": "Robert, aka Bob"
+},
+{
+"id": "abbr:abbr-biz:w-r-t-122",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "w.r.t.",
+"ja": "〜に関して（with regard to）",
+"ex": "w.r.t. your request"
+},
+{
+"id": "abbr:abbr-biz:sop-123",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "SOP",
+"ja": "標準作業手順（standard operating procedure）",
+"ex": "Follow the SOP."
+},
+{
+"id": "abbr:abbr-biz:poc-124",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "POC",
+"ja": "連絡窓口／概念実証（point of contact / proof of concept）",
+"ex": "Who's the POC?"
+},
+{
+"id": "abbr:abbr-biz:mom-125",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "MoM",
+"ja": "議事録／前月比（minutes of meeting / month over month）",
+"ex": "MoM growth"
+},
+{
+"id": "abbr:abbr-biz:yoy-qoq-126",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "YoY / QoQ",
+"ja": "前年比／前四半期比（year / quarter over year）",
+"ex": "YoY +5%"
+},
+{
+"id": "abbr:abbr-biz:ytd-mtd-127",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "YTD / MTD",
+"ja": "年初来／月初来（year / month to date）",
+"ex": "YTD sales"
+},
+{
+"id": "abbr:abbr-biz:fy-q1-q4-h1-h2-128",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "FY / Q1–Q4 / H1 / H2",
+"ja": "会計年度／四半期／半期（fiscal year / quarter / half）",
+"ex": "FY2026 Q1"
+},
+{
+"id": "abbr:abbr-biz:p-l-129",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "P&L",
+"ja": "損益計算書（profit and loss）",
+"ex": "Check the P&L."
+},
+{
+"id": "abbr:abbr-biz:capex-opex-130",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "CapEx / OpEx",
+"ja": "設備投資／運営費（capital / operating expenditure）",
+"ex": "OpEx is up."
+},
+{
+"id": "abbr:abbr-biz:m-a-131",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "M&A",
+"ja": "合併・買収（mergers and acquisitions）",
+"ex": "M&A deal"
+},
+{
+"id": "abbr:abbr-biz:ipo-132",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "IPO",
+"ja": "新規株式公開（initial public offering）",
+"ex": "The IPO is next month."
+},
+{
+"id": "abbr:abbr-biz:nda-133",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "NDA",
+"ja": "秘密保持契約（non-disclosure agreement）",
+"ex": "Sign the NDA."
+},
+{
+"id": "abbr:abbr-biz:mou-loi-134",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "MoU / LOI",
+"ja": "覚書／意向書（memorandum of understanding / letter of intent）",
+"ex": "MoU signed."
+},
+{
+"id": "abbr:abbr-biz:rfp-sow-135",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "RFP / SOW",
+"ja": "提案依頼書／作業範囲記述書（request for proposal / statement of work）",
+"ex": "RFP received."
+},
+{
+"id": "abbr:abbr-biz:1-1-136",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "1:1",
+"ja": "1対1の面談（one-on-one）",
+"ex": "1:1 with my manager."
+},
+{
+"id": "abbr:abbr-biz:lgtm-137",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "LGTM",
+"ja": "問題なし（レビュー）（looks good to me）",
+"ex": "LGTM!"
+},
+{
+"id": "abbr:abbr-biz:wip-138",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "WIP",
+"ja": "作業中（work in progress）",
+"ex": "PR is WIP."
+},
+{
+"id": "abbr:abbr-biz:ot-139",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "OT",
+"ja": "残業／話題から外れる（overtime / off-topic）",
+"ex": "OT today."
+},
+{
+"id": "abbr:abbr-biz:tl-dr-140",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "TL;DR",
+"ja": "要約（too long; didn't read）",
+"ex": "TL;DR: approved."
+},
+{
+"id": "abbr:abbr-biz:ama-141",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "AMA",
+"ja": "何でも質問を（ask me anything）",
+"ex": "AMA session"
+},
+{
+"id": "abbr:abbr-biz:nrn-142",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "NRN",
+"ja": "返信不要（no reply necessary）",
+"ex": "FYI, NRN."
+},
+{
+"id": "abbr:abbr-biz:eom-143",
+"cat": "abbr-biz",
+"catName": "略語：ビジネス",
+"en": "EOM",
+"ja": "メッセージ終わり／月末（end of message / end of month）",
+"ex": "Meeting at 3. EOM"
+},
+{
+"id": "abbr:abbr-write:e-g-144",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "e.g.",
+"ja": "例えば（exempli gratia）",
+"ex": "fruit, e.g., apples"
+},
+{
+"id": "abbr:abbr-write:i-e-145",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "i.e.",
+"ja": "つまり（id est）",
+"ex": "a polyglot, i.e., someone who speaks many languages"
+},
+{
+"id": "abbr:abbr-write:etc-146",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "etc.",
+"ja": "など（et cetera）",
+"ex": "pens, pencils, etc."
+},
+{
+"id": "abbr:abbr-write:vs-v-147",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "vs. / v.",
+"ja": "〜対〜（versus）",
+"ex": "Japan vs. Korea"
+},
+{
+"id": "abbr:abbr-write:cf-148",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "cf.",
+"ja": "〜を参照（confer）",
+"ex": "cf. page 10"
+},
+{
+"id": "abbr:abbr-write:et-al-149",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "et al.",
+"ja": "ほか（共著者）（et alii）",
+"ex": "Smith et al."
+},
+{
+"id": "abbr:abbr-write:ibid-150",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "ibid.",
+"ja": "同じ箇所（出典）（ibidem）",
+"ex": "ibid., p. 5"
+},
+{
+"id": "abbr:abbr-write:nb-151",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "NB",
+"ja": "注意（nota bene）",
+"ex": "NB: closed on Sundays"
+},
+{
+"id": "abbr:abbr-write:ps-152",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "PS",
+"ja": "追伸（postscript）",
+"ex": "PS: bring a coat."
+},
+{
+"id": "abbr:abbr-write:viz-153",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "viz.",
+"ja": "すなわち（videlicet）",
+"ex": "three colors, viz., red, white, and blue"
+},
+{
+"id": "abbr:abbr-write:c-ca-154",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "c. / ca.",
+"ja": "およそ（年代）（circa）",
+"ex": "c. 1900"
+},
+{
+"id": "abbr:abbr-write:a-m-p-m-155",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "a.m. / p.m.",
+"ja": "午前／午後（ante / post meridiem）",
+"ex": "9 a.m."
+},
+{
+"id": "abbr:abbr-write:ad-bc-156",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "AD / BC",
+"ja": "西暦／紀元前（anno Domini / before Christ）",
+"ex": "44 BC"
+},
+{
+"id": "abbr:abbr-write:ce-bce-157",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "CE / BCE",
+"ja": "西暦／紀元前（宗教色のない表記）（Common Era / Before Common Era）",
+"ex": "200 BCE"
+},
+{
+"id": "abbr:abbr-write:approx-158",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "approx.",
+"ja": "約（approximately）",
+"ex": "approx. 10 km"
+},
+{
+"id": "abbr:abbr-write:dept-159",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "dept.",
+"ja": "部門（department）",
+"ex": "Sales dept."
+},
+{
+"id": "abbr:abbr-write:no-160",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "no.",
+"ja": "番号（number）",
+"ex": "No. 5"
+},
+{
+"id": "abbr:abbr-write:inc-ltd-co-161",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "Inc. / Ltd. / Co.",
+"ja": "株式会社など（Incorporated / Limited / Company）",
+"ex": "ABC Inc."
+},
+{
+"id": "abbr:abbr-write:mr-mrs-ms-dr-162",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "Mr. / Mrs. / Ms. / Dr.",
+"ja": "敬称",
+"ex": "Dr. Lee"
+},
+{
+"id": "abbr:abbr-write:st-ave-rd-163",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "St. / Ave. / Rd.",
+"ja": "通り（住所）（Street / Avenue / Road）",
+"ex": "5th Ave."
+},
+{
+"id": "abbr:abbr-write:lb-oz-ft-in-164",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "lb / oz / ft / in",
+"ja": "ヤード・ポンド法の単位（pound / ounce / foot / inch）",
+"ex": "6 ft"
+},
+{
+"id": "abbr:abbr-write:-165",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "&",
+"ja": "〜と（and）",
+"ex": "Q&A"
+},
+{
+"id": "abbr:abbr-write:-166",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "@",
+"ja": "〜で・宛て（at）",
+"ex": "meet @ 5"
+},
+{
+"id": "abbr:abbr-write:ph-d-m-d-167",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "Ph.D. / M.D.",
+"ja": "博士／医師（Doctor of Philosophy / Medical Doctor）",
+"ex": "Ph.D. in physics"
+},
+{
+"id": "abbr:abbr-write:a-k-a-168",
+"cat": "abbr-write",
+"catName": "略語：文書",
+"en": "a.k.a.",
+"ja": "別名（also known as）",
+"ex": "Prince, a.k.a. ..."
 }
 ]
