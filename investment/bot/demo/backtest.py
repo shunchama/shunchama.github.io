@@ -3,15 +3,12 @@ import numpy as np
 import pandas as pd
 
 
-def backtest(close: pd.Series, position: pd.Series, cost: float = 0.0002, delay: int = 0) -> pd.DataFrame:
+def backtest(close: pd.Series, position: pd.Series, cost: float = 0.0002) -> pd.DataFrame:
     """
-    position は「その日のレートを見て決めた目標ポジション」。
-    delay=0：その日のレートで約定したことにする（理想化。実際には、見たレートで同時に約定はできない）。
-    delay=1：翌日のレートで約定する（シグナルを見てから、1日遅れで売買する）。
-    cost はポジションを1変えるごとにかかる費用（0.0002＝0.02%）。スプレッド（売値と買値の差の半分）や
-    滑り（スリッページ）の代わり。このデモには、売値と買値の区別はない。
+    position は「その日の終値で決めた目標ポジション」。
+    その日の終値で約定し、翌日の値動きから損益が出る（shift(1)で先読みを防ぐ）。
+    cost はポジションを1変えるごとにかかる費用（0.0002＝0.02%）。
     """
-    position = position.shift(delay).fillna(0.0) if delay else position
     ret = close.pct_change().fillna(0.0)
     pos_prev = position.shift(1).fillna(0.0)          # 昨日決めたポジションが、今日の値動きに乗る
     turnover = position.diff().abs().fillna(position.abs())  # 売買した量

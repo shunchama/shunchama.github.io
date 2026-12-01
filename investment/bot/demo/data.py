@@ -1,10 +1,4 @@
-"""データ取得：ドル円の日次レート（FRB H.10、datasets/exchange-rates）。
-
-注意：このデータは「終値」ではなく、FRB（米連邦準備制度）が公表する
-**ニューヨークの正午の買い相場（noon buying rate）**です。売値・買値（ビッド／アスク）の
-区別はなく、1日に1つの値しかありません。以降のコードでは、変数名を close としていますが、
-実際の意味は「その日の公表レート」です。
-"""
+"""データ取得：ドル円の日次レート（FRB H.10、datasets/exchange-rates）。"""
 import pathlib
 import urllib.request
 

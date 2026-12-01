@@ -9,19 +9,13 @@ date: 2026-12-01
 
 # コード①：データ・売買ルール・バックテスト
 
-> **学習用のデモです。実際の売買はしません**。使っているのは**ドル円の過去の日次レート**（FRB H.10、[datasets/exchange-rates](https://github.com/datasets/exchange-rates)）だけです。**このレートは「終値」ではなく、ニューヨークの正午の買い相場**で、**売値・買値の区別はありません**（1日に1つの値）。**スワップポイント（金利差）・スプレッドの変動・約定のずれ**は入れていません（売買コストは、スプレッドの代わりに一定率を引いています）。**結果は「このルールで儲かる」という意味ではありません**。投資助言ではありません。
+> **学習用のデモです。実際の売買はしません**。使っているのは**ドル円の過去の日次レート**（FRB H.10、[datasets/exchange-rates](https://github.com/datasets/exchange-rates)）だけです。**スワップポイント（金利差）・スプレッドの変動・約定のずれ**は入れていません。**結果は「このルールで儲かる」という意味ではありません**。投資助言ではありません。
 
 ## data.py（データ取得）
 
 {% raw %}
 ```python
-"""データ取得：ドル円の日次レート（FRB H.10、datasets/exchange-rates）。
-
-注意：このデータは「終値」ではなく、FRB（米連邦準備制度）が公表する
-**ニューヨークの正午の買い相場（noon buying rate）**です。売値・買値（ビッド／アスク）の
-区別はなく、1日に1つの値しかありません。以降のコードでは、変数名を close としていますが、
-実際の意味は「その日の公表レート」です。
-"""
+"""データ取得：ドル円の日次レート（FRB H.10、datasets/exchange-rates）。"""
 import pathlib
 import urllib.request
 
@@ -132,15 +126,12 @@ import numpy as np
 import pandas as pd
 
 
-def backtest(close: pd.Series, position: pd.Series, cost: float = 0.0002, delay: int = 0) -> pd.DataFrame:
+def backtest(close: pd.Series, position: pd.Series, cost: float = 0.0002) -> pd.DataFrame:
     """
-    position は「その日のレートを見て決めた目標ポジション」。
-    delay=0：その日のレートで約定したことにする（理想化。実際には、見たレートで同時に約定はできない）。
-    delay=1：翌日のレートで約定する（シグナルを見てから、1日遅れで売買する）。
-    cost はポジションを1変えるごとにかかる費用（0.0002＝0.02%）。スプレッド（売値と買値の差の半分）や
-    滑り（スリッページ）の代わり。このデモには、売値と買値の区別はない。
+    position は「その日の終値で決めた目標ポジション」。
+    その日の終値で約定し、翌日の値動きから損益が出る（shift(1)で先読みを防ぐ）。
+    cost はポジションを1変えるごとにかかる費用（0.0002＝0.02%）。
     """
-    position = position.shift(delay).fillna(0.0) if delay else position
     ret = close.pct_change().fillna(0.0)
     pos_prev = position.shift(1).fillna(0.0)          # 昨日決めたポジションが、今日の値動きに乗る
     turnover = position.diff().abs().fillna(position.abs())  # 売買した量
@@ -168,8 +159,7 @@ def stats(result: pd.DataFrame) -> dict:
 ### ポイント
 
 - `position.shift(1)`：**昨日決めたポジション**が、**今日の値動き**に乗る。
-- `delay`：**0**は、**シグナルを見た日のレートで約定**したことにする**理想化**。**1**は、**翌日のレートで約定**（**1日遅れ**）。**現実には、見たレートで同時に約定はできない**ため、**delay=1**のほうが現実に近い。
-- `cost`：ポジションを変えるたびにかかる費用（既定は0.02%）。**スプレッド（売値と買値の差）・滑りの代わり**。**このデモには、売値と買値の区別がない**。
+- `cost`：ポジションを変えるたびにかかる費用（既定は0.02%）。
 - `stats()`：最終倍率、年率、年率変動、**シャープレシオ**（リスクあたりの収益）、最大下落、売買回数。
 
 [← ボット取引入門（動くコード付き）に戻る](./)
