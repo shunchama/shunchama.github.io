@@ -83,3 +83,16 @@ dd_equity, dd_log = run_paper(recent, lambda h: st.sma_cross(h, 20, 100), warmup
 stops = [x for x in dd_log if x[1] == "STOP"]
 print(f"\n最大下落10%でキルスイッチを入れた場合：停止 {'あり ' + str(stops[0][0].date()) if stops else 'なし'}、"
       f"最終倍率 {dd_equity.iloc[-1] / 1_000_000:.4f}")
+
+# ---------- E. 約定のタイミングと売買コストの感度 ----------
+print("\n=== E. 約定のタイミング（当日／翌日）と売買コストの感度（最終倍率・シャープ） ===")
+rows = {}
+for name in ["移動平均の交差(20/100)", "ブレイクアウト(55/20)", "モメンタム(250日)"]:
+    pos = rules[name]
+    row = {}
+    for label, delay, cost in [("当日約定・0.02%", 0, 0.0002), ("翌日約定・0.02%", 1, 0.0002), ("翌日約定・0.10%", 1, 0.0010)]:
+        s = stats(backtest(close, pos, cost, delay))
+        row[label] = f"{s['最終倍率']:.2f}倍 (SR {s['シャープ']:.2f})"
+    rows[name] = row
+print(pd.DataFrame(rows).T)
+
