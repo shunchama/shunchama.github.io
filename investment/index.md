@@ -24,6 +24,7 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 ### 自動売買
 
 - [ボット取引入門（動くコード付き）](./bot/index.md)：売買ルール、バックテスト、ペーパートレード、過剰最適化の実験
+- [トレーディングボットのレポート（別サイト）](https://shunchama.github.io/trading_bot-report/index.html){:target="_blank" rel="noopener"}
 
 ### 半導体・メモリ
 

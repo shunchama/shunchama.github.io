@@ -40,7 +40,7 @@ nav_order: 1
 <h2 class="hp-bar">メニュー</h2>
 <table class="hp-table">
   <tr><td colspan="2" class="hp-group">■ 経済・投資</td></tr>
-  <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="{{ '/investment/g7/' | relative_url }}">G7の財政状況</a>、国債の保有者、S&amp;Pの格付け、<a href="{{ '/investment/glossary/' | relative_url }}">投資用語集</a>、<a href="{{ '/investment/memory/' | relative_url }}">メモリ価格の推移</a>、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a></td></tr>
+  <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="{{ '/investment/g7/' | relative_url }}">G7の財政状況</a>、国債の保有者、S&amp;Pの格付け、<a href="{{ '/investment/glossary/' | relative_url }}">投資用語集</a>、<a href="{{ '/investment/memory/' | relative_url }}">メモリ価格の推移</a>、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a>、<a href="https://shunchama.github.io/trading_bot-report/index.html" target="_blank" rel="noopener">トレーディングボットのレポート</a></td></tr>
   <tr><th><a href="{{ '/statistics/' | relative_url }}">統計</a></th><td class="hp-sub">金融工学</td></tr>
   <tr><td colspan="2" class="hp-group">■ 地理</td></tr>
   <tr><th><a href="{{ '/geo/' | relative_url }}">地理</a></th><td class="hp-sub">国旗・地図クイズ、GeoGuessr攻略、<a href="{{ '/geo/gdp/' | relative_url }}">主要国のGDP推移</a></td></tr>

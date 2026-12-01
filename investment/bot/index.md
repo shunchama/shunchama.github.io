@@ -17,6 +17,8 @@ date: 2026-12-01
 - [コード②：ペーパートレード（架空の取引所）](./paper.html)
 - [注意点・法律・詐欺](./cautions.html)
 
+**関連：[トレーディングボットのレポート（別サイト）](https://shunchama.github.io/trading_bot-report/index.html){:target="_blank" rel="noopener"}**
+
 コードは `investment/bot/demo/` にあります（`python run_all.py` で実行）。
 
 ---
