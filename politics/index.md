@@ -16,6 +16,8 @@ date: 2026-11-30
 - [メディア（新聞・放送・雑誌）](./media.html)
 - [ネットニュースと新聞・テレビのつながり](./net-news.html)
 - [政党交付金](./subsidy.html)
+- [政治とカネの事件史（リクルート事件・東京佐川急便事件）](./money/)
+- [しんぶん赤旗の部数と収入](./akahata.html)
 - [関係の整理（誰がどこと近いか）](./relations.html)
 - [見方と注意点](./caution.html)
 - [出典・参考](./sources.html)
