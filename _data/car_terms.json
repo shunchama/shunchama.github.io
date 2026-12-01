@@ -495,6 +495,204 @@
 "url": "/car/engine.html"
 },
 {
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "SOHC",
+"en": "Single OverHead Camshaft",
+"short": "カムシャフトが1本（シリンダーヘッドの上）",
+"detail": "シリンダーヘッドの上に、カムシャフトが1本あり、ロッカーアームで吸気・排気の両方のバルブを動かす。構造が簡単・軽量・低コストで、低中回転のトルクを出しやすい。高回転では、バルブを動かす部品の慣性が大きく、DOHCに劣る。V型エンジンでは、バンクごとにカムが1本（合計2本）。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "DOHC（ツインカム）",
+"en": "Double OverHead Camshaft",
+"short": "カムシャフトが2本（吸気用と排気用）",
+"detail": "吸気用と排気用のカムシャフトを、別々に持つ。バルブを直接（または軽いロッカーアームで）押せるため、高回転まで正確に動く。1気筒あたり4バルブにしやすい。構造が複雑で、重く、コストが高い。現在の乗用車の主流。V型は、バンクごとに2本（合計4本）。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "OHV（プッシュロッド）",
+"en": "OverHead Valve（pushrod）",
+"short": "カムシャフトがブロック内にあり、棒でバルブを動かす",
+"detail": "カムシャフトが、エンジンブロック内にあり、プッシュロッドとロッカーアームでバルブを動かす。ヘッドが小さく、エンジンがコンパクト。低回転トルクが太い。高回転は苦手。アメリカのV8エンジンなどで見られる。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "カムシャフト",
+"en": "camshaft",
+"short": "バルブを開閉する、カム（山）の付いた軸",
+"detail": "クランクシャフトの回転を、1/2の速さで受けて回り、カムの山でバルブを押す。カムの形（作動角・リフト量）で、エンジンの特性（低速型・高回転型）が決まる。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "バルブ（吸気・排気）",
+"en": "intake / exhaust valve",
+"short": "燃焼室の空気の出入口",
+"detail": "吸気バルブ：混合気を入れる。排気バルブ：排気ガスを出す。吸気バルブのほうが、大きいことが多い。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "バルブ数（2バルブ・4バルブ・5バルブ）",
+"en": "valves per cylinder",
+"short": "1つの気筒あたりのバルブの数",
+"detail": "2バルブ（吸気1・排気1）、4バルブ（吸気2・排気2）。4バルブは、吸排気の効率が良く、高出力向き。4気筒で16バルブ（16V）、5バルブ（吸気3・排気2）で20バルブ（4A-GE 20Vなど）。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "可変バルブタイミング（VVT）",
+"en": "VVT / VTEC / VVT-i / VANOS 等",
+"short": "回転数に応じて、バルブの開閉タイミングを変える",
+"detail": "カムの位相（開閉のタイミング）を、運転状況に応じて変える。トヨタ：VVT-i、ホンダ：VTEC（高回転でカムを切り替え、リフト量・作動角を増やす）、日産：NVCS・VVL、三菱：MIVEC、マツダ：S-VT、スバル：AVCS。低回転の扱いやすさと、高回転のパワーを両立する。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "タペット・ラッシュアジャスター",
+"en": "tappet / lash adjuster",
+"short": "バルブとカムの間の隙間を調整する部品",
+"detail": "バルブとカムの間には、熱膨張を考えた隙間（バルブクリアランス）が必要。直打式（バケットタペット）は、シムで調整。油圧式のラッシュアジャスターは、自動で調整される。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "ロッカーアーム",
+"en": "rocker arm",
+"short": "カムの動きをバルブに伝えるてこ",
+"detail": "SOHCやOHVで、カムの動きをバルブに伝える。DOHCの直打式では、使わない。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "タイミングベルト・チェーン",
+"en": "timing belt / chain",
+"short": "クランクとカムの回転を同期させる",
+"detail": "ベルト：ゴム製。約10万km、または10年ごとに交換が必要。切れると、ピストンとバルブがぶつかり、エンジンが壊れる（インターフェアレンス型）。チェーン：金属製で、基本は交換不要だが、伸びや、異音が出ることがある。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "気筒配列（直列・V型・水平対向）",
+"en": "inline / V / boxer",
+"short": "シリンダーの並べ方",
+"detail": "直列（L4、L6）：一列に並ぶ。V型（V6、V8）：V字に配置。水平対向（ボクサー）：左右に向かい合う（スバル、ポルシェ）。重心が低く、振動が少ない。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "ロータリーエンジン",
+"en": "rotary engine",
+"short": "三角形のローターが回るエンジン",
+"detail": "マツダ（RX-7、RX-8）が量産。ピストンやバルブがなく、回転でパワーを出す。高回転・軽量・コンパクト。燃費・オイル消費が課題。型式：13Bなど。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "4サイクル・2サイクル",
+"en": "4-stroke / 2-stroke",
+"short": "燃焼のサイクル",
+"detail": "4サイクル：吸入→圧縮→燃焼（膨張）→排気の4工程で、クランクが2回転。自動車の大半。2サイクル：2工程（クランク1回転）で、バイクの一部・小型機器に使う。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "ボア×ストローク",
+"en": "bore × stroke",
+"short": "シリンダーの内径と、ピストンの動く距離",
+"detail": "ボア：内径、ストローク：行程。ショートストローク（ボア＞ストローク）：高回転型。ロングストローク（ボア＜ストローク）：低回転トルク型。ほぼ同じものは、スクエア。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "圧縮比",
+"en": "compression ratio",
+"short": "燃焼室の圧縮の度合い",
+"detail": "吸入時の容積÷圧縮時の容積。高いほど、熱効率が上がるが、ノッキングしやすい。ターボ車は、低め（8〜9）にすることが多い。NAは、高め（10〜12以上）。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "直噴・ポート噴射",
+"en": "direct injection / port injection",
+"short": "燃料の噴射の方式",
+"detail": "ポート噴射：吸気ポートに噴射する。直噴（直接噴射）：燃焼室に、直接噴射。効率が高い。カーボンの堆積の問題がある。併用するエンジンもある。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "ダウンサイジングターボ",
+"en": "downsizing turbo",
+"short": "排気量を小さくして、ターボで補う",
+"detail": "燃費を良くしながら、出力を維持する考え方。欧州車に多い。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "スロットル",
+"en": "throttle",
+"short": "吸入空気量を調整する弁",
+"detail": "アクセルペダルと連動して、空気の量を調整する。電子制御（ドライブ・バイ・ワイヤ）が主流。スロットルを大きくするチューニングもある。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "エンジン型式の読み方",
+"en": "engine code（例：SR20DET、2JZ-GTE、4A-GE）",
+"short": "エンジンの名前の意味",
+"detail": "日産の例（SR20DET）：SR＝系列、20＝排気量2.0L、D＝DOHC、E＝電子制御燃料噴射、T＝ターボ。RB26DETTは、ツインターボ。トヨタの例（2JZ-GTE）：2JZ＝系列、G＝高性能DOHC、T＝ターボ、E＝EFI。マツダ：13B（ロータリー）。メーカーごとに、命名が違う。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "エンジンスワップ",
+"en": "engine swap",
+"short": "他の車のエンジンに載せ替える",
+"detail": "走り屋の定番。SR20を、別の車に積むなど。車検（構造変更）の手続きが必要。配線・冷却・ミッションとの接続など、専門知識が必要。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "シリンダーヘッド・ブロック・ヘッドガスケット",
+"en": "cylinder head / block / head gasket",
+"short": "エンジンの主要な構造部品",
+"detail": "ブロック：シリンダー（ピストンが動く筒）を持つ本体。ヘッド：燃焼室の上のフタで、バルブ・カムを載せる。ヘッドガスケット：両者の間のシール。抜けると、冷却水や圧縮が漏れる（ガスケット抜け）。",
+"url": "/car/engine-structure.html"
+},
+{
+"cat": "engine-structure",
+"catName": "エンジン構造・型式（DOHC・SOHCなど）",
+"term": "ツインカム・16バルブ・20バルブ",
+"en": "",
+"short": "DOHCの通称と、バルブの数",
+"detail": "「ツインカム」＝DOHC。「16バルブ」＝4気筒の4バルブ、「20バルブ」＝4気筒の5バルブ。かつてのカタログで、性能の高さを示す言葉として使われた。",
+"url": "/car/engine-structure.html"
+},
+{
 "cat": "chassis",
 "catName": "足回り・ブレーキ・タイヤ",
 "term": "足回り",

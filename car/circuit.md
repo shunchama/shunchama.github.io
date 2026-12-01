@@ -2,7 +2,7 @@
 layout: default
 title: サーキット・走行会・ドリフト・法律
 parent: 車の用語集
-nav_order: 6
+nav_order: 7
 date: 2026-12-01
 ---
 
