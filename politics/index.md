@@ -15,6 +15,7 @@ date: 2026-11-30
 - [労働組合・団体と政党の関係](./unions.html)
 - [メディア（新聞・放送・雑誌）](./media.html)
 - [ネットニュースと新聞・テレビのつながり](./net-news.html)
+- [政党交付金](./subsidy.html)
 - [関係の整理（誰がどこと近いか）](./relations.html)
 - [見方と注意点](./caution.html)
 - [出典・参考](./sources.html)

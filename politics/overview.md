@@ -33,9 +33,10 @@ date: 2026-11-30
 2. [労働組合・団体と政党の関係](./unions.html)
 3. [メディア（新聞・放送・雑誌）](./media.html)
 4. [ネットニュースと新聞・テレビのつながり](./net-news.html)
-5. [関係の整理（誰がどこと近いか）](./relations.html)
-6. [見方と注意点](./caution.html)
-7. [出典・参考](./sources.html)
+5. [政党交付金](./subsidy.html)
+6. [関係の整理（誰がどこと近いか）](./relations.html)
+7. [見方と注意点](./caution.html)
+8. [出典・参考](./sources.html)
 
 [← 日本の政党・労組・メディアに戻る](./)
 
