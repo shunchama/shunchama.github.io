@@ -10,8 +10,8 @@ nav_order: 1
   cat_keys / cat_labels にも同じキーを追加してください。
 {%- endcomment -%}
 {%- include home_style.html -%}
-{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,defense,territory,variety,terms" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車の用語集,軍事,領海領空,ツール,用語" | split: "," -%}
+{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,empire,japan-tech,japan-lead,defense,territory,variety,terms" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車の用語集,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 
@@ -51,6 +51,7 @@ nav_order: 1
   <tr><th><a href="{{ '/ukraine/' | relative_url }}">ウクライナの腐敗問題</a></th><td class="hp-sub">腐敗の実態、改革、戦時下の問題、報道の論点</td></tr>
   <tr><th><a href="{{ '/jerusalem/' | relative_url }}">エルサレムの歴史</a></th><td class="hp-sub">古代から十字軍、委任統治、現代の地位問題まで</td></tr>
   <tr><th><a href="{{ '/palestine/' | relative_url }}">パレスチナ問題</a></th><td class="hp-sub">歴史、1948年の戦争、和平の試み、ガザ、2023年以降、論点</td></tr>
+  <tr><th><a href="{{ '/empire/' | relative_url }}">帝国</a></th><td class="hp-sub">帝国とは、古代から近代の主な帝国、しくみと衰退、20世紀の崩壊</td></tr>
   <tr><th><a href="{{ '/japan/' | relative_url }}">大日本帝国</a></th><td class="hp-sub">明治維新から敗戦まで、評価をめぐる議論</td></tr>
   <tr><th><a href="{{ '/politics/' | relative_url }}">日本の政党・労組・メディア</a></th><td class="hp-sub">政党の立ち位置、労組・団体との関係、新聞・放送の論調と系列、関係の整理</td></tr>
   <tr><td colspan="2" class="hp-group">■ 安全保障</td></tr>
@@ -59,6 +60,7 @@ nav_order: 1
   <tr><th><a href="{{ '/japanese/' | relative_url }}">間違えやすい日本語</a></th><td class="hp-sub">意味の誤用、慣用句の混同、読み間違い、敬語</td></tr>
   <tr><th><a href="{{ '/english/' | relative_url }}">英語の慣用句集</a></th><td class="hp-sub">気持ち・仕事・お金・ことわざ・会話表現など、場面別。<a href="{{ '/english/emotions-positive.html' | relative_url }}">感情表現</a>、<a href="{{ '/english/gaming-basic.html' | relative_url }}">ゲーム英語（TPS・シューター）</a>も</td></tr>
   <tr><td colspan="2" class="hp-group">■ 技術・ツール</td></tr>
+  <tr><th><a href="{{ '/japan-tech/' | relative_url }}">日本の技術革新の歴史</a></th><td class="hp-sub">古代〜現在の技術史、ノーベル賞、<a href="{{ '/japan-lead/' | relative_url }}">日本が世界をリードする分野・企業</a></td></tr>
   <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub"><a href="{{ '/prog/c/' | relative_url }}">C言語</a>（基礎・中上級）、<a href="{{ '/prog/java/' | relative_url }}">Java</a>（基礎・中上級・ライブラリ紹介）、<a href="{{ '/prog/algo/' | relative_url }}">アルゴリズム</a>（コード例は実行確認済み）</td></tr>
   <tr><th><a href="{{ '/se-glossary/' | relative_url }}">SE用語集</a></th><td class="hp-sub">ネットワーク、Web、OS、DB、セキュリティ、クラウド、設計、プロセス、AI、<a href="{{ '/se-glossary/search.html' | relative_url }}">検索</a></td></tr>
   <tr><th><a href="{{ '/car/' | relative_url }}">車の用語集</a></th><td class="hp-sub">アンダー・オーバー、デフ・LSD、ターボ、足回り、サーキット用語、<a href="{{ '/car/search.html' | relative_url }}">検索</a></td></tr>
