@@ -10,8 +10,8 @@ nav_order: 1
   cat_keys / cat_labels にも同じキーを追加してください。
 {%- endcomment -%}
 {%- include home_style.html -%}
-{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,empire,japan-tech,japan-lead,defense,territory,variety,terms" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車の用語集,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語" | split: "," -%}
+{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,japan-economy,empire,japan-tech,japan-lead,defense,territory,variety,terms" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車の用語集,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 
@@ -42,6 +42,7 @@ nav_order: 1
   <tr><td colspan="2" class="hp-group">■ 経済・投資</td></tr>
   <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="{{ '/investment/g7/' | relative_url }}">G7の財政状況</a>、国債の保有者、S&amp;Pの格付け、<a href="{{ '/investment/glossary/' | relative_url }}">投資用語集</a>、<a href="{{ '/investment/memory/' | relative_url }}">メモリ価格の推移</a>、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a>、<a href="https://shunchama.github.io/trading_bot-report/index.html" target="_blank" rel="noopener">トレーディングボットのレポート</a></td></tr>
   <tr><th><a href="{{ '/statistics/' | relative_url }}">統計</a></th><td class="hp-sub">金融工学</td></tr>
+  <tr><th><a href="{{ '/japan-economy/' | relative_url }}">日本経済：GDPと失われた30年</a></th><td class="hp-sub">GDP推移（ドル建て・円建て・<a href="{{ '/japan-economy/at-100yen.html' | relative_url }}">1ドル100円換算</a>）、経済成長率、失われた30年の原因</td></tr>
   <tr><td colspan="2" class="hp-group">■ 地理</td></tr>
   <tr><th><a href="{{ '/geo/' | relative_url }}">地理</a></th><td class="hp-sub">国旗・地図クイズ、GeoGuessr攻略、<a href="{{ '/geo/gdp/' | relative_url }}">主要国のGDP推移</a></td></tr>
   <tr><td colspan="2" class="hp-group">■ 国際情勢・歴史</td></tr>
