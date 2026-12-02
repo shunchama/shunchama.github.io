@@ -156,7 +156,7 @@
 "cat": "stock",
 "catName": "株式の基本",
 "term": "ADR / 外国株",
-"en": "ADR / foreign stock",
+"en": "ADR：American Depositary Receipt／foreign stock",
 "short": "海外企業の株式",
 "detail": "**ADR**は、米国で取引される外国企業の預託証券。外国株は、**為替**、**税の取り扱い**（外国税額控除など）、**取引時間**の違いに注意。",
 "url": "/investment/glossary/stock.html"
@@ -201,7 +201,7 @@
 "cat": "stock",
 "catName": "株式の基本",
 "term": "TOB・MBO",
-"en": "Tender Offer / Management Buyout",
+"en": "TOB：Take-Over Bid／MBO：Management Buy-Out",
 "short": "株式の公開買付・経営陣による買収",
 "detail": "**TOB**：期間・価格・数量を公表して、株主から**市場外で**買い集める。**MBO**：経営陣が株を買い取って、**上場廃止**にする。通常、**市場価格にプレミアムを上乗せ**した価格が提示される。",
 "url": "/investment/glossary/stock.html"
@@ -219,7 +219,7 @@
 "cat": "financials",
 "catName": "決算・企業分析",
 "term": "損益計算書（PL）",
-"en": "P&L / Income statement",
+"en": "PL：Profit and Loss statement（Income statement）",
 "short": "1年間の儲けを表す",
 "detail": "**売上高→売上総利益→営業利益→経常利益→税引前利益→純利益**の順に、費用を差し引いて計算する。企業の**稼ぐ力**を見る。",
 "url": "/investment/glossary/financials.html"
@@ -228,7 +228,7 @@
 "cat": "financials",
 "catName": "決算・企業分析",
 "term": "貸借対照表（BS）",
-"en": "Balance Sheet",
+"en": "BS：Balance Sheet",
 "short": "ある時点の資産と負債・純資産",
 "detail": "左側が**資産**、右側が**負債と純資産**で、左右が等しい。**自己資本比率**など、財務の安全性を見る。",
 "url": "/investment/glossary/financials.html"
@@ -237,7 +237,7 @@
 "cat": "financials",
 "catName": "決算・企業分析",
 "term": "キャッシュフロー計算書（CF）",
-"en": "Cash Flow Statement",
+"en": "CF：Cash Flow Statement",
 "short": "お金の出入りを表す",
 "detail": "**営業CF**（本業の現金収支）、**投資CF**（設備投資・買収など）、**財務CF**（借入・返済・配当など）。**利益は出ていても、現金が足りなくて倒産する**ことがあるため重要。",
 "url": "/investment/glossary/financials.html"
@@ -345,7 +345,7 @@
 "cat": "financials",
 "catName": "決算・企業分析",
 "term": "EBITDA",
-"en": "EBITDA",
+"en": "Earnings Before Interest, Taxes, Depreciation and Amortization",
 "short": "利息・税・償却前の利益",
 "detail": "**営業利益＋減価償却費**に近い。会社の**稼ぐ力**を、**会計処理の違い（償却）**に左右されずに比べる。**EV/EBITDA倍率**でM&Aの評価などに使う。",
 "url": "/investment/glossary/financials.html"
@@ -462,7 +462,7 @@
 "cat": "market",
 "catName": "市場・指数",
 "term": "VIX指数",
-"en": "VIX",
+"en": "VIX：CBOE Volatility Index",
 "short": "市場の不安度を示す指数",
 "detail": "**S&P500のオプション価格**から算出する、将来の変動の予想。**「恐怖指数」**と呼ばれ、**急上昇＝不安の高まり**。",
 "url": "/investment/glossary/market.html"
@@ -543,7 +543,7 @@
 "cat": "market",
 "catName": "市場・指数",
 "term": "SQ・メジャーSQ",
-"en": "Special Quotation",
+"en": "SQ：Special Quotation",
 "short": "先物・オプションの清算日",
 "detail": "**毎月第2金曜日**。**3月・6月・9月・12月**は**メジャーSQ**。**SQ前後は売買が増え、値動きが荒く**なることがある。",
 "url": "/investment/glossary/market.html"
@@ -642,7 +642,7 @@
 "cat": "bond-macro",
 "catName": "債券・金利・マクロ経済",
 "term": "日銀・金融政策決定会合",
-"en": "Bank of Japan / MPM",
+"en": "Bank of Japan／MPM：Monetary Policy Meeting",
 "short": "日本の金融政策",
 "detail": "**年8回**の会合で、**政策金利や国債の購入方針**を決める。**総裁の発言・展望レポート**も注目される。",
 "url": "/investment/glossary/bond-macro.html"
@@ -651,7 +651,7 @@
 "cat": "bond-macro",
 "catName": "債券・金利・マクロ経済",
 "term": "量的緩和・量的引き締め",
-"en": "QE / QT",
+"en": "QE（Quantitative Easing）／QT（Quantitative Tightening）",
 "short": "中央銀行の資産の増減",
 "detail": "**QE**：国債などを買って、市場にお金を供給する。**QT**：保有資産を減らして、市場の資金を吸収する。",
 "url": "/investment/glossary/bond-macro.html"
@@ -750,7 +750,7 @@
 "cat": "funds-tax",
 "catName": "投資信託・ETF・NISA・税金",
 "term": "基準価額",
-"en": "NAV",
+"en": "NAV（Net Asset Value）",
 "short": "投資信託の1口あたりの価格",
 "detail": "**純資産総額÷総口数**で毎日計算される。売買は、**その日の基準価額**で行う（**申込後に確定**）。",
 "url": "/investment/glossary/funds-tax.html"
@@ -813,7 +813,7 @@
 "cat": "funds-tax",
 "catName": "投資信託・ETF・NISA・税金",
 "term": "新NISA",
-"en": "NISA (2024年〜)",
+"en": "Nippon Individual Savings Account",
 "short": "運用益が非課税になる制度",
 "detail": "**つみたて投資枠（年120万円）**と**成長投資枠（年240万円）**を併用でき、**年間360万円**まで。**非課税保有限度額は、生涯1,800万円**（うち成長投資枠は1,200万円まで）。**非課税期間は無期限**。**売却した分の枠は、翌年以降に再利用**できる。",
 "url": "/investment/glossary/funds-tax.html"
@@ -822,7 +822,7 @@
 "cat": "funds-tax",
 "catName": "投資信託・ETF・NISA・税金",
 "term": "iDeCo",
-"en": "individual-type DC",
+"en": "individual-type Defined Contribution pension plan",
 "short": "私的年金（個人型確定拠出年金）",
 "detail": "**掛金が全額所得控除**され、**運用益も非課税**。**原則、60歳まで引き出せない**。**加入できる期間、掛金の上限**は、立場（会社員・自営業など）で違う。",
 "url": "/investment/glossary/funds-tax.html"
@@ -921,7 +921,7 @@
 "cat": "technical",
 "catName": "テクニカル分析",
 "term": "移動平均線",
-"en": "moving average",
+"en": "moving average（SMA：Simple Moving Average／EMA：Exponential Moving Average）",
 "short": "一定期間の平均値をつないだ線",
 "detail": "**5日・25日・75日・200日**などがよく使われる。**単純移動平均（SMA）**と、**直近を重視する指数平滑移動平均（EMA）**。**傾きと、株価との位置関係**でトレンドを見る。",
 "url": "/investment/glossary/technical.html"
@@ -930,7 +930,7 @@
 "cat": "technical",
 "catName": "テクニカル分析",
 "term": "ゴールデンクロス・デッドクロス",
-"en": "golden cross / dead cross",
+"en": "golden cross／dead cross",
 "short": "短期線と長期線の交差",
 "detail": "**短期線が長期線を下から上に抜ける**のが**ゴールデンクロス**（買いの目安）、**上から下に抜ける**のが**デッドクロス**（売りの目安）。**だましも多い**。",
 "url": "/investment/glossary/technical.html"
@@ -948,7 +948,7 @@
 "cat": "technical",
 "catName": "テクニカル分析",
 "term": "MACD",
-"en": "MACD",
+"en": "Moving Average Convergence Divergence",
 "short": "移動平均の差から勢いを見る",
 "detail": "**短期EMAと長期EMAの差**（MACD）と、その**平均（シグナル）**の**交差**で、トレンドの転換を探る。",
 "url": "/investment/glossary/technical.html"
@@ -1164,7 +1164,7 @@
 "cat": "derivatives",
 "catName": "デリバティブ・信用取引",
 "term": "FX",
-"en": "foreign exchange margin trading",
+"en": "Foreign Exchange margin trading",
 "short": "外国為替証拠金取引",
 "detail": "通貨ペア（ドル円など）を、**レバレッジをかけて**売買する。**スワップポイント**（金利差による受け取り・支払い）がある。**日本の個人は、最大レバレッジ25倍**（規制）。",
 "url": "/investment/glossary/derivatives.html"
