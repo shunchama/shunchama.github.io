@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01T12:10:38+09:00",
+ "updated": "2026-12-02T12:34:09+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に中国船4隻 39日連続航行（沖縄八重山日報）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zSThWS0pib2JBSllDdjh2UWpIbEhtc1BQWjBIQkVLWmxpblZxY295dWZwVWtjNWl3M0hpekpuaXAzWFFKWjVWQ1JkX0liX0RIeWhuNzhMNVZoRVhKeXZmMWFkcUNTblBxQkl3MzRwak4tam04YmczTHUyS25peUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-02T10:30:38+09:00"
+  },
+  {
+   "title": "中朝首脳会談 両国の関係強化で一致 金総書記「中国は最も信頼できる隣国｜Quebee キュエビー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlMmt6b2tsTXBBVWlrSFdtSGxrbE05LW9PU205MzNySmtVNDNNZHI3THdVYlVHanRiS0JfVnV1MC1haUJORHBXZENSWHFMQUQ5SEpzTjhPS1U?oc=5",
+   "source": "QAB 琉球朝日放送",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-01T22:59:57+09:00"
+  },
+  {
+   "title": "日本防衛費60兆円は本当に「増額」か 小泉防衛相が訴えた円安の「見えない目減り」",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15blRaTkh3S1V3UVo1aE5qa0wzNnFYRDdqQURqWXRQdUljeDFYN2ZfTkFwV3k3T1VHczFXRjJxVGREQTlQaVdqbERCSElDQk5DNjJyUnlWMTV6cG1sN0HSAV5BVV95cUxNeW5UWk5Id0tVd1FaNWhOamtMMzZxWEQ3akFEall0UHVJY3gxWDdmX05BcFd5N09VR3MxV0YycVRkREE5UGlXamxEQkhJQ0JOQzYyclJ5VjE1enBtbDdB?oc=5",
+   "source": "大紀元 エポックタイムズ",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-01T18:48:38+09:00"
+  },
+  {
+   "title": "内倉統幕長が会見 福島への災害派遣や推定ロシア機の領空侵犯に言及（11月27日）",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45N2NDWDdLTWlQZ3gyeWpITnc4TUhRcWNkTDhaNk9pUVhaSjhxMERjbmN2QzkwX1pTSXo3TVRpU0c5OWZTMk5LaFRfRXNVNVVqT2g4ZzZxc0RfOU8x?oc=5",
+   "source": "J ディフェンス ニュース",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-01T17:15:00+09:00"
+  },
+  {
+   "title": "推定中国無人機が与那国島と台湾の間を飛行（11月27日）",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ud1pNdHhnUUxOV3Q0ZnpjUmIyS1ZNMEtSZFQxNGhGcVAyOXAxWVFZX0t1cE1xcWNzV0FnYzRrMU5WMVlBRHFLcHczSVVPYXI5VlpoS1kwLXppZm93?oc=5",
+   "source": "J ディフェンス ニュース",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-01T17:05:50+09:00"
+  },
   {
    "title": "尖閣周辺に中国船 海警局の船4隻 38日連続 いずれも機関砲を搭載",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2cU9zTDdTY0l4ZTRQVFI5aW04Ny1tM2lncGdRT0hDTFBfVXpuVXE5eGFmbzhHUWs3NWRuNVdMTEcwYmxPdi1DYXFpeWwxZ0lZN2RHVHQtU1RNa1lDRU14UW9xWGdkNzhkVXdFNmZ6cUxucGFMLXc?oc=5",
@@ -259,8 +299,11 @@
    "領海・接続水域": 4
   },
   "2026-12-01": {
-   "領海・接続水域": 4,
-   "領空・スクランブル": 1
+   "領海・接続水域": 5,
+   "領空・スクランブル": 4
+  },
+  "2026-12-02": {
+   "領海・接続水域": 1
   }
  }
 }
