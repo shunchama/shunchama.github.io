@@ -40,6 +40,8 @@ date: 2026-12-02
 6. [ゲーム・アニメ・コンテンツ](./culture.html)
 7. [企業一覧](./companies.html)
 8. [弱い分野と課題](./weakness.html)
+9. [勝っている分野の原因（詳細）](./win/)
+10. [負けた分野の原因（詳細）](./lost/)
 9. [出典・参考](./sources.html)
 
 関連：[日本の技術革新の歴史](../japan-tech/)・[日本の防衛技術：強みと弱み](../defense/tech/strengths.html)・[メモリ価格の推移](../investment/memory/)
