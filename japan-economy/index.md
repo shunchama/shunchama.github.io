@@ -14,6 +14,7 @@ date: 2026-12-03
 - [経済成長率の推移](./growth.html)
 - [1ドル100円換算だとどうなるか](./at-100yen.html)
 - [失われた30年の原因](./causes.html)
+- [電気・ガス料金支援（2026年冬：12月使用分から）](./energy-subsidy.html)
 - [見方の違いと今後の論点](./views.html)
 - [出典・参考](./sources.html)
 

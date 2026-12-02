@@ -35,10 +35,11 @@ date: 2026-11-30
 4. [ネットニュースと新聞・テレビのつながり](./net-news.html)
 5. [政党交付金](./subsidy.html)
 6. [政治とカネの事件史](./money/)
-7. [しんぶん赤旗の部数と収入](./akahata.html)
-8. [関係の整理（誰がどこと近いか）](./relations.html)
-9. [見方と注意点](./caution.html)
-10. [出典・参考](./sources.html)
+7. [旧統一教会（世界平和統一家庭連合）](./unification/)
+8. [しんぶん赤旗の部数と収入](./akahata.html)
+9. [関係の整理（誰がどこと近いか）](./relations.html)
+10. [見方と注意点](./caution.html)
+11. [出典・参考](./sources.html)
 
 [← 日本の政党・労組・メディアに戻る](./)
 
