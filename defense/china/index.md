@@ -19,6 +19,7 @@ date: 2026-11-28
 - [宇宙・サイバー・情報](./space.html)
 - [海警・海上民兵](./coastguard.html)
 - [近年の課題](./issues.html)
+- [人民解放軍の直近の動向と台湾有事の兆候](./taiwan-watch.html)
 
 ---
 
