@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T06:11:57+09:00",
+ "updated": "2026-12-05T17:26:37+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に中国船 42日連続 領海に近づかないよう海保が警告",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01ZVlRQUlfSlM0R3BYOEhOcjBLSm90Q080R1pnanlNdXZIMS1vWUtSTTR6dHpFZ1VZUTNST1B1ejdhR0JmWEFlN3h3WWJVVHR0WWxrN3lWSDJFT2FqeGNIZURJNU9uLU9MTzhSd1ExQVNXUmpTT0E?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-05T10:54:58+09:00"
+  },
+  {
+   "title": "ロシア海軍の艦艇、尖閣沖でヘリ発艦 領空侵犯の恐れ、空自の戦闘機が緊急発進（時事通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRWszc3NDalFLb3ZnNUtQbDZXWU9Xb3l3dXQ3YmJJOE5fRGNyYkhTUzJ5MkpNSEZHSGVyeFB3MHRCYkhFTWJack5TakNLSzU0Sk1pa092RVI0UGZoY2xDaml6d05wSmtiZ3laeU04NnhmZ2ZpVGlWOEIzTUxwQXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-05T10:39:53+09:00"
+  },
+  {
+   "title": "ロシア艦艇、尖閣沖でヘリ発艦＝接続水域航行中に―防衛省",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BYjF3Nk9QVWdhX2pYdnpjWEkwVXhvYmU5LTFCbEJURGRBV1RFRXljUktNUkpfcGxnaTV0NUE2SEotUU44X2N6dDJzZHVicFVMcVZBWHpWal9CNk9uSlZMaXdraVkzWTZlQjloWURZaU5CUXVDbE5OdWpR0gF_QVVfeXFMTkZ2TmJabFJ1SDNIcW1QRTY4TlZFR3N0Q2tuLTJtYU11Q0YwTjVXVzBoc0lZOFZzTlRMNGlvQ2d3eWlncXVlTUVNN01yY2xqdEtsbHFUNnRmTkN1UmNIcEpMUnBBeEJOYmxOXzJncFZjRVdEUUFoSHZ4a1RWQVBFdw?oc=5",
+   "source": "ｄメニューニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-05T10:39:00+09:00"
+  },
   {
    "title": "尖閣周辺に中国船４隻 ４１日連続航行、海保が警戒監視",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHeEZ0ZTVEMXI4Mkh1NEdSMjZ1ZTJMOFBpS2dSWldsWUN4MXBkc0kwa2UtVGI2anNOOVBhalNnNXlmWHJ5NkE?oc=5",
@@ -410,7 +434,8 @@
    "領空・スクランブル": 1
   },
   "2026-12-05": {
-   "領海・接続水域": 1
+   "領海・接続水域": 3,
+   "領空・スクランブル": 1
   }
  }
 }
