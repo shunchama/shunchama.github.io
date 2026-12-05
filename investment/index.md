@@ -28,6 +28,7 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 - [DEX（分散型取引所）とは](./dex.md)：CEXとの違い、AMMの仕組み、リスク
 - [FX・CFD・DEXの違いと仕組み（やさしい解説）](./fx-cfd-dex.md)：商品と取引の場の違い、レバレッジ、ロスカット
 - [FX損益計算機](./fx-calc.md)：損益・必要証拠金・維持率・ロスカット水準を計算
+- [CFD損益計算機](./cfd-calc.md)：株価指数・個別株・商品のCFDの損益、証拠金、ロスカット水準
 - [Hyperliquid（ハイパーリキッド）とは](./hyperliquid.md)：板方式のPerp DEX、HYPE、HIP-3、JELLY事件、リスク
 
 ### 自動売買
