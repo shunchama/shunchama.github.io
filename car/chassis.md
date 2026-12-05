@@ -2,6 +2,7 @@
 layout: default
 title: 足回り・ブレーキ・タイヤ
 parent: 車の用語集
+grand_parent: 車
 nav_order: 5
 date: 2026-12-01
 ---
@@ -37,7 +38,7 @@ date: 2026-12-01
 | **ホイールスペーサー**<br><small>wheel spacer</small> | ホイールを外側に出す部品 | 取り付け位置を調整する。ボルトの強度や車検に注意。 |
 | **ABS・TCS・ESC**<br><small>ABS / TCS / ESC</small> | 安全のための電子制御 | ABS：ブレーキのロックを防ぐ。TCS：駆動輪の空転を抑える。ESC（横滑り防止）：スピンを抑える。サーキットでは、切る場合もある。 |
 
-[← 車の用語集に戻る](./)
+[← 車の用語集に戻る](./glossary.html)
 
 ---
 

@@ -9,7 +9,7 @@ nav_exclude: true
 記事の公開・更新日の新しい順です。
 
 {%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,japan-economy,empire,japan-tech,japan-lead,defense,territory,variety,terms" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車の用語集,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 <p>記事数：{{ dated_pages.size }}</p>

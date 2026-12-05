@@ -2,6 +2,7 @@
 layout: default
 title: 駆動方式・デフ・ミッション
 parent: 車の用語集
+grand_parent: 車
 nav_order: 2
 date: 2026-12-01
 ---
@@ -27,7 +28,7 @@ FF・FR、デフ、LSD、クラッチなど、駆動系の用語。（12項目�
 | **MT・AT・DCT・CVT**<br><small>MT / AT / DCT / CVT</small> | 変速機の種類 | **MT**：手動。**AT**：トルコン式の自動。**DCT**：デュアルクラッチ（素早く変速）。**CVT**：無段変速。**走り屋はMTを好む人が多い**。 |
 | **デフオイル**<br><small>differential oil</small> | デフに入れる専用オイル | **LSDの効き**に影響する。**交換**が必要。**指定の粘度・規格を守る**。 |
 
-[← 車の用語集に戻る](./)
+[← 車の用語集に戻る](./glossary.html)
 
 ---
 
