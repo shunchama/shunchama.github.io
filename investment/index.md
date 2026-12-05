@@ -26,6 +26,7 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 - [ヘッジファンドとは](./hedge-fund.md)：投資信託との違い、手数料（2と20）、戦略、代表的な事例、注意点
 - [ETFとは・日銀のETF買い入れ](./etf.md)：ETFの仕組み、日銀の買い入れと売却、評価の分かれる点
 - [DEX（分散型取引所）とは](./dex.md)：CEXとの違い、AMMの仕組み、リスク
+- [Hyperliquid（ハイパーリキッド）とは](./hyperliquid.md)：板方式のPerp DEX、HYPE、HIP-3、JELLY事件、リスク
 
 ### 自動売買
 
