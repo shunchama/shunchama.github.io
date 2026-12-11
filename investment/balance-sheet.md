@@ -1,8 +1,9 @@
 ---
 layout: default
 title: バランスシート（貸借対照表）の読み方
-parent: 投資情報
-nav_order: 19
+parent: 決算書の読み方（財務三表・注目ポイント・用語）
+grand_parent: 投資情報
+nav_order: 1
 date: 2026-12-11
 ---
 
@@ -206,11 +207,15 @@ date: 2026-12-11
 > **注意**：**本ページは一般的な解説で、投資の勧誘や助言ではありません**。**指標の目安は一般的な考え方で、業種・会社によって違います**。**投資の判断は各自の責任で、決算資料の原文を確認して行ってください**。
 
 ## 関連ページ
+- [決算書の読み方（トップ）](./financial-statements/)
+- [損益計算書（P/L）の読み方](./financial-statements/pl.html)
+- [キャッシュフロー計算書（C/F）の読み方](./financial-statements/cf.html)
+- [決算書の用語集](./financial-statements/terms.html)
 - [投資用語集：決算・財務](./glossary/financials.html)
 - [ファンダメンタルの計算式](./glossary/fundamental-formulas.html)
 - [投資用語集](./glossary/)
 
-[← 投資情報に戻る](./)
+[← 決算書の読み方に戻る](./financial-statements/)
 
 ---
 
