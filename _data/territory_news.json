@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-12T18:55:13+09:00",
+ "updated": "2026-12-13T13:54:28+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に中国海警船4隻 50日連続 機関砲掲載、海保巡視船が警告",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FMEhMa2Jzc09KWWd0MURROU03RTJndXlHMnB0eVBzSllyMUoxOVdIczAzbTdmZVhCRk5yTWFKbnRiTWxPcER6dnRaaXd2RGRDd3Jmd0s5YTd1bWNKWk5FR2VUdXdQNDVicWxuMGtTRHJvMGphLVE?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-13T10:45:42+09:00"
+  },
+  {
+   "title": "【分析】米中の月面開発競争 日本の役割は",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yajd4dzV2emlZVWs2VEpXMWlXY1FjdTgxS2hvY29yUWVydzZ5aFhkMVRmbFhUUjE3OG9ZWmM4LVlvNkc0Yk14VWoyR2RNem9vWnRLdUdma0vSAV5BVV95cUxQWGVNd21BV2I5RkdCa29TX0hwTUVSaVUyNlJjNmtvWDd4WkZIRTljV19iTkNGbUlLX1pDYlRlUndfT2NDeDJzRGRYZE4taFE2d3dKdm9XYnJVcXVqTXd3?oc=5",
+   "source": "大紀元 エポックタイムズ",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-12T19:57:46+09:00"
+  },
   {
    "title": "尖閣接続水域に中国船４隻 ４９日連続航行、いずれも砲搭載 海保が警告監視",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5vY3VhU0hmTnFycGZiQTZrdjBFb2Rha3ZBV0V6OVNPUjB5U1hQNmJFa09FbmFWNDc4aFZRdlNNTEdsYnl4Z1E?oc=5",
@@ -704,14 +720,6 @@
    "lang": "ja",
    "category": "領空・スクランブル",
    "published": "2026-11-29T16:12:00+09:00"
-  },
-  {
-   "title": "尖閣諸島周辺に中国海警局船、36日連続で航行確認 海保が領海に近づかないよう警告",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yeDViWTVfaVhNMTdKc0NmVnZTai1hZ2xQemRnUkFwdldPVmQyYVF1VWNKSVVKbzVXdUNpcUd1bXFYUVZYSHZVU0VMeFBEZGxiUEwzNWYxckRzSWxDQUhVSGpOUUg0VXZyM0Izb09kWFFRWmViM0E?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-11-29T10:51:07+09:00"
   }
  ],
  "counts": {
@@ -772,7 +780,10 @@
    "領空・スクランブル": 1
   },
   "2026-12-12": {
-   "領海・接続水域": 2
+   "領海・接続水域": 3
+  },
+  "2026-12-13": {
+   "領海・接続水域": 1
   }
  }
 }
