@@ -39,7 +39,7 @@ Kaliで学ぶサイバーセキュリティ入門
 | [2. 練習環境](./lab.html) | Metasploitable・DVWA・Juice Shop、CTF・学習サイト |
 | [3. 偵察とスキャン](./recon.html) | 開いているポートとサービスを調べる（nmap） |
 | [4. Webの脆弱性](./web.html) | SQLインジェクション・XSSの仕組みと対策、Burp Suite |
-| [5. パスワードの守り方](./password.html) | ハッシュでの保存、bcrypt・Argon2、多要素認証、利用者側の対策 |
+| [5. パスワードの守り方](./password.html) | ハッシュでの保存、bcrypt・Argon2、多要素認証、John the Ripper・hashcatでの体験 |
 | [6. 通信を見る](./network.html) | パケットキャプチャ、暗号化の有無の違い |
 | [7. 守る側の視点](./defense.html) | 修正・設定・ログ・脆弱性管理 |
 | [8. 法律とルール](./legal.html) | 不正アクセス禁止法ほか、脆弱性の報告制度 |
