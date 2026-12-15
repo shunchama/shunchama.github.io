@@ -10,8 +10,8 @@ nav_order: 1
   cat_keys / cat_labels にも同じキーを追加してください。
 {%- endcomment -%}
 {%- include home_style.html -%}
-{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,japan-economy,empire,japan-tech,japan-lead,defense,territory,variety,terms,pc,security" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語,PC・ハードウェア,セキュリティ" | split: "," -%}
+{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,japan-economy,empire,japan-tech,japan-lead,defense,territory,variety,terms,pc,security,virt" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語,PC・ハードウェア,セキュリティ,仮想化・コンテナ" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 
@@ -62,8 +62,9 @@ nav_order: 1
   <tr><th><a href="{{ '/english/' | relative_url }}">英語の慣用句集</a></th><td class="hp-sub">気持ち・仕事・お金・ことわざ・会話表現など、場面別。<a href="{{ '/english/emotions-positive.html' | relative_url }}">感情表現</a>、<a href="{{ '/english/gaming-basic.html' | relative_url }}">ゲーム英語（TPS・シューター）</a>も</td></tr>
   <tr><td colspan="2" class="hp-group">■ 技術・ツール</td></tr>
   <tr><th><a href="{{ '/japan-tech/' | relative_url }}">日本の技術革新の歴史</a></th><td class="hp-sub">古代〜現在の技術史、ノーベル賞、<a href="{{ '/japan-lead/' | relative_url }}">日本が世界をリードする分野・企業</a></td></tr>
-    <tr><th><a href="{{ '/pc/' | relative_url }}">PC・ハードウェア</a></th><td class="hp-sub"><a href="{{ '/pc/storage/' | relative_url }}">PCのストレージ（HDD・SSD）</a>：<a href="{{ '/pc/storage/hdd.html' | relative_url }}">HDDの仕組み</a>、<a href="{{ '/pc/storage/ssd.html' | relative_url }}">SSDの仕組み</a>、<a href="{{ '/pc/storage/lifespan.html' | relative_url }}">寿命と確認・バックアップ</a></td></tr>
+    <tr><th><a href="{{ '/pc/' | relative_url }}">PC・ハードウェア</a></th><td class="hp-sub"><a href="{{ '/pc/storage/' | relative_url }}">PCのストレージ（HDD・SSD）</a>：<a href="{{ '/pc/storage/hdd.html' | relative_url }}">HDDの仕組み</a>、<a href="{{ '/pc/storage/ssd.html' | relative_url }}">SSDの仕組み</a>、<a href="{{ '/pc/storage/lifespan.html' | relative_url }}">寿命と確認・バックアップ</a>、<a href="{{ '/pc/gpu.html' | relative_url }}">GPUとVRAMの仕組み</a></td></tr>
     <tr><th><a href="{{ '/security/' | relative_url }}">KaliとParrotで学ぶサイバーセキュリティ入門</a></th><td class="hp-sub"><a href="{{ '/security/setup.html' | relative_url }}">KaliまたはParrotの用意</a>、<a href="{{ '/security/lab.html' | relative_url }}">練習環境</a>、<a href="{{ '/security/recon.html' | relative_url }}">nmap</a>、<a href="{{ '/security/web.html' | relative_url }}">Web脆弱性</a>、<a href="{{ '/security/network.html' | relative_url }}">Wireshark</a>、<a href="{{ '/security/legal.html' | relative_url }}">法律とルール</a></td></tr>
+    <tr><th><a href="{{ '/virt/' | relative_url }}">仮想化・コンテナ入門</a></th><td class="hp-sub"><a href="{{ '/virt/vm.html' | relative_url }}">VMとは</a>、<a href="{{ '/virt/docker.html' | relative_url }}">Dockerとは</a></td></tr>
 <tr><th><a href="{{ '/prog/' | relative_url }}">プログラミング</a></th><td class="hp-sub"><a href="{{ '/prog/c/' | relative_url }}">C言語</a>（基礎・中上級）、<a href="{{ '/prog/java/' | relative_url }}">Java</a>（基礎・中上級・ライブラリ紹介）、<a href="{{ '/prog/algo/' | relative_url }}">アルゴリズム</a>（コード例は実行確認済み）</td></tr>
   <tr><th><a href="{{ '/se-glossary/' | relative_url }}">SE用語集</a></th><td class="hp-sub">ネットワーク、Web、OS、DB、セキュリティ、クラウド、設計、プロセス、AI、<a href="{{ '/se-glossary/search.html' | relative_url }}">検索</a></td></tr>
   <tr><th><a href="{{ '/car/' | relative_url }}">車</a></th><td class="hp-sub"><a href="{{ '/car/glossary.html' | relative_url }}">車の用語集</a>（アンダー・オーバー、デフ・LSD、ターボ、足回り、サーキット用語）、<a href="{{ '/car/search.html' | relative_url }}">検索</a>、<a href="{{ '/car/neoclassic/' | relative_url }}">ネオクラ（国産旧車）の仕様と中古価格</a></td></tr>
