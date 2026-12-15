@@ -176,6 +176,7 @@ date: 2026-12-15
 
 ## 関連ページ
 - [投資心理学（認知バイアス一覧と対策）](./psychology.html)：損切りができない・早く利確してしまう理由と対策
+- [資金管理（ポジションサイジング・破産確率・ケリー基準）](./money-management.html)：連敗シミュレーション、ケリー基準
 - [FX損益計算機](./fx-calc.html)
 - [CFD損益計算機](./cfd-calc.html)
 - [FX・CFD・DEXの違いと仕組み](./fx-cfd-dex.html)
