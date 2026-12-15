@@ -16,6 +16,7 @@ date: 2026-12-03
 - [1ドル100円換算だとどうなるか](./at-100yen.html)
 - [失われた30年の原因](./causes.html)
 - [電気・ガス料金支援（2026年冬：12月使用分から）](./energy-subsidy.html)
+- [食料品消費税の時限停止：なぜ反対論があるのか](./food-tax-cut.html)
 - [見方の違いと今後の論点](./views.html)
 - [出典・参考](./sources.html)
 
