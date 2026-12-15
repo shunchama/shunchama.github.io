@@ -60,8 +60,8 @@ date: 2026-12-15
 - **どちらの評価を取るかは、立場によって分かれる**論点であり、本ページでは、両方の見方を事実として併記しています。
 
 ## 関連ページ
-- [尖閣諸島（日本の立場）](../territory/senkaku.html)
-- [竹島（日本の立場）](../territory/takeshima.html)
+- [尖閣諸島](../territory/senkaku.html)
+- [竹島](../territory/takeshima.html)
 - [太平洋戦争と敗戦](./pacific.html)
 
 [← 大日本帝国に戻る](./)

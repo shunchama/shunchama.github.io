@@ -38,8 +38,8 @@ parent: 軍事・安全保障
 - [領海・領空ニュース（自動収集）](./news.html)
 - [情報源（どこで見られるか）](./sources.html)
 - [用語の整理](./terms.html)
-- [尖閣諸島（日本の立場）](./senkaku.html)
-- [竹島（日本の立場）](./takeshima.html)
+- [尖閣諸島](./senkaku.html)
+- [竹島](./takeshima.html)
 
 ---
 
