@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 7. 守る側の視点
-parent: Kaliで学ぶサイバーセキュリティ入門
+parent: KaliとParrotで学ぶサイバーセキュリティ入門
 nav_order: 7
 date: 2026-12-15
 ---

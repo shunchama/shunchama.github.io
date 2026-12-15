@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 3. 偵察とスキャン
-parent: Kaliで学ぶサイバーセキュリティ入門
+parent: KaliとParrotで学ぶサイバーセキュリティ入門
 nav_order: 3
 date: 2026-12-15
 ---

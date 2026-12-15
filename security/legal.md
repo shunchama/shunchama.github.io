@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 8. 法律とルール
-parent: Kaliで学ぶサイバーセキュリティ入門
+parent: KaliとParrotで学ぶサイバーセキュリティ入門
 nav_order: 8
 date: 2026-12-15
 ---

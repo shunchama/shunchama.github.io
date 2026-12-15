@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 2. 練習環境
-parent: Kaliで学ぶサイバーセキュリティ入門
+parent: KaliとParrotで学ぶサイバーセキュリティ入門
 nav_order: 2
 date: 2026-12-15
 ---
@@ -26,7 +26,7 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 # ブラウザで http://localhost:3000
 ```
 
-- **ホストオンリーのネットワーク**に置き、外に公開しません（[1. Kaliの用意](./setup.html)）。
+- **ホストオンリーのネットワーク**に置き、外に公開しません（[1. KaliまたはParrotの用意](./setup.html)）。
 
 ## オンラインの学習・CTFサイト
 

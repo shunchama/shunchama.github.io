@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 4. Webの脆弱性
-parent: Kaliで学ぶサイバーセキュリティ入門
+parent: KaliとParrotで学ぶサイバーセキュリティ入門
 nav_order: 4
 date: 2026-12-15
 ---
@@ -40,7 +40,7 @@ cur.execute("SELECT * FROM users WHERE name = %s", (name,))
 
 ## Burp Suiteでリクエストを見る
 
-**Burp Suite**（Community版がKaliに入っています）は、ブラウザとサーバの間に入り、**通信を見る・書き換える**プロキシです。
+**Burp Suite**（Community版が、KaliにもParrotにも入っています）は、ブラウザとサーバの間に入り、**通信を見る・書き換える**プロキシです。
 
 1. Burpのプロキシ（既定は`127.0.0.1:8080`）を有効にします。
 2. ブラウザをそのプロキシに向けます（Burp付属のブラウザが簡単です）。
