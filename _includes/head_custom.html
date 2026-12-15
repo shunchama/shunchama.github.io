@@ -8,4 +8,83 @@
   .main-content a:not(.btn):hover { color: #cc0000; }
   .nav-list .nav-list-item .nav-list-link,
   .aux-nav .aux-nav-list-item a { color: #0000ee; }
+
+  /* ===== ダークモード切り替えボタン ===== */
+  #dm-toggle {
+    position: fixed; right: 14px; bottom: 14px; z-index: 999;
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid #999; background: #fff; color: #222;
+    font-size: 18px; line-height: 38px; text-align: center;
+    cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.3);
+  }
+  html[data-theme="dark"] #dm-toggle { background: #2a2d34; color: #e8e8e8; border-color: #555; }
+
+  /* ===== ダークモード本体 ===== */
+  html[data-theme="dark"] body,
+  html[data-theme="dark"] .side-bar,
+  html[data-theme="dark"] .main-content-wrap { background-color: #16181d !important; color: #d8dadd !important; }
+  html[data-theme="dark"] .main-content { color: #d8dadd !important; }
+  html[data-theme="dark"] .site-title,
+  html[data-theme="dark"] .main-content h1,
+  html[data-theme="dark"] .main-content h2,
+  html[data-theme="dark"] .main-content h3,
+  html[data-theme="dark"] .main-content h4 { color: #f2f2f2 !important; }
+  html[data-theme="dark"] .side-bar { border-color: #333 !important; }
+  html[data-theme="dark"] .nav-list .nav-list-item .nav-list-link,
+  html[data-theme="dark"] .aux-nav .aux-nav-list-item a { color: #7aa2ff !important; }
+  html[data-theme="dark"] .nav-list .nav-list-item .nav-list-link.active,
+  html[data-theme="dark"] .nav-list .nav-list-item .nav-list-link:hover { background-color: #23262d !important; }
+  html[data-theme="dark"] .main-content a:not(.btn) { color: #7aa2ff !important; }
+  html[data-theme="dark"] .main-content a:not(.btn):visited { color: #b48ae0 !important; }
+  html[data-theme="dark"] .main-content a:not(.btn):hover { color: #ff6b6b !important; }
+  html[data-theme="dark"] table,
+  html[data-theme="dark"] table th,
+  html[data-theme="dark"] table td { background-color: #1c1f26 !important; color: #d8dadd !important; border-color: #3a3f4a !important; }
+  html[data-theme="dark"] table thead th { background-color: #262a33 !important; }
+  html[data-theme="dark"] code,
+  html[data-theme="dark"] pre,
+  html[data-theme="dark"] .highlight { background-color: #1c1f26 !important; color: #d8dadd !important; }
+  html[data-theme="dark"] blockquote { color: #aab0bb !important; border-color: #3a3f4a !important; }
+  html[data-theme="dark"] hr { border-color: #3a3f4a !important; }
+  html[data-theme="dark"] .search-input { background-color: #1c1f26 !important; color: #d8dadd !important; }
+  html[data-theme="dark"] .main-header,
+  html[data-theme="dark"] .site-header { background-color: #16181d !important; border-color: #333 !important; color: #d8dadd !important; }
+  html[data-theme="dark"] .search-results { background-color: #1c1f26 !important; border-color: #3a3f4a !important; color: #d8dadd !important; }
+
+  /* 計算機など、白背景を直接指定しているボックスの上書き（部分一致で、インラインstyleより優先） */
+  html[data-theme="dark"] [style*="background:#fff"] { background:#1c1f26 !important; border-color:#3a3f4a !important; }
+  html[data-theme="dark"] [style*="color:#222"] { color:#d8dadd !important; }
+  html[data-theme="dark"] [style*="color:#c0201a"] { color:#ff7a70 !important; }
+  html[data-theme="dark"] [style*="color:#0a7d2c"] { color:#5fd38d !important; }
+  html[data-theme="dark"] [style*="border:1px solid #ddd"],
+  html[data-theme="dark"] [style*="border-top:1px solid #ddd"] { border-color:#3a3f4a !important; }
+
+  /* ホーム画面（.hp）の上書き */
+  html[data-theme="dark"] .hp { color: #d8dadd !important; }
+  html[data-theme="dark"] .hp .hp-box { background: #1c1f26 !important; border-color: #3a3f4a !important; }
+  html[data-theme="dark"] .hp h2.hp-bar { background: #23283a !important; border-color: #4a5580 !important; border-left-color: #7aa2ff !important; color: #dfe4ff !important; }
+  html[data-theme="dark"] .hp table.hp-table th { background: #23283a !important; color: #d8dadd !important; }
+  html[data-theme="dark"] .hp table.hp-table td.hp-group { background: #20242b !important; color: #aab0bb !important; }
+  html[data-theme="dark"] .hp ul.hp-log li { border-color: #3a3f4a !important; }
 </style>
+<button id="dm-toggle" type="button" title="ダークモード切り替え" aria-label="ダークモード切り替え">🌓</button>
+<script>
+(function(){
+  var KEY = 'shunchama-theme';
+  var html = document.documentElement;
+  function apply(t){ html.setAttribute('data-theme', t); }
+  try {
+    var saved = localStorage.getItem(KEY);
+    if (saved === 'dark' || saved === 'light') apply(saved);
+  } catch (e) {}
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('dm-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function(){
+      var cur = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      apply(cur);
+      try { localStorage.setItem(KEY, cur); } catch (e) {}
+    });
+  });
+})();
+</script>
