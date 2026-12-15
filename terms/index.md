@@ -16,6 +16,7 @@ LLMに答えさせたものがほとんど…
 - [政体と国家構造の違い](polity_structure.md)
 - [還暦・米寿など長寿のお祝い](longevity_celebrations.md)
 - [Cookieとキャッシュの違い](cookie_cache.md)
+- [タカ派・ハト派とは](hawk_dove.md)
 
 ---
 
