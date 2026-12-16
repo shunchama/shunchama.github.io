@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T17:49:56+09:00",
+ "updated": "2026-12-17T06:23:19+09:00",
  "items": [
+  {
+   "title": "中国船の連続航行途切れる 尖閣、台風接近で退避か",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12SEEzeWR3ZHFoVEJHRUJkMl8wejJhbEVnQ0p0YU1jTVJIZ014ejdoRHJ1NUU1NUU2bUdtNUx1eklfenRfei1USHNPMFhMc2hOR3czQkdFb0VNZmM?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-17T01:12:48+09:00"
+  },
   {
    "title": "尖閣周辺に機関砲搭載の中国海警船 52日連続",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54QlVKSGFEUmV1dmdjU0lXeEhraEZHeG5Gd0VtUE9oWkp5RjFHTXF1TFUtNnA4RGpZbnVTNWJtM0VCOWh6c1BTQnhrdXp1QmZKdnh2bnZOejMxakFOQmljSkZJLUtMZUNDc05uaEpPYkVsZXBIdEE?oc=5",
@@ -720,6 +728,9 @@
   "2026-12-15": {
    "領海・接続水域": 1,
    "領空・スクランブル": 2
+  },
+  "2026-12-17": {
+   "領海・接続水域": 1
   }
  }
 }
