@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T23:25:56+09:00",
+ "updated": "2026-12-16T17:49:56+09:00",
  "items": [
   {
    "title": "尖閣周辺に機関砲搭載の中国海警船 52日連続",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0LTZYUDhPN3RZdTJlS3JveXIzckV1enZTT3J1MzZ6OHFuZFd5YlNFY1dyajJIeGRSWlBzbHlUU3FKbWxtcWRkbk1VZ2NTMDRUZzByc0VnSGwtRzdWU0k2WXNORnh4T1BPR0xwVW5pOTVHLUlO0gGIAUFVX3lxTFBTQkxGV3NiRmxva0xkV2dHcUZRcHpyS1BVWFNjV2EyLS0yWmJRZWl3Z205Y3Z2SzhNdE9KcEdfMG5yVU80NlZYeEhEaVBjREZWUkxPRmVvbW9TQlBiWWt4cmhHYUE2MFRHQjdTUGRnSEdtSnlKanc0QmUyUEJPTTkzSkd5ZE0yVmg?oc=5",
-   "source": "イザ！",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54QlVKSGFEUmV1dmdjU0lXeEhraEZHeG5Gd0VtUE9oWkp5RjFHTXF1TFUtNnA4RGpZbnVTNWJtM0VCOWh6c1BTQnhrdXp1QmZKdnh2bnZOejMxakFOQmljSkZJLUtMZUNDc05uaEpPYkVsZXBIdEE?oc=5",
+   "source": "産経ニュース",
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-15T10:21:28+09:00"
@@ -16,6 +16,14 @@
    "lang": "ja",
    "category": "領空・スクランブル",
    "published": "2026-12-15T07:24:40+09:00"
+  },
+  {
+   "title": "【写真・画像】ロシア機か、２機が領空侵犯 福岡県沖、政府は厳重抗議 | | 全国のニュース",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XX20tZExFemdkcllrTlpnUE1ndW5CYlF4UlNRcVdQVkctR0swLVlxVUQzQl9INGNUMnlCQ200SmppeXpWaGZhRFduX05TU1hMeUdRM0YtS2ZWYnJJb3FSMi1DWUU?oc=5",
+   "source": "佐賀新聞",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-15T05:16:41+09:00"
   },
   {
    "title": "【画像まとめ】日産・スカイライン 12年ぶりのモデルチェンジ",
@@ -640,22 +648,6 @@
    "lang": "ja",
    "category": "領空・スクランブル",
    "published": "2026-12-03T09:45:24+09:00"
-  },
-  {
-   "title": "日中関係は改善すべきか 政治・経済・防衛・暮らしから見る 関係改善のメリット デメリット",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZWjlWLXJqTG85ZWhlZDk5WTlNUElkMGI3OFdGUHd5VmlJMWFyMDNwTU9DeUlpTGFjMWFKdVZjcmZ2bzl2UENqc3BiUks5NG5oZG1tazNoUFDSAV5BVV95cUxOSkk2UEo3bnQ5cmtxQzZaWENVUE5Tc3hJNEtjNjhLTlh1ZkZHZzJCSV8zam11Z3BsQ3RZQTI0eEtzWEE0MlBkbjA5QmtfdkwzdkQxOGotMXdtcFlTMGln?oc=5",
-   "source": "大紀元 エポックタイムズ",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-02T17:47:36+09:00"
-  },
-  {
-   "title": "尖閣周辺に中国船4隻 39日連続航行（沖縄八重山日報）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zSThWS0pib2JBSllDdjh2UWpIbEhtc1BQWjBIQkVLWmxpblZxY295dWZwVWtjNWl3M0hpekpuaXAzWFFKWjVWQ1JkX0liX0RIeWhuNzhMNVZoRVhKeXZmMWFkcUNTblBxQkl3MzRwak4tam04YmczTHUyS25peUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-02T10:30:38+09:00"
   }
  ],
  "counts": {
@@ -727,7 +719,7 @@
   },
   "2026-12-15": {
    "領海・接続水域": 1,
-   "領空・スクランブル": 1
+   "領空・スクランブル": 2
   }
  }
 }
