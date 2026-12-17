@@ -42,6 +42,7 @@ date: 2026-11-30
 | [感情表現⑤：似た感情語の使い分け](./emotions-nuance.html) | 感情の言葉を的確に選ぶ | — |
 | [略語①：チャット・SNS（wdym、idk、tbh など）](./abbr-chat.html) | 英語の略語・スラング | — |
 | [略語②：ネットスラング・新しい言い回し](./abbr-slang.html) | 英語の略語・スラング | — |
+| [ネットスラング③：反応・評価・SNS文化・Z世代語](./slang-more.html) | 英語の略語・スラング | — |
 | [略語③：ビジネス・メール（EOD、ETA、OOO など）](./abbr-business.html) | 英語の略語・スラング | — |
 | [略語④：文書・記号（e.g. と i.e. の違いなど）](./abbr-writing.html) | 英語の略語・スラング | — |
 | [使い方と覚え方](./usage.html) | 使うときの注意 | — |
