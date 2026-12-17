@@ -44,6 +44,12 @@ x = 10
 x = 99
 ```
 
+<figure style="margin:1em 0;text-align:center">
+<svg viewBox="0 0 600 204" style="width:100%;max-width:600px;height:auto" role="img" aria-label="ポインタとアドレスの関係">
+<text x="60" y="20" text-anchor="middle" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">アドレス（例）</text><text x="260" y="20" text-anchor="middle" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">メモリの中身</text><text x="60" y="64" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">0x1000</text><rect x="160" y="40" width="200" height="40" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.1"/><text x="260" y="66" text-anchor="middle" font-size="16" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">42</text><text x="400" y="66" text-anchor="start" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">← int x = 42;</text><text x="60" y="134" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">0x1008</text><rect x="160" y="110" width="200" height="40" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.18"/><text x="260" y="136" text-anchor="middle" font-size="15" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">0x1000</text><text x="400" y="136" text-anchor="start" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">← int *p = &x;</text><polyline points="240,110 240,95 375,95 375,60 362,60" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><polygon points="360,60 369,55 369,65" fill="currentColor"/><text x="260" y="188" text-anchor="middle" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">p は、x の「場所（アドレス）」を持つ。*p でその場所の中身（42）を読み書きできる</text>
+</svg>
+</figure>
+
 ## ポインタを関数に渡す（参照渡しの代わり）
 
 C言語は値渡しだけですが、**アドレスを渡すと、呼び出し元の変数を変更できます**。

@@ -87,6 +87,7 @@ date: 2026-12-05
 ---
 
 © 2026 shunchama. Built with GitHub Pages.
+
 <script>
 (function(){
   var figs=document.querySelectorAll('.nc-photo');

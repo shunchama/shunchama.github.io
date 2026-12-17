@@ -13,19 +13,11 @@ date: 2026-12-11
 
 ## 1. 基本の形
 
-```
-        【資産】                  【負債】 … 返す必要があるお金
-  ┌─────────────────┐         ┌─────────────────┐
-  │ 流動資産         │         │ 流動負債         │（1年以内に返す）
-  │ （現金・売掛金・ │         │ 固定負債         │（1年を超えて返す）
-  │  棚卸資産など）  │         ├─────────────────┤
-  ├─────────────────┤         │【純資産】        │ … 返さなくてよい
-  │ 固定資産         │         │ （資本金・利益剰余金など）│
-  │ （建物・設備・   │         │                 │
-  │  投資・のれん）  │         │                 │
-  └─────────────────┘         └─────────────────┘
-        資産の合計   ＝   負債の合計 ＋ 純資産の合計
-```
+<figure style="margin:1em 0;text-align:center">
+<svg viewBox="0 0 660 342" style="width:100%;max-width:660px;height:auto" role="img" aria-label="貸借対照表の構造">
+<text x="125" y="20" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">資産（お金の使い道）</text><rect x="20" y="34" width="210" height="96" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.06"/><text x="125" y="76" text-anchor="middle" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">流動資産</text><text x="125" y="96" text-anchor="middle" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">現金・売掛金・棚卸資産</text><rect x="20" y="130" width="210" height="144" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.14"/><text x="125" y="196" text-anchor="middle" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">固定資産</text><text x="125" y="216" text-anchor="middle" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">建物・設備・投資有価証券</text><text x="435" y="20" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">負債・純資産（お金の調達元）</text><rect x="330" y="34" width="210" height="60" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.06"/><text x="435" y="68" text-anchor="middle" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">流動負債（1年以内に返す）</text><rect x="330" y="94" width="210" height="84" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.1"/><text x="435" y="140" text-anchor="middle" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">固定負債（1年超で返す）</text><rect x="330" y="178" width="210" height="96" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="currentColor" fill-opacity="0.2"/><text x="435" y="220" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">純資産</text><text x="435" y="240" text-anchor="middle" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">資本金・利益剰余金（返さなくてよい）</text><line x1="330" y1="178.0" x2="540" y2="178.0" stroke="currentColor" stroke-width="3"/><polyline points="548,38 554,38 554,174 548,174" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="562" y="106" text-anchor="start" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">負債</text><text x="562" y="122" text-anchor="start" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">（合計）</text><text x="285" y="159" text-anchor="middle" font-size="26" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">＝</text><text x="310" y="308" text-anchor="middle" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">資産の合計　＝　負債の合計　＋　純資産の合計</text><text x="310" y="330" text-anchor="middle" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">自己資本比率 ＝ 純資産 ÷ 総資産（高いほど、返す必要のない資金の割合が大きい）</text>
+</svg>
+</figure>
 
 - **右側**は、**お金の「調達元」**（他人から借りた＝負債、自分や株主のお金＝純資産）。
 - **左側**は、**そのお金の「使い道」**（現金、設備、在庫など）。
