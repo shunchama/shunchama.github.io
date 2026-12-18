@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-18T07:28:43+09:00",
+ "updated": "2026-12-18T14:54:06+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に中国船 55日連続 領海に近づかないよう海保が警告",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWElybU1kMlNVbWFTeXZmVUo2TEc2OWt1ZEk2emQ0Mzc3SEk5VHVqbEw5U2RtZGZUbW9ZWC00TXlnanh6T1hteEl2Zy1Nb0puRmh6UjlUN0FWMV9DTlBjcW80TGxVa2tkcWxXdTdVTmxHMnowamc?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-18T11:24:12+09:00"
+  },
   {
    "title": "［安保新時代 ３文書改定］海保の能力向上 急げ…前海上保安庁長官 瀬口良夫氏（読売新聞オンライン）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tQ09OVlVOTHhOQTBaZUpXTHhnQTJUaE41LVJSWlptSmJWZVRpb3lYOVBRRWZlWm03YXRIbmJ4R1U2VDRIOExRZlFNa3Vpa1RnMEc0YU5kZUNBOVFrdTVBREEtbHZBVWpDOTZ1eGM5Rkw4YUw4TkdRWDc1ajRGRFE?oc=5",
    "source": "Yahoo!ニュース",
    "lang": "ja",
    "category": "領海・接続水域",
-   "published": "2026-12-18T05:12:25+09:00"
+   "published": "2026-12-18T05:01:20+09:00"
   },
   {
    "title": "［安保新時代 ３文書改定］海保の能力向上 急げ…前海上保安庁長官 瀬口良夫氏",
@@ -616,14 +624,6 @@
    "lang": "ja",
    "category": "領空・スクランブル",
    "published": "2026-12-04T22:50:00+09:00"
-  },
-  {
-   "title": "沖縄・尖閣周辺に中国船、41日連続 機関砲を搭載した4隻",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yWVhYQXFwYXNNWWRZT1JOb1Qxdk9vQVhOcFlSU21CWExwZUY3b0wwQVlRU2d6VXJvcHZyUERtUk5RUmZqMHZkdlBTc2NadE0ybEc2VThjNUdYNDYxU0VsSWxzM3dJT3dkN0ZUWjA4d3dtdE9EcWc?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-04T10:35:58+09:00"
   }
  ],
  "counts": {
@@ -701,7 +701,7 @@
    "領海・接続水域": 2
   },
   "2026-12-18": {
-   "領海・接続水域": 2
+   "領海・接続水域": 3
   }
  }
 }
