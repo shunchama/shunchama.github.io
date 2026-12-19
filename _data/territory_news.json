@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T07:26:03+09:00",
+ "updated": "2026-12-19T14:43:25+09:00",
  "items": [
+  {
+   "title": "沖縄・尖閣諸島周辺に機関砲搭載の中国船 56日連続、海保巡視船が警告",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYVzY1MFAwSXBETVZsM19DVUYxT3h0ZURpRlBXYmt4X3BMWU1IaGpBcDZSR3N3Y1ZteGRibWUtV0tuT1JDTExrRzhZX0U3enAxMHlzV2JGZDhBX0dCUzFkZ3NfTXRnZmliZEtKbnp5MjNmdVZy0gGIAUFVX3lxTE1jZDVCenZ1R0t3VWVuZk83eWh5RGdtTXJzRWQ4d2hOYkllNkRUcnJDUmFOTEkxOFMwVERtRTB2dlE3N05oQ3U4eVQ2c3BobXN1UHJhUTZ2OU5yVjhjZHBxcTdSeDZJdDZyLVYwNGlQU3UxRWhGOEZ5a0pDTEFYelpCS0FYZUgwQ3E?oc=5",
+   "source": "イザ！",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-19T11:10:04+09:00"
+  },
+  {
+   "title": "ロシア機２機が福岡沖領空侵犯か",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MUFZNcW10YWtOOXhnV1BPc0N6dXFteXlfaXJNNHNwTXRwcnhSdGUwNDlFeUNIU3FZLXphTjltcVYzVXJBTE9Vc3dVSzdMQS1vRHYtQzNiNUJfVjk5Nk55ZDZ0a3VfQm5sZTVoXw?oc=5",
+   "source": "福井新聞社",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-19T07:19:29+09:00"
+  },
   {
    "title": "尖閣周辺に中国船 55日連続 領海に近づかないよう海保が警告",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWElybU1kMlNVbWFTeXZmVUo2TEc2OWt1ZEk2emQ0Mzc3SEk5VHVqbEw5U2RtZGZUbW9ZWC00TXlnanh6T1hteEl2Zy1Nb0puRmh6UjlUN0FWMV9DTlBjcW80TGxVa2tkcWxXdTdVTmxHMnowamc?oc=5",
@@ -592,22 +608,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-05T22:51:31+09:00"
-  },
-  {
-   "title": "尖閣周辺に中国船 42日連続 領海に近づかないよう海保が警告",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01ZVlRQUlfSlM0R3BYOEhOcjBLSm90Q080R1pnanlNdXZIMS1vWUtSTTR6dHpFZ1VZUTNST1B1ejdhR0JmWEFlN3h3WWJVVHR0WWxrN3lWSDJFT2FqeGNIZURJNU9uLU9MTzhSd1ExQVNXUmpTT0E?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-05T10:54:58+09:00"
-  },
-  {
-   "title": "ロシア艦艇、尖閣沖でヘリ発艦＝接続水域航行中に―防衛省",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Gdk5iWmxSdUgzSHFtUEU2OE5WRUdzdENrbi0ybWFNdUNGME41V1cwaHNJWThWc05UTDRpb0Nnd3lpZ3F1ZU1FTTdNcmNsanRLbGxxVDZ0Zk5DdVJjSHBKTFJwQXhCTmJsTl8yZ3BWY0VXRFFBaEh2eGtUVkFQRXfSAX9BVV95cUxORnZOYlpsUnVIM0hxbVBFNjhOVkVHc3RDa24tMm1hTXVDRjBONVdXMGhzSVk4VnNOVEw0aW9DZ3d5aWdxdWVNRU03TXJjbGp0S2xscVQ2dGZOQ3VSY0hwSkxScEF4Qk5ibE5fMmdwVmNFV0RRQWhIdnhrVFZBUEV3?oc=5",
-   "source": "ｄメニューニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-05T10:39:00+09:00"
   }
  ],
  "counts": {
@@ -686,6 +686,10 @@
   },
   "2026-12-18": {
    "領海・接続水域": 3
+  },
+  "2026-12-19": {
+   "領海・接続水域": 1,
+   "領空・スクランブル": 1
   }
  }
 }
