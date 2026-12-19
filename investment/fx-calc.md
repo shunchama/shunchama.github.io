@@ -58,7 +58,6 @@ date: 2026-12-05
     var equity=cash+total;
     var ratio=margin>0?equity/margin*100:0;
     var effLev=cash>0?notional/cash:0;
-    // ロスカット到達レート（約定時の必要証拠金で近似）
     var targetEquity=margin*lc/100;
     var pnlAtLc=targetEquity-cash-swapJpy+cost;
     var diffLc=pnlAtLc/(q*conv);
