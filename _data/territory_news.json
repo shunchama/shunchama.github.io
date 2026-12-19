@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T14:43:25+09:00",
+ "updated": "2026-12-19T21:46:13+09:00",
  "items": [
   {
    "title": "沖縄・尖閣諸島周辺に機関砲搭載の中国船 56日連続、海保巡視船が警告",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYVzY1MFAwSXBETVZsM19DVUYxT3h0ZURpRlBXYmt4X3BMWU1IaGpBcDZSR3N3Y1ZteGRibWUtV0tuT1JDTExrRzhZX0U3enAxMHlzV2JGZDhBX0dCUzFkZ3NfTXRnZmliZEtKbnp5MjNmdVZy0gGIAUFVX3lxTE1jZDVCenZ1R0t3VWVuZk83eWh5RGdtTXJzRWQ4d2hOYkllNkRUcnJDUmFOTEkxOFMwVERtRTB2dlE3N05oQ3U4eVQ2c3BobXN1UHJhUTZ2OU5yVjhjZHBxcTdSeDZJdDZyLVYwNGlQU3UxRWhGOEZ5a0pDTEFYelpCS0FYZUgwQ3E?oc=5",
-   "source": "イザ！",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5dktnSnM0TlpaRjRvb2doZ3pvLXNBU3o1VWo0NjVDVTNjdG1PUWp2Nnc2a3lMeVhlRGxJNEtNUmpQb3dYdGdCaUhoWTlCeU9xdTNsOWU5YlVTdERwOTFUVjdGR0xDNzBBTnpocWRweHdmdE9MT3c?oc=5",
+   "source": "産経ニュース",
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-19T11:10:04+09:00"
@@ -16,6 +16,14 @@
    "lang": "ja",
    "category": "領空・スクランブル",
    "published": "2026-12-19T07:19:29+09:00"
+  },
+  {
+   "title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54ZDVNNmJPMkZSdXBjR0dYcWZ4bFVqQjN2eGJTTnU1cGhfQ1lVeDhxdkNQeFNFOXBrTVItSUFyQndBT0gyUElSTUhQa3NkTDFlOWc?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-19T01:19:14+09:00"
   },
   {
    "title": "尖閣周辺に中国船 55日連続 領海に近づかないよう海保が警告",
@@ -216,14 +224,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-10T11:04:31+09:00"
-  },
-  {
-   "title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1idm1WV0ZUa1p0UHE1REpIaS14WVgxVzhNUGN2NEVKekxDa0tUZi1rSjlHQ3VkbVo0WlNSWTVmRXJwcFZOSEJ3RG9GUkMtbGJuZkZid2U1bng?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-10T10:13:13+09:00"
   },
   {
    "title": "北朝鮮に厳重抗議と防衛省",
@@ -688,7 +688,7 @@
    "領海・接続水域": 3
   },
   "2026-12-19": {
-   "領海・接続水域": 1,
+   "領海・接続水域": 2,
    "領空・スクランブル": 1
   }
  }
