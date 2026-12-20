@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T06:40:58+09:00",
+ "updated": "2026-12-20T14:39:36+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に中国船 海警局の船4隻 57日連続 いずれも機関砲を搭載",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PZVB2elktejhqOXM5UVMtMUlkR3R5djJKdW5kRFpXY2Z5SGdqYUlRVGZSZlktM0s4WGFwVWZZd3VsUlgtYnVGdHIybjE0UmZhd2FGN0tieVQ1Rm5XOUpmSldfNVNpaVJTVlRQN0ZjY2tOWi1iT0E?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-20T11:33:36+09:00"
+  },
   {
    "title": "ロシア機２機が福岡沖領空侵犯か",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xNGgzWF8wclVrYmN2ZDhGLVluTkJBT1lEdG9GUll1aG80UkljUEo0RFgxb21fTUZPYXBPS0ZmeElBOUdaczlYaUl6bGdud1NQRWNuZ0hGbmJFdWdaLVJVb0NyRFhjUQ?oc=5",
@@ -536,22 +544,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-06T15:52:53+09:00"
-  },
-  {
-   "title": "尖閣周辺で中国海警船の領海侵入続く 今年22日目 海保巡視船が領海から出るよう要求",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSnJLaDhNZDRmTG5UNy1BSG12Tml1YXlncWtwaUNtVmJvRFB1c0ZWTFhqU2VnMEJPX1NxZWFaR0VVVGcyUTNHSHlneFp4amN5djRHTFF5ekJYZjUyYzhvN1hYWW85bS1odkJzRXlSWWlGbl9BR2c?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-06T12:48:28+09:00"
-  },
-  {
-   "title": "東シナ海上空から望む尖閣諸島（鈴木健児撮影）",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTmZGVThJWURscHVFWk5YNjRHaVBWVUl0dC1DSVBIZ2gyLWktYUx4dmhsTmhweXhrVXB3SjVpckpvLTZaV1RqMnliNW9xQTkwamctb01oVEMySTE0dWpXMkFzNUFxSTA1elIwRFIwTlBuM0FDQU8xVkV0MWJTWi1DSEVMNVBTQVdNSUx2WU50aXZWYko3RUI0OGFoSHZYUE9aOEE?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-06T12:48:28+09:00"
   }
  ],
  "counts": {
@@ -634,6 +626,9 @@
   "2026-12-19": {
    "領海・接続水域": 2,
    "領空・スクランブル": 2
+  },
+  "2026-12-20": {
+   "領海・接続水域": 1
   }
  }
 }
