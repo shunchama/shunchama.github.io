@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-20T21:51:59+09:00",
+ "updated": "2026-12-21T06:55:05+09:00",
  "items": [
   {
+   "title": "尖閣接続水域に中国船４隻 ３隻が出域、１隻が残る ５７日連続確認",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFByMW1oTFdSbm81ZUFjOVRaXzN5VkVFdG53aTdxWHFaXzFkM3NQelJ2TVBzYUYwWnNlX2hwY0lnamowOU90YUE?oc=5",
+   "source": "miyakoshinpo.com",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-21T03:07:34+09:00"
+  },
+  {
    "title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SWkJWX0ExMFg5bHFVQ1BPdW9PbFhhWlFxcVFlZ19OanJQVUpiMEw3dVUwTXd4Wk04azRCQlVybG1LUUpoNHdFMTBBV0ZobFlOV1diZTJaYmE0NENWb19saGRUdWxieFdUNEhhZXVuZ0VPeFRxWmQw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTBMS1I4Uks0RVI1bmRDVXkteVdpWmpob1dYRFB1SGljMTZCendEMG1ncXFnWTd1VWh4N3MtQUpfcFVQQjJmWWFLeXpjM1RsZ1ZLVzlfR18xNmZmN2Fqd0lYLWUyeHdJRzVVWjNLQ25KMllJWXk5Y1FOZFU1RDdpTkptWmpIQnQ2aGc?oc=5",
    "source": "山陽新聞",
    "lang": "ja",
    "category": "領海・接続水域",
-   "published": "2026-12-20T14:29:24+09:00"
+   "published": "2026-12-20T14:27:24+09:00"
   },
   {
    "title": "尖閣周辺に中国船 海警局の船4隻 57日連続 いずれも機関砲を搭載",
@@ -520,14 +528,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-07T09:34:51+09:00"
-  },
-  {
-   "title": "尖閣周辺に中国船４隻 ４２日連続航行、海保が警戒監視",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9aUkdLcnlQVm5WX3NLVVM3R3hFWGVOZzB1ckoyQXMySzZhcHl5dEZydXFmMzRITXRHRTdmV2VtbFllMlhoTmc?oc=5",
-   "source": "miyakoshinpo.com",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-07T02:48:38+09:00"
   }
  ],
  "counts": {
@@ -613,6 +613,9 @@
   },
   "2026-12-20": {
    "領海・接続水域": 2
+  },
+  "2026-12-21": {
+   "領海・接続水域": 1
   }
  }
 }
