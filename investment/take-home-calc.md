@@ -17,7 +17,8 @@ date: 2026-12-20
 <label>計算の向き<br><select id="tk-mode" style="width:100%;padding:4px;background:#fff;color:#222"><option value="n2g">手取り → 額面年収（逆算）</option><option value="g2n">額面年収 → 手取り</option></select></label>
 <label id="tk-in-wrap"><span id="tk-in-label">手取り（万円）</span><br><input id="tk-in" type="number" step="any" value="400" min="0" style="width:100%;padding:4px;background:#fff;color:#222"></label>
 <label id="tk-unit-wrap">入力の単位<br><select id="tk-unit" style="width:100%;padding:4px;background:#fff;color:#222"><option value="year">年額（1年間の手取り合計）</option><option value="month">月額（年額 ÷ 12の平均）</option></select></label>
-<label>賞与（ボーナス）：年間の月数<br><input id="tk-bonus" type="number" step="0.5" value="2" min="0" max="8" style="width:100%;padding:4px;background:#fff;color:#222"></label>
+<label>賞与（ボーナス）の指定方法<br><select id="tk-bmode" style="width:100%;padding:4px;background:#fff;color:#222"><option value="m">月給の何か月分</option><option value="a">年間の金額（万円）</option></select></label>
+<label><span id="tk-bonus-lab">賞与：年間の月数</span><br><input id="tk-bonus" type="number" step="0.5" value="2" min="0" style="width:100%;padding:4px;background:#fff;color:#222"></label>
 <label>年齢<br><select id="tk-age" style="width:100%;padding:4px;background:#fff;color:#222"><option value="u40">40歳未満</option><option value="o40">40〜64歳（介護保険料あり）</option></select></label>
 <label>扶養する家族（16歳以上）の人数<br><input id="tk-dep" type="number" step="1" value="0" min="0" max="6" style="width:100%;padding:4px;background:#fff;color:#222"></label>
 </div>
@@ -56,7 +57,7 @@ date: 2026-12-20
     return 0;
   }
   function calc(gross,o){
-    var m=gross/(12+o.bonus), bonus=m*o.bonus, each=bonus/2;
+    var bonus,m; if(o.bAmt!==undefined){ bonus=Math.min(o.bAmt,gross); m=(gross-bonus)/12; } else { m=gross/(12+o.bonus); bonus=m*o.bonus; } var each=bonus/2;
     var hb=Math.min(m,1390000)*12+Math.min(bonus,5730000);
     var pb=Math.min(m,650000)*12+2*Math.min(each,1500000);
     var health=hb*o.rh/200, kaigo=o.o40?hb*o.rk/200:0, kodomo=hb*o.rc/200;
@@ -82,10 +83,12 @@ date: 2026-12-20
     $('tk-in-label').textContent=n2g?'手取り（万円）':'額面年収（万円）';
     $('tk-unit-wrap').style.display=n2g?'':'none';
     var v=parseFloat($('tk-in').value)*10000, unit=$('tk-unit').value;
-    var o={bonus:parseFloat($('tk-bonus').value),o40:$('tk-age').value==='o40',dep:parseInt($('tk-dep').value,10)||0,
+    var bm=$('tk-bmode').value==='a', bv=parseFloat($('tk-bonus').value);
+    $('tk-bonus-lab').textContent=bm?'賞与：年間の金額（万円）':'賞与：年間の月数';
+    var o={bonus:bm?0:bv,bAmt:bm?bv*10000:undefined,o40:$('tk-age').value==='o40',dep:parseInt($('tk-dep').value,10)||0,
       rh:parseFloat($('tk-r-health').value),rk:parseFloat($('tk-r-kaigo').value),rc:parseFloat($('tk-r-kodomo').value),rp:parseFloat($('tk-r-pension').value),re:parseFloat($('tk-r-employ').value)};
     var out=$('tk-out');
-    if(!(v>0&&o.bonus>=0&&o.bonus<=8&&o.dep>=0&&o.dep<=6&&!isNaN(o.rh)&&!isNaN(o.rk)&&!isNaN(o.rc)&&!isNaN(o.rp)&&!isNaN(o.re))){out.textContent='数値を入力してください。';return;}
+    if(!(v>0&&bv>=0&&(bm?bv<=5000:bv<=8)&&o.dep>=0&&o.dep<=6&&!isNaN(o.rh)&&!isNaN(o.rk)&&!isNaN(o.rc)&&!isNaN(o.rp)&&!isNaN(o.re))){out.textContent='数値を入力してください。';return;}
     var gross;
     if(n2g){
       var net=unit==='month'?v*12:v;
@@ -99,7 +102,8 @@ date: 2026-12-20
     var h='';
     h+='<div style="font-size:1.15em">額面年収：<b id="tk-r-gross">'+yen(r.gross)+'</b> 円（約 '+man(r.gross)+' 万円）</div>';
     h+='<div>手取り（年）：<b id="tk-r-net">'+yen(r.net)+'</b> 円　（月の平均：約 '+yen(r.net/12)+' 円）　手取り率：<b>'+pct(ratio)+'</b></div>';
-    h+='<div>額面の月給：約 '+yen(r.gross/(12+o.bonus))+' 円　賞与：年 '+yen(r.gross/(12+o.bonus)*o.bonus)+' 円（'+o.bonus+'か月分）</div>';
+    var bYen=o.bAmt!==undefined?Math.min(o.bAmt,r.gross):r.gross/(12+o.bonus)*o.bonus, mYen=(r.gross-bYen)/12;
+    h+='<div>額面の月給：約 '+yen(mYen)+' 円　賞与：年 '+yen(bYen)+' 円（約'+(mYen>0?(bYen/mYen).toFixed(1):'-')+'か月分）</div>';
     var rows=[['健康保険料',r.health,'tk-r-health-v'],['介護保険料',r.kaigo,'tk-r-kaigo-v'],['子ども・子育て支援金',r.kodomo,'tk-r-kodomo-v'],['厚生年金保険料',r.pension,'tk-r-pension-v'],['雇用保険料',r.employ,'tk-r-employ-v'],['所得税・復興特別所得税',r.inc,'tk-r-inc'],['住民税（所得割＋均等割等）',r.res,'tk-r-res']];
     h+='<table style="border-collapse:collapse;margin-top:8px"><thead><tr><th style="padding:2px 10px;border:1px solid #ccc">項目</th><th style="padding:2px 10px;border:1px solid #ccc">年額（円）</th><th style="padding:2px 10px;border:1px solid #ccc">額面に対する割合</th></tr></thead><tbody>';
     rows.forEach(function(x){ if(x[1]===0&&x[2]==='tk-r-kaigo-v') return; h+='<tr><td style="padding:2px 10px;border:1px solid #ccc">'+x[0]+'</td><td id="'+x[2]+'" style="padding:2px 10px;border:1px solid #ccc;text-align:right">'+yen(x[1])+'</td><td style="padding:2px 10px;border:1px solid #ccc;text-align:right">'+pct(x[1]/r.gross*100)+'</td></tr>'; });
@@ -109,7 +113,7 @@ date: 2026-12-20
     h+='<div style="margin-top:8px;font-size:.92em">会社の負担（目安）：社会保険の事業主負担 約 <b>'+yen(r.employer)+'</b> 円（健康保険・介護・子育て支援金・厚生年金・雇用保険）。<b>会社が実際に払う総額は、額面＋この額 ＝ 約 '+yen(r.gross+r.employer)+' 円</b>（労災保険・子ども・子育て拠出金などは、含みません）。</div>';
     out.innerHTML=h;
   }
-  ['tk-mode','tk-in','tk-unit','tk-bonus','tk-age','tk-dep','tk-r-health','tk-r-kaigo','tk-r-kodomo','tk-r-pension','tk-r-employ'].forEach(function(id){$(id).addEventListener('input',run);$(id).addEventListener('change',run);});
+  ['tk-mode','tk-in','tk-unit','tk-bonus','tk-bmode','tk-age','tk-dep','tk-r-health','tk-r-kaigo','tk-r-kodomo','tk-r-pension','tk-r-employ'].forEach(function(id){$(id).addEventListener('input',run);$(id).addEventListener('change',run);});
   function set(mode,val,unit){ $('tk-mode').value=mode; $('tk-in').value=val; $('tk-unit').value=unit; run(); }
   $('tk-ex1').addEventListener('click',function(){set('n2g',400,'year');});
   $('tk-ex2').addEventListener('click',function(){set('n2g',25,'month');});
