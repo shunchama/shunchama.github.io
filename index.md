@@ -10,8 +10,8 @@ nav_order: 1
   cat_keys / cat_labels にも同じキーを追加してください。
 {%- endcomment -%}
 {%- include home_style.html -%}
-{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,japan-economy,empire,japan-tech,japan-lead,defense,territory,variety,terms,pc,security,virt,electronics" | split: "," -%}
-{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語,PC・ハードウェア,セキュリティ,仮想化・コンテナ,電子工作" | split: "," -%}
+{%- assign cat_keys = "investment,geo,prog,statistics,cn,taiwan,japan,russia,coldwar,ukraine,jerusalem,palestine,politics,japanese,english,se-glossary,car,japan-economy,empire,japan-tech,japan-lead,defense,territory,variety,terms,pc,security,virt,electronics,law" | split: "," -%}
+{%- assign cat_labels = "投資,地理,プログラミング,統計,中国,台湾,大日本帝国,ロシア,冷戦,ウクライナ,エルサレム,パレスチナ,政党メディア,日本語,英語,SE用語集,車,日本経済,帝国,日本の技術,日本のリード分野,軍事,領海領空,ツール,用語,PC・ハードウェア,セキュリティ,仮想化・コンテナ,電子工作,法律" | split: "," -%}
 {%- assign dated_pages = site.pages | where_exp: "item", "item.date" -%}
 {%- assign sorted_pages = dated_pages | sort: "date" | reverse -%}
 
@@ -57,6 +57,8 @@ nav_order: 1
   <tr><th><a href="{{ '/politics/' | relative_url }}">日本の政党・労組・メディア</a></th><td class="hp-sub">政党の立ち位置、労組・団体との関係、新聞・放送の論調と系列、関係の整理</td></tr>
   <tr><td colspan="2" class="hp-group">■ 安全保障</td></tr>
   <tr><th><a href="{{ '/defense/' | relative_url }}">軍事・安全保障</a></th><td class="hp-sub"><a href="{{ '/defense/japan/' | relative_url }}">日本の防衛装備</a>、<a href="{{ '/defense/china/' | relative_url }}">中国の防衛装備</a>、<a href="{{ '/defense/compare/' | relative_url }}">日中の比較</a>、<a href="{{ '/defense/tech/' | relative_url }}">日本の防衛技術</a>、<a href="{{ '/territory/' | relative_url }}">領海・領空</a>（<a href="{{ '/territory/senkaku.html' | relative_url }}">尖閣諸島</a>、<a href="{{ '/territory/takeshima.html' | relative_url }}">竹島</a>）、<a href="{{ '/coldwar/' | relative_url }}">冷戦</a>（<a href="{{ '/coldwar/japan-nuclear.html' | relative_url }}">日本はなぜ核を持たないのか</a>）</td></tr>
+  <tr><td colspan="2" class="hp-group">■ 法律</td></tr>
+  <tr><th><a href="{{ '/law/' | relative_url }}">知っておくと得をする法律・制度</a></th><td class="hp-sub"><a href="{{ '/law/police.html' | relative_url }}">警察との接し方（職務質問）</a>、<a href="{{ '/law/recording.html' | relative_url }}">録音・録画</a>、<a href="{{ '/law/work.html' | relative_url }}">働く人の法律</a>、<a href="{{ '/law/consumer.html' | relative_url }}">契約・消費者</a>、<a href="{{ '/law/life.html' | relative_url }}">暮らし・お金・住まい</a>、<a href="{{ '/law/consult.html' | relative_url }}">相談窓口</a></td></tr>
   <tr><td colspan="2" class="hp-group">■ 言語</td></tr>
   <tr><th><a href="{{ '/japanese/' | relative_url }}">間違えやすい日本語</a></th><td class="hp-sub">意味の誤用、慣用句の混同、読み間違い、敬語</td></tr>
   <tr><th><a href="{{ '/english/' | relative_url }}">英語の慣用句集</a></th><td class="hp-sub">気持ち・仕事・お金・ことわざ・会話表現など、場面別。<a href="{{ '/english/emotions-positive.html' | relative_url }}">感情表現</a>、<a href="{{ '/english/gaming-basic.html' | relative_url }}">ゲーム英語（TPS・シューター）</a>も</td></tr>
