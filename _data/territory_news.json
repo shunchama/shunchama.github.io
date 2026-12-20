@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T14:39:36+09:00",
+ "updated": "2026-12-20T21:51:59+09:00",
  "items": [
+  {
+   "title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SWkJWX0ExMFg5bHFVQ1BPdW9PbFhhWlFxcVFlZ19OanJQVUpiMEw3dVUwTXd4Wk04azRCQlVybG1LUUpoNHdFMTBBV0ZobFlOV1diZTJaYmE0NENWb19saGRUdWxieFdUNEhhZXVuZ0VPeFRxWmQw?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-20T14:29:24+09:00"
+  },
   {
    "title": "尖閣周辺に中国船 海警局の船4隻 57日連続 いずれも機関砲を搭載",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PZVB2elktejhqOXM5UVMtMUlkR3R5djJKdW5kRFpXY2Z5SGdqYUlRVGZSZlktM0s4WGFwVWZZd3VsUlgtYnVGdHIybjE0UmZhd2FGN0tieVQ1Rm5XOUpmSldfNVNpaVJTVlRQN0ZjY2tOWi1iT0E?oc=5",
@@ -32,14 +40,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-19T11:10:04+09:00"
-  },
-  {
-   "title": "中国船２隻が領海出る 尖閣周辺、侵入今年２２日目",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54ZDVNNmJPMkZSdXBjR0dYcWZ4bFVqQjN2eGJTTnU1cGhfQ1lVeDhxdkNQeFNFOXBrTVItSUFyQndBT0gyUElSTUhQa3NkTDFlOWc?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-19T01:19:14+09:00"
   },
   {
    "title": "尖閣周辺に中国船 55日連続 領海に近づかないよう海保が警告",
@@ -528,22 +528,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-07T02:48:38+09:00"
-  },
-  {
-   "title": "沖縄 尖閣諸島沖 日本領海に侵入の中国海警局船2隻離れる",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yOWpfQV9DbGlQaU50b3ZUVnJubGJvcmdoN29TeXQ5enRlc19SYWRmZ3pCZERKcERHckt6YzlxQ3FRUjFPaGtEbV9sQ2dYckp0aDhGaUZlaENtNkd4OEhz?oc=5",
-   "source": "NHKニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-06T19:11:00+09:00"
-  },
-  {
-   "title": "中国船2隻が領海出る 尖閣周辺、侵入今年22日目",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00b3JxU2dIMjkwc0c2X2QwR0R4RUFwaTQxMXZqZE9KbnZvbkZPb3d1SzZibEVRMFJjVkJiREVubU1sSElURDFxUkNFdnRBVEZCY3p6ZmVMY0FsNFFUOTl0R2RNQVFqMW1ULVdVMDBNZFBfUXJr0gF0QVVfeXFMTTRvcnFTZ0gyOTBzRzZfZDBHRHhFQXBpNDExdmpkT0pudm9uRk9vd3VLNmJsRVEwUmNWQmJERW5tTWxISVREMXFSQ0V2dEFURkJjenpmZUxjQWw0UVQ5OXRHZE1BUWoxbVQtV1UwME1kUF9Rcms?oc=5",
-   "source": "Infoseek",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-06T15:52:53+09:00"
   }
  ],
  "counts": {
@@ -628,7 +612,7 @@
    "領空・スクランブル": 2
   },
   "2026-12-20": {
-   "領海・接続水域": 1
+   "領海・接続水域": 2
   }
  }
 }
