@@ -14,6 +14,7 @@ date: 2026-11-30
 - [社会主義・共産主義・ナチズムの関係](./socialism-map.html)
 - [政党の立ち位置](./parties.html)
 - [日本共産党の立ち位置](./jcp.html)
+- [各政党と中国・韓国の関係（批判的な立場から）](./party-china-korea.html)
 - [労働組合・団体と政党の関係](./unions.html)
 - [メディア（新聞・放送・雑誌）](./media.html)
 - [ネットニュースと新聞・テレビのつながり](./net-news.html)
