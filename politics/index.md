@@ -19,6 +19,7 @@ date: 2026-11-30
 - [各政党と中国・韓国の関係（批判的な立場から）](./party-china-korea.html)
 - [財務省の構造と権限](./zaimusho.html)
 - [「財務省解体」デモの主張はなぜ筋が悪いのか（批判的な立場から）](./zaimusho-demo.html)
+- [民主党政権（2009〜2012年）の経緯と評価](./dpj-government.html)
 - [労働組合・団体と政党の関係](./unions.html)
 - [メディア（新聞・放送・雑誌）](./media.html)
 - [ネットニュースと新聞・テレビのつながり](./net-news.html)

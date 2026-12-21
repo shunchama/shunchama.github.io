@@ -115,7 +115,7 @@ int main(int argc, char **argv)
 | 6 | 右左ルール、`const`は、すぐ左、`typedef` |
 | 7 | 未定義動作、ASan、`-Wall -Wextra` |
 
-**ポインタは「番地を扱う道具」**でメモリの図を頭に描ければ、迷いません。次は[ポインタの応用技法](../advanced/pointer-techniques.html)で、設計の中での使い方へ。
+**ポインタは「番地を扱う道具」**でメモリの図を頭に描ければ、迷いません。次は[ポインタの応用技法](../advanced/pointer-techniques.html)で設計の中での使い方へ。
 
 ## 関連ページ
 - [前：複雑な宣言の読み方](./06-declaration.html)
