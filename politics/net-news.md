@@ -104,6 +104,8 @@ date: 2026-12-01
 - [Gunosy、KDDIなどから12億円調達（THE BRIDGE、2014年）](https://thebridge.jp/2014/06/gunosy-raised-1200m-yen-from-kddi)
 - [アイティメディア 適時開示（日本取引所グループ）](https://www2.jpx.co.jp/disc/21480/140120260625581003.pdf)
 
+- 関連：[ニュースの読み方（メディアリテラシー）](./media-literacy.html)
+
 [← 日本の政党・労組・メディアに戻る](./)
 
 ---
