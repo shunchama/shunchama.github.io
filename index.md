@@ -41,7 +41,7 @@ nav_order: 1
 <table class="hp-table">
   <tr><td colspan="2" class="hp-group">■ 経済・投資</td></tr>
   <tr><th><a href="{{ '/investment/' | relative_url }}">投資情報</a></th><td class="hp-sub"><a href="{{ '/investment/report/' | relative_url }}">市場の振り返り</a>、ダッシュボード、レンディング、<a href="{{ '/investment/g7/' | relative_url }}">G7の財政状況</a>、国債の保有者、S&amp;Pの格付け、<a href="{{ '/investment/glossary/' | relative_url }}">投資用語集</a>、<a href="{{ '/investment/financial-statements/' | relative_url }}">決算書の読み方</a>、<a href="{{ '/investment/psychology.html' | relative_url }}">投資心理学</a>、<a href="{{ '/investment/risk-reward.html' | relative_url }}">リスクリワード計算機</a>、<a href="{{ '/investment/fx-calc.html' | relative_url }}">FX</a>・<a href="{{ '/investment/cfd-calc.html' | relative_url }}">CFD</a>損益計算機、<a href="{{ '/investment/memory/' | relative_url }}">メモリ価格の推移</a>、<a href="https://shunchama.github.io/market_viewer/index.html" target="_blank" rel="noopener">マーケットビューア</a>、<a href="https://shunchama.github.io/trading_bot-report/index.html" target="_blank" rel="noopener">トレーディングボットのレポート</a></td></tr>
-  <tr><th><a href="{{ '/statistics/' | relative_url }}">統計</a></th><td class="hp-sub">金融工学</td></tr>
+  <tr><th><a href="{{ '/statistics/' | relative_url }}">統計</a></th><td class="hp-sub">準備中</td></tr>
   <tr><th><a href="{{ '/japan-economy/' | relative_url }}">日本経済：GDPと失われた30年</a></th><td class="hp-sub">GDP推移（ドル建て・円建て・<a href="{{ '/japan-economy/at-100yen.html' | relative_url }}">1ドル100円換算</a>）、経済成長率、失われた30年の原因</td></tr>
   <tr><td colspan="2" class="hp-group">■ 地理</td></tr>
   <tr><th><a href="{{ '/geo/' | relative_url }}">地理</a></th><td class="hp-sub">国旗・地図クイズ、GeoGuessr攻略、<a href="{{ '/geo/gdp/' | relative_url }}">主要国のGDP推移</a></td></tr>
