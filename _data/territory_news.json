@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T08:33:03+09:00",
+ "updated": "2026-12-23T15:32:38+09:00",
  "items": [
+  {
+   "title": "尖閣諸島周辺に中国船4隻 60日連続",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFV1dtNi1RZ1RKQkZGZ1IxbUptak9ZMzAyQk5DVlRYbnYwQ0M0OWRmUFMtLV92ZXBsUlpuelhubGgwLW54VnN5SU1hQjhRTEc0WVVnRDR2bkI1Y2tSZl9pYXo4RWNnTlo1WEdYSWJPZVdkWWNM0gGIAUFVX3lxTE02c1lNOWV4aHZRcl9SZjVJRWtfampIckxtVDdYSnIydld2MHJTWHBYcUNnTDB4SWhjY2dLV01GRDIxd3VRWld6djl1d0tRc3IwaWM1SHRXZFVTNlREQzdNY2RYc0htX0Q1MjJneElZeXY1RjZnajF3Ni1qdThBbnBrQVRJdmo5NnU?oc=5",
+   "source": "イザ！",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-23T10:50:17+09:00"
+  },
   {
    "title": "尖閣接続水域に中国船４隻 領海侵入防ぐため監視警戒 ５９日連続確認",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80VUk0NllpdWJkRXNJSGtyR3QyVVYyX2thLWl0engtc2RiZ0dEMzdoMjlBOWhBeGQ5SmdPUjVlX1pfVlZETEE?oc=5",
@@ -27,7 +35,7 @@
   },
   {
    "title": "地上波タブーのニューメディア『NoBorder』最新回公開 #78",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnSjFaTkFPMU1zWnVNdV91NGJZRUw3THhuREpZWDdMSnV3RnprN214ODVqTjFKT0J1X2Zmcll3Y1RybVVKNV84MW5QVHJDRXF1OHVaZWxHREZRUFc1a1lsNlY3U2ZjOUZZX0pMSWYyTjR5aXVScFV1Yzl3Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43STBzcUwwQzdGZXpULXdLLXFWcnRJTDlNeVBfSDluZGlLV01lSFktWGg4Uk5STUkwVnZCbjN0ZUdlSGNlU2ZkTGpoRTl4UmNfY0tzMVZ0RnpjVkdiWVpEZTV3V2JlRVIyeFhySWpNM1RuUExQT2NHTHJJaw?oc=5",
    "source": "ニコニコニュース",
    "lang": "ja",
    "category": "領海・接続水域",
@@ -336,22 +344,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-09T16:00:24+09:00"
-  },
-  {
-   "title": "尖閣諸島・大正島沖に侵入、砲を搭載した中国海警局の船２隻が領海を出る…海保の巡視船が退去要求（読売新聞オンライン）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ei1TYUJja2l6dkF1dk01TzlqNWtjWklWWDBscl9jTEllSzRhdUNmbFBlOVlSYXp1WXNNd19sdEx2MEgzVFc4QWtYUVJ2aWhlbEN0b1psQlB4WVZmYjVDTkxScnQtRlktb2FKZnNEWV9RWVI3UEpkcEVscDZQSW8?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-09T11:07:53+09:00"
-  },
-  {
-   "title": "尖閣諸島・大正島沖に侵入、砲を搭載した中国海警局の船２隻が領海を出る…海保の巡視船が退去要求",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JSjkzbjdIRFJJdXo5UW1nVVdCbUZFNGVRSk5wTG1LVEFRTTdjWDhWcUh4bC1vZ09SZWZ3YUZvWEpPekJ5WGRmU0w5YzFEYzhucDNaYnVTbGpqREQ5WW9yekY5ODIwTi0tdmptNVA3OXlQQQ?oc=5",
-   "source": "読売新聞",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-09T11:07:00+09:00"
   }
  ],
  "counts": {
@@ -445,6 +437,9 @@
   "2026-12-22": {
    "領海・接続水域": 3,
    "領空・スクランブル": 1
+  },
+  "2026-12-23": {
+   "領海・接続水域": 1
   }
  }
 }
