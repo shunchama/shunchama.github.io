@@ -7,7 +7,7 @@ has_children: true
 
 # プログラミング
 
-C言語・Java・JavaScriptの学習ノートと、アルゴリズム・データ構造をまとめています。**ページ内のコード例は、実際にコンパイル・実行して、結果を確認したもの**です（C言語：gcc 13、Java：JDK 21、JavaScript：Node.js v22とヘッドレスChromium。Javaのライブラリは実際に取得して動作確認）。
+C言語・C++・Java・JavaScriptの学習ノートと、アルゴリズム・データ構造をまとめています。**ページ内のコード例は、実際にコンパイル・実行して、結果を確認したもの**です（C言語：gcc 13、Java：JDK 21、C++：g++ 13、JavaScript：Node.js v22とヘッドレスChromium。Javaのライブラリは実際に取得して動作確認）。
 
 ## 言語
 
@@ -17,6 +17,7 @@ C言語・Java・JavaScriptの学習ノートと、アルゴリズム・デー�
 | **Java** | [Java：基礎](./java/group-basic.html)（14ページ） | [Java：中上級テクニック](./java/advanced/)（9ページ） | [Java：ライブラリ紹介](./java/libs/)（11ページ） |
 | **JavaScript** | [JavaScript](./js/)（8ページ：型・関数・配列とオブジェクト・クラス・非同期・DOM・落とし穴） | — | — |
 | **ウェブアプリ開発** | [ウェブアプリ開発入門](./web/)（6ページ：全体像・フロントエンド・API・DBと認証・セキュリティ・公開） | — | — |
+| **競技プログラミング** | [C++：競技プログラミング](./cpp/)（5ページ） | [Java：競技プログラミング](./java/competitive/)（4ページ） | — |
 
 ## アルゴリズムとデータ構造
 
