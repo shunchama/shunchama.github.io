@@ -14,6 +14,7 @@ has_children: true # 今後この下に記事を増やすならこれが必要
 - [市場の振り返り](./report/index.md)
 - [信用貸借銘柄](./lending/index.md)
 - [投資ダッシュボード（市場クロック・指標カウントダウン・ニュース）](./dashboard/index.md)
+- [時価総額はどう決まる？売上が少ない会社が大企業を超える理由](./market-cap.md)
 - [マーケットビューア（別サイト）](https://shunchama.github.io/market_viewer/index.html){:target="_blank" rel="noopener"}
 - [投資で使えるサイトまとめ](./useful-sites.md)：信用残高・空売り情報、決算・IR、経済指標、ニュースなど
 - [投資日記(準備中)](#)
