@@ -12,6 +12,7 @@ date: 2026-11-30
 
 - [はじめに：「左翼」とは何か・このセクションの方針](./overview.html)
 - [社会主義・共産主義・ナチズムの関係](./socialism-map.html)
+- [共産主義・社会主義とは？各国の違い](./socialism-countries.html)
 - [政党の立ち位置](./parties.html)
 - [日本共産党の立ち位置](./jcp.html)
 - [日本共産党と中国共産党のかかわり](./jcp-ccp.html)
