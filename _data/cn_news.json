@@ -1,6 +1,958 @@
 {
- "updated": "2026-12-24T07:55:30+09:00",
+ "updated": "2026-12-24T15:02:54+09:00",
  "items": [
+  {
+   "title": "安全性への懸念にもかかわらず、中国でAI玩具が人気を集める",
+   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOX0NfOVE3dmFyd29SMWpkUnlPaWNOUXVZRFlKSkJ4elRWVEtVUnA2NktxTDZiMndsbFh0MUdmVGJNd1JRczlaUWw0MTEwcXFWV0hyaVdROWtHald1NDdFUDBpdi1JTjJ5T0hFWGhtU3R0YnAwMERLNm5XbGYzOXNiWE9GMFdwT3FhaWR6cUMtUjJTV0wydnNlcGRDUEJFcEYzbVVsZDJ3cFJUNEJlWkN1NUdtMWlTd2ZmN245Z0NXSnpZVHJ6R19tM05JMUVMMGo5TlVVcmZWWk4waEVHaUFpUF9tTHpLY2lfNVlEeTVBdFV1ekR3b3BjMVRsVnNEVV80dW83ZUlRUDF2cVV2cXlicGE4R1BLSWpEYm52ZmthSUQtSWdoZFlrcVJ0RXBuRkNaTG54Zk9mbUdIbjN0a2VaQXVSUTVVNXlRQUctYnk4V2tlVWdWV1RXcGNUV1dOMlI5Rk1QaUhHdk9hMF9Cc1Y2YU9Ga213TV9WMEo4Qm1yTm5ROXpGSVd1VkwwaFBmQQ?oc=5",
+   "source": "アラブニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T14:56:08+09:00"
+  },
+  {
+   "title": "【ＡＩニュース】中国商務部、日系２社を行政処分 ガリウム無許可輸出",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53a3lCSVBiZ0pnWlpjWllZTXppNTg0ZnlvY2ZuZGVDLXREN0o0eEs5OTNoY0lNbkdVRkx5ZXFmUHpHaXlwY1JORnZOOTJDaFBoZkZWS3dwVGlzUUtCU3dPZllWVkJQU0ZjYVlXalZQdDRGNnZGU3c?oc=5",
+   "source": "新華網日本語",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T14:41:00+09:00"
+  },
+  {
+   "title": "「必ず断固反撃」…中国、米国の半導体規制にレアアースカードの行使を検討（中央日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLZXh6N0RxU2ZBWW1Eb3FqMjRBeW1KSUhzSHBVaEVpT2Rtb3ZVQ0Rnemo0OTVZcFRUMUNDM0w1SXFFRm5HdUh5TEFOdnFsRGtWLVhYY2d5dVVUelpyYktzbzhpaE5OaXFndGs1TXB1dFFUbWlXWVdLdVZMWmhlY3M?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T14:38:27+09:00"
+  },
+  {
+   "title": "情報BOX：米半導体輸出規制法案、トランプ氏は承認か拒否か",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUYxUGlVdlZNbGIwekcxSmZ1b2Qxc1RfTkZuN3A0WjFMSU0xRTFXcllHbFhkaVlkR2JpNUx2SHhlTzVzUUV2Q3B3Rm13ejloa2hkdDBHaGdjRnlLRmlvbW5yWkV1a2pGbnEzd1ZnUnlsZ0JvSHZaTG9ZQTdoWktTVEpVQXlDOWM?oc=5",
+   "source": "Reuters",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T14:35:15+09:00"
+  },
+  {
+   "title": "中国も「貿易休戦」6カ月延長を発表 商務省は米国との経済・貿易関係の「安定発展」強調（産経新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rWUhKYXBPYzdDUHdYTW1NbjVabGhVSDlwZkJkS1BKRVdONHB3WWxIc3g3c2tCSXNlaGFxcDNvWUstN1ZYNWhYYVAtSHUta0ZSQVpUYlBmamthOFlkelRPa3FLSENBUjlFcWc0ZS1LZTQ4Z3VwVWRmdVlNdWgwU3M?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T14:26:05+09:00"
+  },
+  {
+   "title": "フォーテスキュー、中国CMRGとの鉄鉱石価格交渉が終了 上期在庫増の見通し",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZd2VaTEw1aDlwMEZXWUJMQWJEdnpKREliRHNLaFpZNS1ydnNfT29rYXF6RTZZbjRkZUZnQ0wta3o1MkFuQ0d6d2JvYTIzS0ZacjBIRDRmZTRVcmx1UlU3T0ZUemV0akt0Uy05MmRlb3VZR1RJ?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T14:25:00+09:00"
+  },
+  {
+   "title": "中国のオープンウェイトAIモデル、サイバー攻撃ツールに転落…DeepSeek・Kimi・GLMが標的に",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UM3lZNWRlQkJ0cnZNOV9FN1RfQndkLWV4OS1lUGktdEdlM2YtajRGUXYxcjhzN3hPQzBxc1ZwMjZhRFBFT1lLanRuWlNkbDBaMHI4LUlOWDFVWXhId1lXcWNTSFFieFZhSHVKTmw0SW1tNmct?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T14:25:00+09:00"
+  },
+  {
+   "title": "中国山西省の化学工場で爆発、少なくとも2人死亡 路上にがれき散乱（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zZ0xsTWQzb3hIZWY5dnhCLTRyWjRROGdmd0MzeW5VVnltR20xLUloeEp4T2FENDV3dGlESVhiR1pWYUxqbUVsMXBEME5NSzB2V2szOEVqTHVWRmpBZlVEa2FZUHAydzRYQXl2ODFYdTN3TXBoZ0Q1TVZRWXNQTXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T14:24:42+09:00"
+  },
+  {
+   "title": "中国、27年に不動産市場安定化策 土地供給と不動産在庫を連動",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHB6UklwWVBwQnVocTY0Y0JFeGdxdUMtYjB2bHpPX1QtMzRFaEc1QzRlQ0tSVXplU0hFRmR5VjVTNHFzRGROVmlsTEpabjZMeFRxMVJNa2FqSlB5MnRKMTZwOVlQVzlkRi1RNnZOQ2pzOFM0ZHFjV2FFZzlZN3B4YmJlX0c2dGN2MUJuNXJadS0?oc=5",
+   "source": "Reuters",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T14:21:28+09:00"
+  },
+  {
+   "title": "マカオで中国とポルトガル語圏の現代アート展が開幕…3地域のアーティストが参加（マカオ新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hRld4VnlPNkp5VW5rczctODZ3cjY5d0FMRTZFbG52bl9ReFBRcWlRX1BMOVFjMkdBbjYzdEJ0YjBTQ1h2V3l3NFB3M3I5bWY5LWltdjNyMUlUeklzakhNS1NpMlhlMkVkU0pCcEhrMHNPOXMxX1BBVV9JQkNkelU?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T14:20:00+09:00"
+  },
+  {
+   "title": "中国も「貿易休戦」6カ月延長を発表 商務省は米国との経済・貿易関係の「安定発展」強調",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2doTjVpS0I5bnFuaXU0OC1uaVNMZnZzS0xPYV9YRnBId3dIZEJfRmJnSmQ5cWgzRGpBMkdPcXVlT2MzRk5mNGtIQkNFRFVNRndsYWxWQkxvNW5wQkRxa0NyRnZTVS1mLTFON1lueHgxRS1LQ2J2WDFrbm53cUFTY3NTQThtdDhVTjV4NA?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T14:18:21+09:00"
+  },
+  {
+   "title": "XG、VIBY、あたらよが中国大手音楽プラットフォーム「NetEase Cloud Music」の音楽賞を受賞（CDJournal）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53UXkwUTJVLWpobWRZdmpBU21PUlU3cWt6bWxlMGRzanRyeFBlcktaT1pueXdPTTNwT2RyZWc4Tk5LSm1pUWlNV1daakY2QkdIQ2hTS2R0YjlYOUlaeTBQYVd3UmlFM1dFYmhDa0lXODJzZXZ2VThyUWV4N2plazA?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T14:01:35+09:00"
+  },
+  {
+   "title": "フォーテスキュー、中国との鉄鉱石交渉終了 上期在庫増の見通し",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmZpNlRDVExEaTR1Z1h2RERkeFo4aWdJQlFDVHFaY1FRd0Z3WnZoV0lreVEtOVdPRkVHdDZWdERHbVVfRzNHUmpDLTJYNnhZY28xa2ZHaVp3RXJmZ2huZ09ORHFpZ3IyZVBNc1cwZGd1WDB6Q2VmOFFkekpxbmJ2UF9Nc3NNdC1xRmF3a1VB?oc=5",
+   "source": "Reuters",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:59:38+09:00"
+  },
+  {
+   "title": "フォーテスキュー、中国との鉄鉱石交渉終了 上期在庫増の見通し（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90dGROSVBzQ1NMc0FDdGxfY3dMb3d5RU5HOU1TdUlWNGR2X05iZ3dVeXZtTkZvZ2QxQ1o4bFJWM0poRHEzRFZ3b3FpdEU2bHpxdkJ1aEFrNGc1Rmxnc0RDVmZ2OXA0RjJkaXlJZU5KdDVTN2pkRk1wQ2J2ajJ5UlU?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:59:26+09:00"
+  },
+  {
+   "title": "〔中国・香港株式〕中国株1年半ぶり安値圏＝米中休戦延長でも軟調（24日前場）(時事通信)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVldDZHg4RE1HcW8ydFhZQzhwdzFTMERSeXJiYjhBc0VrVU9LenZkSHZlcHNmMTNFRHBWVVhtaWpzNmtKaHFfZ2xZODBLQUdQVEZ0NG1QSjNCTUdodkgtN29yOXRBUEdscjZCeVRNSjFUaDVlMF9EZjg2aUJGWnNjNXNJMjZkTkU?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T13:56:50+09:00"
+  },
+  {
+   "title": "中国・山西省の化学工場で爆発、5人不明 「数十キロ先でも揺れ」（ＡＦＰ＝時事）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nSmdIMmZoQzRfZlROM2lwT01xaVZqdTVheVl6X0E4bHF6d3QwY0pQM0FDWXF6anlCMjFnbDhNbFFVeGhZbWdzenhVZmhBdDF1ODdRci16UjM2YWpxNUFsYjVoWDRnckFrVUtnQml6aEdCRjBnZklVWVlBbEs3NUE?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:55:34+09:00"
+  },
+  {
+   "title": "日系大手の中国新車販売は11月も3社が2桁のマイナス 地元勢の伸長など三重苦が逆風に",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblJhR1Q5TUZDWGgyTjhGNm9lYXJZZVZYNzg5NFpYTE9WQlFWNjk5RHVieUN6V2MtQjhvQmdEcXY5MV9LMTR3SnRIVy1fYWN1QzdGYWZlRFBicFYxMnBFUWlnVWd0UFdCTk81NnBxTy1ENDF0eHdLTmhHUG11d01Qa0NQM3hzRzZSYm8zQw?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:52:36+09:00"
+  },
+  {
+   "title": "トランプ氏、半導体は「台湾から供給されている」 「中国製」発言後に言及",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Pd0Y0S18zalFjZXo3ZWE2UVQwRjVPVE1EYksyYzl1Qm9wem12emxWS2ZGMm9FdzhBM0VQZDVHekFzcGR0MWhTXzczekNaV1F5VldhTVlBZXNNU21hMUE?oc=5",
+   "source": "フォーカス台湾",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T13:51:00+09:00"
+  },
+  {
+   "title": "「パリパリスクイーズ」が世界で人気、中国の輸出が約10倍に",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBka0t0a25WU0YzUFJfYnFJM0NUUDlYMF8xRXRPWUliRm1pMkdzbnVoSVhUaGltZ2R6NzFRMzVqd293d1BDUjh5MExJNnJiR3ViQ2R3eWJBekZuaGFyNUl3?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T13:50:02+09:00"
+  },
+  {
+   "title": "【速報】中国も対米貿易休戦の6カ月延長を発表",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12S0lQNVVuLXNNcjRKaTNUSUNETnRnc2Y3enBfeHBiT0VicUZnYy10WldlNWUwa2EwWC0xSGszaTdyc3pva1lldzZMaw?oc=5",
+   "source": "47NEWS",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T13:46:36+09:00"
+  },
+  {
+   "title": "中国も対米貿易休戦の６カ月延長を発表",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SaExvUlNkSzUwbHBSTm9ZYmVuckh4eWw1TDFwN2xQek5hZG5CTjdLY0p1TEhlZFRNTlEtYlY0LThFZHBROTlta0pSM3AzOXMwbm1jaTVRTlZmdktvZGc?oc=5",
+   "source": "沖縄タイムス社",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T13:46:36+09:00"
+  },
+  {
+   "title": "中国も対米貿易休戦の6カ月延長を発表（共同通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRlRqXzhWeWc4QlhfTGtvd2FuY0c4Zk14ZHhySnljbmxEZ0NBdDZlNjRDWTMzT3lCMzB3dWxhcnFVVGY4TV9MZzJTTG1hRTNVRy0yanladjd4SGN1R2ZZaWVObVdMeUVZTExvd3RkNmhRWEpuZlcxenNISXB3SDA?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T13:46:36+09:00"
+  },
+  {
+   "title": "トヨタ、11月世界販売7.6％減 中国低迷続き5カ月連続で前年割れ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS3dKYVF3RWpiekxBQURCdGpROXphNkpTSmt1cVNnM2YxcHRJazZEdVVZOGlSWFY0RXpfU2laZUxpUDBzY1FEbmJGcVR0VDQtQVJ3amV0cUpnakQ1OG5wZUd0QW1Dd2VrbGpoeUlIWXotR2pjQ0pKcEFjS2k2aEs2TnpnY3dXM28?oc=5",
+   "source": "Reuters",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:43:44+09:00"
+  },
+  {
+   "title": "24日の中国本土前引け：弱含み、上海総合は0.10％安(フィスコ)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU21vaFRDLVpTakx3alNDa3JwM2E1NU14bVdIUnR2ZjFVNVZvWS15YmxVYV9FeVdOanpuaHhzMklHYjlPOTBRUEliWmFJenl1cnhubGltTUJDRDhydm1aTjY2Mmh5V0wxM0tnSU9BZk5ZN1RiaHE0N250TVJRc2hqTWVzdURFWEk?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:38:02+09:00"
+  },
+  {
+   "title": "トヨタの11月世界販売8%減 ガソリン高で中国市場の低迷続く",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSElXMDlpVldPSDNJS0tjMFVIMUxxSFZwMFNLeWtzbWxlY0RhTGdpVUItSWFJRGdQdDdORWJMWm0ybEwwSU5QX2xlc20xdWxoVW0tem96Qko3VWQyakZGSWJtazN5UlptckRrbQ?oc=5",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:30:00+09:00"
+  },
+  {
+   "title": "中国市場での継続的な事業展開に新たな成果 XG、VIBY、あたらよが中国大手音楽プラットフォーム「NetEase Cloud Music」の2026年度音楽賞を受賞 | 会社概要 | エイベックス・ポータル",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQaUg5RmVQZmNPeGVVVXROM2pwZ0lSYU5QQnJCZlJMZEFFeVpOTl9MeGliRHZFU1FyQlNTWmtkR3kta013Z2xhOHFKM1hLemFVbEJkUkVUUkNRWEx6eU91SXhoWjV3bTF3MzV3Z0FsaFpqOENseTR1QjNaalhRazM3X3ZzLTIwV1RfNVFLZElPd29rRlhiUnNrWkxmY1F4X0VtTjJueGJ4OGxTVU1Rb19NUFQ4NElhYl9xS2hHYVpvbVJHTnpvY05jbnZ6Ri1Sa1BfM2FhNkZ3OHFhSlpUQTd4bGZBNWRObks3ZEt4eXRLcWtfN2kzMjlhT0ZBRzVNRWZBa1BKQ2hwWWhiTHUxVGVhZ0UybVVEUkNEbW9qWmtyTV9uWDl2ZklGa3FlM0NQX2VVNFdEeWt0cmxEdWtHRTctc1hFbjE1bkNDbUE?oc=5",
+   "source": "エイベックス・ポータル",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:22:22+09:00"
+  },
+  {
+   "title": "韓国2部FWに「日本と中国のクラブが接触」 3戦3G1A…現地報道「将来はまだ決まっていない」（FOOTBALL ZONE）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uT3lLczh1UExNS1dOYzAwOTl2MERkb3BLb3lMZGZVaDNFTFRkQXZab2lBSVJ4azdrUnJlWnRMaENDbUVrWUZieVRIeXMxWV9YMG9IbGlXMFg1ckJ2ZHdsZ0VReVFpc0QzSF8zeVJyU3RNQ2M4ZUM3aVphNWl6Rkk?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:10:00+09:00"
+  },
+  {
+   "title": "米中貿易休戦延長と同日、中国商務省が4年連続で報告書発表 米国の関税「武器化」を批判",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52ekl0b01JU3VYMGZLcGI5WGJWVUJHUGhhY1lGSDNERk9Kb09ZZ2VqaDQxSXRhQ0E4LWNGZ2NfX3VCdmVrM1JGT1lfaUZfN2FtUWQxRVlkZHhsQ3ZJN1dGSVppZWdEQk1taE9iaG9uQkxUR3VC?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T13:05:00+09:00"
+  },
+  {
+   "title": "中国A株、午前は上昇後に反落：ヒューマノイドロボット概念がストップ高続出、商い膨らみ7,807億元",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DRWR5OV9mb0dkeExWU3hxSG5iX00xd0lRWUt4Mm94OUs0ZFdIMjRFNlU4UzFlRjVrbktZaUVrNWNRTktjdk4zdS1ONEhuZjBKZlFYVEdGR2hEM2JkN2FDNGNpQkNWSGkzOTV4SktIemRYZThZ?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:05:00+09:00"
+  },
+  {
+   "title": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
+   "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+   "source": "SCMP",
+   "lang": "en",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:00:09+09:00"
+  },
+  {
+   "title": "「日本一強」から「中国一強」へ 再編が続くテレビ市場の行く末は：モノづくり総合版メルマガ 編集後記",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNNTREQlFpNmd6dVFtbXhsektkcWNtQ2FWaXdhb1EtZ3hRalAzT2VyYUZuSE1qc05pcWNuSmhValBJZ2lWU2hEMUdPQm02Q0FwYkdpaVI1QVhRR1l2bDVpSWxRcHFzUEVkNHg5QnpKSQ?oc=5",
+   "source": "EE Times Japan",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T13:00:00+09:00"
+  },
+  {
+   "title": "中国は売っていないのに日本は輸入……「ガリウム11トン」の謎 #エキスパートトピ（高口康太） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcV9SaUJ4eF9ZQ3ZMNVZBcHYtQzRsb29fZmxqRXFlaHRSRDYxMG9uVHZLQ3NrNjJGcVRDd0NKVEFEYjFRYkpKMG9DM3ZRZ0owX3pnRmxocmVneDRJRVdtSGpzYWZxZXdYNF9keEV6dUZ3UWFDTFl1dFhIVzd0OHhsNUl3d1NCSDFT?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T12:58:52+09:00"
+  },
+  {
+   "title": "中国、台湾東方海域で活動 日比に対抗",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oaUdVV2UxQTZaMWxCOFZtSTdIdGhGUERvSGl0ZFlIazZUX1RWcU9IMFMzNGgwWDdMNkFVWm1vSkl2Tmhkdi1qVXd2M2JGZzBmZ1FyX09BZmFRQkhwbFpsU191NUdIZ0xzRkRUWS1TYXJfeFE30gGIAUFVX3lxTE1CN1UtdEprcGRxZTVyb3otdDM1cnVWZGZEdVNzRXMySXc2X0ZnMm9uNUZCek5oQVVUWXJ4UFVuZkJOX2JIZ0cxYzItM3hiX1hwWnRZSmVFY294YzJCRk9MYV8wdEt5Z3gtcV9kOENhQ0pRdFNMU0Q5bEM5NWNwRXdxZVpwWHU2c0U?oc=5",
+   "source": "イザ！",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T12:54:31+09:00"
+  },
+  {
+   "title": "トランプ氏、半導体は「台湾から供給されている」 「中国製」発言後に言及（中央社フォーカス台湾）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hRmJ2c0xIcmdSR2d0dHc2UDh5dEt3UzcwTkpJSmswN2ttZE5DSUJjRDY5UEZyWnFGUXlpaEVoVHl2ODRYeFQxLTNTWjNWMnl3SF9lNThFWi1YNmNCUjVQZ3lYQ01nREI2NkRubFlfWjNXTzFzaFVrSUFMRDB3bVk?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T12:51:49+09:00"
+  },
+  {
+   "title": "トランプ氏、台湾・頼清徳総統をけん制か 中国の専門家「中台統一への支持を意味せず」 | 楊騰凱（ヨウ・トウガイ） | ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fY1NnQUVLOS0wTEhIelpTczZZcW5BdngtSXN0Q3BwblA5T19BdkdFNDAtRFd1ck9WS3oxdDR4QlJ4VkFTUXhzY0x6ZTE0em9N?oc=5",
+   "source": "風傳媒日本語版",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T12:49:00+09:00"
+  },
+  {
+   "title": "尖閣周辺に機関砲搭載の中国海警船 61日連続",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80M09yU3Fkdkg3ZUxKcF9ZWmRRc09ldGNnT2NNU0hrbElldk14TU05OFVzcDdxVnNuYW5HampaNEhHZDhMQ2pXNGJMTy1mNmdYbGhZMXB6eFBpS2NURVRKUDFyMGNkZlQ2VF9FeV81WVFHeG9z0gGIAUFVX3lxTE13X2t2WkVQLXFvMlEyUHY4bE5yZ1JZSzYzMUc0a050QnFpUE9HYUxmSlY3RDQ5amNmdkdPY3V6bG9ROUdhMG1tei1BX0k5SDJEc29WTWU1Y0N5R1hkd3UzWVBKV3Q2bGFfQzdqcjU5a2Q4QjdoZ093Q0hGU2F0bzVocGdtNVNWV0M?oc=5",
+   "source": "イザ！",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-24T12:45:43+09:00"
+  },
+  {
+   "title": "［動画］2027年の中国情勢予測：経済、米中、台湾、日中、そして国内政治の行方は？",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tR2NkTXpjYVJkSXFiaktSRkNYLXo1aXMyTzdTcVFVemJ3R1RhaTQxZ0tabEQ0ZVZHekpiZU5ScUZzaUNLZmJGamxVb3ZuNy04ek1ibXNUQTk1UQ?oc=5",
+   "source": "トウシル",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T12:42:00+09:00"
+  },
+  {
+   "title": "“いいね”水増し「スマホ農場」が中国通販サイトに…業者が語る使い道とは？識者「世論操作にも悪用」と警鐘 国会でも懸念の声【報道の日】",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VYkxKVl95MHMxVzk3OVhGV2ZVb3llaGVKVTdMWERZd1BLUUlybnJSTG5zazdaR2VVRmE1OXlEMnE0RXZUekxxSVd0QjBWQXkxbUdPazNDSQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:41:00+09:00"
+  },
+  {
+   "title": "パンダのシャンシャン、切り株で休憩 中国四川省",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBua0M2RE1GXzFyWm1mYmh3cXplcVgwV2pJVmNhQ3g4ZWJxbDJuOTZhOTZWekw3VERXMi05c1RUZjNQcDFQSkU2WVVRX3hqU0RpVy10d0kzQ3B1R0tyNWQ4LWg0c2ZQVzlZWS16LWlQaXhJRzN5X3c?oc=5",
+   "source": "新華網日本語",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:38:30+09:00"
+  },
+  {
+   "title": "“いいね”水増し「スマホ農場」が中国通販サイトに…業者が語る使い道とは？識者「世論操作にも悪用」と警鐘 国会でも懸念の声【報道の日】（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4QjczUHFHd3lLSVdFYm4yNUkzV2I1RFdTRC12TlNIODJ0M3BodmpnS3NwRWpSLWlpeDRhVFVORWI1Q2FoV1RXdS1UUjkwSUdPZnlXZm93WEk5eHJSaktBN0t2OFMzU0ltM09sZXJzNmt5dWtyMFh2c0NpdUtVaHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:37:56+09:00"
+  },
+  {
+   "title": "中国大使館“侵入”「独善的な考え」元自衛官に猶予付き有罪判決",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bnBxU0U4WHZ3MlIzeGU4dUNsd0I0dmVHdFJPYjFxS0s2QmEzV2RETmtlVXc5LVdKOTljWlE3VlFER290T19oaXJfUlFlY2RWNVV6cTVfb2l3QWViUVJaXzdKZUdMeEVaSnFhM0tzN28yQQ?oc=5",
+   "source": "テレ朝NEWS",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T12:36:27+09:00"
+  },
+  {
+   "title": "中国大使館“侵入”「独善的な考え」元自衛官に猶予付き有罪判決（テレビ朝日系（ANN））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jYnBscDJFdHZ5Z3gxenQxTmRqSnVrd2V1ZjBjbGJCYmY4bTZMUGMzczVCZWFISEw4MmNoQXdFX3FhWmhNcDFjUHdVcVJiQlF3MXJqWDhNLUtpVjhwU25qQ2x5VUNvcGEweXZOMUZwLS1ueHpEZXFfaEhtampvLTA?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T12:36:27+09:00"
+  },
+  {
+   "title": "中国大使館“侵入”「独善的な考え」元自衛官に猶予付き有罪判決 – Quebee キュエビー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRFlsXzZwTC1CbGRhblhnS201RHBMZVdiQzYzNzMyaWtYTW1rWjhialNMT3dfYllqX2JWR09hZGFSTG92V2lGZHpRR3lYVFNNQ0Y4OHB3dGU?oc=5",
+   "source": "QAB 琉球朝日放送",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T12:36:27+09:00"
+  },
+  {
+   "title": "欧州のロボット企業は4カ月も待てない――中国の3Dプリンティング企業が海外の小ロット部品供給に切り込む",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5cUtLWmZvSXdXdHpaSkhtcEppbUNlckNuVmRmOE9XNnc4U2NyblFPWDNxa2pZd3BuNlNZOUYxYlQwQjN1a3lJVXFNQm1kdm9IcktQUTBQVEZQNVhzcGtQMDlXN1hFMWJCY3BCR2thVy00cklz?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T12:35:00+09:00"
+  },
+  {
+   "title": "中国海警、仁愛礁・仙賓礁周辺海域で日常的な巡視活動",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FbTB1b2JFMXFTVG1teG1JNlU0MERCNlNFckRRQ2hMLXE4bklTaEtvblpNRnVfNURVVXRUbE03bFZzalQwQXVodjRPUF90bHVYdTl1dTRHcVlMbXBKRmdXeTRRQzd0b0k2MkozZTBQT01fZGV3ZWc?oc=5",
+   "source": "新華網日本語",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-24T12:32:31+09:00"
+  },
+  {
+   "title": "中国海警、仁愛礁・仙賓礁周辺海域で日常的な巡視活動 (2026年12月24日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JOU83ZjRSbVZtQ2Y5ZFUtTmtqUDBHcEI3MmtkZGIxdml0Z0ZuLUcwUEliSEJBZnNBdjA0YzM2X2dMaF9kNmxWU3FZc2VzcHJWTzBkclAtV2Y0VGF3SkE?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-24T12:32:00+09:00"
+  },
+  {
+   "title": "中国ExPaceが「快舟1号甲」を打ち上げ 測位補強衛星「微厘空間07組」2機を軌道投入（sorae 宇宙へのポータルサイト）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qeGlvcEpaRWF5R0tKSVotb2xNLXI0ZTROMTM2M1Fkb05uemtGUElUb1czcnIzR2lQOUVybUFkSmRvTXlZWV9BcTZVZ1RqR2J4Rmk0OEhLbG9FbmYtN04yX1poQTRwVklDWnp1T2tDdTFMazNiRHppaXBWazB5R3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:30:38+09:00"
+  },
+  {
+   "title": "米国の「ものづくり回帰」を支えているのは「中国製3Dプリンター」だった",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hSlV2VndHbW1OM3dQQk04ZTVOWmN0TTY5REc2My1QTV9DenkyQXhpcFZsLXFtSUhFM2NiTWZYTlE3QmtNSVgyeldGYWpmbU9CMDBF?oc=5",
+   "source": "クーリエ・ジャポン",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:19:30+09:00"
+  },
+  {
+   "title": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
+   "url": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
+   "source": "SCMP",
+   "lang": "en",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:10:30+09:00"
+  },
+  {
+   "title": "中国・唐山市、ロボット産業育成 海外輸出も (2026年12月24日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Rc2JVR25naV90Q2hWVmFvT25xZkQ3VE1fcVd3U1k0Nk1oOXd3c0NMRlNyTEg5a085TlBUR2lNYXRqbDlTX1E3eDJJWmVLZ1A0VTFMYm9PVWtlRUdKdnc?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T12:10:28+09:00"
+  },
+  {
+   "title": "中国・唐山市、ロボット産業育成 海外輸出も",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWsxUUZiaVl5Zy1iVnFrRW1kdTJJc0R6YTNvaTdpUE5pYUpqcnJPSURxemlaX3NoNUV0MzFUVzVJWnlRQXhPeU9QUThoV3dUdVFReGowQl82NWtBdnQ4eEF6RUdCd2MwWXpubnJjZVBqLS1uSmtVQW1ibmE5Nl9fajdTWWItTUFVeWRB0gGQAUFVX3lxTE9nX0ljbVRjMzFvcXZ6U3Z2dHlnNWZjUzNJSFR1aFQ4WjJnNVVYUUp3NmZZRnZnbXQwUHNqbzhUVl9UNmp3QVE0LWdUbzB2ajg4eDloeEIwYUFyMkFnR0dLMDNxd3h3dV9KMXhZX3JfSkU3U1E5R3dQM2hzamRydjdlTjFUVUhEcDZ2Q0lEbnItaw?oc=5",
+   "source": "ｄメニューニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T12:10:00+09:00"
+  },
+  {
+   "title": "中国、ガリウム無許可輸出で日系2社に罰金",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zbGl0UWNYWTB3N0FvS1ZwbTlsbTY0T3N5TUJlNTgzVGUyY1VRbEZmeWJxd3VtTExWZHhIUjVDRVE4VEc0QmRNaWF3?oc=5",
+   "source": "LOGISTICS TODAY",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T12:05:30+09:00"
+  },
+  {
+   "title": "中国で生産、ガソリン車並み価格に…EMTが来春軽EV投入",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1FS2YxVFBha1kyR2xVNVN1OEQtb2FIZC1VT0pUUERjNFdtYlM4TzA1LWdsNTg0VXpfcHNvaEdFcm50QQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:01:00+09:00"
+  },
+  {
+   "title": "泥沼化のイラン、ウクライナ、中国… トランプ外交は「災難の年」か",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nRGVMSS1IOGUyREFRZ1F3d2NBTDIzaUZabGdCeFJ2QklUVGtVT0tYOFdZanhTVURISDNSNW04MHNvMnBqRWE3V2VubUJsM0VmcmRCM3RSZzFWRXRReWhVaGFzcENhNzQ?oc=5",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T12:00:00+09:00"
+  },
+  {
+   "title": "中国の7億人余りの生成AIユーザー、AIを何に使っているのか？",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HWkQzUGZ5cnUtNEtfc3JGVWxOTzZIaGE1bHpfQ2J1QUFZai1lNEFBQURRQ2Mya3dfbEtwZDhvczVkc0ZEdDdXZVNOUXk3N0FTRkF3QXlVN1Q0emNfU1VvNUlhQ0VRR1E?oc=5",
+   "source": "人民網日本語版",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T12:00:00+09:00"
+  },
+  {
+   "title": "XG、中国の大手音楽配信サービスの音楽賞で世界1組だけに贈られる「年間パイオニアグループ賞」受賞 VIBY、あたらよも選出",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51eGRBd3R1RWk2cVRWbkowWUhJTzk3LW40aS1LTXlrSHRYYWtlcERaNkM5U0JLakd2SWJCZU1fV05WUFFsNzBla0ZtbFNvVDFkZEk5TUpHbk5wS04xU3FpbTZyZVN0Tk5GS0VxX1gtOWswZ1NrVFZzWXVLbmRNdHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:55:00+09:00"
+  },
+  {
+   "title": "在日中国大使館侵入の元自衛官に拘禁刑１年６月、執行猶予判決",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUmFRSkt2dUpIU2pxcTVfbE5XTlJjOFZUU2Q0SzZ3d1dWZnh4WXU0ZkZfMktnMy01bkJQN1hXZTllWTlLdFZINnBTNlhuZzg5RjY3ZllnNXZsTXZZMWpTQUhxbzgxcWlCY1pEX2RMaWYzTFB0WkE?oc=5",
+   "source": "新華網日本語",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T11:51:30+09:00"
+  },
+  {
+   "title": "中国山西省新絳県の化学メーカーで爆発 ５人不明、１人負傷",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5TjFxUUFYTnBDUHctUkZaeERIQlh0cEk0UUwzNGpMZ3p3NWt3N3N3bklUSlp1UDBtVlZwT24wVzd3bG5xMGI3bW9NbTNuQzd6MklBaTBtMkk0Z0l5WUh5OWJJdE1KVUZfOWxNdG9PdHg5R2dWVVE?oc=5",
+   "source": "新華網日本語",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:51:15+09:00"
+  },
+  {
+   "title": "米国はＷＴＯ義務違反、世界経済の回復妨げ 中国が報告書で批判",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50YnBlQ1NReXdKMkJFV1pUNDFzdWJzWTlxQlJEb053NTFaS3BqMzl3aUNyemsxd3NGSW5tbFhSd0FPUWo3WEpJSnhpcnVOOHVuOXlvR3cyci1jSjdxQ2U5aUVoR3ZFMm5KMGljU014V25RWTdEemZDMGtGeEpUR0k?oc=5",
+   "source": "Reuters",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:49:41+09:00"
+  },
+  {
+   "title": "米国はＷＴＯ義務違反、世界経済の回復妨げ 中国が報告書で批判（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IQkVMVHFQS1pfQW9Wbks5bmwxaC1PblBOLWVSdXFOSVJveXp2WkVwbGdPcHJrTkhUeVVvQXFGMEJJSmZZNWlvejZNNTgteHgzeTc3RkNSNEVXeEUzQ2xTMFVPd1lqcUQ0R0RTbFZpWk9LbTRSQ2RScWNkSXc0Mm8?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:49:20+09:00"
+  },
+  {
+   "title": "中国のネットユーザー数が11億3400万人に 生成AI利用者は7億人超",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDXzhDR0tGMjE4T2g4MjFpaGpBbDhLVml5TjJRQTJUQUlTcXVUenU1QzIzV0x5Z2FSV1VQbE5RSWZIYVRWLWpOWjdlZ285MGpfRmxucDE5VlFpdThpUE5TZXA1d1RGSVJx?oc=5",
+   "source": "人民網日本語版",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:48:00+09:00"
+  },
+  {
+   "title": "中国大使館侵入 元自衛官の男に執行猶予付き有罪判決（2026年12月23日掲載）｜日テレNEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ib3RjUG53d3pKY3hHblRPVjNEZWVlT09wZW53NUVwNGk2cXhBT2VlZDlac1ItSktQNWlPUm9JS3ZOVC1VejVfRzZncTRIV3NzRmh4aVdydEN3QnJtdXNhT3BaUjJneTdHWFdXSm9Tb2ZnWlpvamlzUUplRnc?oc=5",
+   "source": "日テレNEWS NNN",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T11:47:00+09:00"
+  },
+  {
+   "title": "「中国製を阻止せよ」先進国でセーフガードが異例の急増…韓国にも飛び火（ハンギョレ新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFZEs4VGFlSnE2WFQ0Nnk5d29iMHRYTFBaSVpVbHZ4Zy1Rd2VFaTRqVHo3bl9IWXg1cjVkUDVkVWxleWR4a1dvYkpHZnZUNV9KczF6R2hPa3U5MEp1N2pFMDZPZThOd3JQbTFET1dwOEg2NC1kOTVtRkdpeEFaeTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:39:10+09:00"
+  },
+  {
+   "title": "2027年、中国社会の小さな経済リスクが「大きな中国有事」へ発展する可能性",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yNGk4LW4wN0ZIWHZ2YXBtQnNHbWlWSDR5UGtma3FrYTZHdmprM25HY0pZM1VoU0ZIcUJyQTktZ3NuM20zUERKQjROX3laakE3UjZ5SUpkM0I?oc=5",
+   "source": "現代ビジネス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:37:21+09:00"
+  },
+  {
+   "title": "韓国・三養食品、中国で「ブルダック」年産11億個の工場稼働へ…供給不足解消と販路拡大に期待（KOREA WAVE）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ieVdNUlQ0b2hsWWt5VU42Q0kxdWRvOVk2QmFPZ2FreERMZWVZQ2xOSUxsN2VuMVFJaUZpZC1RMmhNbE5MMXlOcndIUERWZ3RwSlA5WGxCVVZyMkp0WFkxRHNVTEQ2ckprUXBFdWpFYXVwZ3EzZGtzazdUYks3SzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:36:17+09:00"
+  },
+  {
+   "title": "中信建投証券・黄文涛氏：2027年の世界経済に三つの転換点、中国資本市場の上昇基調は強まると予想",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhYkx2WFhuSlRFemdxTXJkQ3lhMmtpd2lCQVJlZS0zY1g5NHFtVUlTcGhRbUhja2ZaN1EtTnRqYURzWkp0Znl3bVlwTHRVNE5VanBjVFRySDhwUXVhcEFqa2s3MXl1UW1KeXlvZkNGZTVFTmRo?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:35:00+09:00"
+  },
+  {
+   "title": "中国大使館侵入事件 元自衛官に猶予付き有罪判決",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkcm5jaWNmUlk1UWVsb1ZMUThMcFg1a2VReUNFd2pxQXJnZktwN2o3cnpYSExneThUaWM0SUFBQ00xQTFVWWF0QzRTeWVLakVwTEpfa2ZHMG5LYllxZHBJ?oc=5",
+   "source": "NHKニュース",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T11:34:00+09:00"
+  },
+  {
+   "title": "〈自動車失速の陰で…〉中国で店舗倍増のアシックス､世界への足場とするパナソニック､もう単なる工場でも市場でもない",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OVE8wM1FlZloyZ0lmbnJVc0xMZTZ1cDVfVldDTFVHeVY4VVNRaHdONDA5UWotQk1xQ1dRTEtnNFFkZGx6V1FPLWZTM3d4ejVyQmV4OXQ4ZW5ZeU5xQTkw?oc=5",
+   "source": "東洋経済オンライン",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:30:00+09:00"
+  },
+  {
+   "title": "中国・ファーウェイは、エヌビディアに勝たずとも顧客を奪える 米国の規制が生む「乗り換え」",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84Y0hKSmhJdVJMc2pzcW9fclpqODgtNDBJaVlUWTVtNWExY2UyTG5yNDc0WjZPTFRfQWp6TlRvOWtPSW5kUDhPX0c5dEVzSHRmSmNUSTVaRTFWdw?oc=5",
+   "source": "Forbes JAPAN",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:30:00+09:00"
+  },
+  {
+   "title": "OKY（お前､来てやってみろ）…\"何となく怖い国\"とみなされがちな中国でビジネス最前線に立つ駐在員たちの本音",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HNnlXUTZ4UmZLZ2E0bW1kZmxwUVlYUnFzUUROVTIxOWFBcXN0V09uZ1d0dWhhUExmSTNqZzNRMTF5NUl6QnB5eDQ5OW1qQ1JsSjlvNU9JTkIwYTQ?oc=5",
+   "source": "東洋経済オンライン",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:30:00+09:00"
+  },
+  {
+   "title": "「信号機すら止まりそう」中国の地方財政、未払い660兆円規模に",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCWHBlTXRVMnhlOTIybUhYY0oybWFaTUxTckxtcjFPcGZKLUpIWDJTYlQ0VmNIcVFOQjVvZjA2V0lWemtGNHQ4clNkbEIxc0ZjZGJWeHhMaVQ?oc=5",
+   "source": "現代ビジネス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:29:19+09:00"
+  },
+  {
+   "title": "中国大使館侵入の元自衛官に有罪 「外交の基礎脅かす」―東京地裁",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93VExmTkp0QTJpWnd6bkRNV0h5cTNNVm81LUtaR0tscVBpQ0hUSm5NMDRGS0J4aElWNnVwd09GMHdaVlFqbXBvSDJhcHNnWTNUUHF0MjVyQVZta3ExQ3JRcVJwaw?oc=5",
+   "source": "時事ドットコム",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T11:28:00+09:00"
+  },
+  {
+   "title": "中国、重慶市の元市長を党から除名。",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3YwcUVMbjdKR2FBRWNQaXB1dmFkSlV4d25pdl9ha1ZMbEdlWDRfQ1VKU3RyaFF0Z1o5dDhaZU82MmVDdjVhQ1NoYnhlT0JuR2xnbmFwR3hBSTVhOThqaEk4Qm96SDUxZF95Rk5sM0JfeWotaFJJVUVxX19EbFdvRi1Ral9QakV0NkE?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T11:27:34+09:00"
+  },
+  {
+   "title": "中国経済は来年「有事」に突入する…2027年に抱える二つの大爆弾",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95MFRTV1FweU5BazZtdGZua0ZHMTJSc3djM2JSS3djTnhreEttZWRmaHZ0NlRhRHZUV3Q5RlBzenc1bVBWdG43OHZGN2xsa21mZVR6YmdnM1I?oc=5",
+   "source": "現代ビジネス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:23:23+09:00"
+  },
+  {
+   "title": "中国側からパンダの貸与に明確な回答なく「『政経分離』は希望的観測にすぎない」…関西財界訪中団巡り批判、関経連会長は「80点の合格点」（読売新聞オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kUWpUQ3luNGREd29mRjVHMnBYdERHYnNyOVAwSWtCc1BVUW00V3g2Vm5HcUxXQ21KU3JROUVlemQ0eHJXQ19VdWFlSjlmSHhLWGJ2MDREQjI3d1lTaTBYSG9Kdm41Y0dlQUR3YVA1bnZ2ZmpIU1g2cE5jRkVMMWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:22:05+09:00"
+  },
+  {
+   "title": "トランプ氏、半導体輸出規制法案は「大規模な貿易戦争を引き起こす」…「中国を尊重するべきだ」",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Dd3hVa0UwVmNvXy0wWmRHb01mRzRKMzExWlR1dGlrNFVPXzM2RnlRZ3V4TzZiUGZhcUhXX3hOSmpmZW50QVFCSjlJc2NIMzNlbHBMVVBWcVpybUZ4Z1BweUtR?oc=5",
+   "source": "読売新聞",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:22:00+09:00"
+  },
+  {
+   "title": "リヴァプール、中国の伝統文化を取り入れた新作アパレルを発表 伝統的な飾り結びや金色の鳳凰をデザイン",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQUVEbW9ibzVub2kyaHQzT25TWHVBSmRfbWJMeWpkWHV3NmVicmJVR0dTdzlQMTBnZlhoZC1wdDlOOVFDUnhhb3JkaXV1SGV0NnFLbnB2QzFrVXhGR3lfSFdIWmxPM3FHdmJqUkpRamJscU5GODN3Z3Iwamljc3c?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:20:10+09:00"
+  },
+  {
+   "title": "【写真】中国経済は来年「有事」に突入する…若者失業率18.9％にデフレスパイラル・リスクという大爆弾（柯 隆）",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xM1BjTkZvMFc0LVF3TnhOUnpRMTZBS1QzdHJrajAyU0RBbmxncUZ1R254Z2VycUQtdDhKQk8yR0NrTmp0SWNWdzc4RXB0cnREWExCOFN3?oc=5",
+   "source": "現代ビジネス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:19:18+09:00"
+  },
+  {
+   "title": "【写真】2027年、中国社会の小さな経済リスクが「大きな中国有事」へ発展する可能性（柯 隆）",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TTGRtTVhUWGZCVS1WS1RiVHVCUnNMVGE4WXBtU3hyVjVTUEFhMXVjX1VfaGV2a3dGTzV4UWFXS2drVUNDZkdZRldkanBGREJQNDFEejhB?oc=5",
+   "source": "現代ビジネス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:19:18+09:00"
+  },
+  {
+   "title": "中国の一部の日本人学校存続の危機は必然？中国在住日本人の減少 ピーク時より20％減で10万人台を割る",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjhBZlhlOVdqVXZURTlYLUxLdDBDRlFvN3RnNV9lNWpoUFF1S1NNUzRHMUF1ZVAwRlFXVUZEQVFia3E1SVhtdVFYS2J4STVkQmRibTRfSmd2OEJOWEN5RkNKbVFLYWtvb3A2dy16VWxSOEpHS284SUV3dVpFbnpwRWM2RW9vWG5w?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T11:16:32+09:00"
+  },
+  {
+   "title": "米半導体輸出規制法案、既設装置の保守も対象に―中国は対抗措置を警告",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ENXZyVFFrZWxMOWdZdXJTN3JQUkhtYVRlYWdOWFNEX3F6SHV0Wmo5T3AxQ0RNVjNQVVRJdWN3UGprSjZCS1lUaUE5RWUzSGhEekh0bWkyRERGcWhpbG9iN3Zmd9IBaEFVX3lxTFBmV2FjQmtoRUJtMlZia2xSRWwzb3h2MjA3aXV6OUFjZkhJdWxtWEwzZTdLeWxxd096U2hwdE8wR1JnYTg5cGp4dHhRd2NqNWtKUHRRMFFwNlFNZ1hkN25sSVllS0p2V1pp?oc=5",
+   "source": "財経新聞",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:08:54+09:00"
+  },
+  {
+   "title": "車部品の輸入5年で7割増 中国製流入、トヨタ･日産提携交渉の背景に",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNElZa05JdDdsRGdPS0dwbzZLdG1pbWRPZ1hiNGp6Z2VqQjg3SjBKQmdSME02eTgzbGZOVFBzdGFKZEZha3VJX3lnRGUyM0tPaDNkNGR0aGxLTU0zYkVTSG56a19iVHNsNjdmTg?oc=5",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T11:00:00+09:00"
+  },
+  {
+   "title": "農民からは土地を、遊牧民からは家畜を奪う…中国が「貧困対策」の名の下で進めるチベット人の「強制労働」の実態",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YckRwd2FEY2J4dEF4SnlZc0NEMUpqQ2xkV0pqZE1BaXk2X01naWVNd01oZElzYzdubmtaVm9sd21kdEwzUkJVYTQzOUNXX21KZG5ua2JJcVZBQQ?oc=5",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T10:55:00+09:00"
+  },
+  {
+   "title": "中国、「レアアース輸出規制」拡大を検討…米国の「半導体規制法」への報復（ハンギョレ新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVE96MnlaY05yRXFXQ0V6N1R3clBBMHUzNmg4YTBDVW9QWHZ6OVF5VmxrQlZNSG5QeXRBVEFBbFgwM0FGeWlKeUZvVHhTWmNsNWljNmVpZXJkY2FEWEVTS094MHlyN1M3b21BeXJBUTNWa2YwaVBqLWxEWl83dXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:50:04+09:00"
+  },
+  {
+   "title": "中国がレアアース輸出禁止を検討か、トランプはAI半導体規制法案に難色──米中貿易休戦は半年延長",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pc3J5NEEtSmozd0ZEdVE2cDF0XzdTSE9yUkFXb0ZCS29wUHJzZG5EeEItSWs1czExOWZVcE9pV0VPTE9qNFdKWHo0UW91UUktSlZ1d1IxUUVmZw?oc=5",
+   "source": "Forbes JAPAN",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:45:00+09:00"
+  },
+  {
+   "title": "中国の宇宙船初の外国人が帰還会見 「宇宙探査は全人類のもの」パキスタン宇宙飛行士",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WT2g3bnZzT2NUaWNNaXRZMzFXeVJnSEV1amxzZDhCZFU0dnFfUXV3eUFzQkstR0ppakhZOG9oM2RtYXlOT094UHc2bHlUOFIyZFhxU2EyZ1JHVlpUWUp3Zy05SzV3TGNzbFIxVjBpSU0zSE5yTGFxNGZB?oc=5",
+   "source": "テレ朝NEWS",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T10:42:39+09:00"
+  },
+  {
+   "title": "中国のレアアース輸出規制の脅威でマーベルとの1,150億ドル取引に暗雲、ルーメンタム株が下落",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NcTVvck5uNGVvUUw0VjNQc3U2NjRqRXFCUWQ5OWhRSTJlM05xQUpOVm0tTGV0a1ZicWdpQUJMU0xoV1pLVVpHNWFBbzZPdnc4Z0RFU2pna2JGeTBHSE5TWnFlbVlYblhsOUpILWZVcWxSek1Q?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:35:00+09:00"
+  },
+  {
+   "title": "中国、米半導体輸出規制法案に報復警告－貿易休戦延長も緊張の恐れ",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nNU5GdkFtYTFsSVNac2hURWl5aUV3VXVtWXZ3VjdRXzRXcnNQS3RiY2tWV0w2XzBMLTlVUU5FVEVRSGttby0yQmVHUUxSWThCMElMVVdRcFNaR2RZMmRoNGJNSkE5VlREdlhUeTNVdXNWTVo0eVBF?oc=5",
+   "source": "Bloomberg.com",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:33:00+09:00"
+  },
+  {
+   "title": "米国と中国は、貿易休戦をさらに6カ月間延長することで合意した。",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeWNKQzRpZ1RpYWl4eUhXdklwVTh3MWNpV250MElCMWZhSFBZcDJuVmJObm5rT2ZPUjN1a283RW5GYllPSUZfd1VoMkxMOXRQTGJQSjZfdzBtUzdVMFVnMU5oTmVxcWhSbS1yUHQxbEFfLVBxLV9SeXlJWVU4alZRNXNpdkRTQUtjMnNfaTVqLUxUNWlYREE?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:32:47+09:00"
+  },
+  {
+   "title": "中国AI企業へデータ販売、米スタートアップに厳しい視線⋯連邦議会で規制導入の動き",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTNLMkp3d2RtNTR4bWVvMm5XU3BDaUxNN29jMkFVTW5nbUdfMUt0UnUzV3l3M29YMzY5UXlsSXFTbzQxcmZUVmIwYTJfQk9ldEUwZUh2bGJYOXF3ODFzZlVjTEdwVExEVFJMSFJkLWVfZmlSTVpOakV0RFFEb3hHVWdqUDdQQmZOdDU0ZVBvRGJBVzZyaTdoZkc5bw?oc=5",
+   "source": "Business Insider Japan",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:30:00+09:00"
+  },
+  {
+   "title": "米中貿易休戦をまた半年延長…アメリカが中国との関税戦争を避けたい「本当の理由」とは",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PSkNPUVcwSlpJN2gtU1RvUXNIaklnY0pOcEZkZ0VfQnhhZnF1bHhCRGtUMjY1dHBXeGFpcUlUSzV5cGpidDl5S0NpQ2t0VTZ0cDF6TVhhbWRSZU9wOGItSkRtS1cyR2s?oc=5",
+   "source": "ニューズウィーク日本版",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:30:00+09:00"
+  },
+  {
+   "title": "元自衛官に有罪＝中国大使館侵入―東京地裁",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGb2ZaQmFpUTRib3JmNWZ5OTdwVU11eHFhWVdfU2FYRkRJdkN6RFhsSmEwZDJydTQ5RWJkVm9tSHdpd3VtS1pXMHItVDZCVVhJLW9qOEtpSWR5VDJWNEdYRElLRm9jNUFnWUdlUk5IM1dUY0I4OTAzZ0tB0gF_QVVfeXFMT2pGOWhCdkdWd2N1Z0NNeVlNQWpKTGNMdGhJV1lZMGZ1RVZKaTlJY0NPakIxeTVRZkZQaFhnbmJlN0dpT3JyVnZVUDhuQ05vZlB3d18wYzJad2lINW55LUdkRWd2T3pVTWxCeDdMeVRGVVF1ZllJX2RRSmVIdzlldw?oc=5",
+   "source": "ｄメニューニュース",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T10:18:00+09:00"
+  },
+  {
+   "title": "中国人民銀行 人民元中心レート 1ドル＝6.704元（前日比-0.0041）",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qa2FCWGJFVk9JSTdWQXlfSHZ1N014NzlnUy04SzRrVWtidUUxZmtWVHhINDlydERrYkJ5eXNvM2lJSUlzcUk5Rw?oc=5",
+   "source": "みんかぶ FX/為替",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:17:08+09:00"
+  },
+  {
+   "title": "観光学部の仁岸さんが中国語検定試験２級に合格し日中友好大学生訪中団に参加しました",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZG12S250akkyRkRWdzFkWnZEUzNIZnlnNGVQN18zOXdzb1oyTUFub1RmNURvaUg0SkNNTXlSUHI3SkRaYnprdTBDaW43c2wxQmswMU5kZVdmS2c?oc=5",
+   "source": "東海大学",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T10:13:26+09:00"
+  },
+  {
+   "title": "「意見を伝えたかった」 中国大使館に侵入した元自衛官に有罪判決",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51R182M2Rfc2pYeklXaWY0VUVZZHUxM3dnVDJ6Rl9pWnNUNTUxMk5fRGE0V1JwV0t1WWxoMmRvbV9ROXlzVU5ydlpITVZsaFdOQkNQbTBFalEtRV9UNlQ4WGhUbVpGd0E?oc=5",
+   "source": "朝日新聞",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T10:06:32+09:00"
+  },
+  {
+   "title": "【募集】中国フィジカルAIの実態、上海・蘇州から読み解く。サプライチェーンから社会実装まで（27年3月開催）",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11Mm15UUZjT2ZxTkR0MEdfenRUaXJ0bHlPRXl3aFUyVzVWWUlaYndrOGw0Y3ZyaFdWN1NF?oc=5",
+   "source": "36Kr Japan",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T10:02:36+09:00"
+  },
+  {
+   "title": "中国、信越化学系など現地2社に罰金125億円 金属ガリウム輸出巡り",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qemYxRW9Vb0Nkc2FIWEh5OWRJTnZUZ1lPUU44Q2F1Wm9yUkI3VXdqOFpTU0pCMVI3VzFrSDRGYVQ2SGQtUjI3Zm1pYWNnemVyLXNn?oc=5",
+   "source": "東京報道新聞",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:02:09+09:00"
+  },
+  {
+   "title": "【名古屋開催 無料セミナー】『2027年中国経済展望と日本企業の対中投資戦略のあり方』中国・世界経済を専門とするエコノミスト柯隆氏が登壇！",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13OGhCVjliT3JyM2tHaXJXQUNKdEdKSUZxaHVOQk94WlRuQ041RjVGOXlfeGlxc285b3AyYmJNYnoxLURlWHVvRE5LZ1Mxa0owUFhtTDV4X1RvamM?oc=5",
+   "source": "valuepress",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:00:00+09:00"
+  },
+  {
+   "title": "米国への対抗措置として、中国がレアアース輸出規制を検討",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjdOUWtkOHRYclN2VFJLZk9LM3RUVXZtZFZOcHpMZTQwMXNrTHc3MmZIS2tydncwa0h5YlAyeUoyN3NicHRsS05pYThTTkxUdzFFX0k3RzBGS1hKemVCM3ZZQW50LW1ZN3hOcGh2OU14UTlQYVczVkItc1VYMnAtUnRXUnpBek5qc2dUUWNRVVZaZVZ3WUJ4LVh2bzRDaU5tWDZjY0EtZWtrQQ?oc=5",
+   "source": "IDNFinancials",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T10:00:00+09:00"
+  },
+  {
+   "title": "米中、貿易休戦を6カ月延長 半導体巡る対立懸念消えず",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WM2FHNlRKU0xJUGlxMERHc29iRDBDUXNrZ1hIZUdTRG1xeG5pWWo4NWlZdHZHcWlqemRyZmVPTWpFdXFlbUxFN3BlcDQtOXVSMmNNMVZoTHlacE4yb2pBTHhqbzc2RUUybUREdERjcVVCTktxY0hqZWFUQ2VacE0?oc=5",
+   "source": "Reuters",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T09:36:36+09:00"
+  },
+  {
+   "title": "中国、レアアース輸出規制強化検討 米半導体規制に対抗 報道（時事通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSzV2TkVnUkRtdUl3VzYtZTlXVkJtZHE0bGs3LThZZHlOMEpmN2tOZVZUbDlPbHp3bDVpcWFHdlV5S0loZGVNcXBTUURMcTFwelRnb2trejNQUXJ0RWVVUC1aUnEtdDlKckZabGlfbGktUnR5VDN4WnQ3Q1pCQmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T09:33:44+09:00"
+  },
+  {
+   "title": "24日の中国主要経済紙ヘッドライン：金融政策やA株市場、AI投資などを報道",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EbWFMRVk0VGtPemlaOVJGWlYyS1M4STJVbzdYbHd0cGtRSV94amN1T19EYVNHWFhUODZySXI0bWdJTjMwaFd1emcxTkJTU3RNdzc0LVRIMGcwOWRuYWNmSER1UXkxMDZzODVhanBQVQ?oc=5",
+   "source": "TradingView",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T09:18:04+09:00"
+  },
+  {
+   "title": "米国の対中先端半導体輸出規制、ＥＵ・日本の装置メーカーに打撃 中国も報復示唆",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VRktxU09yR01EQURGWFBOM0IzdUlGaXRxdGM5dVo3WTAyV3FKeThaYW1ic3Z0UmthbzBYWC15OE8wQlBONF9jZWY0QXpzdUlMa3RDSXluRmw5ZWk5UGhmLWdEalNOdw?oc=5",
+   "source": "동아일보",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T09:09:22+09:00"
+  },
+  {
+   "title": "中国商務省 日系企業2社に約125億円の罰金（ABEMA TIMES）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bUZoVl9obUpodmIxTzRyNXlCNWlfQ0s5V3Q2RzVaTTU4c3AyazN6b1laS0Qya3RSUHBCVHpVOU8xc2UyWHhZa1A3RnowRHhwQ3UwZGhONk5haEVNQVJnbXdkcktTMEF3bWFETnFZVUxTZ3pVLWlXWWNKU3VtRm8?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T09:09:15+09:00"
+  },
+  {
+   "title": "中国がレアアース輸出規制の拡大検討か、米半導体規制に対抗",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOenpiYmFzSExOZDB3blRmOW1WOW9lbFAzV05PWTlJQnAzMTh5VFNrZGU3OTBTVlFlNnkwSTBWMkNsUldzOWVBU1NtZ3RYR1d0dFdiVEpPTHV2M0FyZHdPcVJacEZTTmhs?oc=5",
+   "source": "亜州ビジネス中国",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T09:08:00+09:00"
+  },
+  {
+   "title": "Pakistani astronaut reveals how much Chinese he needed to go into space",
+   "url": "https://www.scmp.com/news/china/science/article/3379164/pakistani-astronaut-reveals-how-much-chinese-he-needed-go-space",
+   "source": "SCMP",
+   "lang": "en",
+   "category": "社会・その他",
+   "published": "2026-12-24T09:00:15+09:00"
+  },
+  {
+   "title": "中国が米半導体規制法案に反発 政府がレアアースの新規制検討か 業界団体が報復求める",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGRkRF91TzEwUkNqdFZaODVKczg2Z0I4NVdHX2gxQm43TmltQVd2TTVSYmhQV3BwQ054cGh5amM1U3AycHd0U1UwX1NaTFQxRHgzZDNja1A3aGZueGhqM01ONE5FT2ZTRnpLNFBVakJQczlLQ2Z3bFlBb0psaUFjbl80bGo0bEhQWk91bA?oc=5",
+   "source": "産経ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T08:49:36+09:00"
+  },
+  {
+   "title": "「今、中国って旅行できるんだっけ」若い女性の間で“上海旅行”の人気が急上昇している3つの理由（女子SPA！）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSVl0UnBBWnpKRHkyWWRwN3NoQmpma0ljLTFEek5kUTdQZDd3My1HQThLZHhQYkRqZElUa1ZPaWMyNGxEM2pBN2NSa0dZdmVWd0pGVFZSQ2RYaWRnM2hRaG5NVG1lQS05MHFxNVNtQzhpcHRFYXgyTTE0VzNFQ2s?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T08:46:55+09:00"
+  },
+  {
+   "title": "中国の過疎村で奮闘する若手「村の党書記」たちの苦悩（岡本信広） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlFWWm9GdFhCbFJSaGt0elZlSzV4NGJiMTNHaFBaRG9IRjFtU3VlMHZuWFNNYVZjYXd5UWM1MXdJWDYxbjJZMG5qVlhCazVBeFVfYnFScVZFUTFEcUlQbDlnZXdjZWtoSS1fR3E0OXVNYU1kWUl1ekJyQjdxVm90WVZyOWYwZWFB?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T08:46:30+09:00"
+  },
+  {
+   "title": "米国と中国は貿易休戦をさらに6カ月間延長する。",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdnNJVkppOXFxV2M3WkdqbG1GUlJqRXdLWkc2TFQ1VjZOTVhYODY0T1Fadk51ZVpBTVQ3ODNpWHRtUzc0aEpWUktkYUlRZ2w2V1pzQkpDdmNXeGNNcnNLX0x6d2JySW1Nc1N6U3NHRXI3MlVIRWNXZFQ2ektWbTF3V1k3ZUVtRUN4M1E?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T08:26:31+09:00"
+  },
+  {
+   "title": "米財務長官「中国との貿易休戦を来年7月10日まで6カ月延長で合意」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UMlZ4SlFNWGdrSThOVnMwRXdmdnMtTDBQa2JhUmtKM2JDMXFUUmFDaldHTG4tNXFsVXI0bE1wYnZpTnlTOEI1NzRkclYwclB4VXBuag?oc=5",
+   "source": "中央日報",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T08:21:00+09:00"
+  },
+  {
+   "title": "「ドナルドに媚びた」“レジェンド”アナウンサー 高市外交の“一人ぼっちぶり”を痛烈批判…防衛費増額で露呈した「外交の失",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ZFNQYTZFQ0VBVjA5VFJQZVc1SFBiQm41LUhQWHZKTDNDeGZWQXdlM0ZZLWk0Q1kzZlJLVHllY0tZem4xTURNMno5MWkxczAzTUx2ag?oc=5",
+   "source": "ニコニコニュース",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-24T08:12:51+09:00"
+  },
+  {
+   "title": "アメックスCEOを提訴、警備担当者が人種差別発言を主張 | The Wall Street Journal発",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LYktjWGU5cC13YXhMNThENFhJcUNJUWw1OXdRSko1bXVWdF9PNjVZOTRhbmRob2YySXBZSWd0d0ZkbDJBMmdMTkhNLWc?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T08:07:00+09:00"
+  },
+  {
+   "title": "中国で220億ドルを獲得…「エヌビディアの空白」を突いたインテル（中央日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04ZENxQVZEcUc0eFFkV1hkMDFHcFZ1TzMyYUNubzIwQkhmcFRieVdpLVJrU3NSVnVSZG42dVo0Y3drOXZ1bi1NTS1taFRIckctbGdocHNLcGNLNFY5Q2ZjU1hDNGpaZVBTQUVYWXExN0IxbGZrZjBGNnV6bndkWnc?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T08:01:09+09:00"
+  },
+  {
+   "title": "「中国チームにドアを開くのは理に適う選択」FIA会長、12番目のチームの理想を明かすも安易に参戦は認めないと明言",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBFalZKOUY0SzAtMFJjQ1ZjazBwck1ET05Na2NNT2YwLXdsOGlQbF9OV3hzSUtieGdLNk9rQVJ3Y3Q3RjBHQUN3?oc=5",
+   "source": "autosport web",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T08:00:00+09:00"
+  },
+  {
+   "title": "苦境深まる中国経済、記録的な輸出も支えにならず | The Wall Street Journal発",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LOEJyVkVQOUh5SEJWcjVobF9QcjVjNHhhS1FPbnVob1JjS05YY2J1VmNnQTZKdHAxUE83V3ZqZWVaRzVTc2JyTUVlNUE?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T07:59:00+09:00"
+  },
+  {
+   "title": "苦境深まる中国経済、記録的な輸出も支えにならず",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0xkRm9XSjg2bDhJU1VVd1d3dl92bldrOEwyU3A3VFhHTmpKRVEyME1fMXF4bzhnUmd4NFFIc0J2OHdNaEpwd2ViVXZPclpNZXpUZTBzSlBTNUhXdUk3czFGVnY4MXdySl91bm15aDhuYVgzYVV2R3AxVWNVY2VLYXdyRVpJczJqM2FFNTJQdnJ1a2ZBMXEzMl9tcVpNSlEtRzFITUdiZ1Y?oc=5",
+   "source": "WSJ",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T07:59:00+09:00"
+  },
+  {
+   "title": "トランプ氏、中国とは貿易休戦再延長…韓国には米軍撤収で圧力",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkdhMGZDNU9qWi1XeXZPdXk1cXJ4bmdzMDVFREN3SkZHeGRPbURnVy1abXdYMTR0ZnUxWFpValdGQXRjUXBLNDFaMU1Zb2dxUlNDbi11VWo4YTZ6b3Q5VEctbmEzbkw3cjV0Wjc2bGczRUMxUzI0V1R4amlsODJBTFhyOTMzVTRO?oc=5",
+   "source": "조선일보",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-24T07:56:00+09:00"
+  },
+  {
+   "title": "国家機密取り扱い資格持つ米企業幹部、知られざる数十万人 | The Wall Street Journal発",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yMDZ1RGo3TFdRMXNFcE1ENTZwa3ZWNEVCM2JRN1haNHNpeEthS25wRnhJYVJ3aVVjV19VWTV1VjQzRkJWRjZLVk5kRXY?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T07:54:00+09:00"
+  },
   {
    "title": "2027年の中国情勢を五つの視点から予測(トウシル)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGdoLUd2dFBVVFhwNThMMEI2Y1R1dWZmX0tkZklTeEdadmw5R0xISVJqVzZ3VGZmODBaZ3FpaDU3NWNxUkgzSGNMWFd2RW9WUmppYkhqN0N4QUpCT3ZTWVBydzVJQXlrVzFMQ0RkbVh3VU92eER6NmQza3l2UGgyOVBmUVZOSUk?oc=5",
@@ -16,6 +968,14 @@
    "lang": "ja",
    "category": "経済",
    "published": "2026-12-24T07:40:32+09:00"
+  },
+  {
+   "title": "米中、貿易休戦を来年7月まで延長 | The Wall Street Journal発",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yVHk4b2x2OUJPNXRqQVBZNXVrZjNYUnI0bm1PZU1hQ2Izel9qem5vRjFod1NlY0tIdGZRTTdvaXl0NEUzaHVzS2lncWM?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T07:35:00+09:00"
   },
   {
    "title": "補助金退潮後、中国のトークン販売事業に重圧：1分月額カードの次に、有料ユーザーをつなぎ留める手立ては",
@@ -42,19 +1002,19 @@
    "published": "2026-12-24T07:34:00+09:00"
   },
   {
-   "title": "戦後かつてない日本の外交的苦境、中国との関係改善も米国の後ろ盾も得られず―仏メディア",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tWDZEcEcxNV82YTZadXYtakQ4dlBvM29BbWhjVktFNWwybjZGaXQ5aUxZeDN3SmUtT0lqbHFJMERaQVFVYkJ3VlZVcmVicTU2RW5hYmM2eV9KbnBtSTJjSER6QVU0SExzd1dV?oc=5",
-   "source": "Infoseek",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-24T07:30:01+09:00"
-  },
-  {
    "title": "2027年の中国情勢予測：経済、米中、台湾、日中、そして国内政治の行方は？",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fTWpPU1FkWEhEUXlpOWdGN1B5YjNQSXdwT05TQUR0RVVqUU5UU1JoQmUyTFhLRjNVNVQ0RmN6RU84Smx1aFllSUpSWGFMR2h5OEtyYnVId0tyZGRpTU1SaA?oc=5",
-   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42eGttdW14VkxtakRYUzJyZjB0dlJFWGh6VjgxVExzaVRZYnRWZEFzX1Z5LWhVQ3h0SEZUQ0VzMXlOcEVNS1l6UVpFVFEtSFBSR2NKNEpNSHJEdw?oc=5",
+   "source": "トウシル",
    "lang": "ja",
    "category": "台湾・香港",
+   "published": "2026-12-24T07:30:00+09:00"
+  },
+  {
+   "title": "戦後かつてない日本の外交的苦境、中国との関係改善も米国の後ろ盾も得られず―仏メディア",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWXpJM2JPZzdtMzhjQW9FUTVEdDhaUHkwMVQyS0ZWRTB0LVREVUlyZFBjT0dkbi1wVW1mMzAwV1RKcklXTHJBSGdEVHkyNGRIUEJHLXVFNXlyaUJ0enU4RlV0cTJoZkRwWnprLVhXMGdRQldXbXl0aU9fRldvbUZJcmxYcS1vLXAyVUc1TtIBjAFBVV95cUxQWXpJM2JPZzdtMzhjQW9FUTVEdDhaUHkwMVQyS0ZWRTB0LVREVUlyZFBjT0dkbi1wVW1mMzAwV1RKcklXTHJBSGdEVHkyNGRIUEJHLXVFNXlyaUJ0enU4RlV0cTJoZkRwWnprLVhXMGdRQldXbXl0aU9fRldvbUZJcmxYcS1vLXAyVUc1Tg?oc=5",
+   "source": "ｄメニューニュース",
+   "lang": "ja",
+   "category": "政治・外交",
    "published": "2026-12-24T07:30:00+09:00"
   },
   {
@@ -64,14 +1024,6 @@
    "lang": "ja",
    "category": "軍事・安全保障",
    "published": "2026-12-24T07:25:00+09:00"
-  },
-  {
-   "title": "欧州のチャイナショックは実は「ドイツショック」だった？ 中国との競争に苦しむEUが見落としている「本当の課題」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZ3BqY2xSS1JSVzJBaGFIZWw4Yjlmck5RTlNoRzVxM29oNDF3T2V5VWV1ZnJrdk54Y2c3T1NxdlVWRlpJWVR1SW13c1lMZlkycFJBTnowMXRvaVdOYWdWbS1rOVhQSk42M3NKOGp2UmlMeGl3UzBLQS1SN2t2Mlk?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-24T07:23:02+09:00"
   },
   {
    "title": "１月１０日に迫る中国と米国の貿易戦争の休戦期限、６か月延長で合意",
@@ -90,12 +1042,28 @@
    "published": "2026-12-24T07:18:29+09:00"
   },
   {
+   "title": "欧州のチャイナショックは実は「ドイツショック」だった？ 中国との競争に苦しむEUが見落としている「本当の課題」",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZ3BqY2xSS1JSVzJBaGFIZWw4Yjlmck5RTlNoRzVxM29oNDF3T2V5VWV1ZnJrdk54Y2c3T1NxdlVWRlpJWVR1SW13c1lMZlkycFJBTnowMXRvaVdOYWdWbS1rOVhQSk42M3NKOGp2UmlMeGl3UzBLQS1SN2t2Mlk?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T07:10:02+09:00"
+  },
+  {
    "title": "「習氏の中国」巡る質問に答える",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzhSbDVnVFRKRU9qZHJjd3E1NVVLX2NSWDh4N3RyQm81ZEhJQU9lZGE5MHJ3OWhmSU90OFp0TDBNNmsyNTVnN3BKRWNVNkJtMDVETk0wZElrVUNrSXl6dmRwWVpkRDI2NTNIMjVvczlCbUJnNkdiMlcxMzhNd2V5MHpzUWl6RnduNzJwbklMUTNaSVJ0REZz?oc=5",
    "source": "WSJ",
    "lang": "ja",
    "category": "社会・その他",
    "published": "2026-12-24T07:07:00+09:00"
+  },
+  {
+   "title": "中国、ベラルーシと安保連携強化を約束（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZE1NU083cEpDMEF6bWNYMlFFaVVuT3Jxa1lrN1EwaGo3clUzTTFHNUJXN3ZiWlhkZWk4TVdvQ0Fwdk9CelpoemJsN3Btam9wcWEyRFp0VHBuem14cjRHV1cxWjVSOWYxYk5KVGJpWjNrNm9wRFVibXBXZVVLR0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T07:06:12+09:00"
   },
   {
    "title": "中国、ベラルーシと安保連携強化を約束",
@@ -106,16 +1074,16 @@
    "published": "2026-12-24T07:06:00+09:00"
   },
   {
-   "title": "2027年、中国社会の小さな経済リスクが「大きな中国有事」へ発展する可能性(マネー現代)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcFFDakZhQ2JCLVM2UUZhOW0yaEVFaWlKZHoxMF9RTnduR040Z1hZNkNLUVJwSjZtbFVzZnhFNElmTWFPMW9TNE1jWDRqNVQtcE43YXNrX1NiY2VuZWxIV29TdkdNVWxBVFNLOW1kRzFobWlXcVBYb2daZHhlaGtFdmZOS0tHbUE?oc=5",
+   "title": "中国経済は来年「有事」に突入する…若者失業率18.9％にデフレスパイラル・リスクという大爆弾(マネー現代)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUVoSlU5SzVfYlRHT2NoV005T05DeU01NWpHU1ljbXB6TzgxMzh1QTlBc0VvUDdUd3VqdWR2TUxKWEY0M1d3dmNzZ2FiN1J0MEpKOFJGY3ozSmV3Y0d2VW1vYjFYODdVUkhjUkVTUWZYOXR3bVpxWV96eXh6ZWMwY04zWEFtVGc?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "経済",
    "published": "2026-12-24T07:03:47+09:00"
   },
   {
-   "title": "中国経済は来年「有事」に突入する…若者失業率18.9％にデフレスパイラル・リスクという大爆弾(マネー現代)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUVoSlU5SzVfYlRHT2NoV005T05DeU01NWpHU1ljbXB6TzgxMzh1QTlBc0VvUDdUd3VqdWR2TUxKWEY0M1d3dmNzZ2FiN1J0MEpKOFJGY3ozSmV3Y0d2VW1vYjFYODdVUkhjUkVTUWZYOXR3bVpxWV96eXh6ZWMwY04zWEFtVGc?oc=5",
+   "title": "2027年、中国社会の小さな経済リスクが「大きな中国有事」へ発展する可能性(マネー現代)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcFFDakZhQ2JCLVM2UUZhOW0yaEVFaWlKZHoxMF9RTnduR040Z1hZNkNLUVJwSjZtbFVzZnhFNElmTWFPMW9TNE1jWDRqNVQtcE43YXNrX1NiY2VuZWxIV29TdkdNVWxBVFNLOW1kRzFobWlXcVBYb2daZHhlaGtFdmZOS0tHbUE?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "経済",
@@ -131,11 +1099,35 @@
   },
   {
    "title": "〈習近平が激怒〉高市首相が中国政府の許可なくXにアップした写真の内幕…自民党前幹事長も憂う、首相が壊した日中関係の本質「小異を残して今日がある」【2026 集英社オンライン 政治記事 1位】",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdUd3LWRYNi1IU1JyZGN2Y0FvYVg2N1M0czlCYTNhUjZWeWlMd2RUSEQ4TUZMR3BxdDVaQXlpcEpiSFozQ0JCZE05bFplWHhHMTJlNkJyLW1mbkc5MS1aTVhB?oc=5",
-   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HVFB0c0NPdDFpY3RsZjZFSy1zbnd4VVRMOW5TWFNwbzQ5MWFYUTJ1WnVFVWV6SzY4UmkxNktSSWxfeUVsQ28yODVFV0tmamhUamRQYUU3ejkwLXVFYjRGOEFSYkdVNDdxX2Z4d3VoQzBQejE1Y0hKQ0J30gF_QVVfeXFMTWRrWmNEcldYX3d5dXVDbG1xdl9VOWpycU9pUklMdXVSS21WamtsS1RUZTQ4VWtfZ1hXZEtLLWZxZHVCQ3gzYk4zc1l5RmdfUnZHRUtYLVJOSEJQb2h4cVpyMmlFRFRwNHZUeTJDenVCdmw4LXp3aS1pMVA0SHFzbw?oc=5",
+   "source": "ｄメニューニュース",
    "lang": "ja",
    "category": "政治・外交",
    "published": "2026-12-24T07:00:00+09:00"
+  },
+  {
+   "title": "〈習近平が激怒〉高市首相が中国政府の許可なくXにアップした写真の内幕…自民党前幹事長も憂う、首相が壊した日中関係の本質「小異を残して今日がある」【2026 集英社オンライン 政治記事 1位】 (2026年12月24日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6eFhEVVFwRVFCRTktZndfajNmc0xwdHNEdHE4OWg3NHJLcUtFNGFPQUJodGRQMklmU19zM0s0ZVBnTTVWaGZTR01aWktwMUxNWDFObndQMGpHVE8yTXc?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T07:00:00+09:00"
+  },
+  {
+   "title": "中国経済は来年「有事」に突入する…若者失業率18.9％にデフレスパイラル・リスクという大爆弾 (2026年12月24日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fajFIS0NOZkxoZEpKNS1fYU81d3dmQ1lmLUNRUTBuQmxROUZ6MkNOd1hEdk16Z0p1WWRJVWFSdzVhQnFycmxzcGM3TTBwSVAxZGhHVmVpdWc3UDNvMVE?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T07:00:00+09:00"
+  },
+  {
+   "title": "中国も米中ロ首脳会談を発表 深センで１９日",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1loVUotcDV3VFpfZW53eDZyYjJxWG9BY0RoNGdWVjVlSWRSTURGUlVCbFk5WUVwd0R4ZTJtLW1qMjVncWNMbmotUDd4TmtqODdldVFhSlBqVTZZdWxQM2lOMFVIdjJxTURnQ01kekVIMmJjTnhGRzNXWVlvWjFkSTB0UG56RndZSHc?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-24T06:57:02+09:00"
   },
   {
    "title": "中国の「すごい科学論文」を東大教授が解説 「長寿ネズミの秘密」「赤外線を可視化」「ハチが感じるリズム」（デイリー新潮）",
@@ -152,14 +1144,6 @@
    "lang": "en",
    "category": "経済",
    "published": "2026-12-24T06:47:01+09:00"
-  },
-  {
-   "title": "米国の「ものづくり回帰」を支えているのは「中国製3Dプリンター」だった",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hSlV2VndHbW1OM3dQQk04ZTVOWmN0TTY5REc2My1QTV9DenkyQXhpcFZsLXFtSUhFM2NiTWZYTlE3QmtNSVgyeldGYWpmbU9CMDBF?oc=5",
-   "source": "クーリエ・ジャポン",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-24T06:40:47+09:00"
   },
   {
    "title": "米中、貿易休戦を7月10日まで延長 トランプ氏はAIチップ輸出法案の署名を検討",
@@ -194,30 +1178,6 @@
    "published": "2026-12-24T06:23:00+09:00"
   },
   {
-   "title": "やっぱり｢日本の新幹線｣を売らなくてよかった…日本を出し抜いた習近平がインドネシアで食らったしっぺ返し【新幹線の攻防3選】",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UU2VUU1ltUzNBQzVLU2IyZ0RDenUzeTMyeFBnWDU2SHRmWFBFSjQtX3g3OFQtSEZLZnJFUFlGTHdUT3NUX3llVmlXZUM4aXVHOEc0WVhjQktTSGdjMk92UGl0aw?oc=5",
-   "source": "Infoseek",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-24T06:15:00+09:00"
-  },
-  {
-   "title": "2027年、中国社会の小さな経済リスクが「大きな中国有事」へ発展する可能性",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kUjJVRkxjQmFZa3RDSklPeUpVRnBiUmFtam1Ud1N2V2lRSGk1bkhUUWdVVFJKLTBua0YtM3hkUHlyOGVzbG91Q1BQMlJQa3M?oc=5",
-   "source": "現代ビジネス",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-24T06:12:14+09:00"
-  },
-  {
-   "title": "中国経済は来年「有事」に突入する…2027年に抱える二つの大爆弾",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56eHJvZklobEt5SHZWNGJuZDhPZTRVbVc5Z203YWRtVkdraDhEOERNQWZHdDhybGZZd0xqNUJoZWtZRFFyOFdpZG0wa2tCZEU?oc=5",
-   "source": "現代ビジネス",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-24T06:12:14+09:00"
-  },
-  {
    "title": "「中国・北朝鮮が日本標的、AI攻撃激しく」 クラウドストライクCEO",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DRkhoc3BkU2U5eUMxZ2dkYTh5ZHl4dXJKcjJQTHdWMk5jS3p3UzlSRWQxTkdDUFRzbEpHNkljZ0JERXkxNlBzMXVFb3ZmN2VKTFM3VjRpMGJhaktMaHZROTBCMGY0d0x0QWZ5eQ?oc=5",
    "source": "日本経済新聞",
@@ -234,11 +1194,19 @@
    "published": "2026-12-24T06:00:00+09:00"
   },
   {
-   "title": "半導体需要の拡大背景に…機能化学が増産投資、中国で供給網を増強",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzV0xXb3BLRmtoM0FfRzJDWHBTVXhDeXA3VDhsdjJvRFI3YXdxa3pvN1AyTXpOWURBUEZ6RkRaLVpPQQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
+   "title": "やっぱり｢日本の新幹線｣を売らなくてよかった…日本を出し抜いた習近平がインドネシアで食らったしっぺ返し【新幹線の攻防3選】",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uYnRWWDY3SlVWTE9oVGtzNXJLY1pOdkRRd0hwTWY3YnVCM0FXTEl1bElDZDVKSTl5bDI5bEpieE95TUhuMWRRYUFtMG9WZV81UVJaOHE4OFI?oc=5",
+   "source": "PRESIDENT Online（プレジデントオンライン）",
    "lang": "ja",
-   "category": "経済",
+   "category": "政治・外交",
+   "published": "2026-12-24T06:00:00+09:00"
+  },
+  {
+   "title": "世界の中国依存を高め、自国の対外依存は減らす…習近平主席が描く「21世紀の新世界秩序」、アフリカで進む新戦略(4/6)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3WUFvVmRNazhvcHhSdmhYdkJYOEJvdkU1dlpuQXp6WDlOeFJHam0tR2F1NzE3S2pCWUZsX3BjZUFOcTFkOXR4djN2ZGZaZ2MxTWpQYjhGY1QwM3NZbVFJ?oc=5",
+   "source": "JBpress",
+   "lang": "ja",
+   "category": "政治・外交",
    "published": "2026-12-24T06:00:00+09:00"
   },
   {
@@ -250,6 +1218,30 @@
    "published": "2026-12-24T06:00:00+09:00"
   },
   {
+   "title": "半導体需要の拡大背景に…機能化学が増産投資、中国で供給網を増強",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzV0xXb3BLRmtoM0FfRzJDWHBTVXhDeXA3VDhsdjJvRFI3YXdxa3pvN1AyTXpOWURBUEZ6RkRaLVpPQQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T06:00:00+09:00"
+  },
+  {
+   "title": "中国がレアアース輸出管理強化か 米半導体法案に対抗",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wMGV5b3ZzUUFPV3Y0RkluOWFXTm1nbWtoTlhIR2t3ekZ3X2RRdGxOcjNNZWRmZVplaGwxaUN6SGdfMU1zSGhxWGFQTjZCUkpaMVJVcUhxc1Z0dGxyNXFseFVBUQ?oc=5",
+   "source": "テレ東BIZ",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T05:45:00+09:00"
+  },
+  {
+   "title": "1995年大阪APEC、中国が台湾代表巡り圧力 日本は配慮―外交文書",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKOS1zUXo4d0hfVERSM0ZTWkVVOGNUdS1lcFVxLUVrcGFRcXdqVWUzbEM5WW9ScXFTQ3lhNkZxWEFNYTdmT2JnZ0lDVEVHRlc2OFNRZ3ZVY3ZJOU1vMjVKaVd2YlZ4SGVfVHpZag?oc=5",
+   "source": "Dosya Haber",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T05:32:00+09:00"
+  },
+  {
    "title": "＜切り崩される日本車のシェア＞27年は中国EVと世界で｢ガチンコ勝負｣に､命綱となる北米のHV需要",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GVGpDRldQRDlnNHJoYmRmV2dqSldSSXNqVnZYcmpyaFI4NjNMelBkalZsUVpTY3ZFNl9GN3c1Y1hDZkhnTXpRMnJ3T0E4TmhQa09GblpNUk5MZUs3ZUhJ?oc=5",
    "source": "東洋経済オンライン",
@@ -258,28 +1250,20 @@
    "published": "2026-12-24T05:30:00+09:00"
   },
   {
+   "title": "中国、ガリウム無許可輸出で日本企業2社に罰金",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPcWo5ci1VbHRpSGxLb0xxbnUyYTk1dUJjbTNtUGc3cUNnby1RUHVFaDlKS0o1UXV4OFFDb3N5aHdPand6Yy1qclBVZXNlb1hWdXV6NEdtT0h0bkF4VW9MbWE4cHI4cEZoMnI3TlFTUjB1ckhvdURIbzZYZ3JTaXhNNzVZeGs4NnJvV21BWHJhSHR5eFk4Mk5VOENFT2RGd3VLanJOVERpcTVlMEwyM3dpSlUtZXJWd1piS2x4ay1neC13WHVrU2xOREFwczNtS21xLUtNZ29HN3RaV0tINU1KRGhnZXVDZjA3ZXZzNGNwYS1DbWV3cWltRFlaaVpZa0dTSFpPX29QMlhBRlJ2SEY2YzhrbzZYTlBPZHFmRUFRNVdXazFGSVd4WndxMXRQYWFiSFRFd0JWOWQ0QUtCekg4QzdIYzU?oc=5",
+   "source": "アラブニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T05:12:13+09:00"
+  },
+  {
    "title": "「絶対的貧困を撲滅」も置き去りにされた中国の農村…62人が命を落とした甘粛地震があらわにした習近平の無策",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EcDlkSlprZEJBM29iUDlsQWpzeHJVbXJNazZ0Y0FNU3BjV0Q1WldRNE9DSWQxUU5TRi1GSVBvZC1rM3NMN09XTk12NVhvZk0?oc=5",
    "source": "現代ビジネス",
    "lang": "ja",
    "category": "政治・外交",
    "published": "2026-12-24T05:12:06+09:00"
-  },
-  {
-   "title": "「信号機すら止まりそう」中国の地方財政、未払い660兆円規模に",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HVFp5cTRkUlpJNk1MSGo0WGpaZXZUZFZidWlDWDNJdkJDVjMyZjFlbnEybERFbDR0akVFMnQtbWJ1ajVzbnRIR05aVXYyR3M?oc=5",
-   "source": "現代ビジネス",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-24T05:12:05+09:00"
-  },
-  {
-   "title": "中国、ガリウム無許可輸出で日本企業2社に罰金",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPcWo5ci1VbHRpSGxLb0xxbnUyYTk1dUJjbTNtUGc3cUNnby1RUHVFaDlKS0o1UXV4OFFDb3N5aHdPand6Yy1qclBVZXNlb1hWdXV6NEdtT0h0bkF4VW9MbWE4cHI4cEZoMnI3TlFTUjB1ckhvdURIbzZYZ3JTaXhNNzVZeGs4NnJvV21BWHJhSHR5eFk4Mk5VOENFT2RGd3VLanJOVERpcTVlMEwyM3dpSlUtZXJWd1piS2x4ay1neC13WHVrU2xOREFwczNtS21xLUtNZ29HN3RaV0tINU1KRGhnZXVDZjA3ZXZzNGNwYS1DbWV3cWltRFlaaVpZa0dTSFpPX29QMlhBRlJ2SEY2YzhrbzZYTlBPZHFmRUFRNVdXazFGSVd4WndxMXRQYWFiSFRFd0JWOWQ0QUtCekg4QzdIYzU?oc=5",
-   "source": "アラブニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-24T05:11:17+09:00"
   },
   {
    "title": "中国の完成車ＯＥＭ３社、ＥＶ事業強化へ連携",
@@ -298,14 +1282,6 @@
    "published": "2026-12-24T05:02:57+09:00"
   },
   {
-   "title": "中国の債券、2.9兆円分が発行中止 地方政府の信用低下、債務に警戒",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kZGhPZC1kbzF6TVdxRUxzVzVMajRUNFZpaG45UGI2ZHBxQUNvcEhERDlvaFd6eDhwNWtTSDdHYl9BTDRkcUNzQ0RNY0ZIZm4zNDcyV2xLclVJWEl5NUc2NHRfX1pnbGZwNXZmQg?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-24T05:00:00+09:00"
-  },
-  {
    "title": "中国、ゾンビ船も使い原油調達多様化 在庫積み増し再開は「台湾有事の備えか」",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wSFcxd2JyRDNqUWZXbm1NcVdtSnl6LUJoNF8xdHg5T0ttckZRMTNBdk1ncy01bFp6TjZkajVnaHR2bzZURjd4ejZSRlAydjVUbUhFNlc5MUV1eFNmRUVhek9Sb3BtV0U?oc=5",
    "source": "日経ビジネス電子版",
@@ -314,25 +1290,41 @@
    "published": "2026-12-24T05:00:00+09:00"
   },
   {
-   "title": "AI製ショートドラマ、中国を席巻 韓国発BTSは旋風再び",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UY2hxaFR6Ny1QZmtKOThCaExoRkpFV3gtZmdEdE1GUGstOE8ybG9Idk1Ca3Jwb2d5RUFONXZXNS00NGE0QVBweEd0dHlNcC1tekpQT3Y4R2hFTEhHeWdSY2NOdXVKdlhMcTZCcA?oc=5",
+   "title": "中国の債券2.9兆円分が発行中止 地方政府、債務膨張で信用低下",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kZGhPZC1kbzF6TVdxRUxzVzVMajRUNFZpaG45UGI2ZHBxQUNvcEhERDlvaFd6eDhwNWtTSDdHYl9BTDRkcUNzQ0RNY0ZIZm4zNDcyV2xLclVJWEl5NUc2NHRfX1pnbGZwNXZmQg?oc=5",
    "source": "日本経済新聞",
    "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-24T05:00:00+09:00"
-  },
-  {
-   "title": "マツダ、日ー東南アの航路誘致 中国の貿易増で部品遅配",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41OXlYZ3ZYUDVPbW1iY3pJR25MSU1LM3lOdm4tREN2OUNIdjJESU1rLU5wZ3pGdlkwRHNobUxoTTFxNHZEZkhFSkdLLXEzNFQ5M2F2SE8yb0tRZkMyQVJfcVU1VDNCZUFaSmJoZm5MQUR3V1UxR0lkVzFweDdEMnc?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "経済",
+   "category": "政治・外交",
    "published": "2026-12-24T05:00:00+09:00"
   },
   {
    "title": "『VIVANT』を地政学の専門家が解説 ロシアと中国のスパイ描写 大島育宙×田中孝幸",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1WlJNS1BpMXFMUF9QTHY0ang5U2lhOFdlNTZ6LTBwWFdseFY3V29TQnRZaHVSb2NZajVWX2VVOWpHSWRGMVAwSTluNEZVNnp6UDRnSlcxY0ZnNzExZnZsVlZ0N1loTTQ5NE9OMg?oc=5",
    "source": "日経BOOKプラス",
+   "lang": "ja",
+   "category": "社会・その他",
+   "published": "2026-12-24T05:00:00+09:00"
+  },
+  {
+   "title": "日系２社に 罰金１２５億円 中国、ガリウム輸出で",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVFJWWmdEc0FiSHVvLW93TGYxcWY3OGxBUWtYXzI1MnF5Z09jYTVDWlZwMGJhZk9LaUl5QVRLMkhCNGEwMVRVMXVteFo2MS1vbHBZakNBSFVkeERJaVB3MGd3?oc=5",
+   "source": "琉球新報デジタル",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T05:00:00+09:00"
+  },
+  {
+   "title": "マツダ、日ー東南アの航路誘致 中国の貿易増で部品遅配",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT01uVmNfWktnXzg1QTVSRHd4QkNNYm9xZWdYdDIyTVpUa1dmcmpTS1NtWGxoaVhYX19QcGoxMWdEdVhlbkRuS0F4bmdxR1RObU5pZmZ2VXVHaGEzeW45bjZSMVZaUE52c1lRd2ZIc3VleFo0VGxDZnIyZTJCZ096MjFsajZnd2R0Y1pmUDd4Nkc3YUtHcDVGTHNVVWVFVHBi?oc=5",
+   "source": "日本経済新聞",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T05:00:00+09:00"
+  },
+  {
+   "title": "AI製ショートドラマ、中国を席巻 韓国発BTSは旋風再び",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UY2hxaFR6Ny1QZmtKOThCaExoRkpFV3gtZmdEdE1GUGstOE8ybG9Idk1Ca3Jwb2d5RUFONXZXNS00NGE0QVBweEd0dHlNcC1tekpQT3Y4R2hFTEhHeWdSY2NOdXVKdlhMcTZCcA?oc=5",
+   "source": "日本経済新聞",
    "lang": "ja",
    "category": "社会・その他",
    "published": "2026-12-24T05:00:00+09:00"
@@ -362,14 +1354,6 @@
    "published": "2026-12-24T05:00:00+09:00"
   },
   {
-   "title": "日系２社に 罰金１２５億円 中国、ガリウム輸出で",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVFJWWmdEc0FiSHVvLW93TGYxcWY3OGxBUWtYXzI1MnF5Z09jYTVDWlZwMGJhZk9LaUl5QVRLMkhCNGEwMVRVMXVteFo2MS1vbHBZakNBSFVkeERJaVB3MGd3?oc=5",
-   "source": "琉球新報デジタル",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-24T05:00:00+09:00"
-  },
-  {
    "title": "日系2社に罰金125億円 中国商務省 「ガリウム無許可輸出」",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5QlVKQ3E2WUlCNnhQSTBHSWRpV1ptRkRWV3BTWXBCR29ORkN0ejlGRzlrN1BTckxkYXZDME5GVFRTellHbzlaeTQ0YnRWMkFtNmstVHpBdFhFQQ?oc=5",
    "source": "北海道新聞デジタル",
@@ -394,14 +1378,6 @@
    "published": "2026-12-24T04:28:25+09:00"
   },
   {
-   "title": "米半導体規制法案、トランプ氏は拒否権行使を示唆-中国は報復の構え（TBS CROSS DIG with Bloomberg）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zeXAzNF9QLWtTNHV4VFNHNmdvQ0xpVWhlRjh2S2xMOUR0Rk13eTNCZjlPUVNBaW5VM0trazZhekFYVmdFaTkyRkF3M2Mxb0lNak1uaTF0SlhNWFJscFRLLU5YX21iUURScGlwdFF1Y1FrcldmRDhWU1Y1OU5PQVk?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-24T04:12:16+09:00"
-  },
-  {
    "title": "米半導体輸出規制法、友好国と敵対国がそろって反発",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtd29rbVk4UHFiTmdiU19YdDRDTkxLNFpvTlBtdURPaXVURHgyelFHYW9ZQUgwRTBxY1Vhd2doaGpDb2VKaVNYblFSZEY?oc=5",
    "source": "ダイヤモンド・オンライン",
@@ -416,6 +1392,14 @@
    "lang": "en",
    "category": "社会・その他",
    "published": "2026-12-24T04:06:26+09:00"
+  },
+  {
+   "title": "米半導体規制法案、トランプ氏は拒否権行使を示唆-中国は報復の構え（TBS CROSS DIG with Bloomberg）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zeXAzNF9QLWtTNHV4VFNHNmdvQ0xpVWhlRjh2S2xMOUR0Rk13eTNCZjlPUVNBaW5VM0trazZhekFYVmdFaTkyRkF3M2Mxb0lNak1uaTF0SlhNWFJscFRLLU5YX21iUURScGlwdFF1Y1FrcldmRDhWU1Y1OU5PQVk?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T04:02:13+09:00"
   },
   {
    "title": "米半導体規制法案、トランプ氏は拒否権行使を示唆－中国は報復の構え",
@@ -467,11 +1451,19 @@
   },
   {
    "title": "中国、元重慶市長の党籍剥奪 汚職など理由に",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0pRWnJISVZVc0RkZUNNQlA2d0xIbTI0OXh2ckstR0RRS3VhRjdnRUIzTzVXV2xZT3VGdDlxNFFsZ0h3RmRrZ0dITWdCTDdkbDFPMlVJY3N0NnFLU2g0ZGlKTV9EbEtqNnRBdFJPTXktZWhXTXRLcGVZbjZyVnpVSDlUOA?oc=5",
-   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mSEM3Mi1sNG1kUHdROVhCUVU1SVBJVnd2T2tXN2xOeGJOZGZ1dF9CdFdFaFlNM0c3RlZwb05DdHkteE42ZWJrNlBlZTJfZjIzeXllVG8zWThWVGFFWVMxek92RVpZR1g1SEM5aGt3?oc=5",
+   "source": "Infoseek",
    "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-24T01:46:07+09:00"
+   "category": "政治・外交",
+   "published": "2026-12-24T01:45:53+09:00"
+  },
+  {
+   "title": "地上波タブーのニューメディア『NoBorder』最新回公開 #78",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BRm51aGlCWFZ1N1NNUnBpRWx5TXF5TkRFWHVwekV0ZUZZQmdocmlHTVliZE1VMEZKVlFCdFdRMXhlS196MlB5OHNHOGZzRFVpM0t6bzJGa1RYTEEyVjMwUDI0eXJEVTFJUDFXRFZ4VHJZdw?oc=5",
+   "source": "Infoseek",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-24T00:40:00+09:00"
   },
   {
    "title": "ジェトロ、広州モーターショー部品展に2年連続でジャパンパビリオンを設置(中国) | ビジネス短信 ―ジェトロの海外ニュース",
@@ -480,6 +1472,14 @@
    "lang": "ja",
    "category": "社会・その他",
    "published": "2026-12-24T00:35:42+09:00"
+  },
+  {
+   "title": "世界トップクラスの中国人チェスマスター32人がダナンに集結。",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXc3BpRlpOY01jQ04xMmt5QktxUWZKR1paZGhiNC11aVF4eWYwR2NDRm5wLVBZd19qdzJZbnNyMS1hMVpUZ3NBcTRJNzFBM1pUQzdnQkxrSTA0NHVNOUQ3WGF4bm9lTXlmbUNPNkhjTHJ2SXNiNTY5RWxOdlVWY0k?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-24T00:34:36+09:00"
   },
   {
    "title": "米議会、半導体輸出規制強化法案可決…中国報復警告、EU・日本も反発",
@@ -498,14 +1498,6 @@
    "published": "2026-12-24T00:30:00+09:00"
   },
   {
-   "title": "「ドナルドに媚びた」“レジェンド”アナウンサー 高市外交の“一人ぼっちぶり”を痛烈批判…防衛費増額で露呈した「外交の失",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ZFNQYTZFQ0VBVjA5VFJQZVc1SFBiQm41LUhQWHZKTDNDeGZWQXdlM0ZZLWk0Q1kzZlJLVHllY0tZem4xTURNMno5MWkxczAzTUx2ag?oc=5",
-   "source": "ニコニコニュース",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-24T00:19:14+09:00"
-  },
-  {
    "title": "中国、レアアース輸出禁止を検討 トランプ氏は半導体法案が「大規模」貿易戦争を招く恐れと警告",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tTy1PNmZQNFRNa2R3R0tNOVVfRjk0NG1MbnVxWmpoUnhLVWRCRld3Mk5SLXRZQ1ZLWUJXczNYVGp0ZGk3ajhrWGpzTHpzMVFjak5tTXFCNjJ3U0tQcUZMWXJiWUhMeUZ3dk9NbTc0T1pvQVA1?oc=5",
    "source": "BigGo ファイナンス",
@@ -520,6 +1512,14 @@
    "lang": "en",
    "category": "経済",
    "published": "2026-12-24T00:00:07+09:00"
+  },
+  {
+   "title": "【中国経済統計】12月発表分",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1COG9ZNjlSM1pJbHY3VVZFaHFoaV9YMk5jVWo4VnAtYXVDTXdMbno3VEMweWY0U3F1bTNYRmgydW84X3prX1E?oc=5",
+   "source": "NNAアジア",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-24T00:00:00+09:00"
   },
   {
    "title": "「貿易休戦」延長２カ月か、米中",
@@ -568,6 +1568,14 @@
    "lang": "ja",
    "category": "経済",
    "published": "2026-12-23T23:25:00+09:00"
+  },
+  {
+   "title": "中国 台湾島の東側海域で海上法執行を再開",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YWWZacUlmcGIwMWNncFhsd0ZmejJtZjlhLUdzRXZJeFB5MEx2RkhuQ1E5ekJpdGRzMFRFVzJyOEY1X08xcXM4NGJRazE5ZFd1SVhXTERzTDlnYml1dHhlUEJUeVV0UQ?oc=5",
+   "source": "CGTN Japanese",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-23T22:53:38+09:00"
   },
   {
    "title": "習近平氏、退職幹部関連業務で重要指示",
@@ -650,14 +1658,6 @@
    "published": "2026-12-23T21:25:00+09:00"
   },
   {
-   "title": "中国、レアアース輸出規制強化検討 米半導体規制に対抗 報道（時事通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSzV2TkVnUkRtdUl3VzYtZTlXVkJtZHE0bGs3LThZZHlOMEpmN2tOZVZUbDlPbHp3bDVpcWFHdlV5S0loZGVNcXBTUURMcTFwelRnb2trejNQUXJ0RWVVUC1aUnEtdDlKckZabGlfbGktUnR5VDN4WnQ3Q1pCQmM?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T21:07:35+09:00"
-  },
-  {
    "title": "米半導体規制法案可決で中国がレアアース輸出制限を検討、全面禁輸も視野に",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5faWlFSHpUbHdmYXFPQlUxY0FGcWl5c1F6QlNMZTZxeGJTdEcwYVFVdERNQzU3NGJfc3JUOUFwbnZwX1RwMU5JVHJxWTNmeDBRWHhRMkpveUh6eUU5ek5NeGg1cU9ZUUJIQmxrOHcxR3VRdVNu?oc=5",
    "source": "BigGo ファイナンス",
@@ -686,7 +1686,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LN0VkZE9LVUxVNTRadVNxQU1nWHdid3hrQ09lM1lvYklSbVZtUGZkMURwbFBLLWkxdkJkXzJxck1YUXY1RWZCVVpJMS05U3dyQnfSAVRBVV95cUxNV1dRMmZlOU13Znl5cjhvT3VVNHNIYUt2aVpHTUhrOFRQYUZUSkhVeHdEUWpyN2pSaGNqcUlIWmVUOHN5cGVkY3Frc1JzT2VBN2NuLWs?oc=5",
    "source": "AFPBB News",
    "lang": "ja",
-   "category": "社会・その他",
+   "category": "台湾・香港",
    "published": "2026-12-23T20:28:00+09:00"
   },
   {
@@ -738,19 +1738,19 @@
    "published": "2026-12-23T20:01:00+09:00"
   },
   {
-   "title": "中国製の『地場産品』とは…ふるさと納税ルール厳格化も“抜け穴”が 専門家「総務省と自治体のいたちごっこに疑問」（東海テレビ）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSlM3RFJZUGZkRkxwOF9HbHpGdUVtdkFfc3FNU0luYUtXRmZzS2Jhc200VVJaaWwwenI2ZmFzbXRwWm5BM05CZml4bDJEclBHeGNSbFlleXhJQmZnanoxQ3BKOExFTXdiMHpCRnY1dE1qbm5JUEVjUVBpb3FBdW8?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T20:00:00+09:00"
-  },
-  {
    "title": "中国海軍4隻が沖縄周辺海域を航行（12月18・19日、クズネツォフ級空母「遼寧」、レンハイ級ほか）",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMFZSMDJKLVdmaVNoSFpBcUJJSGxHdE9NT0s0OWRKZDRRV0tIX2M0WUVYWEpnVkdnS054NWFoZlh3dUhwN1UtbklHUVZuMDRIOFFKS19jSFpweG9j?oc=5",
    "source": "J ディフェンス ニュース",
    "lang": "ja",
    "category": "軍事・安全保障",
+   "published": "2026-12-23T20:00:00+09:00"
+  },
+  {
+   "title": "中国製の『地場産品』とは…ふるさと納税ルール厳格化も“抜け穴”が 専門家「総務省と自治体のいたちごっこに疑問」（東海テレビ）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jSlM3RFJZUGZkRkxwOF9HbHpGdUVtdkFfc3FNU0luYUtXRmZzS2Jhc200VVJaaWwwenI2ZmFzbXRwWm5BM05CZml4bDJEclBHeGNSbFlleXhJQmZnanoxQ3BKOExFTXdiMHpCRnY1dE1qbm5JUEVjUVBpb3FBdW8?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "社会・その他",
    "published": "2026-12-23T20:00:00+09:00"
   },
   {
@@ -877,6 +1877,14 @@
    "title": "中国海軍、空母「遼寧」2か月超える訓練終え帰還 実戦能力を誇示する狙いか（2026年12月23日掲載）｜日テレNEWS NNN",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWmhiRlBvbjcweGpZUDM1ZWI1Tm9ZYVNXM0VzQ2NVSDN2UGgyRTVseG5ldVhLYjFaRElWaUdCX1d2UEVDR3BZaWVfLVVNaTFKMjRuUzBoNDd3aUpOeVRjN3ZfQnRoX0pnYzFURFI2aTFJenJfMWRURHV0VkFzQ3BERm11TUI?oc=5",
    "source": "日テレNEWS NNN",
+   "lang": "ja",
+   "category": "軍事・安全保障",
+   "published": "2026-12-23T18:41:01+09:00"
+  },
+  {
+   "title": "中国海軍、空母「遼寧」2か月超える訓練終え帰還 実戦能力を誇示する狙いか (日テレNEWS NNN)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQajFYcWdaZWNUVzhOVE5kYTJ0YTB4QlNIOXdJZ0NXNjJRRmVETTRCRnY3dHVrT1l4aGpIdUpmWlNHQUdoSnVITGJkREoxaWRPeDJtempNTUdGeC12dW9zRE85b0JhZExFNjdLRHZwZHRPVDdVdmNYeWNKS1BVb3ZCZWd2bVBCdS1qQURRR0Vn?oc=5",
+   "source": "Yahoo!ニュース",
    "lang": "ja",
    "category": "軍事・安全保障",
    "published": "2026-12-23T18:41:01+09:00"
@@ -1162,6 +2170,14 @@
    "published": "2026-12-23T17:32:18+09:00"
   },
   {
+   "title": "中国の経済的威圧に屈するどころか、日本と台湾に接近…人口約1万8000人のパラオが中国に放った「痛烈な一言」",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40NHhoX3pTWGRFRlAwcVo2cjBOR1BFNXlTaVF3Y0ptWmNfOEkya1lJRDFoR2ltN2ZpaE5ab05vZjludm5xSS1yUWRSSXZyb2xfNzJCT1E5RWJla0R5bkRjQmlRZkloMnNXMEdSVVJTUExJZEF0cWNNREctVnFWTGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-23T17:30:40+09:00"
+  },
+  {
    "title": "中国のネットユーザーが11億3400万人を突破、生成AI普及率が初めて半数超え",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bUU5OFJHWnVVVEpjdkIwdmxjN2tXUXFRYS11WVdGTXp4M18xY2pzS0dkMzd2Mjl1YXZua1doV0lmT3JNTDRFVWJOWGtaR25iTUlRNFRENUR0MWZ0dk1wTDJCNmFfLTNnVV9UU1FyS2Fhdmpa?oc=5",
    "source": "BigGo ファイナンス",
@@ -1254,7 +2270,7 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRVRlcXF6M3lheDEwamM2bnZwdGhZaXByUFRZd0otRVlRR0U5UDkwZkFSdzFwVHhaZV9GYmVBS2hrVk1LVDhsWF9wZXF3TTFIeFVxeEY4X1BQaGR4TW1SUzQ4UkRxTEpVTERFRg?oc=5",
    "source": "日本経済新聞",
    "lang": "ja",
-   "category": "社会・その他",
+   "category": "経済",
    "published": "2026-12-23T16:55:22+09:00"
   },
   {
@@ -1423,7 +2439,7 @@
    "source": "NHKニュース",
    "lang": "ja",
    "category": "政治・外交",
-   "published": "2026-12-23T15:31:52+09:00"
+   "published": "2026-12-23T15:31:00+09:00"
   },
   {
    "title": "Xiang Biao on why China needs a rethink to give young people purpose",
@@ -1432,6 +2448,14 @@
    "lang": "en",
    "category": "社会・その他",
    "published": "2026-12-23T15:30:06+09:00"
+  },
+  {
+   "title": "村山元首相の盧溝橋訪問 「正しい歴史認識持つため」 95年外交文書（産経新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54c3g5TzRsSGxLTWtHUEdMa19UYThhQjZ2NEhmZXV0TFNHa2M2Y2M4X2pFXzVYaWhfR0E0VE5FNTZlMklSOHRhLVdnaTRXQndGa0p0Q0lHY0IzR1k4WW5SeFY1dTdiUHljNVExQzlzYk1Wc2NicVBxcmFBUUF4MHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-23T15:25:26+09:00"
   },
   {
    "title": "【寄稿】AI開発競争における中国の優位性",
@@ -1464,6 +2488,14 @@
    "lang": "ja",
    "category": "経済",
    "published": "2026-12-23T15:20:04+09:00"
+  },
+  {
+   "title": "【画像】外交部「最も厳正な非難」表明 中国と中央アジア5カ国、共同声明で「台湾は中国の一部」",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YdHVRUFdQVnZ2NXVLZWFxSW9Zc29lcExOb2JtRnlCVWgzWTFWOTlEelpVV3BiYVJ0Zk01SXY4WTdDT28zcmNucUtfLU9kTDZlQ1J3REh4TXJGT1dtQWFHdUh3V0NBdzNqWkNVcDUwZVRxTnlZRWozclFoZVU?oc=5",
+   "source": "ライブドアニュース",
+   "lang": "ja",
+   "category": "台湾・香港",
+   "published": "2026-12-23T15:10:15+09:00"
   },
   {
    "title": "外交部「最も厳正な非難」表明 中国と中央アジア5カ国、共同声明で「台湾は中国の一部」",
@@ -1586,14 +2618,6 @@
    "published": "2026-12-23T14:31:00+09:00"
   },
   {
-   "title": "軽水炉、米に「応分負担」要求 田中均・元外務審議官インタビュー―外交文書",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DSW5FZ0paUU50NG5hY2hTSXBCOWt4TllKY2laOFc3NWgwS3NYYXNlclFwOXhYTDI3amphRjlmZmswODV5cFZvUWtxVGJBaGJGZ1JHODBIS2RsaGZTNG5qUGFoRQ?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T14:31:00+09:00"
-  },
-  {
    "title": "中国、台湾代表巡り圧力 大阪ＡＰＥＣ、日本は配慮―外交文書",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUFaeXJiVThCRjRkQlA2aGlCMDVGVUZCdmhmZjJFbUdra1lPTDNmSzFHZDM2a0FNeU9oNjFMakNxdDlRd21RaTBQZVI5UlhMR2pqRlBvNWRIeEU1RThhckV2T0p0VHY4VVlLb1kzaFoxX0NnNXpvUVVLamxuR1c4eHZB?oc=5",
    "source": "時事ドットコム",
@@ -1602,11 +2626,19 @@
    "published": "2026-12-23T14:31:00+09:00"
   },
   {
+   "title": "軽水炉、米に「応分負担」要求 田中均・元外務審議官インタビュー―外交文書",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DSW5FZ0paUU50NG5hY2hTSXBCOWt4TllKY2laOFc3NWgwS3NYYXNlclFwOXhYTDI3amphRjlmZmswODV5cFZvUWtxVGJBaGJGZ1JHODBIS2RsaGZTNG5qUGFoRQ?oc=5",
+   "source": "時事ドットコム",
+   "lang": "ja",
+   "category": "政治・外交",
+   "published": "2026-12-23T14:31:00+09:00"
+  },
+  {
    "title": "【速報】中国商務省によると、日系２社に対する罰金総額は約１２５億円",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EWjIwSWxzUF8zcEN0V3FCQV9hek4tSnZSRHRCd3JJVE1Kd0oybEVrNXBNWE9mYlp3dVkyMlk2cUpaX29fYUV4MVBlLUpWWWQ0N1ZNSTZoU3dQc21OMlVlbHo3LV95QQ?oc=5",
    "source": "時事ドットコム",
    "lang": "ja",
-   "category": "社会・その他",
+   "category": "政治・外交",
    "published": "2026-12-23T14:29:00+09:00"
   },
   {
@@ -1640,14 +2672,6 @@
    "lang": "ja",
    "category": "社会・その他",
    "published": "2026-12-23T14:23:00+09:00"
-  },
-  {
-   "title": "中国の経済的威圧に屈するどころか、日本と台湾に接近…人口約1万8000人のパラオが中国に放った「痛烈な一言」",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tVjBnVmNDVXNpOE1jelRFOTBzd1ZfYWpLX3J1S2MzZnhabC1FbnljQi15eExtSUlna2pXdERJNG9rOU00RERFYTM0Q0s0c1J3OW5Ca0VNUE14NHRQMnc3d1lDV1JYQjQ?oc=5",
-   "source": "ニューズウィーク日本版",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T14:20:00+09:00"
   },
   {
    "title": "中国がMERSの感染例を報告、感染源は依然として不明（BBC News）",
@@ -1699,11 +2723,11 @@
   },
   {
    "title": "日本の重要土地取得、外国人・外国法人は3％、中国が最多の1688件―香港メディア",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDh6aWw4bWNfMmM4UTFWcllfV3dvYnlPa3JBd282X0NEeFNYU2VJMWd1ZU9jM1hrWmVldUdUWmJkUU1nUU1ETEs0TllkVGhiVy11amRDZ3Ftc1pQeE9lbXpkSkl1SHR0RGt5a1FnclV6ZlM1NjRsX2JzVHR4bHVLUk9HcnFUaDjSAYwBQVVfeXFMTkdsVG51VFl0Nk15dExxdUQwRmlWUkpwZkR6ZEpIeDNYbkkwMGdsanhITlFYU0hza093eFItQXlCaENRUkE4ZEhWUThqNXBUQUMyT1ZXVjhHVXNIek9iZWlSVVIySzRtRkxuUjZfNUNpOUVlNXlaYk8td2tSSURCdXFLQ0lIZmZrNVc5MzU?oc=5",
-   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zV0hKbWoyS3drd05GUmU0eTRJTWZVTHNyUGQzYjd0MjdpOW8xYl9BN3ZhRlczRWRJZzBHVS1iTnhBYXZ0OVI3T1RKZDVsM0hUTEdBVXlONTNsSXJVZnFXbUVyNU0xWk1G?oc=5",
+   "source": "Record China",
    "lang": "ja",
    "category": "台湾・香港",
-   "published": "2026-12-23T14:00:00+09:00"
+   "published": "2026-12-23T14:00:01+09:00"
   },
   {
    "title": "ニトリHD／中国・湖北省に「NITORI 武漢龍湖江宸天街店」12月29日オープン",
@@ -1858,6 +2882,14 @@
    "published": "2026-12-23T12:39:18+09:00"
   },
   {
+   "title": "中国税関がレアアースなどの摘発強化 翻弄される日本企業…どう対応？【 #きっかけ解説 】（日テレNEWS NNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QekNjVUlwVl9hOU9HaEduNlV2dk5TY3BHUWQ2V2M0Nzg0TmVjc3UwTm5sU1B0N3RTMWxmelZ4dmNfN2FmUnZ6WW5rajhBbF9rWWZmZVpxREduZzZWSVhMOHY4dm15V2FYWElDZHg2VTZkTjIyeGQ1ZVo3ZHRXcVk?oc=5",
+   "source": "Yahoo!ニュース",
+   "lang": "ja",
+   "category": "経済",
+   "published": "2026-12-23T12:35:00+09:00"
+  },
+  {
    "title": "中国税関がレアアースなどの摘発強化 翻弄される日本企業…どう対応？【 #きっかけ解説 】",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDRhUFdOUFJkQW56WTlFLWhsLWVLeWdQckc0eG9Bc1ZRZ2VKVUVsRHQ4a0VIZTFOTEowNDNaV1UyWURSYzZBVUV3YzhsOXFCT29kcUhrMllPNkMxd25JRGZKbGliSTZmT1M3eEFaQkI5V0tmQVV4QXBLRUVHUUxEOG9hekc?oc=5",
    "source": "日テレNEWS NNN",
@@ -1938,7 +2970,7 @@
    "published": "2026-12-23T12:20:08+09:00"
   },
   {
-   "title": "【外交文書公開】中国核実験に強い懸念 日本政府が水面下でアメリカに伝達 | NHKニュース | 外務省、中国、核兵器関連",
+   "title": "中国核実験に強い懸念 日本政府 水面下でアメリカに伝達",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hZTVzTk5hMXFlSnZITndNT2UxLW9NSW9jSVQ3YWliUUZSSkhheFhSZUw2d0luUzFYWnZ4QkJINGYwODRKdFF4TEFNRnlfdXZ6UDdUWWktQ1dETjEwanlV?oc=5",
    "source": "NHKニュース",
    "lang": "ja",
@@ -2003,7 +3035,7 @@
   },
   {
    "title": "日本側の「幻想」を真正面から打ち砕いた中国―香港メディア",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXZRN05scnFhdUN0LVBCRDV2aWFJZm9FeHpFaUpZZDVldXZpNnNRekkxRW52UkpmNVhHV0pRa3g5UEZiTDRkSVNTWU5HT0twakc3aXN6b3V2dFhBc3h0dm1zdS03ZHMySHVRTUF4MU5vWUdYUWEyOXdvdV8xYUNHTkFLQWdVZHE0VmQ2UjhVeGnSAYwBQVVfeXFMT1J2RUxWemhuajVPQTNzcWx4NkctbmxhU3FuLTRkRzVWbFc5YXdzWWZvamRfZUNyd09fMGxKYm00b3RCNUtBOHNrZnp1ZFdlazZBV2ZfaGttTE9HRE9pRXRRall6dTRoTU05SUhOY3dOa0F6QmR0ZFViUlBJSVV3RU9zb2NLUWVodW5xMzg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGxGNXhtZlB3V0lFWlJzcXIwZE9uRDZQWnl5MWQ5TG1GOVJGMGw4dUV4ZUNwcThNM3hyODdVa0pqZDF0QnN5OFpQRFBYVDRPSG91NjlHQ0Q0U2hiMXZidllfTmFpNVpYczg3X3I2M0w0M0phX21Tczh2ZGtaN0EyaTV4Y3dza1VTd3BELUR6LTHSAYwBQVVfeXFMT1J2RUxWemhuajVPQTNzcWx4NkctbmxhU3FuLTRkRzVWbFc5YXdzWWZvamRfZUNyd09fMGxKYm00b3RCNUtBOHNrZnp1ZFdlazZBV2ZfaGttTE9HRE9pRXRRall6dTRoTU05SUhOY3dOa0F6QmR0ZFViUlBJSVV3RU9zb2NLUWVodW5xMzg?oc=5",
    "source": "ｄメニューニュース",
    "lang": "ja",
    "category": "台湾・香港",
@@ -2168,1038 +3200,6 @@
    "lang": "ja",
    "category": "社会・その他",
    "published": "2026-12-23T11:22:00+09:00"
-  },
-  {
-   "title": "米国、韓国企業1社を輸出規制リストに追加…中国の「超知能」開発への転用を懸念",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51UGJmWUEtQlFicjNIc3JZMlRfNE9kemVPUS0xNlN5Y1E5Q0pFQW9pR1hGNThraU5EMWxQaFlBbEFESzlOeGp6bHhSUjdBYlpaWFZPVUFxZWYyc19RWVl4bkoyNjZhenNrMjVZT0w4dXNTd9IBVEFVX3lxTE9NMjFHUWwzWGMzQ1d5QXNacGZoTWlHT1lRWUNQbTNSOUNEdUtkbEFFUjZtQkhpc0tqdEt1VllNWm43Y1c3dTYxbzV6N2FkQmprQVl4Tg?oc=5",
-   "source": "AFPBB News",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:20:58+09:00"
-  },
-  {
-   "title": "米半導体輸出規制法案、EU・日本反発、中国報復警告…トランプ大統領苦慮",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzBGNHRZN1psWXZGUWVjUHpBZHFpT0x5bGFSNngzQm1CRzZwZ2JER1pGX2ZBTXltNlJLcVhnN3BBd0RlX3JDM3ZIbzdEd2szaDdkTlJMS3BuTEwyZ0ZWaTVmOV9xTVdFTlEtbE1wVlVDdHBGVjhLRk52dm8yZ3RPSA?oc=5",
-   "source": "조선일보",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:18:00+09:00"
-  },
-  {
-   "title": "10代の中国人患者に差別的内容のアンケートを実施 医療法人に賠償命令 在日中国人はどう感じるか？ #エキスパートトピ",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTk3bjlheTVqNERmZ0N6dzdDOGxhSl9EdG9jaGlqXzFrYUFmaThtSDZ5YzYyaGF2RklZakgyZUJhVTkzZVVucXpOQ1Z2R0gyMXRKMlZhS2dSbTB1d1RtN1dhMDZmbXVnd292N2VjUVNMY0xQR3BySm5HcE1LVENRVDVtc2ZwUkJS?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T11:13:08+09:00"
-  },
-  {
-   "title": "東洋エンジニアリング株が続伸 米半導体輸出規制に中国が対抗の思惑",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Z2JpODR0U0dhUHdsNUU3VTFZZDBJdUVqSG5PSG1Ld1ZrQXprRlZkc3lhT0pyVjBwTTRMUE1fOUd5VFJ3SlNXck9CQmlmYjJhc2tPc3VDSE0zUjVuUTJ6cjR1SDF0YjhiMmNwdQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:11:34+09:00"
-  },
-  {
-   "title": "野村不動産が８千万円所得隠し",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtU2RPcjVXLUxOMTJaN3lUWV9fdDBLcU4wRWo0MjFvUldhb0t0OGpraE12dXQ3WGFiNjlkaWtqM05tYVBSMVBZalkyQ2hyaVhmaUx0T2c4RmRMZw?oc=5",
-   "source": "中国新聞デジタル",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:06:34+09:00"
-  },
-  {
-   "title": "ジュラ紀後期のコリストデラ類、新種を確認 中国福建省",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ld255d3RQeEV1VElyTklFZk1pbDRjdS1weXFKeXdGd0wtckN0bDFma1EwOTFRSlR0TUxLTlB3alRPYlViWGJjWTE0VldqOVQxYzRKUTZPX2pCX1NoaGNmZ242Ny1oTURHTkV5ckt3TTV2S0o5Z3c?oc=5",
-   "source": "新華網日本語",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T11:06:00+09:00"
-  },
-  {
-   "title": "【新興国通貨】ドル人民元はもみ合い＝中国人民元",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0yTC1pMXhReE9DOUZyTzMzWWRkbUtfdDN1MUc1eUZidi1hVVdkcm15aEJUQ0x3Z2FoN0gzZkhGaHpfX3RMWXFsNQ?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:05:08+09:00"
-  },
-  {
-   "title": "中国の先端半導体入手、米国は規制をどう強化？ 議会は新法案可決",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01QmdBSW9CQzRtWEhpcnZoU2tvdXlmanFnY1gwa21Pc2swWXFCMmZmNjRyZkxtZGd1bDBpZklqdlhPMW1na19PMDdseERDQzJlZDVYX3B4VmRnd3pLaVRTc1dHZUN1ZGc?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:03:06+09:00"
-  },
-  {
-   "title": "川重と鴻海、台湾にAIロボ合弁設立へ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IaU5vTURtWWEzWnpyWVktZm10Y0hzMFlhV3FxUHdTS1RBLU5POGpHRDZtU1QwOG1fMGVxaUg5LUJOSklXWGJ2cVc5X18wQU1zNW1nNEF3OFJqMHpqT1JtaXVWSzRra0NZ?oc=5",
-   "source": "亜州ビジネス中国",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T11:01:00+09:00"
-  },
-  {
-   "title": "残念ですが「だから中国が悪い」じゃ勝てません…インドネシアが日本製の中古電車→中国製の新造列車にシフトした深層",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjbEJmWGR5ZEVSbEFvd0ttUERNc014Zmo5eVQxeVdJVnlVbTJqUzVrQ2djSDlwaUp4RFVZX1pNTms3RWxxWTVaSFBYMnB2d0RmbzJmVjZ3?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T11:00:00+09:00"
-  },
-  {
-   "title": "マオタイを振る舞うと支払いを待ってくれる…中国企業の資金繰りを支えてきた｢酒の信用力｣の正体",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Q1BhYzBtY2dsa2RCVUhZVjRvSGZjU3pwVHQ4bEZUNVg0c3hpS1pPYnE2QXdmWm4xSGRvQTRrNDZ3clJweWVpMkxxZXBQSGxZQVlTYUlPVEI0dTA?oc=5",
-   "source": "東洋経済オンライン",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T11:00:00+09:00"
-  },
-  {
-   "title": "中国政府がショートドラマを規制 「俺様社長」「転生」ブーム警戒？",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSldWLS0zeW9sSE1vR0xMaktRbWlmY21nSHJWbXhyWUswX2p0bGNmWHNKc0xaQjBLeGdKa2VXMDM0Rk9oNE1qLTdGdzAxTVpXSHRPQnpZUjZKOHZuUWl4Y2pkdzh2RUU?oc=5",
-   "source": "朝日新聞",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T11:00:00+09:00"
-  },
-  {
-   "title": "経済協力求める日本に対し、中国副首相「経済と政治は無関係ではない」（ハンギョレ新聞）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOUl2WnJFT1hobVd1MzZmRlBmS2V4SGVvWXFYR2NDbHQ0OVR3N0dhN0pZb0ZzRGVhUGkyM09wY0liVHdpMjRvbXdPZFliMzF0ZEo2ZmJDQUZMbnVBR1dtdk1McDBmNnB1a2F2UG9tcHMtLUtUOXdvMFNyRGtsOWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T10:53:55+09:00"
-  },
-  {
-   "title": "北朝鮮のランナーが中国のマラソン大会で上位を独占、賞金10万ドルを獲得",
-   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPYm8zT0dhX2hQUlJWS1BaVGhEQXJ4eG5OODYxNWJqa3JtV3RfS0d4d1l3ekN5NU9qYTNxamYxWHB2WGVwdURxTzE1ZGJYZXUyMmxrd1F4NlVGN1Z3c202ejN4WEtTZGRqc0I2TVlNaDMwRXZlekI2T3hzYi15TVYzeVhMNUJSdFpXRWx2MEVnVWpaV1R6bUFUR1c4RHNIZHRKWHVPOE1EdjQ0eTB0RjMxWE5kcVMxb3RfTHZ4MDBqN0FJWExjS01QVnhYaEtpcWFMUTBobGZWSDdTUzI4SmRvU2tHN1JYWllYY3ZXTktQMFJIdDlkRkV4dXBKQkVtNmdIeWpSSnVhMmNUQTZyZ3BpUTdPSmhGeUVPSzlfc0pJNUFVY0lubzRnQW10WHRCRFBZeVdWemVLc2ZEODRNWFQxdUdTSmtaSUFXYmRpTWVwbk9MVVk?oc=5",
-   "source": "NK News",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T10:52:12+09:00"
-  },
-  {
-   "title": "尖閣諸島周辺に中国船4隻 60日連続",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1obmk1c09LODJZcS01N1phUXo5UFZES3RjY09xSjd1VlJkSUdpNHFIOFJPM1VfdDFPbXJ6OW5YeV9LWC15dUFab2RpNjhmbGZ3RkJKZUstSmJQY21BMEY4c1NwNFVzbGxneVdneUxxakVRYTR2Qmc?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T10:50:17+09:00"
-  },
-  {
-   "title": "パンダのシャオシャオ、くつろぐ姿見せる 中国四川省",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RZnJzdUJQaTNsNXVZU3hFR0REZFB6TF83SkRLYXpkVFFNQnpBc1VPbkJmYkw2MmFPX0RoZTdNT1UzLThyZEtQLVktMFB0NTZNSHNuUFVEUTFPVVVsaktzc2dWWlg2TWFLclpEZ20zRlhGckxheVE?oc=5",
-   "source": "新華網日本語",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T10:44:16+09:00"
-  },
-  {
-   "title": "中国が米輸出規制法案に反発、商務部「断固として対抗措置」",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LdWQwTXhGZTZsdFVHSnhMbkJxNUc1ZWdtTDVuM3RNQzN5amJNN3VBUU1mWWIxaUdFSTh0VGdxVzNSZERFVDdIWi16blQ3QnJkT19UckhFblZrRWZiT1BzVnpyQUVNQm1W?oc=5",
-   "source": "ashu-chinastatistics.com",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T10:43:00+09:00"
-  },
-  {
-   "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc2ZCamllZ09QcTJwWnVQaG4tRkJ4ZkV2SkVkc2tWQWZyS0I4cnY4UmI5LWVlSXpVcjMyVGJVUy1UZ2lVSXZUcFB4WkFJckNoMWNOeXhXcmtpZG8ydGMtZlNR?oc=5",
-   "source": "読売新聞",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T10:41:00+09:00"
-  },
-  {
-   "title": "Will 2027 bring US-China mutually assured construction?",
-   "url": "https://www.scmp.com/opinion/china-opinion/article/3378768/will-2027-bring-us-china-mutually-assured-construction",
-   "source": "SCMP",
-   "lang": "en",
-   "category": "社会・その他",
-   "published": "2026-12-23T10:30:06+09:00"
-  },
-  {
-   "title": "LOWRYS FARMが中国大陸に上陸！2026年12月24日（木）に「上海ITC MALL店」をグランドオープン",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90TEVuQnRDYWhOYTUyanlLMW1EWUE1UlVVVG9QS1NRaU1lTUlic3dzb3BRUlEyZGZfM2hMY3hXQnFCT3hrWDl4WG14Sl9sQVBKSF9GelFWcWxQRDRFcTN1Z1o5WnNVMFo1N3o4?oc=5",
-   "source": "PR TIMES",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T10:30:02+09:00"
-  },
-  {
-   "title": "画像・写真：人権問題の協議機関、日本提案：時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1USEdkUml1ZEtyNUdCa1NMTXJ2eGlCYzRqSHJNZHptcmRJdDZJOW5sbW9tQ0NrUGhEUDN5STg4alZlbExEc0M5b3ZtbmZ4TGdoTzNoSkdaZkpvampFLWI1Q3c2cjE?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T10:23:37+09:00"
-  },
-  {
-   "title": "中国：政府がメモリー2社から聞き取り、米輸出規制強化で影響調査",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82ZThVYlFkSXNpU2p1U2t2SmJteDhhUXpNNXAzNVItQ29TQlBMS0NRdVA1NTBJRGx5b1d2TnpKZGRNUF9LVkU3S3ZlMVpZMEZrSW5ob2FPQkJLVUdXRUJ5WU13czJ4WHZQ?oc=5",
-   "source": "ashu-chinastatistics.com",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T10:22:00+09:00"
-  },
-  {
-   "title": "米朝枠組み合意「首相の助け必要」 クリントン氏が村山氏に―９５年日米首脳会談・外交文書",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pLXFhYTA4dnhoV1J3Z2JSbWF4b0J4VGszcERYTldobE5FNU5neDlwbVdiY0xKS09xLXJKNFZDc3RKUm5YN1A5TFV0emtYQ01uOU12b2NvNEk2LTctVTJfV1dlRQ?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T10:21:00+09:00"
-  },
-  {
-   "title": "米、沖縄の負担軽減急ぐ ９５年事件後、比撤退教訓に―外交文書",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lVFdwaUdKeVFtVmk5cEZkazlQSzdIRnhpc2g1eUFfdS0wTW00ODB2S2JLeGIyem5NaURmbzN6THl3VC1KSy1HdURtcFE0NGZISzZWR1EzamdQc1hoclF1Smk1WQ?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T10:20:00+09:00"
-  },
-  {
-   "title": "米「半導体規制法」、残るはトランプ大統領の署名だけ…韓国・日本など同盟国にも影響 : 日本•国際",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90aTBOTzBlY0pmcnN2TlVLZDhhOTlkUXZKcWVQTUVYXzRBa0N6VC1TQ0VteHRWVTNMRU5iekpmU2tzR0dqVjhubEw1VnVWYTJET3ltN0VHamg0Q0FQdG8zekFxdHY?oc=5",
-   "source": "ハンギョレ新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T10:18:00+09:00"
-  },
-  {
-   "title": "中国人民銀行 人民元中心レート 1ドル＝6.7081元（前日比0.0021）",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrU1pMZzNRLUxiWG5VTzFkTGN4SVVRYXZxYUFLeDlJYnY2WmRlNnd1cHd2ZS0tTll2TWNPQ3JQRkE1MTNzSnZweg?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T10:17:08+09:00"
-  },
-  {
-   "title": "人権問題の協議機関、日本提案 中国難色で断念―９５年の村山首相訪問・外交文書",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lYi1KdnUwazFaREljWmlpU04wSVNfb21MSTFXRE9RN2V0dFBiLWNwaWV5SnhoR2FwZEFDRTZEU2NhdnR2RFB4QkJOQVhxcGhjaHNQeWF2amM5dnVoU3pvdUhsbw?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T10:16:00+09:00"
-  },
-  {
-   "title": "トランプ氏、半導体規制法案への署名明言せず 株安など懸念表明（毎日新聞）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oNWdKZmlFcVNFbXgxcU1ZRm11QWthZlc3Y3J4MzdVZ04xSERUN0UzYmFMTWU0ZEJsaVpTazZkMllXX093T1VqVjBWbVFlY2JYVV9FMUIyRkZySW84TWtJNWpESXM0X0lxVTY3dlN0LW8zd3IwQlA0dUMzTVFCdUk?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T10:15:22+09:00"
-  },
-  {
-   "title": "村山総理の盧溝橋視察 政府内に慎重論 1995年の外交文書 公開",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10cXpoaTVPMlFpZVUxTC16NnRfNm1rT2dMSklXWjJjSFQ3bm1TZ2tSNXA0YjZSU1Q2QVU1NnBPYXNtbVk5cXVMT2lEZEgxRG9kX2U3R0xscEFrYVdOYXVJdU9INE81clA0bzVGVUhtTTRSN1E?oc=5",
-   "source": "テレ朝NEWS",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T10:00:07+09:00"
-  },
-  {
-   "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
-   "url": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
-   "source": "SCMP",
-   "lang": "en",
-   "category": "社会・その他",
-   "published": "2026-12-23T10:00:06+09:00"
-  },
-  {
-   "title": "村山総理（当時）訪中前に中国が「会談で人権に言及しないで」と要請 外交文書で明らかに",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hM1JiTzlsOGNuM1U2d2wzTDJPR2ppWFBkLTMwWWwyVUtMa1JzakNtNmNXUkVqdzlKU003MWVYMnJhQzlWNWFWX29LLTk4dw?oc=5",
-   "source": "FNNプライムオンライン",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T10:00:00+09:00"
-  },
-  {
-   "title": "インドネシアに同国初のEVトラック工場！ ASEAN地域でも中国トラックメーカーが攻勢!?",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5leDJkaU9BNzVkblQ4ckRyS29ENXh2LVR2alZxeENGWUdNTF9rUUhnOUVNWU5YMGk4ZWJVTTVrODFoX0FCX3ZIdjlDU0xEbmxhYm9YaQ?oc=5",
-   "source": "https://fullload.bestcarweb.jp/",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T10:00:00+09:00"
-  },
-  {
-   "title": "関西財界に対し副首相が面会した中国側は「政経不可分」、温度差浮き彫りも「来たことに意味がある」",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9naWx6Zm9ORS1OeDNvQVQyd2llTTVYeVNkdnBNdEplNk1pTVJnVXFKR2lfSzlnZS0yZFk0a2xmdjBod3pudGc0RDJwRWJGQlg2ZHBfOS1wdTF6Sm9HVGgzcVJ1OEw?oc=5",
-   "source": "読売新聞",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T09:45:00+09:00"
-  },
-  {
-   "title": "日米共同統合演習「KS27」から見えた米軍の\"本気\"と自衛隊のやるべき事とは？（週プレNEWS）",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGFaYThGUVQzNWREMEFqZlF1YU5oVDRZeGJPVHpsVDNKNFZ3T0hzZjFDVjlSZEF1dzBrS3o2Q19ERExqSnVXczhCVTZhQms0TWFnRDRFTTBBenpYa3VMVkthN2JYdHRGYmRhaXE2V2FaN3dVS0JiRmZfbk54enE0Tkl4SmtBV2pt?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T09:44:10+09:00"
-  },
-  {
-   "title": "中国半導体業界協会、米輸出規制法案に反発 政府に対抗措置を要請",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvelY0VHFwT0NPMUM5cTBQZFBCOHJiYXpBZHc5eDRfWUlndWJ0T05tOHVVMEZjMDJHY3NUX1RQZzFZSkY0QnJKWHFrUlE4blU4WnZVU2dSOWNISk9fZllmNGR1V0dQVnpMbkFrRGdFSGs?oc=5",
-   "source": "TradingView",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:38:00+09:00"
-  },
-  {
-   "title": "新型CX―5がけん引【中国経済2026】㊥マツダ",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQekRWaXNTTXlRZW9NSVd6NllzRWpjS2JJQ1A0a1hWYXl0MFZRWjAtVTBPcElyWmR6cjZ4NzZZZldlc2ZVcnVmWXVmM2xaU3k1ODJuUFhCUWczZw?oc=5",
-   "source": "中国新聞デジタル",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:37:22+09:00"
-  },
-  {
-   "title": "米中「貿易休戦」延長２カ月か",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16Z3Mwd3JRVkJMTTF2VUN4NEpmV2hLUmN2NVlhSzJnekd3YTg1M1ZTYWtTeDNkZzRwY0hXLWRSVTdpS0xBTkQwVERPaTZhQ0o3d2dnX2g4QQ?oc=5",
-   "source": "埼玉新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:34:00+09:00"
-  },
-  {
-   "title": "香港・中国株見通し－続伸して始まるか、半導体株・ネット株に買い直し",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WVUJzUWNVTlR0U3VuV1UxYkpoVTBoNWZ6bUdsVkI4NFNLWXlsUmVXZFdrVHF5RkRCbkF6eU5UcFl5Qk9CemxSbGNUNWM5R0hVc2lFSVV2NndRUUNsY0xaX3lYZVFTQ3oycGFIUGc1Zw?oc=5",
-   "source": "TradingView",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T09:33:42+09:00"
-  },
-  {
-   "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRklxaFctRl9EZFlGS19od19neU1JU0d6N1FMMnpzU000c085MmFMeWFzRTc4SHo1MHpxWkhsdllfMmxlUXM4dlRxSDNDbDVTODloSGRuRzhmN2hCU2JJXy1mVTc3Ry0tRXlKbzhfMG95bFFDYm0zMjZudzNKWFBuZU9Id1JaQ1E?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:33:07+09:00"
-  },
-  {
-   "title": "日米共同統合演習「KS27」から見えた米軍の\"本気\"と自衛隊のやるべき事とは？",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GRm0xcmNQdmRQeUQzZG93U1lVanU0VFJaaUt6SFRaeEpwZW5uMW04NWd3MGxDSVlCNWRiWlM1eFhJWS1HcWxWenUzOGY5RERyMFBQdXo1eDZ1NFpDLWZiWlY4ME1aT1pqdWFLbWRn?oc=5",
-   "source": "au Webポータル",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T09:30:00+09:00"
-  },
-  {
-   "title": "23日の中国主要経済紙ヘッドライン：民間投資促進やAI関連株、医療・産業政策などを報道",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxcTBBcHY3UWI0X204anlyaTlILWpJdWNrM252cTV0eGF4SzNrc3h4dGlnUFNlb1FLWExVQlBwQ3cyZTJSa0VqYVdEeElRaXIzVnFJYjlTMl90UHVmdTBFUE0tWFkyYW1CTzEzQUVVTQ?oc=5",
-   "source": "TradingView",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:28:38+09:00"
-  },
-  {
-   "title": "イラン、エヌビディア製チップ搭載ドローンで米軍攻撃か",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS182aVk4N2NaOVFBRThZTW9aeHBBN1FVRDh2S2pwWGFqLXJxWmpOSlhGcmd6Q0NWN1ptUUNLaVJPNGdEX01yb2N5ZVRQbUhWWHNhUVFJVU5VR0d1eS03bXNVdWRaaEYyYndvTXY2aUlzT2NLM0NHcjlIdlJwOXRNZGRoT09xc0k2?oc=5",
-   "source": "조선일보",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T09:26:00+09:00"
-  },
-  {
-   "title": "米半導体輸出規制強化、製造装置メーカーや同盟国にも打撃の恐れ | ロイター",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX2RDU0VvWHZpaXVyR05UeUh3cnQ3bXJpTmx4RVpjaUd1cG5Vdmt1TXVOLXFxNEI2ZXNTX2hrdklLMmpjRms5VTRpbDMtaTlPamM2QVNEWXZ1Q0dmY0c5b3VEQnFBM2JzckVpRXczcmJEV2xlUkhpODJ4WXZjZFdxTU5JM3c?oc=5",
-   "source": "Reuters",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:21:54+09:00"
-  },
-  {
-   "title": "中国ドラマ「私の完璧な結婚」 12月23日(水)放送分 第５話 人生の門出に｜ドラマ｜見逃し無料配信はTVer！人気の動画見放題",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jVTFWMnRmQTBWWC1BWjM5aWR1R0RhbjNLaFAxajMyX2hwTWlDeHdxMHg0aVlLU3JYaXpSRzlON3FMand4ajZqSTJHTQ?oc=5",
-   "source": "TVer",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T09:18:09+09:00"
-  },
-  {
-   "title": "中国、マレーシア産ドリアンの輸出拡大を要望 生鮮ドリアンの輸入が330％増加",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QZ3Q3cGZ5aGJsdGZmbjdXYlVJUVE4NU56VzhHVm9uMHcwLWVMekFDVV9ha01RTVNON2tmY2ZPUkg2V1NGSVdaNFN2Z0NmQndKVklrYlpuMkJpMkRGUHU3TS0zcUZQQ2lzTGZxYzJYYzR6RzQ?oc=5",
-   "source": "mtown.my",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:14:58+09:00"
-  },
-  {
-   "title": "画像・写真：自民国会改革案「外交に注力」：時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0U3pxaWRHZnZXSlBrbG42YTBUTE96UEJGbm9UdDRSbVZ6UGlxN2lwTkNZVzM5WjFPYXFWenVkUWRta3dUdGJrUnd5VVZ6M0I3RjhRSE5ldGxoX1BCU3VmSUNuMFg?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T09:02:31+09:00"
-  },
-  {
-   "title": "Treasure hunters flock to Chinese riverbed after historic coins are dug out of the mud",
-   "url": "https://www.scmp.com/news/china/article/3379024/treasure-hunters-flock-chinese-riverbed-after-historic-coins-are-dug-out-mud",
-   "source": "SCMP",
-   "lang": "en",
-   "category": "社会・その他",
-   "published": "2026-12-23T09:00:16+09:00"
-  },
-  {
-   "title": "【キャディ製造業調査】2027年の懸念は「米国中間選挙後の政策」と「日中関係・中国の輸出規制」が拮抗",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iY1NNWjVRZXR4Y0hHMkFHdkRxNEswN0lJdjRPTXdIT2lJN0dSdk1hZUdhV1paZjR0OVNuZFBlMEZBbzhxU0tWY2VNQVkxTDlKb3EzQTN5MkFFTmdhclZwelQ5Q0ZKSUlwMkJZ?oc=5",
-   "source": "PR TIMES",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T09:00:02+09:00"
-  },
-  {
-   "title": "中国の重要鉱物支配、米政策当局のアキレス腱に",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVBxUkpkX1FPaEtibXhqVnp2bWhCOTRGS3Q5bFJXZ2RSX0xuTERGTDZSX2MxQTBzbGJWVkdHVkFNcTVnZDJuWTNTNWFFMlZHZ25JYUFuRWZKdC1DV0xvQTdVX3FJMl9xSzU5QkxFcW81VGxWSE5xMk9zd2h1ZUhfUzk3a0xxQlh3S3A2VGFPa3BrYzNlR2dsN2lIUV8zSF9yQWpWRzIxcU4wSURfYTJR?oc=5",
-   "source": "WSJ",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T08:54:00+09:00"
-  },
-  {
-   "title": "韓米軍用機の交信を傍受した中国軍出身の60代男、懲役7年求刑（中央日報日本語版）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhTEpzWF96dXlTUGZDcEZHNHZxWnhjcFhpbTBNUjJ5eDZpSjNqUzI3dlNJUnp4TEVEckhzVnVnbGxFU3VlY2lhdnpDV3pFbF9zYV8tY1lpeEZrMVljQzFvSHlLRUdIdWVodU5HbmRISTRBbTZwQlpLUG0wZkZ5VUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T08:42:25+09:00"
-  },
-  {
-   "title": "中国、中南米の政治家・実業家の代理人疑惑を否定 米非難に「根拠がない」（ＡＦＰ＝時事）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLTENvOGVyejBuaFRjUkNlN0Z0cXF6YWlOQXp4QXZZbWVFS1JDcC1GeE80RE9mcUVDQU9JazVScXgtWWZ3RW1UWldxMEViLTF2Z2FVTEdjRnpnZUJnTnRBMzNhRmVTVTdwMkdrRjdrdFZmX01reHFKZklkNDZxQzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T08:16:40+09:00"
-  },
-  {
-   "title": "US Congress passes bill to ban prediction market bets on war and death",
-   "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
-   "source": "SCMP",
-   "lang": "en",
-   "category": "経済",
-   "published": "2026-12-23T08:12:52+09:00"
-  },
-  {
-   "title": "米中貿易休戦、２カ月延長か 近く電話協議、大筋合意見通し―報道",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mdGdId2FzUEhKQXR4eUpMN0RZaU9wVVQ5XzhmRVhJVXZZTm51VHptYXdvNjZJWl9CRS1CUzV4c29TeWlBcW5MdnBMZk9uUFdlaWFJVHlTVGtZODc2SG82emVrdw?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T08:06:00+09:00"
-  },
-  {
-   "title": "中国銀行(香港)中国平安人寿保険の保有銘柄一覧",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRWVpai1lTG1kcmRIQXpzTEU2Y1FkMVNzbzNVZFEtMWpCZXlRamwxNUI0b09Wb2xrOFNnaDFSb3pjZEk4TktRMW9adXhKajZRQ2tFSlFwdi1KSjBi?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T08:04:37+09:00"
-  },
-  {
-   "title": "トランプ氏、AI半導体輸出規制強化法案で窮地－中国報復や日欧反発も",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMU5UQi1RVm91OGluazZtbU5xYzlGdWJiSXIzd0ZDdUtMTkpSWWNrbzhXMXo1RmNXY0R1QzFaUW5oUVBtNUljUmQ0V0RtRjc1XzRyUnYyV2ROR0lfLTFEc3VVZ05CVUU?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T08:02:00+09:00"
-  },
-  {
-   "title": "中国市場で響く観光情報とは？ 2026年WeChat人気投稿TOP10、日本は2年連続2位",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FTXFISk42ampVMmhydURUWmQxOVZLWVNGdW5yVWFPZHpXbDlkeFBJbXNhcmZzZWhxQTZSQnItZkJCRVM1bmNoSDRzb2RyTkZiMlk0dVZ3?oc=5",
-   "source": "やまとごころ.jp",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T08:00:54+09:00"
-  },
-  {
-   "title": "ウクライナ侵攻で明暗分かれた露朝…中国依存を深めるロシア、外交の自由度を高めた北朝鮮",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04WmhXVHdncmY5NDRmMVp0LVJuTG5nNkpoQnJ6dEdrVnhsQVlmVGNBaFBhNlBsblRxd1pGU0hRN2VnemEzLXVsSlZ5d1hTRnhKa0U0dNIBVEFVX3lxTE04WmhXVHdncmY5NDRmMVp0LVJuTG5nNkpoQnJ6dEdrVnhsQVlmVGNBaFBhNlBsblRxd1pGU0hRN2VnemEzLXVsSlZ5d1hTRnhKa0U0dA?oc=5",
-   "source": "AFPBB News",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T07:57:07+09:00"
-  },
-  {
-   "title": "ウクライナ侵攻で明暗分かれた露朝…中国依存を深めるロシア、外交の自由度を高めた北朝鮮（KOREA WAVE）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQNzRULV9JYVNWYVFqRmFJZGFmYWtNYS1Uem82UVctcGpZcWJCV2NUb0hnVjh2bHBvYmRLQ3M2RGxteGZaUkVMazhwd0Q0UDlKUFc4Nm5LWlRnd29WTjIxYmZtamkzSVRWMU0yR0NuYkE4SklldXp6Y0t3eWJBUXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T07:54:16+09:00"
-  },
-  {
-   "title": "NY株ハイライト SOX指数4.5%安 中国リスク警戒、規制強化は想定内も",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kQ0ppZUlfYWlZOHlMQU9pX1pqU3lSbXMydlYzNkdiUlc4SjIyaFVuOTNPU0xWVGltelFhell3WG1kblpLMlpPaHVXM05uN0tSQnFBVnNLeUpFMTRXeFhHaUc1YXBPOXU1M3h0RA?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T07:54:09+09:00"
-  },
-  {
-   "title": "米国の半導体輸出規制強化と日本企業・米中貿易休戦への影響（NRI研究員の時事解説）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rM1BUQUxCSVg5ZGNJcHhYRzc1SzlPS2dKbFQyenRLTGEwckx0S1pFN1JpcEh0RjNNdGJWZUNUUU9PbFh2VWxKbk95dDk2SlFXV25lNjJ6VGZkdjNHOU01ZjdBWVU2QzJRajlXRDVyOWVuRGFxb1ExTGsxcHhjcEk?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:48:00+09:00"
-  },
-  {
-   "title": "「BYDの牙城」は崩壊するのか？ ボルボ買収で築いた中国ジーリーの世界戦略、海外輸出166%増で101万台突破（Merkmal）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WnhuS0JUbDlfY3UyaUI4cEdwRE1HSElhYVI1WHlzbUx2d3Z5dWZFU1UzQV9ZSklZd3J1UW1rMUFXZk9fMWRtVTJOcVR4LWlScVA2ejB6RzZ6WjZUQ2xMbVVJVnlMbjFSQ1cwSWJGaGlWSlZya3I1emZWeVdLWTA?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:46:54+09:00"
-  },
-  {
-   "title": "米情報機関、主要AI企業に機密情報提供-中国との開発競争で優位狙う（TBS CROSS DIG with Bloomberg）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uQ0piX3ZFa0txN0FiLU4xejZldEJSdmpmZ1AtVUszM2lmQ2ZjdGdSMDREV2FneHRFallaSDhoTTNOZVo5b2ttSDROMF9NaFl2VkpZRlpzZDJBdS1PRGNqOV95VktGc1Y2MHR3N2d1cE8zc1hhcFhKNkkwdDd1clk?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:44:29+09:00"
-  },
-  {
-   "title": "【Excl.】げっぷで出禁？ 熊本料理店、中国や台湾の客入店禁止 「シンガポールだけは許さん」 #エキスパートトピ",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDlEMTEybDgxM1NoMGtkY3A3MkIxc1BjMWRndW1BWktTUlZ0SkhVZ1lZVkpwU1pqZGJrX2FILXJhUktuSnUyXzJIdDZiVnhDdTRQYS1yVTFmN2JxT3JIRnFKRnBkd0tGMV9hSzFRY2NYMFlDRE9lWWpBdTZwd2VybTJ5M0xUdjlV?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T07:40:32+09:00"
-  },
-  {
-   "title": "米国の半導体輸出管理法案が可決、ナスダックは271ポイント下落、フィラデルフィア半導体指数は4.57%急落",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9idEFSS01ZeHBPRmNtbGYzMEtJUlE0NUJYS0lYdk5OVDFiT0IxU3lOVTlJLWR2djdWN0JUNEk4ajQ2MjIyck1YYkVMMDVNU1AtT09SX21tVWd1R1hVNFpQUURUd2xoMURETndMdGlzcG5WTDU1?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:35:00+09:00"
-  },
-  {
-   "title": "SiCパワー半導体でAIデータセンター開拓 中国・利普思、800V直流給電向けに試作",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rNmtReE9KaURIUExuemtzYTdOeGdRT0RxSW80WUM0OTR3X1hNc1E1TWw0OUN4amc3UW9r?oc=5",
-   "source": "36Kr Japan",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:34:47+09:00"
-  },
-  {
-   "title": "「経済で政治を動かせ」 中国副首相が関西財界に期待する55年前の再現 #エキスパートトピ（高口康太） - エキスパート",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1pfUElNLXpGa3p6aDlyVVBzMzhFRU1zMzNHZjJmX29tUHFOWDlIZE03QmE0Um9oQ1ZBZndnbjcySWtVT2RHT3lyTHJnZGtJak44OGZwR012VnJCVG9nM01uTWZVZGRGZzNDaWMxaHZhYXFQSkxlT2U0aVg4VXlDSGt0YWdSSDIy?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:30:52+09:00"
-  },
-  {
-   "title": "関西経済界の代表団が中国訪問「経済関係発展に向け重要なステップ」中国副首相らと会談 | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xai1LSE9XMHJyM2tLNzh2bVc3OUQzd2x6Um1oQWYyMlIwZGE2OVNoY1FVQ0tUejJOTk5ycS1HZ2NLZlQyWllPTWVRaFJwWEU2WDg5Y2FIbjMxWkli?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:30:37+09:00"
-  },
-  {
-   "title": "中国で日本アニメの偽フィギュア販売、業者に罰金約242万円の行政処罰",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tclVDSzJranRqWDJfMjhZbW41YTJ4MGpPUjgzWmpmTGxFVTBpOFpJaU5RcGgyOFYxVFpFOWdKOEVPUTBDY2d1ODNmd1hsVUpWVlh1SVpKMWRYZ1pTTTEyc1VUeERtYml1NGRr?oc=5",
-   "source": "INTERNET Watch",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T07:30:00+09:00"
-  },
-  {
-   "title": "「経済で政治を動かせ」 中国副首相が関西財界に期待する55年前の再現 #エキスパートトピ（高口康太）のコメント一覧",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnI0Q1FvRWdsdVM2ZkE1azZWb2ZyU3BDSXNjSEs4WDRKNHRMWkNON19SOGFfMHF0V283aUtoZDhSVlVBZ1lhTzF6RUROQ2NUNkFrZzZUOTdiM24zVUlmWEJoMklZZkluSE9xTzFGQTBacHhodnMxT0RkRlFsaFpyYXdhRndFa2liNUltdG50RS1MTlo5?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T07:30:00+09:00"
-  },
-  {
-   "title": "ドイツの自動車評論家が試乗して泣いた中国製EVに6日間乗ってみた…その理由が分かった（海外）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4b2xyaU9BbHhuSGlXYnA5eDA1SmxEUzBKeDU4dHRhNmJyZHk3d1dnQW9BRnVELU5zOWdOT3gyR1BxZ1hvZ1FYcjJ3eHB0MTFrbk9JQTNTLVRHd0V2RkRXT2NJWUhfeWVxZ1puc09NSmtSOWZJSF9qSUx2UTdlNzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T07:10:01+09:00"
-  },
-  {
-   "title": "金正恩氏、初の国賓訪中へ 習主席と首脳会談、対米協議か",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhRDc1c3AxTlF6WGJXVVZfWTJqZVY3MkdaX044OVFwbmZ4eW1Zb2ZMSXdFazI5YXRnOXVMOENHSF8weXI3aUttVFZ6OGRONURyQmR1RU1hUk9ZVF9tdWF1T25WY21sQkJvbEh1NXBDWTkyT1ZoZXdn?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T07:09:39+09:00"
-  },
-  {
-   "title": "【火事】尾道で民家火災、1人搬送（中国新聞デジタル）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EV1g4ZlYwbVhqdHZ1TEktNnBrZTVEbXVMbFB0dTdOXzA1MzJfV2FUMTljN3E4ZHJIaU5GekV5MTN3dExUU0Z2UVJqanFFU3hRWG5fTVJNaDMtaDdfamtmQ3BMWGlHZWt0TFIzbnh2NTdvZFVJMFVWNlhLWWxZVzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T07:04:40+09:00"
-  },
-  {
-   "title": "中国艦艇3隻とロシア艦艇１隻が対馬海峡を通過",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qbFdJY1c1blRGMHVPZ3Aya0VlbmZhMzBpOUtIdy1URy1aVFFfeTZra3U1OXJWMzNocUdna2RyMzE0bTVDejVQSXVNMXZHOGF1b055cQ?oc=5",
-   "source": "朝雲デジタル",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T07:00:32+09:00"
-  },
-  {
-   "title": "「秘密警察指導者」復権でスターリン時代に回帰するプーチン・ロシア、毛沢東の権力闘争に酷似する習近平の「反腐敗闘争」 中ロで進む「独裁化」の現在地を舛添要一氏が解説",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoSUt6ajZ1M1h6NzlmRndXOTZWTkxIUVVZMDltdkhsLWF6Qlp1YkRXdzI2cFB4U0hhWjVwekMtWWlVcHE2aHhOWjFMQ20wNkthQ1VIVWk4Z1NvbF90b00zbDdEV1FKZkF5TDNmUkplWVI2VnBJRHNn?oc=5",
-   "source": "NEWSポストセブン",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T07:00:00+09:00"
-  },
-  {
-   "title": "「中国の追撃遅らせられるが、韓国半導体の立場狭まる恐れも」（中央日報日本語版）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrbzktbDJWREE3dWxLUTYtbHF2WFZ1ZVRmMmFKRXJhMGxyX0pkUEc3ZHJrMnFzM2wwLTBoZjJXMFNXaVVmR0c3SU14RUw0RG5zWThUb3BIMTgweEJJUnpDVXJzcENjakVqd3Rjd2h3dVBUTktxODJqQkFxWmxXYU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:54:06+09:00"
-  },
-  {
-   "title": "中国ジーリー、海外輸出166%増で101万台突破…ボルボ買収から始まった「世界戦略」の現在地",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qWVc3dFRlNC1FUGtBclBTQzVGTjVZOEdxMjBfeXZheTZ0T2t2cUZqdVFackY5MFRUeVVVY0xTNkJ2RWpZdF9DMl9B?oc=5",
-   "source": "merkmal-biz.jp",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:50:54+09:00"
-  },
-  {
-   "title": "米国株式市場＝5営業日ぶり反落、半導体輸出規制とエヌビディア格下げで",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5",
-   "source": "Reuters",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:47:54+09:00"
-  },
-  {
-   "title": "米情報機関、主要AI企業に機密情報提供－中国との開発競争で優位狙う",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OZ1hjTEd0WUxYeTY5eG1RRXZ3Zl9OaUFhTkx3dHZWMFNVc1hTakp2RkNPV2pVSkFIdjdEUUNkZnRlNVFJczE3T0hPWFJ4TDRPU1FCVDNPa3BXRjF0dkpWNzhudFlnUW8?oc=5",
-   "source": "TBS NEWS DIG",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:46:01+09:00"
-  },
-  {
-   "title": "豊田通商、中国の立中合金とタイで再生アルミ合金の合弁契約を締結…新工場は2027年10月稼働へ",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vQS0wQmV1MXRraXJ3V2ZNZ0RRUTc1SDBMR05Rdk9lNURwc0huWFl0TFkwY05iTkFXSGQ1ZDY1bTVuRmhnNzF2TE9zU1NGUktMOWI5c19ucDU1eUNvUzVzcmxR?oc=5",
-   "source": "レスポンス（Response.jp）",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T06:30:03+09:00"
-  },
-  {
-   "title": "中国企業、米国内のデータセンターでエヌビディア製先端AI半導体を利用―輸出規制の抜け穴に",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mZlZPaWd3c2VFUXpCVF9JdHFBbnlSbk1JSmE4UlpPbDQ0UjQtVHY1V09EXzZnR1l5NXpFTHJYYkc4Q3pxd1NWbHRxSDZDQmhhNXQ5Nk5FMWdNeUZ4LXBKNFpTRdIBaEFVX3lxTE5qel85ZEVOOVRPZWotZ3lLOEkwc3dwRllZekJFU2FrdDRnbXdiaDQ0RFJhVzJIS3E1ejVQNEpIcXhEZlVqZVpvSDFGRktIeDlBekZsd3RKbTlPSXdXSkhoSndrdGJ4d3d2?oc=5",
-   "source": "財経新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:24:21+09:00"
-  },
-  {
-   "title": "米国半導体株が下落、NVIDIA5%安 輸出規制で中国の報復警戒",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUZHSHpXeGxnTVFndzlNS1FGajVIN3N3VXNjVVl5d1RfbFBSMWVJS0ZsY3lSLUpGdDRhdmNyWS1IZlQ4TWlzMDRGMFM1Ym9lNVVGbHNmNzlHdDlPVzh2SC1aYnc1ME02Q3lMWQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:20:46+09:00"
-  },
-  {
-   "title": "中国、原潜ミサイル発射実験 太平洋に着弾、日本は懸念伝達",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93RE55WkhpMV9kVU84UzNReHZCenZjakNxVzN4UjJvdTlhRFJNVlhHc20xVVg5aE1HazBQSXpGckp3OWZ1al9jOWdWbkZnTFkwN2hpQ3VJVm9qc1VSSDRkcVpUaXRkSFNiS2JoWVdqUQ?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T06:15:36+09:00"
-  },
-  {
-   "title": "護衛艦が中国海軍の「巨大空母」を追尾！ 甲板には艦載機の姿も 「過去最長の遠洋訓練」か",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkaGJuOEMtVmhFVEpiWi0yQXAyeDdpalNQT3V6UFBjREI1Z2ZlUmV2d3FNMDlmNDRZWEdkYkNhazZrLVV1akZGWHNB?oc=5",
-   "source": "乗りものニュース",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T06:12:00+09:00"
-  },
-  {
-   "title": "写真ギャラリー1枚め｜前途多難、ハイテク業界の成功にもかかわらず中国経済は2027年に苦戦する",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5scEpmZTc1SjdITGJQNU1WTFJjMGlNYXN5NlhVRFRVZThqNWpUcVVEeXZXRmtDbHY1dXk5aEZlQkdJc0lfdEV3bFJCZjZoeC1XbmlpR2pBU0daZmNnSHc?oc=5",
-   "source": "JBpress",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:06:11+09:00"
-  },
-  {
-   "title": "写真ギャラリー3枚め｜前途多難、ハイテク業界の成功にもかかわらず中国経済は2027年に苦戦する",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XbWlVeHJFZGFVQlVHcDIwSFY1RUlZclZIVl9ac0dyM1VOVUpWN1czbFJWQVE0SHFJMlpwZ2xQajEyQ3R6Y290VWxQRkNaSDM5cE5qT2lJZ2JGeWhQcmZrc2V3MFJrWDA1?oc=5",
-   "source": "JBpress",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:06:10+09:00"
-  },
-  {
-   "title": "米半導体輸出規制法、友好国と敵対国がそろって反発 | The Wall Street Journal発",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52V1dSTlZuUzBvTnE2enNqZGF6NWlpOFE0LVVPemhhVVpMcVM4NGlMZFhRWWF0WXVxbGI1bXZkQkoyNzl3a3VfNXk4NFc?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:06:00+09:00"
-  },
-  {
-   "title": "台湾危機は中国より先に米国のAIを直撃する | ジェイソン・シュー｜MTS",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4MmZhSjN3aVdUZnZMMW1wNG9JdXlfT2ZNRWJnZ050NnZUOEdjeUFlRUlPbWFJa3lzb0NlbUZKbDg0RktaZlhWeGh0TmlKaWZzZ09IeXF6QmR3UlNTRmc?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T06:00:33+09:00"
-  },
-  {
-   "title": "中国を牽制する「したたかな外交」でロシアとアメリカ両方に接近する「意外な国」とは",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCdU4yT3ZXbEdLTGVLbC1VRFc5TWpycXM2alZzNWkzZkRUQUMzTFpUSk5aUDNUbmZnMjRZMTk1a0otLXBWYlNVRGdoanQ?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T06:00:00+09:00"
-  },
-  {
-   "title": "国際大会の名門コースも…中国で相次ぐゴルフ場閉鎖 習近平政権の反腐敗運動で狙い撃ちか",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4ycl8walRuQzRnRFJyalZZaVFJYVB4Z0RwWUFXVml5N2NzZHZraGdGSTJNMW1MNDlLVVJfaHp1MS1scW1NTjVraThkYlRsa19VSkhv?oc=5",
-   "source": "東京新聞",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T06:00:00+09:00"
-  },
-  {
-   "title": "前途多難、ハイテク業界の成功にもかかわらず中国経済は2027年に苦戦する(1/2)",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lV2FhUjktWVRabGU2VGZnR0hkWm1SazVYczZkeWtaUHF0LUZfa1A3MkJLZU5tYjlHWGhMd1dsZWZ2aGVoV0czT3dLd2djNnNGektJQUFB?oc=5",
-   "source": "JBpress",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T06:00:00+09:00"
-  },
-  {
-   "title": "ロボだけではない アジボットら中国勢が学習データも量産、「データのフライホイール」戦略とは",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1b2YyOE9YODdYU3NRUklLWEhlYkNnRFg2LXNucVBTZERCdVZWN1o1NEJXM3NBM1RCMVViM3RvMFJhRFpGall1RHR5ZlFaSVhleng2TE5R?oc=5",
-   "source": "JBpress",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T06:00:00+09:00"
-  },
-  {
-   "title": "中国、米国に「キューバへの威嚇やめよ」―中キューバ合弁への制裁に反発",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJTEpaR1g3dFlWQ2RoaUFLRnd1YlVydHZmZjRvTDQyRmlFM3YySG03WmlWYV83YjhsRXVMbUJCMkpQVTZ1RnBaZ0JUZDdmWEpSdGFMLU1KMER5MnJJSkdrSnFiUdIBaEFVX3lxTFBrT3RHUE5icktGTERBbGhFLVRDMWRHaHFzNGlTZ25TZW9fWTZPTGp1c0tITGxxeW5EOVpGMlFLVEc2UUdKREtqQVZ4ZDRYZmU4Zll6NGtCVTkxbXhFaENjWUxkM0x2MThN?oc=5",
-   "source": "財経新聞",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T05:58:14+09:00"
-  },
-  {
-   "title": "中国共産党系メディア「日本の武器輸出は国際法違反」と批判 その根拠と狙いを検証する(高橋浩祐)へのコメント",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnNpRTV0M1lIc3piMml1YzQwVjhLY3FtOFZPVGktYzZ3eU9DN2h4N0o4am4ydTFaS1owY2ctRnlrZDU3MzJ0a1pSR3gwcDV1QjJOT2cyUEV3dlVWdFdiN1RLcjJFLTBzUE9wOWxKV0hBWlJZcUUtbjIzZjVlYTRVaDlGb25DVTI5TGhlMS1B?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T05:43:37+09:00"
-  },
-  {
-   "title": "China’s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
-   "source": "SCMP",
-   "lang": "en",
-   "category": "政治・外交",
-   "published": "2026-12-23T05:37:46+09:00"
-  },
-  {
-   "title": "Ｓ＆Ｐ、エヌビディア格下げ 輸出規制違反リスク：時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xQnNqTHhySGNnMG0tWF9ZQTdaSGRsVm0zYUEwRVZ3bEo0NmZ3TFNlQkNkMzM2cy1nM0pEWDFqaWxLeVNEOGJfOFNVVEZrMEMwdHQxV2lrZHFSYlpHSmUxZElTRQ?oc=5",
-   "source": "時事ドットコム",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T05:31:00+09:00"
-  },
-  {
-   "title": "重要施設周辺の土地・建物取得、中国が最多の1,688件-中国の軍事的脅威と日本の安全保障対策の課題",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd1BZcDY1SmNvbTVfTl9zeDU1R2NDaFhtSHNScXRFdnp5Z1owUHlram1FM2dJZk9SaHYtS05fUEdBVDJVVzRlQjhmem44VnZtZjFVM3hxNVhBV3FXSjl3MEhneU04ajg0ejRKYkdRVUF3VlpVX0Q3dmJlQnphMlh1VUhSYjJpV2JRekZnNmVVaVFwY0o1bFJ4YkhHakN1YWVkRE50MWNXUjF3ZEt3RG8wSmFsQ0ZxSGI4eVVFVXNPRC1vQ2hWcHVmZg?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "lang": "ja",
-   "category": "軍事・安全保障",
-   "published": "2026-12-23T05:30:00+09:00"
-  },
-  {
-   "title": "「中国車の流入は深刻だ」EU、トランプ政権以上の保護主義に転換",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YRklmREMtWERnWndQWWZFNHNpdkZKN1VaeUtHQS1OWFA5OUdSVXNQa2ZkSmEyYmxYYUxlNWNHNnhPWDNTcEFma1RIVWpUSnc?oc=5",
-   "source": "現代ビジネス",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:07:42+09:00"
-  },
-  {
-   "title": "中国販売6割減のホンダ「中国メーカーにクルマ作りを学ぶフェーズ」へ",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56eTJJel9nNDNyY3A0QmJhWU9pWGx5MWxWTDkwRXJ1QjhoU3IzVGw2Y05UNm5kbzFNVlJpdTNKUjVocUdXR3BmSUg0VFRkOGc?oc=5",
-   "source": "現代ビジネス",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:07:42+09:00"
-  },
-  {
-   "title": "センバツ ２１世紀枠中国地区候補 西条農を表彰 「感謝忘れず励む」 ／広島（センバツLIVE！）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUSUtyVGxRSUx6S0lnTGhmSWRKU09ESDVKRlZTQU1FTlNYTWxOaUhrSnpjTXluckxjLVdTbWpOOXdtZ2V2WlMtQ2xhejBkQ3FYdHVhd25aWHYza25DVGotLVRONTNyN1NYclJCdjNZbVBVUno2ZWhBckUzN3BXOUE?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:06:41+09:00"
-  },
-  {
-   "title": "「bZショック」、ホンダEV敗戦 中国部品が世界の常識を覆す",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcGdncmFVVW5xbWt3T3ZMdzNZdXBLaXJJRDJCZUhILTN6Zi1wX2ZtOG9Za0tibTcyMHNzcHh4QXNGZFJUcEFNWmFvbHVpRU9nVi1oQ28wMjRaRzdEX2hOdlRHMnJtTmJOMkVaeA?oc=5",
-   "source": "日経クロステック",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:01:00+09:00"
-  },
-  {
-   "title": "そりゃトヨタに勝てないわ…中国に執着したドイツが「欧州の病人」となった本当の理由（ダイヤモンド・オンライン）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLX0Y0dXJOQk44R05fNTUyeUZSNHpNZ19xek9iQndhRGdDVmpZV1pzVFRhdmwyRTNIQmFnRU5YY0dVbUQ1VU1iMHdWVU80SldJeE1idVBmWGVqRFAwWG8xVTNGX0tWb3JDblVXRWhnbEJtV0V1aGxrSkpFNlZSRG8?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:00:34+09:00"
-  },
-  {
-   "title": "習・トランプ蜜月に動じぬ台湾 中国への経済依存、10年前から低減",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OR2pYUDQwWExpRUVVdm5jZVNwdTRaNnR2dUZFZVZtRWp3a3BucHJkSjZ4Tzd1aGQ2QWRiR2w3enZCc0xLdWd5X0FnLUIxSV9md2RtSzJUNWdLSktBeDc2SExtRUV2eFhKS0RoRg?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "中国が高速鉄道1万キロ新設へ「ゴースト駅」続出でも止まらない、習近平「狂気の建設ラッシュ」の末路",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aRUsxNUVXU2dmZWd0bENvOFJGNzgwNmFsTG5qMDNWYTg3a3BBVlRlZTlUQjBHVE4zWmpJeUwwMV9TMFJHNDdvU3lKWDQ?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "（Ｑｕｅｓｔｉｏｎ）米で中国人移民暴行死、ヘイトクライムでは？ ビバリー・ユエン・トンプソンさん",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZeGxCcEpzaE1YdVpPbnFiN2ZLV1JWWFBTWHUxT2ZrcF9mVnFjcDhYa3pDdlBEVi1qTnF6QW1hMEh0bGR0Y19LMDA3MnU2ZllxTlQ0ZXQzQjE2c0RE?oc=5",
-   "source": "朝日新聞",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "中国AI推しの現場、役員は渋い顔 性能・値段…実力ランキングで存在感",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhMGgyNUJLWXVyNWpnUU1IV3kwbm9GYUdKUzhYTVlQbXFnVDk2SDUtUGxWUk1Cc19wcG9oTkpBbjBkZ1hzdno2WW1jNjVMSS1Rd083dFRsTGFPeGdEM3R0RWdHd3NDNy16aXpZLQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "ヘルツォーク&ド・ムーロンの建築、中国の歩み 「鳥の巣」からM＋へ",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YM1JzRUZfVksta3l1WmdXTXlhc3lDN0p4aHVQekNSWFhwcGFOMW9jU21aUTRvdUM1ZjZqN1BiZlRsQmZ0X2Fhbm5sQXdPODJQRDN2VnlhNWFNSjlKV09fc0FEVUhndEJuZzdnVg?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "EMT、「EMTA」ブランドの車両を生産する中国・塩城工場を初公開 2027年発売予定の新型軽EVを擬装姿で公開",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbHE4Z0pubXB6RE5vMklaZVdudWhhUUg2UVdxOFZYenlULVJVZURIazN1T3Z1ZThSeDZoWF93MkRjNjlzeHZlenc4d1FPXzhIZE42YkpRU0RCVlJlSmFIYW8yXzI?oc=5",
-   "source": "Car Watch",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "3位は「崖っぷちの欧州EV、中身は中国製 『ビヨンドチャイナ』に未来あるか」60代以上の注目トップ10",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wVXVEMVUzcW9iZzh6MTY0THpKN2owdExvVFdXdXkxQ3JpSl9nWlRWb1o4Y2huek9wOWJhcWtUZmUxcjJnS1JKVlRMZEdWa3BfTG9xVXhqTFFUZ09EcXlMTHJsOVpIQ1ZRUmUtdw?oc=5",
-   "source": "日経クロステック",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "半導体輸出規制法案 可決 米下院 中国、報復を警告",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYQjdIajVoRE1wOWZOT19GTUpETTlyY1RkaTE3NDFnVEdLRGx0Zk5LLUpjQ0xhbFVHNkYtR3hYYVo0eDJhSnZsVVdULTVLZjF4RHpfSnkwSldCZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T05:00:00+09:00"
-  },
-  {
-   "title": "【中央経済政策会議の新たなシグナル】「AIに3回言及」の深い意味は何か？",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xQ2JKYTV2MG5fcTFKai1iTndfN0Y5amgybGs3MmZzamMzNUhqZ0JybkhfYzFfVjk1N2h1OFo5MGgyY2J3NVFXVjhMUnBvRm0wRzFMRmJ1T0ljMjhXclRKT0ppU0s3NTA2a183Tw?oc=5",
-   "source": "日経BP",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T04:47:01+09:00"
-  },
-  {
-   "title": "セミコン・ジャパン2026 存在感増す台湾 影薄れる中国【アジアスポットライト】",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tYmZad05nNWh3TW5ZekFabEtMbkRPaWNvQ3ktUFhfVGF4MFpOWlNBRzh3TjFjUHFKampfUTJHb1o2TmRoazRIaHJxV1l4c3o4ZjVuMXZDVGJzNE8xTE9PQmQwSmdpZw?oc=5",
-   "source": "テレ東BIZ",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T04:19:51+09:00"
-  },
-  {
-   "title": "中国車の締め出し、米消費者の不満高まる 価格高騰で",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLcXFyY1RkRHRRS0VUa3ZWektlTXJJNmNOUUF3MjFTNGYxYVZUVElIUlhENVFuZ3ctQzlLQU42WFVxVkFwZm1lYzl2ZE8?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T04:10:00+09:00"
-  },
-  {
-   "title": "米レアアース関連株が軒並み高 半導体輸出規制で中国が対抗措置の思惑",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qT0V2X2NaeVByNjVrb2ZhYnlxVjcySldiUHU2LVpHdzNMcDlVZHZ1cTdmWUNhWDFnNU00RC1mTS1kWTI3WkYxYTJnV3dzMlFzOEdETU9qTnM3R01peV83eWpTUUsyRjE5SUlKaA?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T03:32:41+09:00"
-  },
-  {
-   "title": "Source of Mers virus cases in China remains unexplained",
-   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News (China)",
-   "lang": "en",
-   "category": "社会・その他",
-   "published": "2026-12-23T03:28:47+09:00"
-  },
-  {
-   "title": "瀾滄江・メコン川協力第5回首脳会議開催へ 外交部が概要を説明",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3WTI5OTFuWTFhRXZTVzdJV3hCRDJDWGp4LXdncDNfNXk4elNOUWtYSlI1RkxxREhhVlZPR2xRMVRkSHM0aWI5ME54UlIyaTNCZVYzeF9jLUFzeFFBOW9FdFRCaVZuUQ?oc=5",
-   "source": "CGTN Japanese",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T03:16:36+09:00"
-  },
-  {
-   "title": "半導体輸出規制強化でSOX急反落｜大橋ひろこ",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZQ0M0Z3RmVHJ2a1hhXzY3NzhZZ05ONW5FQ19ldktEcFVrMVFrcWVlVy04MFI5SG1BLThyT3o2OU1VZDlnWDAwLUd0MGxzR3FYZjczOEN2cEJWdw?oc=5",
-   "source": "note",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T02:45:18+09:00"
-  },
-  {
-   "title": "エヌビディアの中国苦境、インテルに最大3.5兆円の商機―輸出規制法案が新たな壁に",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qdUV2MW9XQVhYNlZVYURxZEVfZnFDQTJWVkpMQ0dtejhPUE1WcEJQbUxobWU2cFRyWkplRzlmd25SdFhHR09janF5NGpQY1BEeEhBRnk4RTRPeW9IS19iWjYtUdIBaEFVX3lxTE5FOFd4TlpMOGhlOGFKNlpzeEpOVVhmOWhVSXJTQ3hyVkhmcUxMMldZODBsU2tFd3dTNlM0bDBCcVpCZVhkYkpOeVVNZFRrT0pjTHQ0elJ4emRjRjdzNG01T0NXZFAyb0I0?oc=5",
-   "source": "財経新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T02:27:49+09:00"
-  },
-  {
-   "title": "外交部、米国の対中半導体輸出問題に関する中国側の立場は一貫している",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTDJ5b1R3NWdpRUg1d0VBOEM3VlVpQjc5WFhXeVZJTjBUUkk1UHFFQ2IwOXI5RWRtX2JWVm1fb2Faa3RxbTR3SjdBTFRNWXg1ZUd0T2RXcFh4aGZWSnlQU0lWT2hxdw?oc=5",
-   "source": "CGTN Japanese",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T02:22:47+09:00"
-  },
-  {
-   "title": "【台湾】鴻海の中国子会社、阿爾特汽車株５％取得へ［車両］",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HSTUwQzVoS1pEVEczRUk4WFdPWnE3U0dyQml4Q25VNGROLXd6YXJFbm1yNTVwZFd2Z1p5ZTJ5RDVhaEpta09GYjFoQUtqUXNQVXZRYU9Lc0hnUzJLT3JZ?oc=5",
-   "source": "千葉テレビ放送株式会社",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T02:02:02+09:00"
-  },
-  {
-   "title": "台湾経済、中国依存を脱し米国との結びつき強める 川上桃子氏",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWTl0RVB1RzEydF9YZmIxbjQ2Mk9BZW51YjJTcEZhUndKWktjaHNseUtyWHVnYklwWnY5Z3NwQktrRUVGaXZia0Rhc0Y1U3gwWTBBWU5vQUdjSDFlSU1RbHoxRGw2enhVaGxkRA?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "台湾・香港",
-   "published": "2026-12-23T02:00:00+09:00"
-  },
-  {
-   "title": "米国の新たな半導体規制、対中輸出の監視強化 日蘭企業に標的リスク",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14eEo5ZTJTaWlBSW04RnJza1BIdVlSamVJeUZoODVBODY5VlV0OWl0cHRrendxRWZuQW5hbHZuSjA5M3JLbGlSS0FPRnFzVkFaNGRDOXB3VW9za1JLZDNPZlR3U28yU2ZXc3BFTQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T02:00:00+09:00"
-  },
-  {
-   "title": "中国の華誼兄弟、3日連続上昇で異動公告 重整（再建）の実現性なお不透明",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tMnBYLVR0RlJXaTVBVzJ5SllWeTc3SUlPUVV4MGhpM2NSZGFFSG9rZTBoakU3NHJ2bTdYVVlGaWpUT2Y4RVRnaTJwUGZmaHBiWXAzQVBwYmFPYUxldTlQbFZFZ0t1eEV5eGlNOXp5U3JfZXZv?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "社会・その他",
-   "published": "2026-12-23T01:55:00+09:00"
-  },
-  {
-   "title": "「中国地域GXサミット」の実施",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWpHTmlRNlY5S2pCcG45LUhEQ1dJMmJZMjlCdTVfWnFQZmFIbXhZMmQ0QVpJbVM4a0UtRWZIRWNRR2FabFM1ZVFNV282X29FQmNzMEx0b3c3TjRkcXRvbG03aC1VSDVyZEhSRFNjRlBwY29lRE1lTjJxZ0ppMEcwTmlzcnlrbkZtN3VNNWlR?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T01:47:09+09:00"
-  },
-  {
-   "title": "中国「欧州のライバルではなくパートナー」、王外相がＥＵ外交トップと電話会談",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0Q4UTl0ZmtSaGptNzFPZGhSRE9qV3BFZGQ0T0tvd3YwLUphVm1jZEdLZjVUSE9oazVtRE9ZaXJ0UU9jR0w5X0lqNkE1U0dBRnBiMWFCeW9MeXptNEFiX05mYW81eWRuSjgwQUl0d1JqTWU5TkhORjVIdUY3WGJLb2Uzdw?oc=5",
-   "source": "Reuters",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T01:46:02+09:00"
-  },
-  {
-   "title": "中国「欧州のライバルではなくパートナー」、王外相がＥＵ外交トップと電話会談 (ロイター)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeExVOHBRSkpGRUFTLVRObDRjeW5LajhRZ3RGZXlsdVp4NWczNFlhZ3RUWU5BSjE1Y1dPSDQ1bEw4Z085WUczZEdPN2hDMzl2S3luX1JFd2VsUGx3c2Z5ZmJtVklIX0ROZzBOM3F1QVNLVHg4MWoxLU1UNWRUc09XUExwSWRBc1g1QndZN0tB?oc=5",
-   "source": "Yahoo!ニュース",
-   "lang": "ja",
-   "category": "政治・外交",
-   "published": "2026-12-23T01:45:40+09:00"
-  },
-  {
-   "title": "米議会、AI半導体の対中輸出規制で法案可決 要点は",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnJDbnRlY1ZLNVNHRkFuYUd2dHNmY0RrcVU1R3B0b2FmbFhsWEwxV2hwVUNYVTRTX25VS1I2S2NGYy1oN1pRb1lOR3V5c2FXNUpEeG5ReHRMNEpLTm9mLU9MQl9TeTZjRTA1Y2ZPZ1VjOUczT0syT09pNkR4V0UzQkJQZDRKZG1Wb0g4MW9XV1REeU10RFM1d0l6NjQ2VHpVeWQ5V0JiUQ?oc=5",
-   "source": "WSJ",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T01:39:00+09:00"
-  },
-  {
-   "title": "中国商務部、米輸出規制法案「世界経済の秩序損なう」",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wZ2xlMmVLc3FLMURHYTUtTnd4ZGRMQmgtRUpFWm55aHl6TEZfU1l5ZkF3cVhhby0yZkpsZTM0emltd3Q3OVg2aTVCRTRpTmlrd3Z6YUVyZTRWVU9FbmZJcVhLTmJrRFZ5OUtwWGJn?oc=5",
-   "source": "au Webポータル",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T00:59:17+09:00"
-  },
-  {
-   "title": "中国商務部、米輸出規制法案「世界経済の秩序損なう」 (2026年12月23日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMVAycFNQR3FwMXdPclMzS2Vid2trdlJ0UlNqRENEckhrODU0Qk92cGVaREZwRmFiMWRQX3BlUERyMEh1SVdJdDktSUZaeU1NV2ZpeklBYktoRmpKeUE?oc=5",
-   "source": "ライブドアニュース",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T00:59:17+09:00"
-  },
-  {
-   "title": "【独自】中国、レアアースなど輸出規制を強化 “輸出管理違反”企業に 摘発件数は去年の2倍近く",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUy1XNTNtZjlWMDlMV2g5b1pEcnlKeEluSVhpTm1nOEoxZURKdXd1ZzA5YkhiWmhkRHJuejBiZFJqWnhaVjVvLUVVb1NEcFJpbllWNWRSZUVIWGhwUUJTZldfZE93UVVYRkJIcW15N09OQlY2a2RwRXJWMHNhbVlaSGpFZEs?oc=5",
-   "source": "日テレNEWS NNN",
-   "lang": "ja",
-   "category": "経済",
-   "published": "2026-12-23T00:52:01+09:00"
   }
  ]
 }
