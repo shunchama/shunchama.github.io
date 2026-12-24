@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-24T15:43:08+09:00",
+ "updated": "2026-12-24T23:24:20+09:00",
  "items": [
+  {
+   "title": "海上保安能力強化に関する方針を策定 海保予算1.6倍に 政府",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04WkMtQV90dktKaXNGUnpMU3IyRGxIMXNsU2NKbW1adG1GOUdlamFRZkJmRExGTk9TeXFmazBMZXpCTDA5eGcwUVRzX24xYlU1SUpNU19ldWpWVW8xN0hv?oc=5",
+   "source": "NHKニュース",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-24T18:02:00+09:00"
+  },
+  {
+   "title": "推定中国無人機1機が与那国島と台湾の間を通過、太平洋で旋回し東シナ海へ（12月22日）",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IdHNfMFI0cmtUdXpwdkFmNktCcTY5Qk1TTldGc3lsU3RFNk9VR09xc3dscmpQWXJ4dEdFWkRxd0JqUDJnVVBaNzZMMG9WT3lPd25kVlpJLXNzbFlH?oc=5",
+   "source": "J ディフェンス ニュース",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-24T17:34:00+09:00"
+  },
   {
    "title": "尖閣周辺に機関砲搭載の中国海警船 61日連続",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80M09yU3Fkdkg3ZUxKcF9ZWmRRc09ldGNnT2NNU0hrbElldk14TU05OFVzcDdxVnNuYW5HampaNEhHZDhMQ2pXNGJMTy1mNmdYbGhZMXB6eFBpS2NURVRKUDFyMGNkZlQ2VF9FeV81WVFHeG9z0gGIAUFVX3lxTE13X2t2WkVQLXFvMlEyUHY4bE5yZ1JZSzYzMUc0a050QnFpUE9HYUxmSlY3RDQ5amNmdkdPY3V6bG9ROUdhMG1tei1BX0k5SDJEc29WTWU1Y0N5R1hkd3UzWVBKV3Q2bGFfQzdqcjU5a2Q4QjdoZ093Q0hGU2F0bzVocGdtNVNWV0M?oc=5",
@@ -320,14 +336,6 @@
    "lang": "ja",
    "category": "領空・スクランブル",
    "published": "2026-12-11T10:45:05+09:00"
-  },
-  {
-   "title": "尖閣周辺に中国船４隻 47日連続航行 | 沖縄八重山日報 -Okinawa Yaeyama Nippo-",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vZGtFU3hkMTYwUm5PbGZwN0VndDdoZlMzSGpzTWZwRFNRdkVuZDJ4SFpzTzVvbnhKdFBB?oc=5",
-   "source": "Howl.Link",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-10T19:45:23+09:00"
   }
  ],
  "counts": {
@@ -426,7 +434,8 @@
    "領海・接続水域": 2
   },
   "2026-12-24": {
-   "領海・接続水域": 2
+   "領海・接続水域": 3,
+   "領空・スクランブル": 1
   }
  }
 }
