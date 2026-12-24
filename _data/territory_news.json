@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-24T08:30:45+09:00",
+ "updated": "2026-12-24T15:43:08+09:00",
  "items": [
+  {
+   "title": "尖閣周辺に機関砲搭載の中国海警船 61日連続",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80M09yU3Fkdkg3ZUxKcF9ZWmRRc09ldGNnT2NNU0hrbElldk14TU05OFVzcDdxVnNuYW5HampaNEhHZDhMQ2pXNGJMTy1mNmdYbGhZMXB6eFBpS2NURVRKUDFyMGNkZlQ2VF9FeV81WVFHeG9z0gGIAUFVX3lxTE13X2t2WkVQLXFvMlEyUHY4bE5yZ1JZSzYzMUc0a050QnFpUE9HYUxmSlY3RDQ5amNmdkdPY3V6bG9ROUdhMG1tei1BX0k5SDJEc29WTWU1Y0N5R1hkd3UzWVBKV3Q2bGFfQzdqcjU5a2Q4QjdoZ093Q0hGU2F0bzVocGdtNVNWV0M?oc=5",
+   "source": "イザ！",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-24T12:45:43+09:00"
+  },
+  {
+   "title": "地上波タブーのニューメディア『NoBorder』最新回公開 #78",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BRm51aGlCWFZ1N1NNUnBpRWx5TXF5TkRFWHVwekV0ZUZZQmdocmlHTVliZE1VMEZKVlFCdFdRMXhlS196MlB5OHNHOGZzRFVpM0t6bzJGa1RYTEEyVjMwUDI0eXJEVTFJUDFXRFZ4VHJZdw?oc=5",
+   "source": "Infoseek",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-24T00:40:00+09:00"
+  },
   {
    "title": "尖閣接続水域に中国船４隻 領海侵入防ぐため監視警戒 ６０日連続確認",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BVmpaTUFSal9oeU1kalV1LUxnNmxtMVMydTEzaDZpaVpJVmVOcWtZQWtBOWdtYTJpbHpjNHE5UjBlTThqU0E?oc=5",
@@ -48,14 +64,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-22T10:36:11+09:00"
-  },
-  {
-   "title": "地上波タブーのニューメディア『NoBorder』最新回公開 #78",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43STBzcUwwQzdGZXpULXdLLXFWcnRJTDlNeVBfSDluZGlLV01lSFktWGg4Uk5STUkwVnZCbjN0ZUdlSGNlU2ZkTGpoRTl4UmNfY0tzMVZ0RnpjVkdiWVpEZTV3V2JlRVIyeFhySWpNM1RuUExQT2NHTHJJaw?oc=5",
-   "source": "ニコニコニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-22T09:45:33+09:00"
   },
   {
    "title": "NoBorder、尖閣諸島をめぐる議論を配信",
@@ -320,22 +328,6 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-10T19:45:23+09:00"
-  },
-  {
-   "title": "尖閣周辺に中国海警船4隻 47日連続 機関砲を搭載",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JR1BMdDJqTXd0cDUxQXVfckp4QnpmWHU5VkZmZUVRZW9STjd5ZFJVRlhIdE1yUkNWclRIT2kxVHhhOWFpTjhFcHBBNENPalNOWldNbTNDakxKVWNDLWNzTERnZ0Vqc2MzU2ZMVU04UmJKX2VMaUE?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-10T13:46:26+09:00"
-  },
-  {
-   "title": "尖閣周辺に中国船 47日連続 領海に近づかないよう海保が警告",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kU2g5amVBNTY0djNXa2c3VGF5czlEaUpPcU9MR0dwTl94MGxYNk52RXIyaXJhSWxJeXlVUkxWaUkyeWlhMXhyQVBWUkF2dklLQUZjV2RNTTlJV2NVNGRLci1mZTZQUUc1X1RTWTFyZVQ4c1pMMlE?oc=5",
-   "source": "産経ニュース",
-   "lang": "ja",
-   "category": "領海・接続水域",
-   "published": "2026-12-10T11:04:31+09:00"
   }
  ],
  "counts": {
@@ -431,6 +423,9 @@
    "領空・スクランブル": 1
   },
   "2026-12-23": {
+   "領海・接続水域": 2
+  },
+  "2026-12-24": {
    "領海・接続水域": 2
   }
  }
