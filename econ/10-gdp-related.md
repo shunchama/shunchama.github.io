@@ -94,6 +94,27 @@ date: 2026-12-24
 
 **働く意思がなく、求職をやめた人**は、**労働力人口に入らず、失業率に含まれません**。
 
+## この章の用語
+
+| 用語 | 英語 | 意味 |
+| --- | --- | --- |
+| **名目GDP** | nominal GDP | その年の価格で計算したGDP |
+| **実質GDP** | real GDP | 基準年の価格で計算したGDP |
+| **GDPデフレーター** | GDP deflator | 名目GDPを実質GDPで割って、100を掛けた物価指数 |
+| **消費者物価指数** | consumer price index（CPI） | 家計が買う、決まったバスケットの価格指数 |
+| **GNI（国民総所得）** | gross national income | 国民が受け取った所得。GDPに海外からの所得の純受取を加えたもの |
+| **国民所得** | national income（NI） | 要素費用で見た、国民の所得 |
+| **経済成長率** | economic growth rate | 実質GDPの前年からの増加率 |
+| **国民貯蓄** | national saving | Y−C−G。国全体の貯蓄 |
+| **経常収支** | current account | 貿易・サービス・所得の収支 |
+| **労働力人口** | labor force | 就業者と完全失業者の合計 |
+| **完全失業率** | unemployment rate | 完全失業者を労働力人口で割った割合 |
+| **摩擦的失業** | frictional unemployment | 転職の合間などで生じる失業 |
+| **構造的失業** | structural unemployment | 求人と求職のミスマッチによる失業 |
+| **循環的失業** | cyclical unemployment | 景気の悪化で生じる失業 |
+
+（全章の用語は[用語集](./glossary.html)にまとめています。）
+
 ## 練習問題
 
 1. 名目GDPが1,500、実質GDPが1,250のとき、GDPデフレーターは。
