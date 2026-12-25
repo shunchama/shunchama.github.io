@@ -1,6 +1,630 @@
 {
- "updated": "2026-12-25T15:59:03+09:00",
+ "updated": "2026-12-26T04:01:17+09:00",
  "items": [
+  {
+   "title": "Tracers S&P500トップ10インデックス(米国株式)【02312245】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBreUNyMUNTVDRRVmozMGtRdkM0MjdXTWxod0RqWERMaWxTZXN3LVY4UnRyWVZ2NDFLOXdneFc0RnVqYmUtcjZfcXdEVHdyOUNucWpZaA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T02:33:28+09:00"
+  },
+  {
+   "title": "GX NASDAQ100・デイリー・カバード・コール【563A】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5RGhUT2xKRkZkQWlzWlZ3aEFQWk5lWVRFS2RqTkhndFhIazNoOVUtc0hfWUY5UFhGN3hreFZmbFVfSm1oR0JHampueXFCOVFQTWc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T02:31:12+09:00"
+  },
+  {
+   "title": "レッドワイヤー【RDW】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pXy1KMEVwUk5yVERVa3lQUEQ5QnpxbEhTU2RROWFiUFFhSHhUM2xnUEUxaERwSEd6X0JPT01FXzc0elZSVVFnYzl3RUV3dw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T02:24:22+09:00"
+  },
+  {
+   "title": "ニオコープ・デベロップメンツ【NB】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01TWk3RVJDR2FwV2g2UF92MHcxQ1NZQ3hnV2tGQW91WmNqU1JxYTlOcnEtdVNpUlozMEQ3S3k4NFNvaGNVZTVqTGdyTDY?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T02:12:11+09:00"
+  },
+  {
+   "title": "ナビタス・セミコンダクター【NVTS】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RHowWERRNmlOUFpKVlF4Tm9YeDVWTFdvSktMb05pLU9Tdlh3OWlUVVZua2dsVGFPV1lSelBGU202c004WnRGS25TTTBOdVk?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T02:10:05+09:00"
+  },
+  {
+   "title": "テスラ【TSLA】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T02:04:44+09:00"
+  },
+  {
+   "title": "日本電信電話(株)【NTT】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52TjRVYUkyTnZiMTRNU1BqVWtnNnE5aVlldEZTYlB1X0g4VDB0NlJhcGViZExXNm9sME50anpqMW5nZV9iUFIxRXRoZVZMUQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:48:37+09:00"
+  },
+  {
+   "title": "SBI・V・S&P500インデックス・ファンド【89311199】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBub29LdVJRaElPNWsxVDMyRkxkVHNnR05ya0MyN1EyalZHd2dZUlJkRlJ5MWVpSnpOdi0zcG5xem9DWlMzUnY1MU5EdDZSQzRfV2E5OQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:45:19+09:00"
+  },
+  {
+   "title": "シールエスキュー【LAES】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95cm44Sk1LdUxvWTF1M2x2ekk2V1VjNkVGQlV5QWFJcHpHTFAxXzcwMzZuUnJCSkY1Q0x4YnM1QjVpTFVHbjJyS0w2ZXJoNjA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:33:17+09:00"
+  },
+  {
+   "title": "アップル【AAPL】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:13:43+09:00"
+  },
+  {
+   "title": "NYダウの指数情報・推移",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:09:15+09:00"
+  },
+  {
+   "title": "SBI NASDAQ100インデックス・ファンド【89311265】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RT0lFNkU3dUt0N2V6a3p4Nm5LWmwwRkRhVXV6M0hpS3BLVXF0RjRJdTlZTzNuVmdHM3R2ZDlGZW9SRHFGVHVRcXNGZzRRSmdlQ3B6bA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:07:15+09:00"
+  },
+  {
+   "title": "楽天・プラス・S&P500インデックス・ファンド【9I31223A】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aeVJsQTkyM0ZlMm8yTEJLQlJpZHlqWmhjWnhDQmZERTJONGY5QVVOdDRKaldjVmhIcVNIRkY4eUJnX0pXQllycUhHRW11QlktNFZxcw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T01:05:22+09:00"
+  },
+  {
+   "title": "エヌビディア【NVDA】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xcERaYlUwR2Rhb0pfZnNyNExXTmhkeHd5MjVsSTNwdG9tR041dE1hYkdPSGswOTFranNkVW85U0cwQ25CaGh0bzJEbnk3UkU?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:57:14+09:00"
+  },
+  {
+   "title": "アンソロピック【ANT】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVDlBZzBDWDdONG5Kc1BuRkhCbEtkZEdFeFcyazVFUkZudEtsNXFONFA2cGR3Sm5CQUZvR3p6dm5sbWxWc21zRGlaeklKZw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:45:12+09:00"
+  },
+  {
+   "title": "(株)アドバンテスト【ATEYY】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wZ2w4SjUzeWhJVEhydGV5T3dEajJDTmFCZEE1YmdnaDJmWm83bFZTOXdWem5SLWIxYUhieGxMSTV3N244QXFiR01UcWFuNVJO?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:40:03+09:00"
+  },
+  {
+   "title": "リヴィアン・オートモーティブ【RIVN】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQdkx6Wm1XdDFFWHQ0enVFbzNRSGp1MG5TTHZSMktVRTBvYlowUlR4cWNBTkRXZW5rX285Q3MwakNlZW1QWHVVcm5vOUlvbUE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:37:39+09:00"
+  },
+  {
+   "title": "ASTスペースモバイル【ASTS】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJX04ybWlZcFpFN0V6VG9INThIeURKaEZidmZYSUlUZmM4ZUFNdDdaUWs1S1VpTldFSnJhb20waDhCcExxU2YyQUJrZ2VVSnc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:37:17+09:00"
+  },
+  {
+   "title": "米国株ランキング（出来高）",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMMUp1UGxuejctOThLbzFDY3ZXRThQMlFRWW9wUkhjQ0R0WkV3a1VIZ0o1bHItaVFGNmZWNzhtLWJCcmdOQ0tTQnltNEZYay1sZzUxNmE0Y3o2UXFubXRyVTd1cElKQU84NnY4ZVFqRHFrOXpYb0lzUnN4cE4?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:35:34+09:00"
+  },
+  {
+   "title": "メタ・プラットフォームズ【META】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iRVdlOGJYbVVWM0F2TVZHNUJHM3hqYkZSaTU1Skgzem9VWXlaakVwb3JaZmk1QmFzcE5WRV81dm00MlRoVFZKSkVaN21CcWc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:35:12+09:00"
+  },
+  {
+   "title": "iシェアーズ S&P500プレミアムインカム【452A】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IaUlXYUt6WWFlTGtOelkwMUwwb01mUzJzRjBXYXd4cjBYeVhLMVA2NG1sQTVGdFh4eTZOMmFENVp3c3pfNldsSnAxMTVuUlZ0TkE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:31:54+09:00"
+  },
+  {
+   "title": "eMAXIS NASDAQ100インデックス【0331A211】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MOVhZWTh0UUhIUHByZ29fMTlFdzNFdEgzSEtzOFNDTTVGd29xSG1NeWtOc1lyYTZGRzM0WU9RLTR0TVRRUVF6RWtLLWFZQ0k5RFJoVg?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:29:09+09:00"
+  },
+  {
+   "title": "ルメンタム・ホールディングス【LITE】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZXRpbFY0eVRiaHM4WFh0cTVWcWtGdkVnbGpKYXl1N3dzamZNa3BXZTlxYzJkT2p6ZjhnX2w4SlFTWndsUlpCZnhmbURaSUk?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:24:58+09:00"
+  },
+  {
+   "title": "米国のチップ規制の影が中国株を直撃！半導体設備株が急落、沪深300は2ヶ月で最大週次下落幅を記録",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yVEt3OGxCZHhGSTFUc2dobUJhNmt2aW5rZHZGNnhXeW1WSDFvSWQ0TW9ucldCeHlHOTEtZHhKXzJxSkNla01vMERudFZRSWtDRjhhNWZlMEdibmJlOG9DZHpodHFaZ04xWERzYXlNc3pESDNZd2MtaWNjYw?oc=5",
+   "source": "VOCO News",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-26T00:21:33+09:00"
+  },
+  {
+   "title": "iFreeNEXT NASDAQ100インデックス【04317188】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbGpmbnhxMGUyWlN4b2llZ0lXM3QwcnA4a2Niak9WeHEyd3BaN0xrY3dmZExQM1hXZV9BUFVWNUdST0hoYmFOWlhkYS1sa0VjYmJVYg?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:17:12+09:00"
+  },
+  {
+   "title": "$NASDAQ-100先物(2703) (NQmain.US)$ ナルシストでTACOる♠️がこうなりますように。⭐️北斗七星に願いを⭐️",
+   "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxNb29zblVCT1o4Y3BiRVpNdkJFZWgzQU1lLVdBbWJHSWZISlNOSjA1TFhTeGhGdVlTSnAtbTg1RG9tZjJBLXFkaHpUMWhSUGNTOUVXZF8wcGhVU3l4dnhseWNtM2hySHJEU3Z0dHR4eTRPMGVOY3hqTzh5WUpQclRneDY2SlpqQmtCbDBqNnRRV044WWwwNXU5T3VYVFVrbG82alZBRFRRelNraEF2SUg0Z0dXUzk4aEwxQl8wLVJIS3F5MTI5Rk5jMTd3aGdpNDUzc2NhdWNiMU5aVDAzYngwVy1nZ1RiWU13R0gyM255clhBdnFHWDRkX2JGQWc3MGc3cHJmUDJ4dUp0VThBM3loNFhHRTlUaEFmUkdJY2dEZmtLRzFBTEFpUklLdTNfUVBlNDdNNDVoY09ORVR2X00wOTRvaU1yNEx2VmpmLXBFZExhMnVRenlUN1VpX1I1aVZzRzhQeTUzZTB0dDFHSE5DY3d1bFFDSGZnTXA4YWI0Yk5Ub3RVYmJKUEd3Y0Jzb3B0SUFkVldQajQ3SjhPX3ZSbnNPUnlhTXljS0RMSWdQUkxPbTVHSnp5aWZQd0JERXBQSVRNTlM4Z2tkLWRfVjkzTU1mZElfZm5MaGNjOGdHZUlfcXMtVmtHWU8xLTJNZDVid3VzUnFYdGhpSDBXRmY1T1lpdw?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:12:00+09:00"
+  },
+  {
+   "title": "iFreeS&P500インデックス【04318178】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90NlRwdDBpc2d3MkV2RkFDT3RJZGdlc0xyQU5URmhwVkdOYUExNFdaTHJwemtuQVYtUko5T0tjSnZJQmhMNlhRYWRwWkFqQ0RSMThXTA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-26T00:07:07+09:00"
+  },
+  {
+   "title": "原油高騰で輸入国の負担680Bドル増、輸出国は恩恵",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmtLa09tWlBLNUloMmpFVTZ1aU9TLVB0UmprUkpzT21jMWg1TXZGdnVFTzFPR1NIVm03SFhZOUtsYkljd2FJLUxQS1lXc1RKX2sxZkIwUjhnR3VldVF0ekpHWGhwSWtsUkk0dkJzR3ppOFJzWjJsZEU0dllZcFdVNjVocXQ4SzlMOFVQSQ?oc=5",
+   "source": "Traders Union",
+   "lang": "ja",
+   "category": "欧州",
+   "published": "2026-12-26T00:00:43+09:00"
+  },
+  {
+   "title": "ジャイア・セラピューティクス【GYRE】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JdlR0R1dvb0R5WGxFdnVWX29KZjBQSktWX3Z1YlVOVGN4bnRleWR3WTJremRpczNiOEV2bXEzVEU0T1QwQjNwMXVoejNxR0k?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:59:02+09:00"
+  },
+  {
+   "title": "東京エレクトロン(株)【TOELY】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwaldHLXNSRDFXRDJjc0swcktjckNyaTJoY2FtbDNSNmRCb0lBUl9pbmZ2aGJaTmpSZUFkV3ZRM2g3UEtPMTZJbmw1UHNYUnlr?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:58:46+09:00"
+  },
+  {
+   "title": "楽天・全米株式インデックス･ファンド【9I312179】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wR29ZX1lUTG5JaHZOaWV4Z1UzRDRTdEtjbzVKQjVrVm9SZThpQThsZGJyQktxNzZONjJrOGowUExUVmVpbHZhazNsVXprRzdPWHNlaA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:57:58+09:00"
+  },
+  {
+   "title": "クァンタムスケープ【QS】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iMVh1LXloS0IwUWVDU2hlYWZSd3loaEZpZEZEYkF1N0ZWT191U3hjUWJBWHdHcWFPb0J4X3NCb0ROS2ZRN2Mwc3pKcDY?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:40:05+09:00"
+  },
+  {
+   "title": "米FRB、158日連続で利下げ主張ゼロ ブルームバーグ・エコノミクスが利上げ行き過ぎの可能性を警告",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yQ1JHTnVPMU82MDZNVzVUcWlhTkhZM3dPZkxOZ0VjV0lReHpGcnF5TmNLbzNpT1lCaGFkQ2dWZE9jQ2RMOVg4R3lXUXpEcVhRQlFYSEdmS1RyNjN3NVN5S2htb2JZOWE4NzlualdhWEhLVENw?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:25:00+09:00"
+  },
+  {
+   "title": "SBI・S・米国高配当株式ファンド(年4回決算型)【8931224C】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UeThJaG9jU1oxZlR0QWdVSXczcHZWSVV5NHJ0b0FxZnVYYVZvXzd0RTVMajQ5WjFVNHk3b2NMUFRZcVJNbWkyVGtCRldjR1FOQ2VaMw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:18:59+09:00"
+  },
+  {
+   "title": "インテリア・セラピューティクス【NTLA】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xdXRGaHNEcEZ0UDVwUWoyMUgzV1lEMkR6RmppTWxkS0daaGtNblZMTjRrNG53Q3JBTC00azNveHdoYnFXZGJpV3htRVZRTGc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T23:15:17+09:00"
+  },
+  {
+   "title": "マスターカード【MA】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XUmprRWNub056NXpVUEY2emJ5V3dBSkptTUM4cFdrN1pQeUQyZVMzckViT2dXVFRlTWdNSUtCSXBITkl3aURBdjFrNkk?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:45:46+09:00"
+  },
+  {
+   "title": "GX S&P500・カバード・コール【2868】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qcXlxeENOZFFhbEFSTnZrcmF1QzRLMVA2dWNaSlZWcnJ1bnN6NDN3MlVRYmx1bXhybGpsSDRXNG9OREJFQ2FmejRJdmx2czlhMFE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:42:40+09:00"
+  },
+  {
+   "title": "ライオンデルバセル・インダストリーズ【LYB】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zZ2pIcFBxdy1idk5KeGgzdlkwTmlOM0tKUWgwY0xGOXA1RDZkdng3Zi1nV3pkR3dqMkpDMm5rSnFDOVNMU3V6bTd6Y0hCQQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:35:01+09:00"
+  },
+  {
+   "title": "SMT 米国株式モメンタムファンド【6431225C】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BeGFVOUtlVDZ6enBsc1I5TnVmWWhOZHZaRXJnaG1UVjJwTjNYQW5sVGE1cEE1b3lmSm9GVWU0M194dUlFYjlVYTV2ZUpoSlJMRC1xSQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:32:56+09:00"
+  },
+  {
+   "title": "(NEXT FUNDS)NASDAQ-100(H無)連動型上場投信【1545】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kUjZVZ3hSa0RoWDdoQV9UQUNGNEJLbUtIU29iUnNYSGVDSFVvTnZMblAzVy1OLTRzOUNMOUduYWVHUmNXVDMtWFUwS3ZGSGp1Z2c?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:30:12+09:00"
+  },
+  {
+   "title": "S&P500/ゴールド・プラス・Manトレンドフォロー戦略【12312267】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCbC10TVdGVDhYZ0FBZEdYaVd5aVJNZmRkbE0yU1FFRVZFSmdDaVZMTzVvTUJrMkFjd2xvRmtfUk5ubTlKMHk4N2FZa0Q3RkVVdEV3OQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:28:40+09:00"
+  },
+  {
+   "title": "ソフトバンクグループ(株)【SFTBY】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PS0JwdDRlRjRxb1VMWkhNNTEwcUtyQkN0SVdKbk1ZVEN2VkZYZFhkVktRdVlLNUhBdm45Q1ZxY0xZSUtsTDktcWhXNjFPSU5s?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:25:27+09:00"
+  },
+  {
+   "title": "メディシノバ【MNOV】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hWl9ELUdGYnU3aUE0NjNndS1FcjIxOVNNZTFlVkFFTWFBUV9tdzl0ci1Hc2Rpdk50djA5ZUR0cnFkXzRPWC1jUGRFX2NKRjQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:24:12+09:00"
+  },
+  {
+   "title": "ソニーグループ(株)【SONY】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaWnphQUR5QkRjZVlTVmx6UFR5V014TllydmRXWkxLMjQyQlpTTTV0ZXN6b1lsNVZBTGlQMXJGcGFTbHdkcFJuYURxeFRfLTg?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T22:07:05+09:00"
+  },
+  {
+   "title": "プルマトリックス【PULM】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Dc256VGxKNHlTRU1Zc05qNzQxdDBUTEpJR20tSy1zSk9JRDF3NWlNa3lXa0hfRnJ5OXZWMjhnM3FmQnlRSEpfNUp3UkUzVU0?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T21:58:19+09:00"
+  },
+  {
+   "title": "シースリー・エー・アイ【AI】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKSU9zMzctQnFSTG9FVDFzdlV5eVdsQVJVZG9tZFF5ZlhaVkdrSUZJYURzWDRNT2VGUVJDMXdQbXZuYVU1VTc0dkdmbGI?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T21:43:37+09:00"
+  },
+  {
+   "title": "古河電気工業(株)【FUWAY】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4ak5CMTNpajhVXzB6WGQ1TjVpUzFmcmFReDNWU0VkNHlPOUNTRExHcldQUXNDemowejZ0T29fNWd2enJwWjN1b1RfNDNLeHdW?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T21:38:53+09:00"
+  },
+  {
+   "title": "auAM トリプル・NASDAQ100 為替ヘッジ無し【AY31226A】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZTZPemF2S182Nzh6b2U2Q0I0VUhSYXpJUXJiWnNRUFlteDFmSzhiY0FBUzFMYjF2dGVXeG9SX3ZmRFV6VmpzT0RkR1ZIZVlLY2Fjbw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T21:06:30+09:00"
+  },
+  {
+   "title": "iFreeレバレッジ NASDAQ100【0431218A】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSi1zclliczk4Wk1BZm5iNnJIZkw2S1QyQU1TOHlrc2d5Z0YwcVZqMlkzVEx4TGo0V1ppUHdIMk1LMTMxSGtWWUNBMzlxV0JCRWJNZQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T21:03:24+09:00"
+  },
+  {
+   "title": "ホンダ【HMC】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0ybjY0Unk3QXlNWk1VUGstQ3lBTVZZNzNYTUpDVmd6b0plYXctOHBFSC1HTzhSS1hHY1pWckpDOVZkQ3pjVlNTd3JodXpxdw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T20:39:08+09:00"
+  },
+  {
+   "title": "SKハイニックス【SKHY】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sb1lUaF9vQ2tabkZ3aWlITzJwSjRIb1RMZTNzY3lmcTl1UUNRdDhfaGJUQW1sdGhCLTMwT0xvZk9Ta0FVNFA4dXZjdmxKck0?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T20:21:53+09:00"
+  },
+  {
+   "title": "アプライド・マテリアルズ【AMAT】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yVVZDaVhDRjZhTWVUUzNtRHZKcHJnakZMS1phcE5ITURkVnpyaGJNU1NJU1cxdVJEenNaR0NzclBZb2xzcVFHb19uX3NmSkE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T20:19:51+09:00"
+  },
+  {
+   "title": "プラグ・パワー【PLUG】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pSG13YUpURzdZZ3p1RExPM1AwUUprbkdRZFI4ZTVOX3JDNnpudXdSWGRPV05nUDVUSkpybmJZYlpVQzBjSkxDejE3SzlYZzA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T20:11:52+09:00"
+  },
+  {
+   "title": "ペトロレオ・ブラジレイロ・ペトロブラス【PBR】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wNmE2aHBCMG1RUzJsbVpEd1ZzYXZENDRLcDNhZWJGVE1jNl9iQjdtcGxLdno1Tl90aUVsS0Nqa2FVQ1Z2YUhLN3ZkcnZZdw?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T20:11:15+09:00"
+  },
+  {
+   "title": "(NEXT FUNDS) S&P500 半導体・半導体製造装置35%【346A】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fd0J0MHladHBKQ2VUazR0SkxrcjVOLUJXdHEwbUNUamNuOC1SLW5RWk42eloyU2FHZ0FSQk9ST3o2VWw4UFh3alNBaDVrMUhRNFE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T19:58:13+09:00"
+  },
+  {
+   "title": "ウーバー・テクノロジーズ【UBER】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03bmRkQ0tKVlBWdU5UdlZTVWxfWTVINnFpUmIzTW41LTVsY1VHNlAycU9qTEkxMWkwTjF0QzNlTWthV21uWmJQd25Dc1ozMmc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T19:44:39+09:00"
+  },
+  {
+   "title": "GX NASDAQ100・カバード・コール【2865】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pVndaZW5YV25uYlFnaE90eGVYeE80ZTdXREZGRlN1YWhTWXNsdEpubFZtRGtNNW9YbDBKRlZHVUZjZzAzNC1KTEpncVJpZk1yVWc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T19:39:18+09:00"
+  },
+  {
+   "title": "エス・エフ・エル【SFL】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uSE15UWtNUUkwelZMWjZfOGhJdmJSNTdYRk1ENEVuRzB3WmE2ZTRWcF9TX0thRnlnSVp4SnpOM2RnTkx5dnNLNkNvaVVZQQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T19:11:53+09:00"
+  },
+  {
+   "title": "NASDAQ100トリプル(マルチアイ搭載)【04317213】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mTEo4Q0dvTkp1SURsd0xXakMxYlVjV2xrb0s5SDZyVF9hZkUxdllnMGl2WnY2S3k0eHdoOTI4MWEzTjFWZTNEQlcxdzJ5RU9xUVNacQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T19:08:18+09:00"
+  },
+  {
+   "title": "コアウィーブ【CRWV】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lcWJJWDR4T3JPOWJmRWtDTlBJeC1SQUttUGoyR1dEZXVnRUhQQUd5TjI5cGtLZHYyUVh6bzhMMlBoQThURGJrdFJzS2xadzA?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:58:53+09:00"
+  },
+  {
+   "title": "スターアジア不動産投資法人【3468】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kcW1MZ2tKdzdYZjlpU3RINEIxY0hOYTR3Zk5ZRHdGYlpVWnlSclZGUmZwa2F6b3dua2NkQkc2Y1c5dS11UzJ6dTlfVHVOMEEwUVE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T18:45:28+09:00"
+  },
+  {
+   "title": "ゴリラ・テクノロジー・グループ【GRRR】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVbTY5RExRVGQ3dlJQbnpsdDFtQ29GUDFQelQtelNXX0l4Q19GNW1yUnRxWjA0Vk1jTWZVeVFPaG5fVWkwVnFuNlpqSVNTWkk?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:27:08+09:00"
+  },
+  {
+   "title": "トレードタイム：ビットコインがクリスマスに急騰！5万〜5.2万ドルの売り圧との攻防、4.75万ドルを守れば反発継続",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82eW1MVnZEZl9Wd19BRFQ4b3RDQ3VVcUt3R0tESUg3NVdFSmlwMXcwM25VLWJpWE1lWC1neDJFNENOUnRhVjFlTUwzbXV4aF85YVFZUFFCQ2MwRE1ycUV5YTRQQWxaNXFRVnpnWFJ1TzVvYUcxeE03ek1qX01CV0E?oc=5",
+   "source": "PANews",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T18:25:15+09:00"
+  },
+  {
+   "title": "オーロラ・カンナビス【ACB】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZ00zbzZ5RW4xLUhQbWp6TktCc3FnT2V5SmhBOW41cGp0cDEtWXJIa201VnVHX0R5aW9rd0dzM3AtcjBJeWdxdk1rWl96QQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:21:02+09:00"
+  },
+  {
+   "title": "S&P500先物に11万枚の売り偏り！米金利5%台の米国株・BTC予想",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wY2RsXzQtZzIwalZXVXRTeXhFcm9FNlZ3cUJ4enBMQ2RFMU9GSzJRVkpMcXJzMGlsdmZ3dnAyN1praFJYV0drUFpaYm4wQTltcUVUZjdR?oc=5",
+   "source": "株探",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:12:08+09:00"
+  },
+  {
+   "title": "FRBが27年に利下げ転換とMUFG予想－米2年債利回りは年末3.75%を想定",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzIzYWpwalFoa0lGSjZ4Zk0xdDFGcFNPRDR5UkhkQXExNFVvYUFJNHY0MVFVM1NjRDJ2X0E0N2tYVFJVYm9SdFpVWUVnNG8xR0hVZFp4dE9LWFJNX1BQU0s0WnFRSDFMYmlhQ2tKbG5OYk9nVkw3QUpqbU1GVVZTVFpvRmdYMmM?oc=5",
+   "source": "TBS NEWS DIG",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:11:34+09:00"
+  },
+  {
+   "title": "iFreeETF NASDAQ100レバレッジ【2869】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FQjFveUF6c1lUY1RaaHljNzdqa0pTa1RINm9WOWs2NDR2WngyMjZMSHRNbEpNNU1FS2xzd0Q1UXpaemx2M3o5aC0tRDhQZmhRaWc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:11:14+09:00"
+  },
+  {
+   "title": "(株)三菱ＵＦＪフィナンシャル・グループ【MUFG】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fb09UZ016WWhiUVBjc0RvWFltWjhxVkhJbkpyOEhKLXMzR2JuMk0wY1MybnpuUWNldldDSTJMak1rZV83N2JYNGFMWktSU3M?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T18:02:29+09:00"
+  },
+  {
+   "title": "アジア株市況－上海総合指数は反落 米中対立の激化を警戒(トレーダーズ・ウェブ)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTMxeThLUDRYU09QOEZUc2JnSTMtTlBtZXVSQ3FfVDRYMFNsWTBwUWZnOG1Ea05IZEJ6bHFoY1lleEdFZTdDMkZqR0JkWFY3YjdRT21BZlV5SWhmRGFuNGs3YjBqc1ZwV0sxUl9oZnZ0NlNRQ0JFRFdvNU91R0txYnZXOUVFS1E?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T17:48:04+09:00"
+  },
+  {
+   "title": "デュオリンゴ【DUOL】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdUZvUDNiTkNjbDhaMHczLXNCVWVRc1pHYmNHdC0yRndLXzB1UzZTcjlFVWhpVFRHUFFvNlhmYm56YmhZaGpwa0JWRUNIRFU?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T17:47:09+09:00"
+  },
+  {
+   "title": "関連ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVUZSNnMwWUpUWHVPZ3R0OG81V0ZzUHJHT3JlZmRQd0Rkd251cGNNenppMW8wQ090cGEwc0F1WWpodDNBS0cyai0ycXlTcWctT2htQ3hCTFhCZw?oc=5",
+   "source": "時事通信ニュース",
+   "lang": "ja",
+   "category": "欧州",
+   "published": "2026-12-25T17:43:00+09:00"
+  },
+  {
+   "title": "中国株下落、政策支援表明後の上昇分を全て失う－投資家失望",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByVmExNlhSSV90STBqTmdqakx5ZmFjb2NWVS00bGRqdHBTNHNWeWxDdndwR3RITEFWbnkxS2M1ektWWFJIV0dYTU0yQ0hBZUlCazU5ZGpzNzBibW9nVG1jSlhURHloaDhRblhDbVd6UFI2TFBpRjZ3?oc=5",
+   "source": "Bloomberg.com",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T17:31:07+09:00"
+  },
+  {
+   "title": "トランプ氏、AI半導体規制強化の法案署名へ 中国株は週間2.2%安、約2カ月ぶり最悪",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fdGpBV1Y4Uy1UQUN1Rk1la3lpWFJXZFNIRU40R1liU0hGZFozVVEtOU1sUHF1d3FTcDZOUU44Y0VEN05SNjFuQWNURDNPMkVvdDNVRklaSW1UeEtSd1lpYldxUHFmSDZqTFFWcTFfQnlMN2sy?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T17:25:00+09:00"
+  },
+  {
+   "title": "ウォルマート【WMT】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrcGRFbVlNQTN4UzFoZUlORzhkSUtvdVpsVUJHNlBpMmtLR21YZTBhdzNrM1loRm5hZ1JiS3RuSHdNU2V5VU45d2J3Z1ItUQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T17:08:03+09:00"
+  },
+  {
+   "title": "iFree 中国科創板50【2628】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tT3c0SF9scE9LSTNBNEgzLUhlXzhNOC1Ld3NYR3hYMHc0ZG9ZTU9SX0hQRnN4VVM0dnh6aHpCTEVwWnA1dzdlUW1yakhrTFBlMHc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T17:00:45+09:00"
+  },
+  {
+   "title": "2027年の相場動かす材料を先読み 日銀利上げが終盤へ、米欧は政治が焦点に",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sb25SVmFZNFlmUEdWYmpzd1padEh5T3IzdGJKNUNPWjhJZ21lbDlKMF8wZ0pWREdzSU5vYnB1T0ZyUHpwa1NxMDZoR0ttMVoxVjY0OWR1Wi1Val83M1hpUndzTW0wdFE?oc=5",
+   "source": "日経ビジネス電子版",
+   "lang": "ja",
+   "category": "欧州",
+   "published": "2026-12-25T17:00:00+09:00"
+  },
+  {
+   "title": "個人投資家2億5000万人、今年も失望－熱狂と失速繰り返す中国株 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFMzV0dpR0lWN1BhMzJDUFRJaHVNVG1RVWk0MEh3QndYeXdWMG9QMHVSTk5GTlRDc19odWtkb3NNR2hJMzVGbDdCSWZGN09oRGI4X0NNMDNVb01pTjktQmNQbGowZXBxNFp0S1VqUEp0djJHcU5UbTNGbEFvTF9SS2ctUGo5cFk?oc=5",
+   "source": "TBS NEWS DIG",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T16:30:54+09:00"
+  },
+  {
+   "title": "FRB「ウォーシュ体制」が本格始動へ、2027年は利上げ先行も後半に不確実性",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JbF9QbWZ2RXhoRTFyTUE1R2g5TmRYX082X0ltcGR1TkFYY1JrUFphaEJyUlQtaGJ4VzNsTER6VUJ2UmNuQ2YyTUFqV2x4QVhwdWk2NWZ1QXEzeXNuaEUtUXM5V3BpbGlRb0FjSGNZMWNCakxh?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T15:55:00+09:00"
+  },
   {
    "title": "東証反落、終値は３７０円安",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HZFdLZ1NLdm9Vel9TOGRJcGZMRWN5UHM4UGhndm9UQm9ncV9XaDRDeTM3NzlScXFpSUJ5NTRXMjY0SzVLX1hpcERBM25lZGZYbnUyZ1lwMWNWUVk?oc=5",
@@ -8,6 +632,14 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T15:54:51+09:00"
+  },
+  {
+   "title": "Tracers NASDAQ100インデックス(毎月決算・予想分配金提示型)【02313269】：基準価格・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iUUZVUEdXeUcxZWFJVHpvZFFZcW5EZHU4Z3RHd2NGT2JKa2sybFJXMWV5eDk2dEpYTEY3UkZoLWRReUE0VWhJUmtDWEVfcFdOQWkxag?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T15:54:47+09:00"
   },
   {
    "title": "大引け概況－日経平均は反落 ＴＡＫＡＲＡ ＆ ＣＯＭＰＡＮＹが後場急騰(トレーダーズ・ウェブ)",
@@ -48,6 +680,14 @@
    "lang": "ja",
    "category": "為替",
    "published": "2026-12-25T15:47:00+09:00"
+  },
+  {
+   "title": "AIブームでアジア株の資金フロー変化－ベトナム株から過去最大の流出",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzUmJVNUo5aVJaWHpxbTB4dWJ0amY4a1JzcWZ4N3k0NUJoNnFpTjVWTFJIT1cwNDRSZXRmcmoyU0dCbGVuRWZIV2djSE8zWGN6TnFyWkJxS3A4QjBpRTdBellDanpVQUpiX2J0RmVFcV9QWS1jVlRz?oc=5",
+   "source": "Bloomberg.com",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T15:46:00+09:00"
   },
   {
    "title": "東証反落、終値は370円安 半導体関連銘柄が売られる（共同通信）",
@@ -154,20 +794,20 @@
    "published": "2026-12-25T15:05:33+09:00"
   },
   {
-   "title": "iFreeS&P500インデックス【04318178】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90NlRwdDBpc2d3MkV2RkFDT3RJZGdlc0xyQU5URmhwVkdOYUExNFdaTHJwemtuQVYtUko5T0tjSnZJQmhMNlhRYWRwWkFqQ0RSMThXTA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T15:05:27+09:00"
-  },
-  {
    "title": "為替相場 25日（日本時間15時）",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wdE9UNDVHdzU1SGRkT0U4QWNGRnVqUEdjUFd4UlRlUzM1MzllV3FtYVJZcjNjZXlyRVFVdFIyelRiOVBwTmdrcDRDaw?oc=5",
    "source": "47NEWS",
    "lang": "ja",
    "category": "為替",
    "published": "2026-12-25T15:03:00+09:00"
+  },
+  {
+   "title": "ウエスタン・ユニオン【WU】：株価・株式情報",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkZHhSVFFEdUh0V3V1NkRNSFlGZG42bzZ4RkJDWlJDU1hheDFXY2VqTHp6NFdBZGpHYndCSmdNZUdwRlg5by1YVTRYWk8?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T15:02:58+09:00"
   },
   {
    "title": "２５日の東京外国為替市場＝ドル・円、１６１円台後半で膠着(ウエルスアドバイザー)",
@@ -250,14 +890,6 @@
    "published": "2026-12-25T14:37:03+09:00"
   },
   {
-   "title": "ペトロレオ・ブラジレイロ・ペトロブラス【PBR】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wNmE2aHBCMG1RUzJsbVpEd1ZzYXZENDRLcDNhZWJGVE1jNl9iQjdtcGxLdno1Tl90aUVsS0Nqa2FVQ1Z2YUhLN3ZkcnZZdw?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T14:36:02+09:00"
-  },
-  {
    "title": "円相場、クリスマス休場で161円台後半に膠着 薄商いの中、年内最後の実需フロー通過",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5adW10YmdmemE3dnowSXlhTksxak9oaVhNcjFuYWo0ODJGbXNuSk14eDNxMG0wNHh5Q09udUhMb3Z1NjVoVmF1aWZhRjRGTDJldEpaaV90MnNEV1NQZkxYNzBKWjZ6bVlvdkxWTXBzVlphcWtT?oc=5",
    "source": "BigGo ファイナンス",
@@ -296,14 +928,6 @@
    "lang": "ja",
    "category": "為替",
    "published": "2026-12-25T14:27:24+09:00"
-  },
-  {
-   "title": "iFreeETF NASDAQ100レバレッジ【2869】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FQjFveUF6c1lUY1RaaHljNzdqa0pTa1RINm9WOWs2NDR2WngyMjZMSHRNbEpNNU1FS2xzd0Q1UXpaemx2M3o5aC0tRDhQZmhRaWc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T14:27:05+09:00"
   },
   {
    "title": "モデルナ【MRNA】：株価・株式情報",
@@ -362,6 +986,14 @@
    "published": "2026-12-25T14:07:30+09:00"
   },
   {
+   "title": "今年はS&P500に勝てなかった",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjFmMFVPel9Bd25WdXFZZ0dzQTU1UlBMRVplNWdtSDg2WXgwU05VNlV5WFVlcHJyeHlpWDlWOFFBMG1uQWJ5TFF6YkRxYWtyMXBubnh5d0ttankyeV8ta0hsaDFhYzdnTmdsaDROQ3ItRl9iX2NESVd0VGZLTm5TOGFJeGlZcmNIS0MwWDFsYw?oc=5",
+   "source": "Moomoo",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T14:07:25+09:00"
+  },
+  {
    "title": "12月25日の金価格：世界の金価格は小幅上昇し、4週間ぶりの安値付近で推移した。国内の金価格も小幅上昇した。",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSk1LbDJwQmVXc25WTE5EVzJoQzNWOFBTQ3hhMkNTM3hyMUVmUzRRYmNLN0Y2WXo0aFNLbkV3UERCYzNfbEQwR2YzcG5vdTJDaVNMR0sxVkJwYW5HSFpEdXRpakYxLURNa1l1WGhKNVVHQnlYLUp3UmpkX3RWOXBwaWpFX04wYy11WnVpS0g2VnZjWmxfT05KY21JTFBvd3NFTk9TU0ljQnNKX1hTcFh2dw?oc=5",
    "source": "Vietnam.vn",
@@ -384,14 +1016,6 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T14:01:11+09:00"
-  },
-  {
-   "title": "SBI・V・S&P500インデックス・ファンド【89311199】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBub29LdVJRaElPNWsxVDMyRkxkVHNnR05ya0MyN1EyalZHd2dZUlJkRlJ5MWVpSnpOdi0zcG5xem9DWlMzUnY1MU5EdDZSQzRfV2E5OQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T14:01:09+09:00"
   },
   {
    "title": "14時の日経平均は311円安の6万304円、アドテストが105.72円押し下げ",
@@ -450,14 +1074,6 @@
    "published": "2026-12-25T13:52:18+09:00"
   },
   {
-   "title": "プラグ・パワー【PLUG】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pSG13YUpURzdZZ3p1RExPM1AwUUprbkdRZFI4ZTVOX3JDNnpudXdSWGRPV05nUDVUSkpybmJZYlpVQzBjSkxDejE3SzlYZzA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:50:05+09:00"
-  },
-  {
    "title": "Tracers NASDAQ100ゴールドプラス【02311251】：基準価格・投資信託情報",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85Uk1sLUdKRUhtTFZtcXpEaG50OVg0a2F0Y3ZwdDV3Q29pUVp4TElfLW1TME1kbkhRS1BTN21DU1lCT3I4bEF5b192WnoxUVNtY1B3Wg?oc=5",
    "source": "Yahoo!ファイナンス",
@@ -474,6 +1090,14 @@
    "published": "2026-12-25T13:46:00+09:00"
   },
   {
+   "title": "米国株の「サンタクロース・ラリー」が始動、年末の税務上の売り（タックスロス・ハーベスティング）が鍵に",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Kd0kySVlQb1REdnJKWUF5VmhOWjd1a05Ga2FoZEVCYXdBanoxcGpyRXlGUFhrQnMwelo1SnN5b2duMHoyQW5SemtqTmV0MWcxY1QxalpldjZSYk13TnlNdzJrVHJEOXVyTEVxdG5hb2VkMnhT?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T13:44:40+09:00"
+  },
+  {
    "title": "eMAXIS Slim国内株式(日経平均)【03311182】：基準価格・投資信託情報",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zdkVBRWpTSVZ3Y2YxbjVlS2RTTG5aZElFZGx6Vnd3Y1BJUk9KSVduckVyUnUxZWFtcFN4em5TbXJQcUUwanQ0c1FmMVRvMFNDdGR4cw?oc=5",
    "source": "Yahoo!ファイナンス",
@@ -482,20 +1106,12 @@
    "published": "2026-12-25T13:44:18+09:00"
   },
   {
-   "title": "ソニーグループ(株)【SONY】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaWnphQUR5QkRjZVlTVmx6UFR5V014TllydmRXWkxLMjQyQlpTTTV0ZXN6b1lsNVZBTGlQMXJGcGFTbHdkcFJuYURxeFRfLTg?oc=5",
-   "source": "Yahoo!ファイナンス",
+   "title": "アジア株 中国本土を除いてほとんど休場",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FZGQyZnlvajZldnktS0V4MEZSZFRYQzd1QmZlRmtOUllNckphaWNrbklEMXhOY1NzNTEwck55Z3lWNjNfQ2pfOEs0Mml5b3NqRXc?oc=5",
+   "source": "株探",
    "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:42:19+09:00"
-  },
-  {
-   "title": "(NEXT FUNDS) S&P500 半導体・半導体製造装置35%【346A】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fd0J0MHladHBKQ2VUazR0SkxrcjVOLUJXdHEwbUNUamNuOC1SLW5RWk42eloyU2FHZ0FSQk9ST3o2VWw4UFh3alNBaDVrMUhRNFE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:40:06+09:00"
+   "category": "アジア",
+   "published": "2026-12-25T13:43:00+09:00"
   },
   {
    "title": "本日（2026年12月25日）の金価格：SJC金は1オンスあたり1億3150万～1億3550万ベトナムドンで横ばい。",
@@ -514,22 +1130,6 @@
    "published": "2026-12-25T13:38:00+09:00"
   },
   {
-   "title": "米国株の「サンタクロース・ラリー」が始動、年末の税務上の売り（タックスロス・ハーベスティング）が鍵に",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Kd0kySVlQb1REdnJKWUF5VmhOWjd1a05Ga2FoZEVCYXdBanoxcGpyRXlGUFhrQnMwelo1SnN5b2duMHoyQW5SemtqTmV0MWcxY1QxalpldjZSYk13TnlNdzJrVHJEOXVyTEVxdG5hb2VkMnhT?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:35:00+09:00"
-  },
-  {
-   "title": "アジア株 中国本土を除いてほとんど休場",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0RWFKc3RJeHVOd2FxZU90N2FqOURkRVRKbExjeEQzb2l0eENNeWJSQng1NFVnMFFYdEdBWkR0WHhQY2poRmJlRg?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "アジア",
-   "published": "2026-12-25T13:34:08+09:00"
-  },
-  {
    "title": "国内の金価格は、世界価格よりも1オンスあたり2000万ベトナムドン高い。",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmIxT1QxOWlfOWNiSGdqN1paQkY2aGs4OC10M1JBUEZ0R2JpNVZaa3h0ZFNiYzBVeXItd01LV2hydk5KcXBFWmUxSjg3N1FiYTFrSUNJMUw4NE1aREllMG9BSzhEZmZlUjg0TldtOW5RdWNBUVRpdXJWU0daX0lfQXJkSkhteUlHdFE?oc=5",
    "source": "Vietnam.vn",
@@ -546,28 +1146,12 @@
    "published": "2026-12-25T13:30:14+09:00"
   },
   {
-   "title": "NYダウの指数情報・推移",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:28:25+09:00"
-  },
-  {
    "title": "Tracers 日経平均高配当株50インデックス(奇数月分配型)【02313241】：基準価格・投資信託情報",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iRWo5aHlsZk1rQWZrZmxtaS1hb2t6VlY3dFpRUHRGODJsVGdMR0tkRDh4UFFwY1h4SE9fUFRaQVo2QzItVGpySkx3Uk10NmczOElhZw?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T13:28:22+09:00"
-  },
-  {
-   "title": "シールエスキュー【LAES】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95cm44Sk1LdUxvWTF1M2x2ekk2V1VjNkVGQlV5QWFJcHpHTFAxXzcwMzZuUnJCSkY1Q0x4YnM1QjVpTFVHbjJyS0w2ZXJoNjA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:26:13+09:00"
   },
   {
    "title": "ウォール街の2027年米国株見通し、金融危機以降で2番目に大きな対立：S&P 500目標に2000ポイント差、金利経路も分裂",
@@ -584,6 +1168,14 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T13:22:41+09:00"
+  },
+  {
+   "title": "S&P500種指数、1カ月で2度の異例シグナル BTIG「7400ポイント突破でも調整終了とは言えず」と警告",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0dMV0NXTmRQNUJza0t1UXItME9YN2puTVVSeUhZWHNia1Jld0liVkI0ZVl1VG02Umx0eWRUMGtEcThtR1BUWDdreklTdGlZZjgzdERzLW1HV3JpMlpvdXFQNmdFTTVZOUJIZEdFaXRMYWdG?oc=5",
+   "source": "BigGo ファイナンス",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T13:21:08+09:00"
   },
   {
    "title": "(株)テーオーシー【8841】：株価・株式情報（夜間PTS含む）",
@@ -610,6 +1202,14 @@
    "published": "2026-12-25T13:15:10+09:00"
   },
   {
+   "title": "米大手3社、中国株に強気見通し CSI300指数は27年に最大22％上昇予想",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HcDB5a295NVFvdEtGMV9xX0tuenBCakRhSFVVOG9nbGIzVGIzRzNwMnVKZ29PRkJ3ZXdENXV1ZnNrbHJiZWZBQmpEX1JFUTJCbF9tRVV0ZGNNdS1zRGtYUlhvMzZqN09qenFEZHdSM28?oc=5",
+   "source": "TradingView",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T13:13:50+09:00"
+  },
+  {
    "title": "ＤＩＣ[4631]の株価・株主優待など。",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZkFJVW1EX0dLWFFUMmUzckhaYVdQZmQ3ajdhZGNPS192eUQ3VWo4UlExdlVtR2FYQ1RjZDJMUVhSVGgzSDJwekxJMjdtWE9oSXVNaGhoaEc1Zw?oc=5",
    "source": "日本経済新聞",
@@ -626,14 +1226,6 @@
    "published": "2026-12-25T13:11:36+09:00"
   },
   {
-   "title": "シースリー・エー・アイ【AI】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKSU9zMzctQnFSTG9FVDFzdlV5eVdsQVJVZG9tZFF5ZlhaVkdrSUZJYURzWDRNT2VGUVJDMXdQbXZuYVU1VTc0dkdmbGI?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:11:06+09:00"
-  },
-  {
    "title": "2026年12月25日午前の金価格：1オンスあたり100万ベトナムドンの上昇後、安定。",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajJpOVgza1FFamJEY0h3Mk82NDVvcmp1bXVXbGtqUlVPSEhXbUN4R1FuQmN0T3cxZzY4bmxfOGYzY2ltWTRJd2tRd3VKWnJqenA2TnF6RGFkMVRBanpBeG04cFY3Q2tCb2Fkc3hfaDdNWWM2Wklwel9SMlF5YUhuUnJPVE93Z1NkZ0twdklKSlplS2U2bGxxNERQOA?oc=5",
    "source": "Vietnam.vn",
@@ -644,7 +1236,7 @@
   {
    "title": "中国：株取引の損失補填約束は無効、運用者に4割の賠償責任",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PQ2phM1UyUzVaRWNMeUFudXhuQkY2bWpKRUpjUEFMcmpHTDV6bFRQODlEM2dueUkzb2pHQ3AyWVZZUkZ6RjRNQjBUUEVIZXlyc3hNb2JyRE4zTW1QMDRNcTZpR2lhbkNN?oc=5",
-   "source": "ashu-chinastatistics.com",
+   "source": "亜州ビジネス中国",
    "lang": "ja",
    "category": "アジア",
    "published": "2026-12-25T13:09:00+09:00"
@@ -656,22 +1248,6 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T13:07:11+09:00"
-  },
-  {
-   "title": "アップル【AAPL】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:06:44+09:00"
-  },
-  {
-   "title": "SBI NASDAQ100インデックス・ファンド【89311265】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RT0lFNkU3dUt0N2V6a3p4Nm5LWmwwRkRhVXV6M0hpS3BLVXF0RjRJdTlZTzNuVmdHM3R2ZDlGZW9SRHFGVHVRcXNGZzRRSmdlQ3B6bA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T13:04:41+09:00"
   },
   {
    "title": "13時の日経平均は376円安の6万239円、アドテストが120.82円押し下げ(株探ニュース)",
@@ -722,14 +1298,6 @@
    "published": "2026-12-25T13:00:33+09:00"
   },
   {
-   "title": "【日本株】2027年の株価はマグロが占う？注目の「初競りアノマリー」",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9taEJjbnZEZXhfbzVBaE1SdThZLW44MnBJemlkak5wVFF6VEEybS1zRkhCbGMzbjNmWUc0S21wejdBRV9mMDRMWGNCaEpNN0xDRk1HWtIBV0FVX3lxTE56dVFVdlViUF9ubEU4WmhMMV9ObmtIMkxoUVJJTXViMEdNZVI2SEl2SlV3VHBPX0ppQXBfeUlvVkRWVWpSQUFEX29mbUZ3aGE0a1ZZOVM3WQ?oc=5",
-   "source": "マネクリ",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T13:00:00+09:00"
-  },
-  {
    "title": "1月28日のFRB利上げ確率は「8割超」、2027年の米国経済と金利の行方",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MZGhvT0s4ZDB1aEVfTjFMX3hneXk1aEt2T1ROLWc4UHRtM2VzQ21tUldhWFRoWFFFRENkaXZkQm10VE03X05nTFN0YVJ3bFhmaUpzTDFWaFRtdw?oc=5",
    "source": "Forbes JAPAN",
@@ -738,12 +1306,12 @@
    "published": "2026-12-25T13:00:00+09:00"
   },
   {
-   "title": "楽天・プラス・S&P500インデックス・ファンド【9I31223A】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aeVJsQTkyM0ZlMm8yTEJLQlJpZHlqWmhjWnhDQmZERTJONGY5QVVOdDRKaldjVmhIcVNIRkY4eUJnX0pXQllycUhHRW11QlktNFZxcw?oc=5",
-   "source": "Yahoo!ファイナンス",
+   "title": "【日本株】2027年の株価はマグロが占う？注目の「初競りアノマリー」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9taEJjbnZEZXhfbzVBaE1SdThZLW44MnBJemlkak5wVFF6VEEybS1zRkhCbGMzbjNmWUc0S21wejdBRV9mMDRMWGNCaEpNN0xDRk1HWtIBV0FVX3lxTE56dVFVdlViUF9ubEU4WmhMMV9ObmtIMkxoUVJJTXViMEdNZVI2SEl2SlV3VHBPX0ppQXBfeUlvVkRWVWpSQUFEX29mbUZ3aGE0a1ZZOVM3WQ?oc=5",
+   "source": "マネクリ",
    "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:58:48+09:00"
+   "category": "日本",
+   "published": "2026-12-25T13:00:00+09:00"
   },
   {
    "title": "国内の金価格は軒並み上昇し、SJCは1億3550万ベトナムドンに達した。",
@@ -762,28 +1330,12 @@
    "published": "2026-12-25T12:55:00+09:00"
   },
   {
-   "title": "Tracers S&P500トップ10インデックス(米国株式)【02312245】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBreUNyMUNTVDRRVmozMGtRdkM0MjdXTWxod0RqWERMaWxTZXN3LVY4UnRyWVZ2NDFLOXdneFc0RnVqYmUtcjZfcXdEVHdyOUNucWpZaA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:54:41+09:00"
-  },
-  {
    "title": "(株)ＲＥＣＥＰＴＩＯＮＩＳＴ【660A】：株価・株式情報（夜間PTS含む）",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZGxpdGJsRzFqQ2pfanJLbUVCMHk3cThtZmVWY0tHNzRGbTV5Q1ZTbkpyYXBMeVBlLU1fSEVoMmZLM1lSVHhFWnA4eUVIeGM5U3c?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "株・企業",
    "published": "2026-12-25T12:52:43+09:00"
-  },
-  {
-   "title": "エヌビディア【NVDA】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xcERaYlUwR2Rhb0pfZnNyNExXTmhkeHd5MjVsSTNwdG9tR041dE1hYkdPSGswOTFranNkVW85U0cwQ25CaGh0bzJEbnk3UkU?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:52:40+09:00"
   },
   {
    "title": "ユーピーアール(株)【7065】：株価・株式情報（夜間PTS含む）",
@@ -818,28 +1370,12 @@
    "published": "2026-12-25T12:44:00+09:00"
   },
   {
-   "title": "アンソロピック【ANT】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vVDlBZzBDWDdONG5Kc1BuRkhCbEtkZEdFeFcyazVFUkZudEtsNXFONFA2cGR3Sm5CQUZvR3p6dm5sbWxWc21zRGlaeklKZw?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:42:42+09:00"
-  },
-  {
-   "title": "スターアジア不動産投資法人【3468】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kcW1MZ2tKdzdYZjlpU3RINEIxY0hOYTR3Zk5ZRHdGYlpVWnlSclZGUmZwa2F6b3dua2NkQkc2Y1c5dS11UzJ6dTlfVHVOMEEwUVE?oc=5",
-   "source": "Yahoo!ファイナンス",
+   "title": "中国株前引け（25日）：上海総合指数は0.42％安",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54LTFiZ1E5MnlmMWR0SjcyWF8tQmU5QVczYTBya0pDVzdzY0VGQXJWa0w2bm5jN2ZxTTdRbF9rWDlVLTFkR053V1BiRXJQYkZQOFNIek0zelY5TGV1VzJ1d2lxQVl5S2NrQmhudXVmVzQ?oc=5",
+   "source": "TradingView",
    "lang": "ja",
    "category": "アジア",
-   "published": "2026-12-25T12:42:42+09:00"
-  },
-  {
-   "title": "レッドワイヤー【RDW】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pXy1KMEVwUk5yVERVa3lQUEQ5QnpxbEhTU2RROWFiUFFhSHhUM2xnUEUxaERwSEd6X0JPT01FXzc0elZSVVFnYzl3RUV3dw?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:41:16+09:00"
+   "published": "2026-12-25T12:38:00+09:00"
   },
   {
    "title": "9月の内航輸送3.7％減、原油4割超減",
@@ -863,14 +1399,6 @@
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "日本",
-   "published": "2026-12-25T12:35:08+09:00"
-  },
-  {
-   "title": "SKハイニックス【SKHY】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sb1lUaF9vQ2tabkZ3aWlITzJwSjRIb1RMZTNzY3lmcTl1UUNRdDhfaGJUQW1sdGhCLTMwT0xvZk9Ta0FVNFA4dXZjdmxKck0?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
    "published": "2026-12-25T12:35:08+09:00"
   },
   {
@@ -1082,14 +1610,6 @@
    "published": "2026-12-25T12:10:37+09:00"
   },
   {
-   "title": "テスラ【TSLA】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:10:37+09:00"
-  },
-  {
    "title": "Ｓｔａｔｅ Ｓｔｒｅｅｔ ＳＰＤＲ Ｓ＆Ｐ ５００ ＥＴＦ[1557]：State Street SPDR S&P500 ETFに関する日々の開示事項 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BTmVmc0c4VlRNNi02WUZiU0d2SUpNemx1NEhGZDFPdDZMcUV0bHcyU0dlRUU2cDBuMmFnQUpjeDZqOGZTdHRlRnR1VGdYVVkxY1l0NnNTZ0tudTl6T0VaMTZzSVM5dkx6LVE?oc=5",
    "source": "日本経済新聞",
@@ -1103,14 +1623,6 @@
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "日本",
-   "published": "2026-12-25T12:08:35+09:00"
-  },
-  {
-   "title": "iFreeNEXT NASDAQ100インデックス【04317188】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbGpmbnhxMGUyWlN4b2llZ0lXM3QwcnA4a2Niak9WeHEyd3BaN0xrY3dmZExQM1hXZV9BUFVWNUdST0hoYmFOWlhkYS1sa0VjYmJVYg?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
    "published": "2026-12-25T12:08:35+09:00"
   },
   {
@@ -1136,14 +1648,6 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T12:04:35+09:00"
-  },
-  {
-   "title": "ウーバー・テクノロジーズ【UBER】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03bmRkQ0tKVlBWdU5UdlZTVWxfWTVINnFpUmIzTW41LTVsY1VHNlAycU9qTEkxMWkwTjF0QzNlTWthV21uWmJQd25Dc1ozMmc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T12:03:21+09:00"
   },
   {
    "title": "トランプ・メディア・アンド・テクノロジー・グループ【DJT】：株価・株式情報",
@@ -1248,22 +1752,6 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T11:48:33+09:00"
-  },
-  {
-   "title": "ジャイア・セラピューティクス【GYRE】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JdlR0R1dvb0R5WGxFdnVWX29KZjBQSktWX3Z1YlVOVGN4bnRleWR3WTJremRpczNiOEV2bXEzVEU0T1QwQjNwMXVoejNxR0k?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T11:48:33+09:00"
-  },
-  {
-   "title": "ゴリラ・テクノロジー・グループ【GRRR】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVbTY5RExRVGQ3dlJQbnpsdDFtQ29GUDFQelQtelNXX0l4Q19GNW1yUnRxWjA0Vk1jTWZVeVFPaG5fVWkwVnFuNlpqSVNTWkk?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T11:46:54+09:00"
   },
   {
    "title": "純金上場信託(現物国内保管型)【1540】：株価・株式情報（夜間PTS含む）",
@@ -1378,12 +1866,12 @@
    "published": "2026-12-25T11:30:00+09:00"
   },
   {
-   "title": "GX NASDAQ100・カバード・コール【2865】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pVndaZW5YV25uYlFnaE90eGVYeE80ZTdXREZGRlN1YWhTWXNsdEpubFZtRGtNNW9YbDBKRlZHVUZjZzAzNC1KTEpncVJpZk1yVWc?oc=5",
-   "source": "Yahoo!ファイナンス",
+   "title": "マイクロE-mini 先物",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmc5bUhYOVdUd0t1ZWkyNjBvOEExRVlJVWNjYld1dlh2RUU5eEZNOVdRVXFYOTZrelU0dUZMRTJMM0R2V1lqOFEzMWJnSllDLVdra3daREpQTlNVcFBvM1RqWjVhZENSVE9HMnl4am1Rc2k4XzFGWFFlVFItdkp2bHVQY0pOSUxabTFz?oc=5",
+   "source": "CME Group",
    "lang": "ja",
    "category": "米国",
-   "published": "2026-12-25T11:26:37+09:00"
+   "published": "2026-12-25T11:29:37+09:00"
   },
   {
    "title": "マーベル・テクノロジー【MRVL】：株価・株式情報",
@@ -1416,14 +1904,6 @@
    "lang": "ja",
    "category": "米国",
    "published": "2026-12-25T11:20:00+09:00"
-  },
-  {
-   "title": "iシェアーズ S&P500プレミアムインカム【452A】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IaUlXYUt6WWFlTGtOelkwMUwwb01mUzJzRjBXYXd4cjBYeVhLMVA2NG1sQTVGdFh4eTZOMmFENVp3c3pfNldsSnAxMTVuUlZ0TkE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T11:18:35+09:00"
   },
   {
    "title": "GX 日経平均株主還元40-日本株式【465A】：株価・株式情報（夜間PTS含む）",
@@ -1506,14 +1986,6 @@
    "published": "2026-12-25T11:03:00+09:00"
   },
   {
-   "title": "Tracers NASDAQ100インデックス(毎月決算・予想分配金提示型)【02313269】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iUUZVUEdXeUcxZWFJVHpvZFFZcW5EZHU4Z3RHd2NGT2JKa2sybFJXMWV5eDk2dEpYTEY3UkZoLWRReUE0VWhJUmtDWEVfcFdOQWkxag?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T11:01:55+09:00"
-  },
-  {
    "title": "11時の日経平均は151円安の6万464円、アドテストが70.12円押し下げ(株探ニュース)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGl4bUFyNkdZQTBlNHlySXNHYXBHZUZXNFVsT19aMVFOSlNXSTRVZEJPdXowMWFqYUxDcG94d1lTZnFlNmhMN3BtbElMclFJYXFBeGVMLTVHaGotTDNId2VUMFA3VFFSTDVRaG1QV2JhZlo5VWJEbExLMURLWFh4U24wOFMtcFk?oc=5",
    "source": "Yahoo!ファイナンス",
@@ -1544,6 +2016,14 @@
    "lang": "ja",
    "category": "欧州",
    "published": "2026-12-25T10:48:42+09:00"
+  },
+  {
+   "title": "香港株190億ドルの自社株買いでも下落止まらず！テンセントは約4割暴落、A株は1800億元を突破",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYbnUtWnZVUzNVX3dLQXFySERtcGJiU2IxLXdMa0ZaYjJVOVFwTlRRVDc4SkRkQ241dExMLTV2bThLeXpXQXpEX2IyQ2lkVVpJd19HZmVkX200R3c2Rk1yOFhxTFZ4ZVp1RHFLaXkybk1KUlY2alRhSEV5VQ?oc=5",
+   "source": "VOCO News",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T10:45:15+09:00"
   },
   {
    "title": "東京円、１６１円台後半",
@@ -1618,6 +2098,14 @@
    "published": "2026-12-25T10:25:00+09:00"
   },
   {
+   "title": "海外商品先物相場一覧（24日)(トレーダーズ・ウェブ)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmp2N2JPRmNvczBQbW0wNFVhamFPMlJLLXlxOV9FRFlteHpGUlVDeGhWb2d6bXFHa2xNR2JEMWRqcnJBUUFhY1pTa19nRlZraXZ2bzUwQmhHMGtsT2pnV3g1OWNWaGZ6UzU3NXBNaGo5OHoxUEZtR0loREdtV283S000MnpjNDg?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T10:21:24+09:00"
+  },
+  {
    "title": "米国株情報＞ケーブル・ワン、ニューヨーク証取が上場廃止通告(ウエルスアドバイザー)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWhpZl81TXUzUDBuQzhkbnZ3WDdYMDg3YVJQQ3RxWk81WVZPT1k4YUhVX25kNFJocU4yNE9CZ1lxX0xhN0lGTlZlMUdEZXpoejNpWV90UGkxbWM5bDNIZXI5OU5YNGxSSGhwZnc0bmYyUTF1OVVhNkVUV1BVZlkyZVdpaEpja0k?oc=5",
    "source": "Yahoo!ファイナンス",
@@ -1650,12 +2138,28 @@
    "published": "2026-12-25T10:13:28+09:00"
   },
   {
+   "title": "ＦＲＢ理事、２倍利上げ言及 １２月会合、インフレ警戒",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpLXJFODFiWHFmM1Nxb0FSTWVrcXlGMENYY0xqc0NCMU1ySV91UXVZakpIaTVBdjV4dmFMQWxoOEQxY24zV2c1S1pRNzBNS3ZlQTBoZWZIbHU1Wk0?oc=5",
+   "source": "山陽新聞",
+   "lang": "ja",
+   "category": "米国",
+   "published": "2026-12-25T10:13:08+09:00"
+  },
+  {
    "title": "東京外国為替市場概況・10時 ドル円、小安い(トレーダーズ・ウェブ)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWpfVE9TY3pYdGZOMmtZUWI0dmFFZU9ubUxGZ1VUYnBEQy1mb3g5N1hGZDVHNG1pa24xRHlNZVpwb2xrSjF0Z3dQLUpSelRIQll0ZnlIV2wxY2dzVlVNWVRmajR3NFQtZUU3YUxZOXpvYWVTckowd3lKQzVuZy05SkR4WlQxM2M?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "為替",
    "published": "2026-12-25T10:07:07+09:00"
+  },
+  {
+   "title": "欧州中央銀行は、2027年2月に再び利上げを行わない可能性がある。",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0JwTlBzQV9GcW83U0dDbTE0cDJKQVJreUFSODlLTWtLVmdMSlZuYnpuLU5QU2tKTzNLbnVla2FEYzYzZWcxRmJMdHZpRTFFb1RtWXRyaC03YTVvbHl2RGpSTkNDMjFXQ1p6aDZ1ZzlKR1BFNnFXbEc2V0l3bVN3V3JGcVVEUmhHRW9fTURpcG4yMnc?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "ja",
+   "category": "欧州",
+   "published": "2026-12-25T10:03:46+09:00"
   },
   {
    "title": "クリスマスを前に、世界の金価格が上昇。",
@@ -1666,28 +2170,12 @@
    "published": "2026-12-25T10:02:29+09:00"
   },
   {
-   "title": "iFreeレバレッジ NASDAQ100【0431218A】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSi1zclliczk4Wk1BZm5iNnJIZkw2S1QyQU1TOHlrc2d5Z0YwcVZqMlkzVEx4TGo0V1ppUHdIMk1LMTMxSGtWWUNBMzlxV0JCRWJNZQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T10:02:14+09:00"
-  },
-  {
    "title": "外為：1ドル161円92銭前後と横ばい圏で推移(株探ニュース)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNemswbVhNSUt1WHpTdm84bGlYa3k5UXpXcUx3d3UtbWUweDZ0SlItcktYdlFDbGg4MFktUkhCaUJaamRHYWVSWjRLTjNlVEhIVzVqMTFmb0NNMkxxZWRJVnJPaHhIcmZ6WndvSE1hOTNoY2R6LVlXdjZ3N0oxdjU3bk9kUVpLWjQ?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "為替",
    "published": "2026-12-25T10:01:51+09:00"
-  },
-  {
-   "title": "オーロラ・カンナビス【ACB】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZ00zbzZ5RW4xLUhQbWp6TktCc3FnT2V5SmhBOW41cGp0cDEtWXJIa201VnVHX0R5aW9rd0dzM3AtcjBJeWdxdk1rWl96QQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T10:00:26+09:00"
   },
   {
    "title": "ロードスターキャピタル(株)【3482】：株価・株式情報（夜間PTS含む）",
@@ -1738,22 +2226,6 @@
    "published": "2026-12-25T09:59:00+09:00"
   },
   {
-   "title": "クァンタムスケープ【QS】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iMVh1LXloS0IwUWVDU2hlYWZSd3loaEZpZEZEYkF1N0ZWT191U3hjUWJBWHdHcWFPb0J4X3NCb0ROS2ZRN2Mwc3pKcDY?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T09:58:44+09:00"
-  },
-  {
-   "title": "コアウィーブ【CRWV】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lcWJJWDR4T3JPOWJmRWtDTlBJeC1SQUttUGoyR1dEZXVnRUhQQUd5TjI5cGtLZHYyUVh6bzhMMlBoQThURGJrdFJzS2xadzA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T09:58:20+09:00"
-  },
-  {
    "title": "米S&P500種株価指数、稀な3日間の急騰：10のチャートが示す希望と警戒すべき理由",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mbUp2MTA5cUpaUjNXV0xFQklfUzhLRDZmUlJNTEFpbURsWXRlbENPcE5EN1RBTzJJWU0wY3JoVUFuVmN1N0NoNkhFMzdUN21xdWdYNXpvRG5RYUhvWktzM1Q3UUJpOEowVkNGTVlFdDB3Sy0x?oc=5",
    "source": "BigGo ファイナンス",
@@ -1780,14 +2252,6 @@
   {
    "title": "プロクター・アンド・ギャンブル【PG】：株価・株式情報",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91U0JPNmQwZ2dvMWhVN1dsS3ZUVDVXV3dyUmN1RXFWcnZ1cmZMbHNjX1F1bHNKUmtKOE5rb0hsYkFBbTl0LUVxdjhlR2c?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T09:53:05+09:00"
-  },
-  {
-   "title": "ルメンタム・ホールディングス【LITE】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZXRpbFY0eVRiaHM4WFh0cTVWcWtGdkVnbGpKYXl1N3dzamZNa3BXZTlxYzJkT2p6ZjhnX2w4SlFTWndsUlpCZnhmbURaSUk?oc=5",
    "source": "Yahoo!ファイナンス",
    "lang": "ja",
    "category": "米国",
@@ -1834,6 +2298,14 @@
    "published": "2026-12-25T09:34:00+09:00"
   },
   {
+   "title": "香港市場：クリスマス休暇につき休場(トレーダーズ・ウェブ)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBkOU03NG1QMkpsMWgxajBTZVk4QzFDR205czRtZE9ScGxoM3lOeVJGWnVlU00yMXBGaXlOeFNaX1RPZmJiVzF0Q0lNZEJnTkRFN3NycGNLOUlRNEVfUFdSQkdxcVFYSXF3UUxIOTlnVkV2b016cldmbHA3dmhYX3hkdkh4OWM?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "lang": "ja",
+   "category": "アジア",
+   "published": "2026-12-25T09:30:59+09:00"
+  },
+  {
    "title": "〔東京外為〕ドル、162円近辺＝市場参加者少なく横ばい（25日午前9時）（時事通信）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zZVktOFI4WFB6SHNVaFJYRWFlbmFETlg1LWRwTXk3azhpYkZzVkxGYW5xY0VQMHZJYzBjelBUVVNvd3ZtQVpua3pVX05JR1R5S1lPU3ZYRWgzb3ZFMGhYTl9obnpLSTFSVEQ2SDRqaG16Qy15WjVRQ0xIWnBqVms?oc=5",
    "source": "Yahoo!ニュース",
@@ -1866,28 +2338,12 @@
    "published": "2026-12-25T09:26:20+09:00"
   },
   {
-   "title": "メディシノバ【MNOV】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hWl9ELUdGYnU3aUE0NjNndS1FcjIxOVNNZTFlVkFFTWFBUV9tdzl0ci1Hc2Rpdk50djA5ZUR0cnFkXzRPWC1jUGRFX2NKRjQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T09:25:30+09:00"
-  },
-  {
    "title": "今日の為替市場ポイント:◆ユーロ編◆リスク選好的なユーロ買い・円売りはやや抑制される可能性",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbU9OdENURGFLSG15TU1SemZJVzBOcnFCb1lhdjRmSWE0U3lUZGItVm5uU0g2MlpwcU5xM1JCcmZpb1hta1JXb3pFek5CWWFsdEVSNmlBbmV4Uk5QUzItSXcwRVhhQjVtdWNEMzdUVzJEYWExd0VZcUdWd0ZvY0lNMldsQTNZcGVhem1RdtIBjAFBVV95cUxPbU9OdENURGFLSG15TU1SemZJVzBOcnFCb1lhdjRmSWE0U3lUZGItVm5uU0g2MlpwcU5xM1JCcmZpb1hta1JXb3pFek5CWWFsdEVSNmlBbmV4Uk5QUzItSXcwRVhhQjVtdWNEMzdUVzJEYWExd0VZcUdWd0ZvY0lNMldsQTNZcGVhem1Rdg?oc=5",
    "source": "ｄメニューニュース",
    "lang": "ja",
-   "category": "為替",
+   "category": "欧州",
    "published": "2026-12-25T09:20:35+09:00"
-  },
-  {
-   "title": "iFree 中国科創板50【2628】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tT3c0SF9scE9LSTNBNEgzLUhlXzhNOC1Ld3NYR3hYMHc0ZG9ZTU9SX0hQRnN4VVM0dnh6aHpCTEVwWnA1dzdlUW1yakhrTFBlMHc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "アジア",
-   "published": "2026-12-25T09:20:05+09:00"
   },
   {
    "title": "森ヒルズリート投資法人【3234】：株価・株式情報（夜間PTS含む）",
@@ -2010,14 +2466,6 @@
    "published": "2026-12-25T09:04:34+09:00"
   },
   {
-   "title": "ウエスタン・ユニオン【WU】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkZHhSVFFEdUh0V3V1NkRNSFlGZG42bzZ4RkJDWlJDU1hheDFXY2VqTHp6NFdBZGpHYndCSmdNZUdwRlg5by1YVTRYWk8?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T09:04:08+09:00"
-  },
-  {
    "title": "「全部買い」から「全部売り」への転換",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MVU9LZzVkMFFrU0ItbWV0a1VBdU80eVg3eXNieXNIQy05ZGVya2hwbFc5ckFHN1pzSHBlaDdzUUJIdkczcXdvTUloYUxVdmRQZHVnV3E3bXV2Zw?oc=5",
    "source": "トウシル",
@@ -2098,14 +2546,6 @@
    "published": "2026-12-25T08:29:00+09:00"
   },
   {
-   "title": "ウォルマート【WMT】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrcGRFbVlNQTN4UzFoZUlORzhkSUtvdVpsVUJHNlBpMmtLR21YZTBhdzNrM1loRm5hZ1JiS3RuSHdNU2V5VU45d2J3Z1ItUQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T08:28:05+09:00"
-  },
-  {
    "title": "日本市場、株式の上値重く円安地合い継続へ－東京CPIに注目",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COWF4Mm9UTGpDcXFTOXoydDJJZDlnbXhaSlktMVJTaUV1STlJbnRmQjBJWlNHSldBY3ZCUjlsQlppdTJMbWtRYUxPSUk0T0FsVnlJdER4cU9SRzVsNXFPeVVLV2pOV1pDQVRhNVlyRUtybnkyaWVz?oc=5",
    "source": "Bloomberg.com",
@@ -2160,14 +2600,6 @@
    "lang": "ja",
    "category": "商品",
    "published": "2026-12-25T08:20:35+09:00"
-  },
-  {
-   "title": "デュオリンゴ【DUOL】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdUZvUDNiTkNjbDhaMHczLXNCVWVRc1pHYmNHdC0yRndLXzB1UzZTcjlFVWhpVFRHUFFvNlhmYm56YmhZaGpwa0JWRUNIRFU?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T08:20:29+09:00"
   },
   {
    "title": "今日の株式見通し=堅調か 休場前の米国株は上昇",
@@ -2240,14 +2672,6 @@
    "lang": "ja",
    "category": "米国",
    "published": "2026-12-25T08:05:03+09:00"
-  },
-  {
-   "title": "(NEXT FUNDS)NASDAQ-100(H無)連動型上場投信【1545】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kUjZVZ3hSa0RoWDdoQV9UQUNGNEJLbUtIU29iUnNYSGVDSFVvTnZMblAzVy1OLTRzOUNMOUduYWVHUmNXVDMtWFUwS3ZGSGp1Z2c?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T08:02:50+09:00"
   },
   {
    "title": "トヨタ自動車(株)【TM】：株価・株式情報",
@@ -2458,14 +2882,6 @@
    "published": "2026-12-25T07:29:49+09:00"
   },
   {
-   "title": "ニオコープ・デベロップメンツ【NB】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01TWk3RVJDR2FwV2g2UF92MHcxQ1NZQ3hnV2tGQW91WmNqU1JxYTlOcnEtdVNpUlozMEQ3S3k4NFNvaGNVZTVqTGdyTDY?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T07:29:45+09:00"
-  },
-  {
    "title": "米国株、サンタラリー初日に主要指数上昇 半導体は軟調",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnk5WU94dE5NQmlTRGJZRUpkMFByQUtiUnNJMndFUWx3WG85Z29iUVdZMkU1VDh1d3NBSEJZZDgyNlR6bDN3NlpvRk9MQkJ2dm9GNDRvSVBsWTlEeTBvWkpHQXBjUE8zZ2lVZ1BkWjVhQTk5bHVkdHFsTkpwNFNfUUFJaGptZUdR0gGcAUFVX3lxTE5zMzJ3OXFabGJqR1QzSFFkYm9oOWl4VHR6YjlnV0IxYzViUVY4VWE5QzVjVnhVR1JtYTFseTVFbzhDLVJRZDcwd0xuYjZheFM0YUdIbXhYWmxZbmY1QmhiRU9NeDNUdHZSZzJxeks1TVVKRXNHTkJSWWM1LW5Ca0I5ajNZN0VMLUZLZWZEbkQyLThvekRKWWxuaGYybA?oc=5",
    "source": "Chosunbiz",
@@ -2666,12 +3082,12 @@
    "published": "2026-12-25T06:47:10+09:00"
   },
   {
-   "title": "ＮＹ市場サマリー（24日）株価続伸、ドル軟調 利回り横ばい",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUGEtQWlfcmkySG5FeVkzV2hiRHRFdTNjcTRDRWZhQ3Z6UHFTSTg1SDZzNnpqRUhZMG1WOWpUM3JFQVJoeGJ2dFc2WmVLcEFZTnNmb1dCb25JMW92VW0wakktaTVfaUJTQ2lkakJB?oc=5",
-   "source": "Infoseek",
+   "title": "取引の瞬間：BTCの反発が失速、4.7万ドル割れで10週連続陰線の試練へ、AIインフラの信用警報が世界的なデレバレッジを誘発",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hS3pKdWt0NjdMQmlOUXI3d2J4N0oxcFpFcHZKZGhyeVFjeVU5NW1RZ2JtVkFiMk5vRXZzMEV5WmFqc3EtSXdtU1BkZlBqMTFabjR1X05kSHBkSGFKYVBseHUxT0VqYURNeUJpTFFIWndNRHlQZ0otMGd1dmwtN2M?oc=5",
+   "source": "PANews",
    "lang": "ja",
-   "category": "欧州",
-   "published": "2026-12-25T06:40:49+09:00"
+   "category": "アジア",
+   "published": "2026-12-25T06:44:21+09:00"
   },
   {
    "title": "NY原油続落、終値80ドル台 中東情勢への警戒感後退",
@@ -2680,6 +3096,14 @@
    "lang": "ja",
    "category": "商品",
    "published": "2026-12-25T06:40:34+09:00"
+  },
+  {
+   "title": "ＮＹ市場サマリー（24日）株価続伸、ドル軟調 利回り横ばい",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmNPVFhHNXYzQjVjUUt2TkR6SkhwVkhWTzFnZGhDOXQ1SXljdlNWUUpnNmZaZkJTZW40SDBURjNrdXZVNkhZMFd4dHJxeUZkOWp4M3loMmhxN2U4c0NlRHhZRjluZlZCTjNZSERIcmhjazNKb25BWWJobmpQQUJmNWFSVjdWX2vSAYcBQVVfeXFMTTJjT1RYRzV2M0I1Y1FLdk5EekpIcFZIVk8xZ2RoQzl0NUl5Y3ZTVlFKZzZmWmZCU2VuNEgwVEYza3V2VTZIWTBXeHRycXlGZDlqeDN5aDJocTdlOHNDZUR4WUY5bmZWQk4zWUhESHJoY2szSm9uQVliaG5qUEFCZjVhUlY3Vl9r?oc=5",
+   "source": "ｄメニューニュース",
+   "lang": "ja",
+   "category": "欧州",
+   "published": "2026-12-25T06:40:00+09:00"
   },
   {
    "title": "本日のスケジュール｜FX・為替ニュース",
@@ -2776,430 +3200,6 @@
    "lang": "ja",
    "category": "日本",
    "published": "2026-12-25T06:22:30+09:00"
-  },
-  {
-   "title": "ダウ平均は続伸 ＡＩ関連株の回復が続く＝米国株概況",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBNkRnbEcyRHZaR0dnOWNjN29kV0liVURhSFZXTFVRMVp5a1VWSFlCU0VycnNSOUJKMTV4ZUV0VHJmeThMTV95Zw?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T06:20:08+09:00"
-  },
-  {
-   "title": "FRBは1月も利上げするのか？ ウォーシュ議長の見立てに反し、コアインフレが悪化",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzZ5RkxpUVlyV1J4Q1hyVGlSajU3aXFzb2ZpbmFwR3poTW5ESDB1VVlZNE9LTWZldFF5dU9UT2FERkc3ZF9LcFdhbHo5UVZWbk0xbUtha1JGTkpfTGtjZkh3WmkydzRwbXZGTkd3LUNFakdrbDZmVU1MS3d4b3FuUVhPNjZqdnpNYmtQVy1vWW5hRFduaWR2S3l6MnhEdVZBT0pJd2p0cjJ5c0llSk05ZE1ZVWs1cFpERFVtZGFB?oc=5",
-   "source": "Business Insider Japan",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T06:20:00+09:00"
-  },
-  {
-   "title": "S&P500/ゴールド・プラス・Manトレンドフォロー戦略【12312267】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCbC10TVdGVDhYZ0FBZEdYaVd5aVJNZmRkbE0yU1FFRVZFSmdDaVZMTzVvTUJrMkFjd2xvRmtfUk5ubTlKMHk4N2FZa0Q3RkVVdEV3OQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T06:17:02+09:00"
-  },
-  {
-   "title": "日本株ADR24日、買い優勢 武田やソニーG高い",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SVVXbk95N0tIcEdJNy14Y1RFYk1LWkV1ZjNHTTc2cDFib0NfME9ZX3hlV00xY0VDS3pqd0wySUJmVFMtTVJpN1lZcENFMWl6a1BtemRKdXNrMDQxQW9YTURuYzlFLVJ4dkhsNQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T06:16:45+09:00"
-  },
-  {
-   "title": "NY株式：NYダウは432.69ドル高、原油安や対中貿易休戦の延長合意を好感",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTTUdmTTJlV0tqSmx2WGxsckhqTDlZUXRpektRQlZLcF9CTjlPdGpsTF9zQWF3aUZSdGlfUTlLV1dQaHBhXzRKNjBqYnhlb1ZSUXpjQ3F4dU1iZzhjMERtRw?oc=5",
-   "source": "株探",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T06:16:35+09:00"
-  },
-  {
-   "title": "インテル【INTC】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mdHBiLW90SE0wYUM1YjA2bnhmS0RGNVBQZkp6LW45cUMtNDhYZ1FwOFl1bXBURGNNRUVoTnJFXzNhTkplSEc3QnBmZTJfWEE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T06:16:32+09:00"
-  },
-  {
-   "title": "パシフィック・リンク・パイプライン：カナダ、アジア向け原油輸出拡大を計画 - ニュースと統計",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNW91UjZKMGoyemlvTmlCOHVBc0pLZmd3UkJsYnY0ZmJKUE5tQ01zcjFxeExOcVk2YkRxMHhPaWpKdDJod01hRnZHbUE1ZldlV1l2cTZoZFJEMlpmc0Z0a3pkNkRBTmVhbzQ5cDdIbXhZNmNOeWVYRXlzLXZkUXBrbW9lTGRzRVFNZWJqSjFLOHFIWUpVN0JhZExkSXhOTVVP?oc=5",
-   "source": "IndexBox",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T06:14:44+09:00"
-  },
-  {
-   "title": "米国株式市場は続伸、原油安や対中貿易休戦の延長合意を好感（24日）(フィスコ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazZXeDJsdmZwbU5ocjd2V0o3d1N3SHppZVpUZmJLVEZRSXpYajNiOGlhd0xLSkxhUU9LQ0haWWVyR0UtVnl1RTBsMEgyeXo1a0RPSkRLbkxUOFNyWGpVZDUtaXZDTWMxMWtGVU9jMGtaNjhMaEVraDZFRjBmc3FOcWJ0YmszRFU?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T06:14:39+09:00"
-  },
-  {
-   "title": "「2兆ドル企業」に躍進のアンソロピック、株価はIPOからほぼ2倍に",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2Smozc05yenJ5UFB3VzN0Uzg3TUoxMC01dl9ieWFGVUR2WXpiRXRSYnlEdkpvOWFYdWExQ19kRHdhVHllbFFFeVk0a3VUcmpIcWJUMldjQjdSdkhUeUNXdlJ1Vm4yNktTLXBJZWEzMlQ?oc=5",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T06:14:00+09:00"
-  },
-  {
-   "title": "(株)ｅｎｉｓｈ【3667】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Vc2FPZXBHMjNYVVhLSjNqN05vZTFIcWlKaVJqRkNzVDRBRnBfdVM2em5fdXphV1lXN3VDem56TXFLV3dQeWhMZl83aFY2QlNjNmc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T06:05:33+09:00"
-  },
-  {
-   "title": "フィンテック グローバル(株)【8789】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51U3Z6M2U5a01XUXNsV0lOMjM1NHg2emU1OHJ1d3V1MVhKckY0RFA2MzlLV0R2MDhfU205aHZSRVdiSldVa0JJZlhycDR2YzItN1E?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T06:05:32+09:00"
-  },
-  {
-   "title": "(株)トーシンホールディングス【9444】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aamRmcDdDX2ltS1ViTXR5MTE3alFMc0MySFByYWRxRTN1RHZYVVVrb0RPejZTOWRid1RwRVhBajdZSWRnREVNVVZ4emdfcjhXQXc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T05:55:58+09:00"
-  },
-  {
-   "title": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUDI2MFdBRk5raHZ6czgwemxxNHJpR05teVpweWtweFpMcWVmR2NpS3BHb0NPQkRKSEotTFRUVzZWSVhraDFfYUdHQVA0dkNLODM4c2RjRDA1UQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T05:53:27+09:00"
-  },
-  {
-   "title": "ｉシェアーズ 日本株 医薬品 トップ １０ ＥＴＦ （ＭＳＣＩ）[707A]の市場価格は「日経会社情報DIGITAL」。",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYUjN2d2VhY0RvZnpiWlM2aEhMcE5UZ0FjSEJITFJETXNycEgxY01DV2d4Rmt0VEluNVdrTkVYQWd2cnVkbXJmejdOOFA2YlN3MVRrZ3J2d2hxVkNBR2ZybUlIa3d2dw?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T05:51:10+09:00"
-  },
-  {
-   "title": "auAM トリプル・NASDAQ100 為替ヘッジ無し【AY31226A】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZTZPemF2S182Nzh6b2U2Q0I0VUhSYXpJUXJiWnNRUFlteDFmSzhiY0FBUzFMYjF2dGVXeG9SX3ZmRFV6VmpzT0RkR1ZIZVlLY2Fjbw?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T05:46:46+09:00"
-  },
-  {
-   "title": "(株)ティアフォー【593A】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TjJYZU16blZqUGNKRHRDY2c1YlRGRFZSYW5fbXo3Ym5LNW0zSWdDeDA5UmdDYjFWMFA2OERRb2tyTEM5UkR3YnFOS3Brc25Ec1E?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T05:46:23+09:00"
-  },
-  {
-   "title": "米国株が続伸、「サンタクロース・ラリー」が好発進、米中貿易休戦延長を好感",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ITHBaYnY3OXhkYlFFX3JmVXJUQjNlLWgwVEYxdEhrQnA4TF92Y0o2ZVRmRmZmMGkyZVB3VEdwb0NZOHB3d1pSQkVESDNvbnVNVzlQNG90Nlpab2lfelFpemFOck5TcExzOGRrZGlyWEg?oc=5",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T05:43:00+09:00"
-  },
-  {
-   "title": "ＥＮＥＯＳホールディングス(株)【5020】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ldXZEZ2V6NjdpeVAtTmJBdXoycHJCZlFKcFRqV3BUWEZYYmlfZEVQVFN3MGhvZTFHNVJUVU1uT3YybmsxZ0RTN0dxYWNsRmVTY1E?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T05:41:29+09:00"
-  },
-  {
-   "title": "続落も、クリスマス・イブで変動乏しい＝ＮＹ原油概況",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZbTZqdFVkYjFKdjlBX2l3QnNhOS1CMkc2Y0k2aWhqbldJeHVEd216UlhhbHpUcGtVUWVyUEpNS0pubXJQelU2Xw?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T05:39:08+09:00"
-  },
-  {
-   "title": "ｕｎｂａｎｋｅｄ(株)【8746】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02czNYdVY2dFF3dHA4aE5YRVB4STdaSERlWVNtZFhHQkR0RjRtd0dVSGJJUWxoY1RRdmJ3X0VOd0xGblI1SGVldW9QRV9yXzFqalE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T05:33:30+09:00"
-  },
-  {
-   "title": "ＮＹ原油反落、終値８３ドル台 需給緩みで３カ月ぶり安値",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXUjlfaXFIWk0xY000bDFXZ0lNMmNiZG1zU3NfQTdrelpZMmZBNHJKanBzNHFTMWdjSEpJUmxOaGFTamFRazJOeXVfdmtkXzJMNDh1TDdEY2ZTX3RDNzFubWdnSkl2VUw1dnh3cnVrMA?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T05:17:25+09:00"
-  },
-  {
-   "title": "ＮＹ原油上昇、終値８２ドル台 供給混乱、１カ月ぶり高値",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtRDVoNWJaUjk2dVAzbVl6REIwc2JoVThMRk1Qb21ZUXJSb0xQeXkwR0M0VnhWREk4Zkx1aDE2eWNfR2otVEdEbzh2dS1oVTFBYjQyZEZqOHVuWENJbTBWaE9XVQ?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T05:11:47+09:00"
-  },
-  {
-   "title": "12月24日のNY為替・原油概況｜FX・為替ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hb2V4T0dkeFZFUW4weFJFak8wN3NSQU1adHRXanQwTTk3S2xzckttVlZzZjBqR1JDSVFoUEMtVk9BNDNlZF9fRTVHdkZmcWpfM0E?oc=5",
-   "source": "ザイFX！",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T05:10:00+09:00"
-  },
-  {
-   "title": "米国のバフェット氏、遺産計画で90％をS&P500ファンドに、妻に1億ドルを遺贈",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JVC1SZDNsZ3QtTjlpR05PQ2ZaY25pb2lWSUU1QjNmbFNfZzZYalpOV1hrVVFSZ2xhZVNxODJlWUx5X2tVMUlWdThET2JFdjJvcGpCUm1adUZmYjVPalA4dHJVOERrSGhWVVd3ZF9oU1dZZjU3?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T05:05:00+09:00"
-  },
-  {
-   "title": "(株)日本マイクロニクス【6871】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GcGxrbkZqSUZ6U25DbUxvdjZ2d0s5RWZJV1FuMDlsSjlYaUJ5QzFlLVZrZ1JMTTdqeHJjRU13SnA0cTJnNjRVWHJQWnFhc21Ua2c?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T05:00:42+09:00"
-  },
-  {
-   "title": "GMOがトップ、「命の砂時計」にハラハラ 日本株サーチ大賞2026",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHelV1aURYeFVEQ0xsUm54ZGNWU3NDRjlRcGVXN1E3N3FKRS1SYXlJUWtXUW5xRlZWYUZET0NSNk1SMXVMTHlaMkRNN3BRS3pGeGJ5NFFXajl4RTlOOTFIZ1RnYnV4bG11UUxNVHdnWGpfXzRZNU5qNkV0MXczdw?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T05:00:00+09:00"
-  },
-  {
-   "title": "米国株は日本・欧州株より割安？",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SZlkyYzQzbkNJMllxU2cya1dLWnZMMk43SUxNVTE2OEdNaFlQVkcybWtvZjNsQ0h3OGk4NGhJRnNpM2c1TXZsR3JBeERBd1Rja2VkZmppcUdkelRkNFZpQmg4cjBUVUR6UXZPSQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T05:00:00+09:00"
-  },
-  {
-   "title": "米中貿易休戦6カ月延長でニューヨーク株高…NVIDIA 4.4%急騰、ダウ325ポイント上昇",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EV2djV0Vtc1FMSldvSHlOd3VmRVNvVzJDUkVLOUxqaWFOT2s3bVk4YTU5M2drRzJVQXNmY2o1Y2FidXRhVmlrSTVLUUVjMTEwYkZDYkoxWjczaHRNU0xlV0lEcXdrNnA5NXhIeTkxTFZQWFJI?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T04:58:58+09:00"
-  },
-  {
-   "title": "NY原油は続落、米イラン緊張緩和で 金はドル安受け続伸",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xTzBEQkVuQnBDdTMwTlBCUlZsY1BVcXpLZzdyNFFOV09HTGljSkZ6NkRzal9tNng1ZzJTNDZFQ0ZLbzJTVVBOTkZsNFZGaVpDRW5RVU56bEZfbG96X2FqZHJWUWRxZThxc3ZZalllQmlialo5?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T04:55:00+09:00"
-  },
-  {
-   "title": "(株)フジクラ【FJIKY】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uRnVRVEdtZDN2cVFBUkZZMlpRZzFKMWdrLS1xc0dWQXNBVUJQYmlzNzhuSnNyV1pYTVpCZmczaV9TVk9pNnA0LUtBVFFQeC0w?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T04:49:26+09:00"
-  },
-  {
-   "title": "(株)ｃｏｔｔａ【3359】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0eFR4XzU1d1ZJcE5sN1VYRmNfTkxQU09BREZnVTF5MFFRRjhuZVFUSXQtdDBLT0J5YnJkRXd4bmVTMkpBeHg0OTZsVDA5UWN1LXc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T04:47:34+09:00"
-  },
-  {
-   "title": "[通貨オプション]OP売り、クリスマス連休控えレンジ相場観測｜FX・為替ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41ZE92UUQ3SWs0RzNTblRlNkZPcmlXV2VLWW1MV1I3SlRlS3R2NEtOR01ySklndVlUeTQ1WnEtUEhldUdkSDdReGRKZkhUUEJCcEE?oc=5",
-   "source": "ザイFX！",
-   "lang": "ja",
-   "category": "為替",
-   "published": "2026-12-25T04:40:00+09:00"
-  },
-  {
-   "title": "米中貿易休戦が半年延長、クリスマスイブの米国株はダウ平均432ドル高",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84SUpGeDBVSGgwYnJlUG9RTDlOeE8wUVlNQ292OW9YNFZvQ0NPSDN6TTY5bWVMOXlrdnNocVJ5UWdTYnVSYnlramtyS3phMHNNRlNxQm1NMEpVN1ZFZ0pCSkRoUC1iTDFSVzVaQjJHUGxpVFpo?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T04:35:00+09:00"
-  },
-  {
-   "title": "東証、一時５００円超高 米国株高を好感",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zY0pwVHV3dGRvNDlwUUY3NGxicDVnYlhjaHFpZGY3V2ZtSGFUSHlpSmowY2tKc1FQZUg0RjBFMDlCaTgwY2N5b3I5aVFqZXBib3JoYTdIYkZCWFJHV2xNa1dYTQ?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T04:33:52+09:00"
-  },
-  {
-   "title": "欧州市場サマリー（24日）(ロイター)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHh5U0UzbkJ6dlhWalpwcF90MkVoZFdrU1RCQUE0TmNET052QnB4Q0hJTktHZzF1YzRzRURsRHVqeS03eGZ2N3RXN003Zy13cFF4a2djZ2xBZ1VvVlhVaVNrS29qVkhmZW1XMXprZE96TVdicnFPZ0ZlYUJOUktyUTdwWVZiMTA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "欧州",
-   "published": "2026-12-25T04:32:33+09:00"
-  },
-  {
-   "title": "どうなる27年中国株「輸入代替がテーマ」「AI株調整で買い増し」",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4YWx4czJuSXV2bVF2MUdFWC1DT3ZpLUx6MWNWcE9TbXRQWFliVm5iaTNVSk0wSm1wWEcwb1FKZmxIVVJtZmpGN2owRTdWeTFMcVFKb0tMcEZ3SGR0MFdQYzJ4S3FIdERWMm44dg?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "アジア",
-   "published": "2026-12-25T04:30:00+09:00"
-  },
-  {
-   "title": "マリモ地方創生リート投資法人【3470】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12a3N5YnUtazFRbldNY1pHODlYYU03V2RENmY0c1BLRXppUjRMS2NBeEdQUXFTMkRNOXJxbHhaTjRoYjJXSVJvUm1OY0JYMzRsNGc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T04:27:02+09:00"
-  },
-  {
-   "title": "投資法人みらい【3476】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1NFFxMzEyU01jNHZ1U3FrdTBKRlpFSXFlSnltR1E3NnZ4OTJydlcxXzNWQnViQlVPaUItQVVlR1JZdmkzQkF5OHZRamhwRkFmQlE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T04:24:32+09:00"
-  },
-  {
-   "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "株・企業",
-   "published": "2026-12-25T04:17:21+09:00"
-  },
-  {
-   "title": "ＮＹ各市場 ４時台 ダウ平均は４３２ドル高で終了 本日は短縮取引",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DNjVJWmxIY0laeW9NQlozcGhjczdHZ1NGZHRfa1Z2STQ2QW1lTkFmOTNmTUlaTl9Qdy1mYmZDUjV1d1hqVXozZw?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "為替",
-   "published": "2026-12-25T04:15:08+09:00"
-  },
-  {
-   "title": "ニッセイ NASDAQ100インデックスファンド＜購入・換金手数料なし＞【29313233】：基準価格・投資信託情報",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05SG9LaFhHOHdZWEpyVDF5TDdBZ2sxcENjVDFFZ3pIekpKS21NVzFSLUo2WXVmbEhhUGFYOXphTTdaZm16ZFJXQU1zUkxNampaZDdwNA?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T04:13:48+09:00"
-  },
-  {
-   "title": "東証、一時８００円超安 利益確定で、原油高も重荷",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45Ukl2NU5EODFLeUk1OE51MHZGZ1JHSWlKUHNkYVhocUJ1TjlHY1NlR1l2aE8wNjZiWnVvSVl1Y21Bam5FSkdsSUFNOUFvaGxwU0RocGtZTEM?oc=5",
-   "source": "山陽新聞",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T04:05:40+09:00"
-  },
-  {
-   "title": "ニューヨーク外国為替市場概況･4時 ドル円、もみ合い(トレーダーズ・ウェブ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTThSWTJ0QmlLOEl3LWpXemJtVFpmQk55ZmlFdFBLOVU1dVMyNnVZY2k0TzVkRWZDTDFBZ2dkZmJjdFc1WENfSnpVTXZwRGdjMVNpbHhwSzlHU0FKMktYei1KTm92QXpkTjYxWmxNMi1TN0NkNFR5YzgwWl9Rdlp5VzZLLS1YUHM?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "為替",
-   "published": "2026-12-25T04:05:04+09:00"
-  },
-  {
-   "title": "米オセイックのストラテジスト、2027年のS&P500は10〜15%上昇と予想 FRBの追加利上げ2回なら見通し再考も",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ZDFlTEthUEpHU29ZcTE5S0FlZzgxLW5sT0puVW56Qjd3RTRjMDEzcWlDbS1CT05kdWxzR2FpV3BBQnRaRmlQR0VIZmtYWFVtejVMN1R4SnAwcTBfN2JmNG9md3BvV1JlQkMybXZFS1lEdVZi?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T04:05:00+09:00"
-  },
-  {
-   "title": "日経平均株価、27年末に7万7250円 アストリスのニューマン氏",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zX2xxMG8zRXpTdHdhOFVTRnNnTGdvalhuX05ua1pRNjQ1aUZOVllLYnREdXpmTl9QRWppRm9pRlBWSE5xV0VnT3c1ZjduRG9GeEw0MWVxU2pYbUJBaTRvRmU1alhzaVk0Wmh0UQ?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "日本",
-   "published": "2026-12-25T04:00:00+09:00"
-  },
-  {
-   "title": "米国株、チャートにともる「W」の底入れサイン",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NeG9Bck1iWlpJNktkeXdUUTJYb1pid3d1WFdma3hHbDNGVGlIRDdrTDN3cmNsckJ0WU5Wa0F4dzdlR1E2dHo5WkdxbFZMU3hTTF9sTEdQUGx1SEx1OUQtT1dYWTVnWGpGaUU4TA?oc=5",
-   "source": "日本経済新聞",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T03:59:38+09:00"
-  },
-  {
-   "title": "ベトナムのガソリン・石油小売価格、24日午後の改定は世界原油高を受け大幅値上げの見通し",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91aW1QbDZfZUNFbkhYN1JLbFVQeHdicTgwV3Z3VEkxTnZfVmVaNUV5djBva20yQ0VOUXlISkJLRmQ2MzEyX0JpcXdoNlVXc21FajlnY1k5cVpKZGNiV0ZraDJvS1NwTWR6cEVGMlZfeTVMSmJJ?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T03:55:00+09:00"
-  },
-  {
-   "title": "米国株式市場＝続伸、米中貿易休戦延長が追い風 大型株が上昇",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa0pmM2loQVRGd2I0T2Y4TnhCSy1EMGI4SnZtYU85blljVlJSNjRnNFZ5Znl0YlZoN3ZHU1V0dWV6U19pRDhnbFBmbmxhZmJ0Yi0zWXI4RlpQSlhVZkZCMi1GWG1NNHB0YmU2UTVSbHFuT2tCYm9ibGVTRjBuUkJoQnZaLU9hb0lQd1E2SkVVdVY?oc=5",
-   "source": "Reuters",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T03:49:43+09:00"
-  },
-  {
-   "title": "原油は０．４４％安＝ＮＹ原油終値",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5OUVWeElHUlVpWFl0S3VBcXBrTFdmLVRBZFJFZXRuR2tBSnNwbkM2b25zOThkNHowdVlKbllYNmd3Y3FoV08zdw?oc=5",
-   "source": "みんかぶ FX/為替",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T03:45:08+09:00"
-  },
-  {
-   "title": "NY外為：ドル軟調推移維持、株式市場は終了、債券も短縮取引｜FX・為替ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1md1R5STExdjMzcXM4UnRHeElFSU5Ec21YOFhJTy1nNTJSZUFvVThuUUJYRHNOamFfcERscl85OG9LWTZyTG04NHkxTnU5U0JWSWc?oc=5",
-   "source": "ザイFX！",
-   "lang": "ja",
-   "category": "為替",
-   "published": "2026-12-25T03:43:00+09:00"
-  },
-  {
-   "title": "ナビタス・セミコンダクター【NVTS】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RHowWERRNmlOUFpKVlF4Tm9YeDVWTFdvSktMb05pLU9Tdlh3OWlUVVZua2dsVGFPV1lSelBGU202c004WnRGS25TTTBOdVk?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T03:40:47+09:00"
-  },
-  {
-   "title": "ソーファイ・テクノロジーズ【SOFI】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CN3M2My1udE1kY1l2NDZRdVJaTUU1ekRIcVJ5UEpFelgzZExGaWxwR0dYR3JFQXo1dnVpcmZJcVBIQmdVeHpNYWRIbzl1WFk?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "lang": "ja",
-   "category": "米国",
-   "published": "2026-12-25T03:39:09+09:00"
-  },
-  {
-   "title": "ロシアの原油海上輸出、6週間ぶり低水準 11月生産量は2003年以来最低に",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyMm1EMmU1UEpJM3hhSzhVR0x5YnlxdEFnVVpCX1RCb2twVnpJaVBJTFp1S2RxZ3Z4QVc2bUdRUWlId1V1MnZ1US0wMkpKRWRSZWdVYl9aeFdaYnhTaENsWXpHSEg4QnZ5OG12R2pGT0tTVTVD?oc=5",
-   "source": "BigGo ファイナンス",
-   "lang": "ja",
-   "category": "商品",
-   "published": "2026-12-25T03:35:21+09:00"
   }
  ]
 }
