@@ -14,7 +14,6 @@ date: 2026-11-28
 - [体制と防衛費](./system.html)
 - [防衛省の構造（組織・指揮系統・文民統制）](./mod-structure.html)
 - [自衛隊の階級制度（16階級の読み方）](./ranks.html)
-- [安全保障法制（平和安全法制）と集団的自衛権](./security-laws.html)
 - [陸上自衛隊](./army.html)
 - [海上自衛隊](./navy.html)
 - [航空自衛隊](./airforce.html)
