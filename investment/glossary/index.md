@@ -23,6 +23,7 @@ date: 2026-12-01
 | [テクニカル分析](./technical.html) | 12 |
 | [リスク管理・ポートフォリオ](./risk.html) | 14 |
 | [デリバティブ・信用取引](./derivatives.html) | 11 |
+| [投資の略語・アルファベット用語集](./abbreviations.html) | 約150（PER・ROE・ATR・FOMCなど） |
 | [計算式早見表](./formulas.html) | 16式 |
 | [テクニカル指標の計算式](./technical-formulas.html) | 本質・式・手計算の例（約25指標） |
 | [ファンダメンタル指標の計算式](./fundamental-formulas.html) | 本質・式・仮のA社での計算（約35指標） |
