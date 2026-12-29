@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29T16:39:57+09:00",
+ "updated": "2026-12-30T05:28:07+09:00",
  "items": [
+  {
+   "title": "尖閣周辺で活動した中国海警船、南シナ海へ「越境投入」…フィリピンとの領有権争いに苦慮か",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LSmQwWm5TdGtkLXBHSU1UZFgxUnlkT25za2U5VHFRaUFJYWdKUzVndUJDcURpWk82UHdreS1xdkI5T0lQdXZmZDM3R18wblQyNmdQUWNVcjVpd0hrUkZxOEplVjV6N0dZRlE3MGYxd2pEZw?oc=5",
+   "source": "Infoseek",
+   "lang": "ja",
+   "category": "領海・接続水域",
+   "published": "2026-12-30T05:00:00+09:00"
+  },
   {
    "title": "プーチン氏、フィンランド領空へのロシア製巡航ミサイル侵入認める 技術的不具合が原因と説明",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Tkt1aFJPQzBnUndNZ1o4OFRmU09YWlRtbjBxazV2WDVtcl9WVjBWMUswWDRyWlJ0cVV3aHhuZThuaDVTbUZ3VWtlUm9TblJtTUZ3OXZSbk5kTndmZ1RELVRla3VjWi1kc2dZ?oc=5",
@@ -16,6 +24,14 @@
    "lang": "ja",
    "category": "領海・接続水域",
    "published": "2026-12-29T11:07:17+09:00"
+  },
+  {
+   "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtUkI0eUhxYUxBTzVXdDFRTFEtOEUzbTNCRmVDTUJVMFV2M1VDWnQ3elhRSmdWWDhnZ29qYkx1aktqajdnM0VHRjgxRHBtcE5LdWluZnJQTmN5S0tZQTZZ?oc=5",
+   "source": "NHKニュース",
+   "lang": "ja",
+   "category": "領空・スクランブル",
+   "published": "2026-12-29T10:29:00+09:00"
   },
   {
    "title": "尖閣周辺に中国船４隻 65日連続航行",
@@ -671,7 +687,10 @@
    "領海・接続水域": 1
   },
   "2026-12-29": {
-   "領空・スクランブル": 1,
+   "領空・スクランブル": 2,
+   "領海・接続水域": 1
+  },
+  "2026-12-30": {
    "領海・接続水域": 1
   }
  }
