@@ -1,0 +1,12 @@
+<div id="gt-wrap" class="notranslate" style="padding:4px 12px;font-size:13px;text-align:right"><span style="margin-right:6px">🌐 Language / 言語:</span><span id="google_translate_element" style="display:inline-block"></span></div>
+<script>
+function googleTranslateElementInit(){
+  new google.translate.TranslateElement({pageLanguage:'ja',includedLanguages:'en,zh-CN,zh-TW,ko,es,fr,de,pt,vi,th,id',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');
+}
+(function(){
+  /* 計算機・コード・数式は、翻訳の対象から外す */
+  var els=document.querySelectorAll('pre, code, .MathJax, input, textarea, select, button');
+  for(var i=0;i<els.length;i++){els[i].setAttribute('translate','no');els[i].classList.add('notranslate');}
+})();
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
