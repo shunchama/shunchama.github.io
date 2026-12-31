@@ -19,7 +19,7 @@ date: 2026-11-29
 | 日時 | `jackson-datatype-jsr310`（`java.time`対応）が別途必要 |
 | 競合 | **Gson**（Google）、**JSON-B**（Jakarta標準）、**Moshi** |
 
-**注意：Jackson 3**（`tools.jackson`パッケージ）が登場しており、**パッケージ名とAPIが変わります**。このページは、**Jackson 2.x**（`com.fasterxml.jackson`）の例です。
+**注意：Jackson 3**（`tools.jackson`パッケージ）が登場しており、**パッケージ名とAPIが変わります**。このページは**Jackson 2.x**（`com.fasterxml.jackson`）の例です。
 
 ## 導入（Maven）
 
@@ -80,7 +80,7 @@ true
 2
 ```
 
-**`ObjectMapper`は、作成にコストがかかる**ため、**1つを作って、使い回します**（スレッドセーフ。ただし、設定の変更は使い始める前に）。
+**`ObjectMapper`は作成にコストがかかる**ため、**1つを作って、使い回します**（スレッドセーフ。ただし、設定の変更は使い始める前に）。
 
 ## 2. アノテーションによる制御
 
@@ -163,7 +163,7 @@ SATURDAY
 
 ## 4. ツリーモデル（`JsonNode`）
 
-**クラスを定義せずに**、JSONを木構造として扱います。**構造が不定なJSON**や、**一部だけを取り出す**ときに便利です。
+**クラスを定義せずに**JSONを木構造として扱います。**構造が不定なJSON**や、**一部だけを取り出す**ときに便利です。
 
 ```java
 import com.fasterxml.jackson.databind.*;
@@ -256,13 +256,13 @@ public class PolymorphicDemo {
 長方形 2.0x3.0
 ```
 
-**ジェネリクスの落とし穴**：`List<Shape>`を書き出すときは、**`writerFor(new TypeReference<List<Shape>>() {})`で要素の型を教える**必要があります（上の例）。教えないと型の判別情報（`"type"`）が出力されません。
+**ジェネリクスの落とし穴**：`List<Shape>`を書き出すときは**`writerFor(new TypeReference<List<Shape>>() {})`で要素の型を教える**必要があります（上の例）。教えないと型の判別情報（`"type"`）が出力されません。
 
-**セキュリティ**：`@JsonTypeInfo(use = Id.CLASS)`のように、**JSONの中のクラス名で、任意のクラスをインスタンス化する**設定は**脆弱性（デシリアライゼーション攻撃）**の原因になります。**`Id.NAME`と許可する型の一覧**を使います。
+**セキュリティ**：`@JsonTypeInfo(use = Id.CLASS)`のように**JSONの中のクラス名で任意のクラスをインスタンス化する**設定は**脆弱性（デシリアライゼーション攻撃）**の原因になります。**`Id.NAME`と許可する型の一覧**を使います。
 
 ## 6. ストリーミングAPI：巨大なJSON
 
-**メモリに全体を載せず、トークンを順に読む**ことで、**数GBのJSON**も処理できます。
+**メモリに全体を載せず、トークンを順に読む**ことで**数GBのJSON**も処理できます。
 
 ```java
 import com.fasterxml.jackson.core.*;
@@ -371,11 +371,11 @@ P[name=x, age=1]
 
 ## 使いどころの指針
 
-- **`ObjectMapper`は、使い回す**。設定は起動時に行う。
-- **外部APIを呼ぶとき**は、**`FAIL_ON_UNKNOWN_PROPERTIES`を無効**にする（相手が項目を追加しても、壊れない）。
-- **日時は、`JavaTimeModule` + ISO 8601**。
+- **`ObjectMapper`は使い回す**。設定は起動時に行う。
+- **外部APIを呼ぶとき**は**`FAIL_ON_UNKNOWN_PROPERTIES`を無効**にする（相手が項目を追加しても壊れない）。
+- **日時は`JavaTimeModule` + ISO 8601**。
 - **入力のJSONを信用しない**（サイズ上限、深さの制限：`StreamReadConstraints`）。
-- **巨大なJSON**は、ストリーミングAPI。
+- **巨大なJSON**はストリーミングAPI。
 - **Gson**：シンプルだが、機能はJacksonより少ない。**JSON-B**：標準仕様。
 
 公式：<https://github.com/FasterXML/jackson>（リンクは記憶に基づく）

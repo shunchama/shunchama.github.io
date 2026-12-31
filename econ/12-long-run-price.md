@@ -9,7 +9,7 @@ date: 2026-12-24
 {% raw %}
 # 第12章　長期モデル2：物価水準
 
-> **長期のインフレは、貨幣の量を増やしすぎることで起きる**。この章では、**貨幣とは何か、どう作られるか、物価との関係**を学びます。
+> **長期のインフレは貨幣の量を増やしすぎることで起きる**。この章では**貨幣とは何か、どう作られるか、物価との関係**を学びます。
 
 ## 1. 貨幣の3つの機能
 
@@ -19,7 +19,7 @@ date: 2026-12-24
 | **価値尺度** | 価格を表す単位になる（円・ドル） |
 | **価値貯蔵手段** | 将来のために価値を保てる |
 
-**流動性**とは、**資産を貨幣に換える容易さ**です。現金が最も流動性が高く、不動産は低くなります。
+**流動性**とは**資産を貨幣に換える容易さ**です。現金が最も流動性が高く、不動産は低くなります。
 
 ## 2. 貨幣量の指標
 
@@ -44,11 +44,11 @@ date: 2026-12-24
 
 `預金の合計 ＝ 100 ÷ 0.1 ＝ 1,000`（**貨幣乗数 ＝ 1 ÷ 準備率 ＝ 10**）
 
-> 現実には、**現金として手元に置く人**や、**貸し出されない準備**があるので、乗数はもっと小さくなります。
+> 現実には**現金として手元に置く人**や、**貸し出されない準備**があるので乗数はもっと小さくなります。
 
 ## 4. 貨幣数量説
 
-**貨幣の量と、物価の関係**を表す式です。
+**貨幣の量と物価の関係**を表す式です。
 
 `M × V ＝ P × Y`
 
@@ -63,9 +63,9 @@ date: 2026-12-24
 
 **VとYが一定**なら、**Mが10%増えるとPも10%上がる**。
 
-<figure style="margin:1em 0;text-align:center"><svg viewBox="0 0 440 320" style="width:100%;max-width:440px;height:auto" role="img" aria-label="貨幣数量説"><line x1="58" y1="18" x2="58" y2="276" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="276" x2="416" y2="276" stroke="currentColor" stroke-width="1.5"/><text x="416" y="308" text-anchor="end" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">貨幣供給の増加率（%）</text><text x="18" y="14" text-anchor="start" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">インフレ率（%）</text><line x1="58.0" y1="276.0" x2="416.0" y2="18.0" stroke="#3a6ea5" stroke-width="3"/><text x="364.9" y="44.9" text-anchor="end" font-size="11" font-family="sans-serif" fill="#3a6ea5" stroke="none">インフレ率 ＝ 貨幣増加率 − 実質GDP成長率</text><circle cx="211.4" cy="165.4" r="5" fill="#2e8b57"/><line x1="211.4" y1="276.0" x2="211.4" y2="165.4" stroke="currentColor" stroke-width="1" stroke-dasharray="5,4"/><line x1="58.0" y1="165.4" x2="211.4" y2="165.4" stroke="currentColor" stroke-width="1" stroke-dasharray="5,4"/><text x="211.4" y="292.0" text-anchor="middle" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">6</text><text x="52.0" y="169.4" text-anchor="end" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">6</text></svg><figcaption style="font-size:90%">実質成長率・流通速度が一定なら、貨幣供給の増加率と、インフレ率は一致する</figcaption></figure>
+<figure style="margin:1em 0;text-align:center"><svg viewBox="0 0 440 320" style="width:100%;max-width:440px;height:auto" role="img" aria-label="貨幣数量説"><line x1="58" y1="18" x2="58" y2="276" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="276" x2="416" y2="276" stroke="currentColor" stroke-width="1.5"/><text x="416" y="308" text-anchor="end" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">貨幣供給の増加率（%）</text><text x="18" y="14" text-anchor="start" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">インフレ率（%）</text><line x1="58.0" y1="276.0" x2="416.0" y2="18.0" stroke="#3a6ea5" stroke-width="3"/><text x="364.9" y="44.9" text-anchor="end" font-size="11" font-family="sans-serif" fill="#3a6ea5" stroke="none">インフレ率 ＝ 貨幣増加率 − 実質GDP成長率</text><circle cx="211.4" cy="165.4" r="5" fill="#2e8b57"/><line x1="211.4" y1="276.0" x2="211.4" y2="165.4" stroke="currentColor" stroke-width="1" stroke-dasharray="5,4"/><line x1="58.0" y1="165.4" x2="211.4" y2="165.4" stroke="currentColor" stroke-width="1" stroke-dasharray="5,4"/><text x="211.4" y="292.0" text-anchor="middle" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">6</text><text x="52.0" y="169.4" text-anchor="end" font-size="11" font-family="sans-serif" fill="currentColor" stroke="none">6</text></svg><figcaption style="font-size:90%">実質成長率・流通速度が一定なら、貨幣供給の増加率とインフレ率は一致する</figcaption></figure>
 
-- 長期では、**実質GDP（Y）は貨幣ではなく、生産要素と技術で決まる**（第11章）。
+- 長期では**実質GDP（Y）は貨幣ではなく、生産要素と技術で決まる**（第11章）。
 - **貨幣の量は名目の値（物価）にだけ影響する**。これを**貨幣の中立性**と呼ぶ（**長期の話**）。
 - **インフレ率 ≒ 貨幣増加率 − 実質成長率**（Vが一定の場合）。
 
@@ -76,7 +76,7 @@ date: 2026-12-24
 | 事例 | 内容 |
 | --- | --- |
 | **ドイツ（1920年代前半）** | **第一次大戦後の賠償・財政赤字をまかなうための通貨の増発**で、**ハイパーインフレ** |
-| ジンバブエ（2000年代） | 財政赤字の穴埋めの通貨増発が、**極端なインフレ**の要因とされる |
+| ジンバブエ（2000年代） | 財政赤字の穴埋めの通貨増発が**極端なインフレ**の要因とされる |
 
 （物価上昇率の具体的な数値は複数の説があるため、ここでは書きません。）
 
@@ -90,13 +90,13 @@ date: 2026-12-24
 | 1% | 3% | **−2%** |
 
 - **インフレ率が上がると名目金利も上がる**（フィッシャー効果）。
-- **事前（予想インフレ率）と事後（実際のインフレ率）**で実質金利は異なる。**予想外のインフレは、借り手に有利**で貸し手に不利。
+- **事前（予想インフレ率）と事後（実際のインフレ率）**で実質金利は異なる。**予想外のインフレは借り手に有利**で貸し手に不利。
 
 ## 7. インフレのコスト
 
 | コスト | 内容 |
 | --- | --- |
-| **靴底コスト** | 現金を持つと価値が減るので、**頻繁に銀行へ行く** |
+| **靴底コスト** | 現金を持つと価値が減るので**頻繁に銀行へ行く** |
 | **メニューコスト** | 価格を**改定する手間**（メニュー・看板・カタログ） |
 | 相対価格の歪み | 価格の改定時期が違い、**資源配分が非効率** |
 | **再分配** | 予想外のインフレで**債務者が得、債権者が損**（年金・預金が目減り） |
@@ -104,11 +104,11 @@ date: 2026-12-24
 
 ### デフレのコスト
 
-**物価が下がり続けると**、**債務の実質的な負担が増え**、**消費を先送り**し、**景気が悪化**しやすくなります（**デフレスパイラル**。第14章で扱う）。
+**物価が下がり続けると****債務の実質的な負担が増え**、**消費を先送り**し、**景気が悪化**しやすくなります（**デフレスパイラル**。第14章で扱う）。
 
 ## 8. 古典派の二分法
 
-**実質変数（生産量・実質賃金・実質金利）は、実体経済の要因で決まり**、**名目変数（物価・名目賃金）は、貨幣で決まる**という考え方です。**長期では、おおむね成り立つ**と考えられます。
+**実質変数（生産量・実質賃金・実質金利）は実体経済の要因で決まり**、**名目変数（物価・名目賃金）は貨幣で決まる**という考え方です。**長期ではおおむね成り立つ**と考えられます。
 
 ## この章の用語
 
@@ -123,10 +123,10 @@ date: 2026-12-24
 | **貨幣数量説** | quantity theory of money | M×V＝P×Y。貨幣量と物価の関係 |
 | **流通速度** | velocity | 1単位の貨幣が1年に使われる回数 |
 | **貨幣の中立性** | monetary neutrality | 貨幣量の変化が実質変数に影響しないこと（長期） |
-| **インフレ税** | inflation tax | 貨幣の増発で、貨幣保有者の購買力が減ること |
+| **インフレ税** | inflation tax | 貨幣の増発で貨幣保有者の購買力が減ること |
 | **ハイパーインフレ** | hyperinflation | 極端に高いインフレ |
 | **フィッシャー方程式** | Fisher equation | 名目金利＝実質金利＋インフレ率 |
-| **靴底コスト** | shoeleather cost | 現金を減らすために、頻繁に銀行へ行くなどの費用 |
+| **靴底コスト** | shoeleather cost | 現金を減らすために頻繁に銀行へ行くなどの費用 |
 | **メニューコスト** | menu cost | 価格を改定する手間の費用 |
 | **古典派の二分法** | classical dichotomy | 実質変数と名目変数を分けて考えること |
 

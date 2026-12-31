@@ -40,7 +40,7 @@ implementation 'com.google.guava:guava:33.8.0-jre'
 
 ## 1. イミュータブルなコレクション
 
-`List.of`などが登場する前から使われている、**変更できないコレクション**です。**`Immutable*`**は、**型として不変**を表します。
+`List.of`などが登場する前から使われている、**変更できないコレクション**です。**`Immutable*`**は**型として不変**を表します。
 
 ```java
 import com.google.common.collect.*;
@@ -258,11 +258,11 @@ age は0以上: -1
 name は必須
 ```
 
-（標準の`Objects.requireNonNull`でも、同様のことができます。）
+（標準の`Objects.requireNonNull`でも同様のことができます。）
 
 ## 7. キャッシュ（Cache）
 
-**Guava Cache**は、**サイズ上限、有効期限、自動読み込み**ができます。**新しいコードには、[Caffeine](./caffeine.html)**（後継として設計された、高性能なキャッシュ）が推奨されます。
+**Guava Cache**は**サイズ上限、有効期限、自動読み込み**ができます。**新しいコードには[Caffeine](./caffeine.html)**（後継として設計された、高性能なキャッシュ）が推奨されます。
 
 ```java
 import com.google.common.cache.*;
@@ -326,11 +326,11 @@ true false
 | --- | --- |
 | `Stopwatch` | 時間の計測 |
 | `RateLimiter` | **処理の頻度を制限**する（トークンバケット） |
-| `Lists.partition(list, n)` | リストを、`n`個ずつに**分割** |
+| `Lists.partition(list, n)` | リストを`n`個ずつに**分割** |
 | `Sets.intersection` / `union` / `difference` | **集合演算**のビュー |
 | `Maps.uniqueIndex` | リストから、キーでの`Map`を作る |
 | `Iterables` / `FluentIterable` | イテレータの操作 |
-| `Ordering` | 複雑な比較（現在は、`Comparator`で足りる場合が多い） |
+| `Ordering` | 複雑な比較（現在は`Comparator`で足りる場合が多い） |
 | `MoreExecutors` / `Futures` | 並行処理の補助（`ListenableFuture`） |
 | `EventBus` | 簡易なイベントバス（現在は非推奨寄り） |
 | `Optional`、`Function` | **Java 8以降は標準のものを使う** |
@@ -364,11 +364,11 @@ public class MoreDemo {
 
 ## 使いどころの指針
 
-- **Java標準で足りるものは、標準を使う**（`List.of`、`Optional`、Stream）。
+- **Java標準で足りるものは標準を使う**（`List.of`、`Optional`、Stream）。
 - **標準にないデータ構造**（`Multimap`、`BiMap`、`Table`、`Range`、`Multiset`）がGuavaの強み。
 - **キャッシュはCaffeine**を検討する。
 - Guavaの`@Beta`付きのAPIは、**変更される可能性**がある。
-- 依存関係が増える点は考慮する（Androidでは、サイズも気にする）。
+- 依存関係が増える点は考慮する（Androidではサイズも気にする）。
 
 公式：<https://github.com/google/guava>（リンクは記憶に基づく）
 {% endraw %}

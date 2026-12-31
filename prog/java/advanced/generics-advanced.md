@@ -14,12 +14,12 @@ date: 2026-11-29
 
 ## 1. ワイルドカードとPECS
 
-ジェネリクスは**不変（invariant）**です。`List<Integer>`は、`List<Number>`の子では**ありません**。**ワイルドカード**でその柔軟性を補います。
+ジェネリクスは**不変（invariant）**です。`List<Integer>`は`List<Number>`の子では**ありません**。**ワイルドカード**でその柔軟性を補います。
 
 | 書き方 | 意味 | できること |
 | --- | --- | --- |
-| `List<? extends Number>` | **Numberまたは、その子の**リスト | **読む**ことだけできる（Producer） |
-| `List<? super Integer>` | **Integerまたは、その親の**リスト | **書く**ことができる（Consumer） |
+| `List<? extends Number>` | **Numberまたはその子の**リスト | **読む**ことだけできる（Producer） |
+| `List<? super Integer>` | **Integerまたはその親の**リスト | **書く**ことができる（Consumer） |
 | `List<?>` | 何でもよいリスト | 型を問わない処理（`size`など） |
 
 **PECS**：**P**roducer **E**xtends, **C**onsumer **S**uper。
@@ -69,11 +69,11 @@ public class Pecs {
 [0, 1, 2, 10, 20]
 ```
 
-`Collections.copy`、`Comparator<? super T>`、`Stream<T>.map(Function<? super T, ? extends R>)`のように、**標準ライブラリのシグネチャはPECSに従っています**。
+`Collections.copy`、`Comparator<? super T>`、`Stream<T>.map(Function<? super T, ? extends R>)`のように**標準ライブラリのシグネチャはPECSに従っています**。
 
 ## 2. 型消去（Type Erasure）
 
-ジェネリクスの型情報は、**コンパイル後には消えます**（実行時には、`List`としか分からない）。そのため、次のような制約があります。
+ジェネリクスの型情報は**コンパイル後には消えます**（実行時には`List`としか分からない）。そのため、次のような制約があります。
 
 | できないこと | 理由・代替 |
 | --- | --- |
@@ -120,7 +120,7 @@ true
 
 ## 3. 境界つき型パラメータと再帰的な境界
 
-`<T extends Comparable<T>>`は、**「T自身と比較できる型」**を意味します。**Builderの継承**などで、`<T extends Builder<T>>`のような、**自分自身を型引数に取る**書き方（CRTP）も使われます。
+`<T extends Comparable<T>>`は**「T自身と比較できる型」**を意味します。**Builderの継承**などで`<T extends Builder<T>>`のような、**自分自身を型引数に取る**書き方（CRTP）も使われます。
 
 ```java
 import java.util.*;
@@ -230,7 +230,7 @@ public class Inference {
 
 ## 6. ジェネリクスと配列、可変長引数
 
-**配列は実行時に要素の型を保持**します（共変）が、**ジェネリクスは消去**されるため、組み合わせると型の安全性が崩れます。
+**配列は実行時に要素の型を保持**します（共変）が**ジェネリクスは消去**されるため、組み合わせると型の安全性が崩れます。
 
 - **ジェネリックな配列**（`List<String>[]`）は作れない。
 - **ジェネリックな可変長引数**（`T...`）はヒープ汚染の警告が出る。**安全だと確信できるときだけ**、`@SafeVarargs`を付ける（`final`／`static`／`private`メソッドのみ）。
@@ -258,9 +258,9 @@ public class SafeVarargsDemo {
 
 ## 7. 使いどころの指針
 
-- **APIの引数**には、**ワイルドカード**（PECS）で柔軟にする。**戻り値**には、ワイルドカードを使わない（呼び出し側が困る）。
+- **APIの引数**には**ワイルドカード**（PECS）で柔軟にする。**戻り値**にはワイルドカードを使わない（呼び出し側が困る）。
 - **`raw type`**（`List`、型引数なし）は使わない。
-- **`@SuppressWarnings("unchecked")`は、範囲を狭く**して、**理由をコメント**する。
+- **`@SuppressWarnings("unchecked")`は範囲を狭く**して、**理由をコメント**する。
 - ジェネリクスが複雑になりすぎたら、**具体的な型（`record`など）に置き換える**ことを検討する。
 {% endraw %}
 

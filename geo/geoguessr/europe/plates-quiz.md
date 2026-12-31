@@ -9,7 +9,7 @@ date: 2026-11-30
 
 # ナンバープレート クイズ
 
-> 経験則に基づく整理です。**年代・車種・国ごとの改定で、当てはまらないことがあります**。図は自作の概念図で実物とは異なります。
+> 経験則に基づく整理です。**年代・車種・国ごとの改定で当てはまらないことがあります**。図は自作の概念図で実物とは異なります。
 
 プレートの概念図から国を当ててください。答えは「答えを見る」で開きます。
 
@@ -24,7 +24,7 @@ date: 2026-11-30
 <div style="display:flex;gap:14px;align-items:center;margin:12px 0;flex-wrap:wrap"><b>問9</b><div style="width:190px"><svg viewBox="0 0 190 50" role="img" aria-label="ナンバープレートの概念図" style="width:100%;max-width:190px;height:auto"><rect x="1" y="1" width="188" height="48" rx="5" fill="#fff" stroke="#222" stroke-width="2"/><path d="M1 6 a5 5 0 0 1 5 -5 h18 v48 h-18 a5 5 0 0 1 -5 -5z" fill="#039"/><text x="13" y="42" font-size="11" font-weight="bold" text-anchor="middle" fill="#fff">N</text><text x="108" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#111" font-family="monospace">EL 12345</text></svg></div><details><summary>答えを見る</summary><b>ノルウェー</b><br>青い帯だが、星（EU）はない。ELで始まる番号は電気自動車。</details></div>
 <div style="display:flex;gap:14px;align-items:center;margin:12px 0;flex-wrap:wrap"><b>問10</b><div style="width:190px"><svg viewBox="0 0 190 50" role="img" aria-label="ナンバープレートの概念図" style="width:100%;max-width:190px;height:auto"><rect x="1" y="1" width="188" height="48" rx="5" fill="#fff" stroke="#222" stroke-width="2"/><path d="M1 6 a5 5 0 0 1 5 -5 h18 v48 h-18 a5 5 0 0 1 -5 -5z" fill="#039"/><circle cx="13.0" cy="9.0" r="1.1" fill="#fc0"/><circle cx="17.0" cy="10.1" r="1.1" fill="#fc0"/><circle cx="19.9" cy="13.0" r="1.1" fill="#fc0"/><circle cx="21.0" cy="17.0" r="1.1" fill="#fc0"/><circle cx="19.9" cy="21.0" r="1.1" fill="#fc0"/><circle cx="17.0" cy="23.9" r="1.1" fill="#fc0"/><circle cx="13.0" cy="25.0" r="1.1" fill="#fc0"/><circle cx="9.0" cy="23.9" r="1.1" fill="#fc0"/><circle cx="6.1" cy="21.0" r="1.1" fill="#fc0"/><circle cx="5.0" cy="17.0" r="1.1" fill="#fc0"/><circle cx="6.1" cy="13.0" r="1.1" fill="#fc0"/><circle cx="9.0" cy="10.1" r="1.1" fill="#fc0"/><text x="13" y="42" font-size="11" font-weight="bold" text-anchor="middle" fill="#fff">PL</text><text x="108" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#111" font-family="monospace">WA 12345</text></svg></div><details><summary>答えを見る</summary><b>ポーランド</b><br>帯がPL。先頭の文字が地域。</details></div>
 
-もっと練習するには、[練習方法とリンク](./practice.html)を参照。
+もっと練習するには[練習方法とリンク](./practice.html)を参照。
 
 [← GeoGuessr ヨーロッパ攻略に戻る](./)
 

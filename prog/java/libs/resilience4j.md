@@ -10,7 +10,7 @@ date: 2026-11-29
 {% raw %}
 # Resilience4j（リトライ・サーキットブレーカー）
 
-**外部サービスの呼び出しが、失敗・遅延したとき**に、**システム全体を守る**ための**耐障害性（レジリエンス）**のパターンを実装した、軽量なライブラリです。**関数型のAPI**でラムダを包みます。
+**外部サービスの呼び出しが失敗・遅延したとき**に**システム全体を守る**ための**耐障害性（レジリエンス）**のパターンを実装した、軽量なライブラリです。**関数型のAPI**でラムダを包みます。
 
 | 項目 | 内容 |
 | --- | --- |
@@ -20,7 +20,7 @@ date: 2026-11-29
 
 ## なぜ必要か
 
-分散システムでは、**外部の呼び出しは、必ず失敗する**ものとして設計します。
+分散システムでは**外部の呼び出しは必ず失敗する**ものとして設計します。
 
 | 問題 | 対策 |
 | --- | --- |
@@ -44,7 +44,7 @@ date: 2026-11-29
 </dependency>
 ```
 
-Spring Bootでは、`resilience4j-spring-boot3`で、**アノテーション**（`@Retry`、`@CircuitBreaker`）と、**設定ファイル**で使えます。
+Spring Bootでは`resilience4j-spring-boot3`で**アノテーション**（`@Retry`、`@CircuitBreaker`）と**設定ファイル**で使えます。
 
 ## 1. Retry：リトライ
 
@@ -99,8 +99,8 @@ public class RetryDemo {
 **リトライの設計の注意点**
 
 - **リトライしてよい操作だけ**（**冪等**な操作。課金など、2回実行すると困る処理は**冪等キー**を使う）。
-- **すぐに再試行しない**：**待ち時間**を置く。**指数バックオフ**（待ち時間を倍々にする）と**ジッタ**（ランダムなばらつき）を加えると、**一斉の再試行による負荷の集中**を避けられる。
-- **リトライしても、無駄なエラー**（`400`、認証エラー）は**リトライしない**（`retryExceptions` / `ignoreExceptions`）。
+- **すぐに再試行しない**：**待ち時間**を置く。**指数バックオフ**（待ち時間を倍々にする）と**ジッタ**（ランダムなばらつき）を加えると**一斉の再試行による負荷の集中**を避けられる。
+- **リトライしても無駄なエラー**（`400`、認証エラー）は**リトライしない**（`retryExceptions` / `ignoreExceptions`）。
 - **上限回数と全体のタイムアウト**を決める。
 
 ```java
@@ -112,13 +112,13 @@ RetryConfig config = RetryConfig.custom()
 
 ## 2. CircuitBreaker：サーキットブレーカー
 
-電気の**ブレーカー**のように、**失敗が続く相手への呼び出しを遮断**します。**状態**は、3つです。
+電気の**ブレーカー**のように**失敗が続く相手への呼び出しを遮断**します。**状態**は3つです。
 
 | 状態 | 内容 |
 | --- | --- |
 | **CLOSED**（閉） | 通常。呼び出しを通す。**失敗率を監視** |
 | **OPEN**（開） | **失敗率がしきい値を超えた**。**呼び出しを即座に拒否**（相手に負荷をかけない） |
-| **HALF_OPEN**（半開） | **一定時間後に、少数の呼び出しを試しに通す**。成功すれば、CLOSEDへ。失敗すれば、再びOPEN |
+| **HALF_OPEN**（半開） | **一定時間後に少数の呼び出しを試しに通す**。成功すれば、CLOSEDへ。失敗すれば、再びOPEN |
 
 ```java
 import io.github.resilience4j.circuitbreaker.*;
@@ -180,7 +180,7 @@ OK state=CLOSED
 
 ## 3. 組み合わせ：Retry + CircuitBreaker + フォールバック
 
-**関数を何重にも包みます**。順序が重要です。**一般的には、内側から、`Bulkhead` → `TimeLimiter` → `CircuitBreaker` → `Retry`**の順に、**外側ほど後**に適用する構成が使われます（**Retryが、CircuitBreakerの外側**にあると遮断中はリトライしない）。
+**関数を何重にも包みます**。順序が重要です。**一般的には内側から、`Bulkhead` → `TimeLimiter` → `CircuitBreaker` → `Retry`**の順に、**外側ほど後**に適用する構成が使われます（**RetryがCircuitBreakerの外側**にあると遮断中はリトライしない）。
 
 ```java
 import io.github.resilience4j.circuitbreaker.CircuitBreaker;
@@ -226,13 +226,13 @@ public class ComposeDemo {
 既定値（フォールバック）
 ```
 
-**`Decorators`ビルダー**（`resilience4j-all`モジュール）を使うと、`Decorators.ofSupplier(...).withCircuitBreaker(cb).withRetry(retry).withFallback(...).decorate()`のように**流れるように**、書けます。
+**`Decorators`ビルダー**（`resilience4j-all`モジュール）を使うと`Decorators.ofSupplier(...).withCircuitBreaker(cb).withRetry(retry).withFallback(...).decorate()`のように**流れるように**書けます。
 
 ## 4. 他のモジュール
 
 | モジュール | 内容 |
 | --- | --- |
-| **RateLimiter** | **一定時間あたりの呼び出し回数を制限**（自分が、外部APIのレート制限を守る／自分のAPIを守る） |
+| **RateLimiter** | **一定時間あたりの呼び出し回数を制限**（自分が外部APIのレート制限を守る／自分のAPIを守る） |
 | **Bulkhead** | **同時実行数を制限**して、**1つの障害が他に波及しない**ようにする（船の隔壁の意味） |
 | **TimeLimiter** | **非同期処理**（`CompletableFuture`）の**タイムアウト** |
 | **Cache** | JCacheによる、キャッシュ |
@@ -251,7 +251,7 @@ public class ComposeDemo {
 | **Spring Retry** | Springの`@Retryable`。リトライのみ |
 | **Failsafe** | 軽量。同様のパターンを実装 |
 | **Netflix Hystrix** | **メンテナンスモード**（新規利用は非推奨）。Resilience4jが後継 |
-| **Service Mesh**（Istio、Envoy） | **インフラ側**で、リトライやサーキットブレーカーを実現（アプリのコードは変更不要） |
+| **Service Mesh**（Istio、Envoy） | **インフラ側**でリトライやサーキットブレーカーを実現（アプリのコードは変更不要） |
 
 公式：<https://resilience4j.readme.io/>、<https://github.com/resilience4j/resilience4j>（リンクは記憶に基づく）
 {% endraw %}

@@ -8,15 +8,15 @@ date: 2026-12-17
 
 # 7. 論理回路（ゲート・真理値表・加算器・フリップフロップ）
 
-**論理回路**は、**0と1（偽と真）だけを扱う回路**で、**コンピュータの計算と記憶の土台**です。**ANDやORなどの「ゲート」を組み合わせて**、足し算やデータの保持ができる。
+**論理回路**は**0と1（偽と真）だけを扱う回路**で**コンピュータの計算と記憶の土台**です。**ANDやORなどの「ゲート」を組み合わせて**、足し算やデータの保持ができる。
 
 > このページの真理値表・計算例は**すべて、スクリプトで総当たりして確認**したものです（ド・モルガンの法則、加算器の全パターンなど）。
 
 ## デジタルとは
 
 - **アナログ**：電圧が連続的に変わる（音量、温度のセンサー値など）。
-- **デジタル**：**「低い（Low、0）」と「高い（High、1）」の2つの状態だけ**で扱う。**ノイズに強く、正確に、コピー・計算できる**。
-- **電圧のしきい値**で0と1を判定する。**たとえば、3.3V系の回路では、おおむね0V付近を0、3.3V付近を1**とする（**境界の値は、ICの種類で決まっている**。**データシートで確認**）。
+- **デジタル**：**「低い（Low、0）」と「高い（High、1）」の2つの状態だけ**で扱う。**ノイズに強く、正確にコピー・計算できる**。
+- **電圧のしきい値**で0と1を判定する。**たとえば、3.3V系の回路ではおおむね0V付近を0、3.3V付近を1**とする（**境界の値はICの種類で決まっている**。**データシートで確認**）。
 
 ## 基本のゲート
 
@@ -46,8 +46,8 @@ date: 2026-12-17
 | --- | --- |
 | **NAND** | **ANDの反転**（両方が1のときだけ0） |
 | **NOR** | **ORの反転**（どちらも0のときだけ1） |
-| **XOR**（排他的論理和） | **2つが、異なるときだけ1** |
-| **XNOR** | **XORの反転**（2つが、同じときだけ1） |
+| **XOR**（排他的論理和） | **2つが異なるときだけ1** |
+| **XNOR** | **XORの反転**（2つが同じときだけ1） |
 
 - **NOT**は入力が1つ、他は入力が2つ（それ以上のものもある）。
 - 2入力の論理関数は**全部で16種類**（2の（2の2乗）乗）。3入力なら256種類。
@@ -61,12 +61,12 @@ date: 2026-12-17
 | 吸収 | `A | (A & B) = A`、`A & (A | B) = A` |
 | **ド・モルガンの法則** | **`!(A & B) = !A | !B`**、**`!(A | B) = !A & !B`** |
 
-- **ド・モルガンの法則**は、**「全体の否定は各項を否定して、ANDとORを入れ替える」**。**条件式の整理**（プログラミングの`if`の書き換えなど）でも、よく使う。
-- XORは、`A ^ B = (A & !B) | (!A & B)`、あるいは、`(A | B) & !(A & B)`とも書ける。
+- **ド・モルガンの法則**は**「全体の否定は各項を否定して、ANDとORを入れ替える」**。**条件式の整理**（プログラミングの`if`の書き換えなど）でもよく使う。
+- XORは`A ^ B = (A & !B) | (!A & B)`、あるいは`(A | B) & !(A & B)`とも書ける。
 
 ## NANDだけですべてを作れる
 
-**NAND（またはNOR）だけで、NOT・AND・ORをすべて作れる**（**万能ゲート**）。
+**NAND（またはNOR）だけでNOT・AND・ORをすべて作れる**（**万能ゲート**）。
 
 | 作るもの | NANDだけでの作り方 |
 | --- | --- |
@@ -83,8 +83,8 @@ date: 2026-12-17
 </svg>
 </figure>
 
-- **NORについても同様**に、NOT・AND・ORを作れる。
-- **実際のICの設計では、NANDで統一すると、部品の種類を減らせる**ことがある。
+- **NORについても同様**にNOT・AND・ORを作れる。
+- **実際のICの設計では、NANDで統一すると部品の種類を減らせる**ことがある。
 
 ## 組合せ回路：出力が現在の入力だけで決まる
 
@@ -106,7 +106,7 @@ date: 2026-12-17
 </figure>
 
 
-### 全加算器（下の桁からの桁上げも、足す）
+### 全加算器（下の桁からの桁上げも足す）
 
 | A | B | 下からの桁上げ（Cin） | 和（Sum） | 上への桁上げ（Cout） |
 | --- | --- | --- | --- | --- |
@@ -141,13 +141,13 @@ date: 2026-12-17
 
 - **例**：`1011`（11）＋ `0110`（6）＝ **`1 0001`（17）**。**4ビットに収まらない最上位の桁上げ（キャリー）が1になる**。
 - **例**：`1111`（15）＋ `0001`（1）＝ `1 0000`（16）。**4ビットだけを見ると0に戻る**（**桁あふれ**）。
-- **0〜15の全組合せ（桁上げ入力が0と1の場合を含めた、512通り）で、正しく加算できる**ことを確認済み。
+- **0〜15の全組合せ（桁上げ入力が0と1の場合を含めた、512通り）で正しく加算できる**ことを確認済み。
 
 ### マルチプレクサとデコーダ
 
 | 回路 | 役割 | 式・動作 |
 | --- | --- | --- |
-| **マルチプレクサ**（2入力） | **選択信号Sで、AかBを選んで出力** | `Y = (!S & A) | (S & B)`（S=0ならA、S=1ならB） |
+| **マルチプレクサ**（2入力） | **選択信号SでAかBを選んで出力** | `Y = (!S & A) | (S & B)`（S=0ならA、S=1ならB） |
 | **デコーダ**（2→4） | **2ビットの入力を4本のうち1本の出力に変換** | 下の表 |
 
 | A1 | A0 | Y0 | Y1 | Y2 | Y3 |
@@ -157,9 +157,9 @@ date: 2026-12-17
 | 1 | 0 | 0 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 0 | 0 | 1 |
 
-- **デコーダは、メモリのアドレス選択などに使う**。
+- **デコーダはメモリのアドレス選択などに使う**。
 
-## 順序回路：過去の状態も、出力に影響する
+## 順序回路：過去の状態も出力に影響する
 
 **状態を記憶できる回路**。**フィードバック（出力を入力に戻す）**で実現する。
 
@@ -170,7 +170,7 @@ date: 2026-12-17
 | 0 | 0 | **前の状態を保持** | 変わらない |
 | 1 | 0 | **セット** | 1 |
 | 0 | 1 | **リセット** | 0 |
-| 1 | 1 | **禁止**（QとQ̄が、両方0になり、矛盾。**0, 0に戻したとき、状態が不定**になる） | — |
+| 1 | 1 | **禁止**（QとQ̄が両方0になり、矛盾。**0, 0に戻したとき、状態が不定**になる） | — |
 
 **NORゲート2個を出力と入力で、たすき掛けにつなぐ**と状態を保持できます。
 
@@ -188,7 +188,7 @@ date: 2026-12-17
 
 <figure style="margin:1em 0;text-align:center">
 <svg viewBox="0 0 740 218" style="width:100%;max-width:740px;height:auto" role="img" aria-label="Dフリップフロップの記号とタイミングチャート">
-<rect x="70" y="20" width="80" height="80" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="110" y="66" text-anchor="middle" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">D-FF</text><polyline points="50,45 70,45" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="44" y="49" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">D</text><polyline points="50,80 70,80" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="44" y="84" text-anchor="end" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">CLK</text><path d="M70,72 L82,80 L70,88" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><polyline points="150,45 170,45" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="176" y="49" text-anchor="start" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">Q</text><text x="278" y="48" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">CLK</text><polyline points="290,60 330,60 330,30 370,30 370,60 410,60 410,30 450,30 450,60 490,60 490,30 530,30 530,60 570,60 570,30 610,30 610,60 650,60 650,30 690,30 690,60 720,60" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="278" y="108" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">D</text><polyline points="290,120 320,120 320,90 440,90 440,120 540,120 540,90 620,90 620,120 720,120" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="278" y="168" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">Q</text><polyline points="290,180 330,180 330,150 490,150 490,180 570,180 570,150 650,150 650,180 720,180" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><line x1="330" y1="22" x2="330" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="330" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="410" y1="22" x2="410" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="410" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="490" y1="22" x2="490" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="490" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="570" y1="22" x2="570" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="570" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="650" y1="22" x2="650" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="650" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><text x="505" y="208" text-anchor="middle" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">立ち上がり（↑）の瞬間のDの値が、Qに記憶される</text>
+<rect x="70" y="20" width="80" height="80" rx="4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="110" y="66" text-anchor="middle" font-size="13" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">D-FF</text><polyline points="50,45 70,45" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="44" y="49" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">D</text><polyline points="50,80 70,80" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="44" y="84" text-anchor="end" font-size="12" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">CLK</text><path d="M70,72 L82,80 L70,88" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><polyline points="150,45 170,45" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="176" y="49" text-anchor="start" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">Q</text><text x="278" y="48" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">CLK</text><polyline points="290,60 330,60 330,30 370,30 370,60 410,60 410,30 450,30 450,60 490,60 490,30 530,30 530,60 570,60 570,30 610,30 610,60 650,60 650,30 690,30 690,60 720,60" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="278" y="108" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">D</text><polyline points="290,120 320,120 320,90 440,90 440,120 540,120 540,90 620,90 620,120 720,120" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><text x="278" y="168" text-anchor="end" font-size="14" font-weight="bold" font-family="sans-serif" fill="currentColor" stroke="none">Q</text><polyline points="290,180 330,180 330,150 490,150 490,180 570,180 570,150 650,150 650,180 720,180" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"/><line x1="330" y1="22" x2="330" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="330" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="410" y1="22" x2="410" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="410" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="490" y1="22" x2="490" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="490" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="570" y1="22" x2="570" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="570" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><line x1="650" y1="22" x2="650" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/><text x="650" y="16" text-anchor="middle" font-size="13" font-family="sans-serif" fill="currentColor" stroke="none">↑</text><text x="505" y="208" text-anchor="middle" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">立ち上がり（↑）の瞬間のDの値がQに記憶される</text>
 </svg>
 </figure>
 
@@ -210,7 +210,7 @@ date: 2026-12-17
 ### シフトレジスタ
 
 - **クロックのたびにデータを1ビットずつ、横にずらす**。
-- **4ビットのシフトレジスタに、1,0,1,1,0,0,0,0を順に入力**したときの各段階の中身（**左端が最新の入力**）：
+- **4ビットのシフトレジスタに1,0,1,1,0,0,0,0を順に入力**したときの各段階の中身（**左端が最新の入力**）：
 
 ```
 1000 → 0100 → 1010 → 1101 → 0110 → 0011 → 0001 → 0000
@@ -224,11 +224,11 @@ date: 2026-12-17
 </svg>
 </figure>
 
-- **シリアル（1本の線）の信号をパラレル（複数の線）に変換する**ときなどに使う。**ESP32やArduinoで、ピン数を増やす「74HC595」**も、この仲間。
+- **シリアル（1本の線）の信号をパラレル（複数の線）に変換する**ときなどに使う。**ESP32やArduinoでピン数を増やす「74HC595」**もこの仲間。
 
 ## 真理値表ジェネレータ
 
-**式を入力すると真理値表**が出ます。**式を2つ入れると、等価かどうか**を判定します。
+**式を入力すると真理値表**が出ます。**式を2つ入れると等価かどうか**を判定します。
 
 - **変数**：`A`〜`F`（**最大6個**）、**定数**：`0`、`1`
 - **演算子**：`!`（NOT。`~`も可）、`&`（AND）、`^`（XOR）、`|`（OR）、**括弧**
@@ -317,17 +317,17 @@ date: 2026-12-17
 
 ## 実際の回路で試す
 
-- **汎用ロジックIC（74シリーズ）**を使うと**ブレッドボードで、ゲートを確かめられる**。**74HC00**（**NAND×4個入り**）、**74HC04**（NOT×6）、**74HC08**（AND×4）、**74HC32**（OR×4）、**74HC86**（XOR×4）など。
+- **汎用ロジックIC（74シリーズ）**を使うと**ブレッドボードでゲートを確かめられる**。**74HC00**（**NAND×4個入り**）、**74HC04**（NOT×6）、**74HC08**（AND×4）、**74HC32**（OR×4）、**74HC86**（XOR×4）など。
 - **74HCシリーズはおおむね2〜6V、74LSシリーズは5V専用**（**データシートで電源電圧を確認**）。
-- **入力はスイッチ＋プルダウン抵抗（10kΩ程度）**で**0と1を与え**、**出力は、抵抗を入れたLEDで確認**する（[部品](./parts.html)、[LEDの抵抗の計算](./calc.html)）。
+- **入力はスイッチ＋プルダウン抵抗（10kΩ程度）**で**0と1を与え**、**出力は抵抗を入れたLEDで確認**する（[部品](./parts.html)、[LEDの抵抗の計算](./calc.html)）。
 - **未使用の入力ピンは浮かせず、GNDか電源につなぐ**（**フローティングだと値が不安定**になり、**発熱や誤動作**の原因になる）。
-- **出力から流せる電流は小さい**（数mA程度）。**LEDは抵抗を入れて、小さい電流で光らせる**。**大きな負荷は、トランジスタで駆動**する（[部品](./parts.html)）。
+- **出力から流せる電流は小さい**（数mA程度）。**LEDは抵抗を入れて、小さい電流で光らせる**。**大きな負荷はトランジスタで駆動**する（[部品](./parts.html)）。
 
 ## プログラミングとの対応
 
 - **C言語やJavaScriptのビット演算は論理ゲートと同じ**：`&`（AND）、`|`（OR）、`^`（XOR）、`~`（NOT）。
 - **例**：`1100 & 1010 = 1000`、`1100 | 1010 = 1110`、`1100 ^ 1010 = 0110`、`~1100`（4ビットで）`= 0011`。
-- 詳しくは、[ビット操作とデータ表現](../prog/c/advanced/bit-tricks.html)を参照。
+- 詳しくは[ビット操作とデータ表現](../prog/c/advanced/bit-tricks.html)を参照。
 
 ## まとめ
 
@@ -336,7 +336,7 @@ date: 2026-12-17
 | **組合せ回路** | **現在の入力だけ** | ゲート、加算器、マルチプレクサ、デコーダ |
 | **順序回路** | **現在の入力＋過去の状態** | ラッチ、フリップフロップ、カウンタ、シフトレジスタ |
 
-- **基本ゲート（AND・OR・NOT）の組合せで足し算ができ、さらにフリップフロップで記憶ができる**。**CPUは、これらを大量に組み合わせたもの**。
+- **基本ゲート（AND・OR・NOT）の組合せで足し算ができ、さらにフリップフロップで記憶ができる**。**CPUはこれらを大量に組み合わせたもの**。
 
 [← 電子工作に戻る](./)
 

@@ -10,17 +10,17 @@ date: 2026-11-29
 {% raw %}
 # Apache Commons
 
-Apache Software Foundationの**小さな汎用ライブラリの集まり**です。**長い歴史**があり、多くのライブラリが、**依存として取り込んでいる**ため、プロジェクトの依存関係に、すでに含まれていることも多くあります。
+Apache Software Foundationの**小さな汎用ライブラリの集まり**です。**長い歴史**があり、多くのライブラリが**依存として取り込んでいる**ため、プロジェクトの依存関係にすでに含まれていることも多くあります。
 
 | ライブラリ | 内容 |
 | --- | --- |
-| **Commons Lang3** | 文字列、配列、数値、リフレクション、日時などの、`java.lang`の補完 |
+| **Commons Lang3** | 文字列、配列、数値、リフレクション、日時などの`java.lang`の補完 |
 | **Commons IO** | ファイルとストリームの補助 |
 | **Commons Collections4** | 標準にない、コレクション（`Bag`、`MultiValuedMap`、`LRUMap`など） |
 | **Commons CSV** | CSVの読み書き |
 | **Commons Codec** | Base64、16進数、ハッシュ、URLエンコードなど |
 | **Commons Text** | 文字列の置換、類似度（Levenshtein距離など） |
-| **Commons Math** | 数値計算（`commons-math3`。新しい用途では、別の選択肢も） |
+| **Commons Math** | 数値計算（`commons-math3`。新しい用途では別の選択肢も） |
 | **Commons Compress** | zip、tar、gzipなどの圧縮 |
 
 動作確認：Commons Lang3 3.22.0、IO 2.22.0、CSV 1.14.1、Collections4 4.6.0、Codec 1.23.0、JDK 21。
@@ -37,7 +37,7 @@ Apache Software Foundationの**小さな汎用ライブラリの集まり**で�
 
 ## 1. Commons Lang3：文字列
 
-標準ライブラリに追加された機能も多い（`isBlank`、`repeat`など）ため、**Java 11以降では、必要なものだけ**使います。
+標準ライブラリに追加された機能も多い（`isBlank`、`repeat`など）ため、**Java 11以降では必要なものだけ**使います。
 
 ```java
 import org.apache.commons.lang3.StringUtils;
@@ -136,7 +136,7 @@ true -1
 
 ## 3. Commons Lang3：`EqualsBuilder`、`HashCodeBuilder`、`ToStringBuilder`
 
-`record`を使えない古いコードで、`equals`/`hashCode`/`toString`を簡潔に書けます。
+`record`を使えない古いコードで`equals`/`hashCode`/`toString`を簡潔に書けます。
 
 ```java
 import org.apache.commons.lang3.builder.*;
@@ -165,7 +165,7 @@ public class BuilderDemo {
 true true BuilderDemo.Point[x=1,y=2]
 ```
 
-（現在は、`record`または、`Objects.hash`で足ります。**既存のコードを読むために知っておく**価値があります。）
+（現在は`record`または`Objects.hash`で足ります。**既存のコードを読むために知っておく**価値があります。）
 
 ## 4. Commons IO
 
@@ -216,11 +216,11 @@ pdf report x.tar
 false
 ```
 
-**標準のNIO**（`Files`、`Path`）で、**ほとんど同じことができる**ようになりました。Commons IOは、**ディレクトリごとのコピー・削除、ファイルフィルタ、ストリームのユーティリティ**で便利です。
+**標準のNIO**（`Files`、`Path`）で**ほとんど同じことができる**ようになりました。Commons IOは**ディレクトリごとのコピー・削除、ファイルフィルタ、ストリームのユーティリティ**で便利です。
 
 ## 5. Commons CSV
 
-CSVは**引用符、改行、カンマを含むフィールド**など、**手で`split(",")`では、正しく扱えない**ことがあります。
+CSVは**引用符、改行、カンマを含むフィールド**など、**手で`split(",")`では正しく扱えない**ことがあります。
 
 ```java
 import org.apache.commons.csv.*;
@@ -291,7 +291,7 @@ public class CodecDemo {
 5d41402abc4b2a76b9719d911017c592
 ```
 
-**標準でも可能**：`java.util.Base64`、`MessageDigest`、`HexFormat`（Java 17以降）。**パスワードのハッシュには、MD5やSHAを使わない**（bcrypt、Argon2、PBKDF2を使う）。
+**標準でも可能**：`java.util.Base64`、`MessageDigest`、`HexFormat`（Java 17以降）。**パスワードのハッシュにはMD5やSHAを使わない**（bcrypt、Argon2、PBKDF2を使う）。
 
 ## 7. Commons Collections4
 
@@ -342,7 +342,7 @@ true [[1, 2], [3, 4], [5]]
 - **Javaの標準ライブラリが進化した**ため、Commons Lang3の一部は不要になった（`String.isBlank`、`Objects`、`List.of`など）。
 - **Commons Lang3は今でも便利**：`StringUtils`の`null`安全、`ArrayUtils`、`Pair`、`Validate`。
 - **CSVは自分で書かず、Commons CSV（または、OpenCSV、Jackson CSV）**を使う。
-- バージョンの管理：**多くのライブラリが、Commonsの古いバージョンに依存**している。**脆弱性**（Commons Textの過去のCVEなど）の情報に注意する。
+- バージョンの管理：**多くのライブラリがCommonsの古いバージョンに依存**している。**脆弱性**（Commons Textの過去のCVEなど）の情報に注意する。
 
 公式：<https://commons.apache.org/>（リンクは記憶に基づく）
 {% endraw %}

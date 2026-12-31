@@ -14,7 +14,7 @@ date: 2026-11-29
 
 ## 1. 文字コードとロケール
 
-`String.format`、`toUpperCase`、`new String(bytes)`などは、**既定のロケールや文字コードに依存する**場合があります。**常に明示する**のが安全です。
+`String.format`、`toUpperCase`、`new String(bytes)`などは**既定のロケールや文字コードに依存する**場合があります。**常に明示する**のが安全です。
 
 ```java
 import java.nio.charset.StandardCharsets;
@@ -55,7 +55,7 @@ tıtle
 
 ## 2. Unicodeの正規化
 
-**見た目が同じでも、内部のコードが違う文字列**があります（「が」は1文字、または「か」+濁点の2文字）。**`equals`で比較すると一致しません**。
+**見た目が同じでも内部のコードが違う文字列**があります（「が」は1文字、または「か」+濁点の2文字）。**`equals`で比較すると一致しません**。
 
 ```java
 import java.text.Normalizer;
@@ -82,7 +82,7 @@ equals: false / 長さ: 1,2
 NFC正規化後: true
 ```
 
-**ユーザーの入力やファイル名（macOSはNFD）を比較する**ときは、**正規化（NFC）**してから比べます。
+**ユーザーの入力やファイル名（macOSはNFD）を比較する**ときは**正規化（NFC）**してから比べます。
 
 ## 3. 浮動小数点数と`BigDecimal`
 
@@ -131,7 +131,7 @@ true
 2
 ```
 
-**お金の金額**は、**`BigDecimal`**、または、**最小単位の整数（円、セント）の`long`**で持ちます。
+**お金の金額**は**`BigDecimal`**、または、**最小単位の整数（円、セント）の`long`**で持ちます。
 
 ## 4. 整数の落とし穴
 
@@ -232,8 +232,8 @@ SATURDAY
 **指針**
 
 - **保存・通信・比較はUTC（`Instant`）**。**表示のときだけ、タイムゾーンを変換**する。
-- **`LocalDateTime`をタイムゾーンなしで、時刻の一点として保存しない**（いつなのか、分からなくなる）。
-- **テストの再現性のために、`Clock`を注入**する（`Clock.fixed(...)`）。`LocalDate.now()`をあちこちで呼ばない。
+- **`LocalDateTime`をタイムゾーンなしで時刻の一点として保存しない**（いつなのか、分からなくなる）。
+- **テストの再現性のために`Clock`を注入**する（`Clock.fixed(...)`）。`LocalDate.now()`をあちこちで呼ばない。
 
 ```java
 import java.time.*;
@@ -313,7 +313,7 @@ public class CollectionPitfalls {
 null false
 ```
 
-**可変オブジェクトを、`HashMap`のキーや、`HashSet`の要素にしない**（`hashCode`が変わると探せなくなる）。
+**可変オブジェクトを`HashMap`のキーや、`HashSet`の要素にしない**（`hashCode`が変わると探せなくなる）。
 
 ## 7. 文字列の落とし穴
 

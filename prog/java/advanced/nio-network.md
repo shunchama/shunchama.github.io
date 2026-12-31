@@ -96,7 +96,7 @@ Hello Channel
 
 ## 3. 組み込みのHTTPサーバーとHTTPクライアント
 
-JDKには、**簡易なHTTPサーバー**（`com.sun.net.httpserver`）と、**HTTPクライアント**（`java.net.http`、Java 11以降）が付属しています。ローカルで両方を動かしてみます。
+JDKには**簡易なHTTPサーバー**（`com.sun.net.httpserver`）と**HTTPクライアント**（`java.net.http`、Java 11以降）が付属しています。ローカルで両方を動かしてみます。
 
 ```java
 import com.sun.net.httpserver.HttpServer;
@@ -160,9 +160,9 @@ echo: ping
 
 **`HttpClient`の使い方の要点**
 
-- **`HttpClient`は、使い回す**（接続プールを持つ）。リクエストごとに作らない。
+- **`HttpClient`は使い回す**（接続プールを持つ）。リクエストごとに作らない。
 - **タイムアウト**を設定する（`HttpClient.newBuilder().connectTimeout(...)`、`HttpRequest.timeout(...)`）。
-- `HttpResponse.BodyHandlers`で、`String`、`byte[]`、`InputStream`（ストリーム）、ファイルへの保存を選べる。
+- `HttpResponse.BodyHandlers`で`String`、`byte[]`、`InputStream`（ストリーム）、ファイルへの保存を選べる。
 - HTTP/2に対応（既定で可能なら使う）。
 
 ## 4. TCPソケットと仮想スレッド
@@ -234,11 +234,11 @@ echo: msg3
 ## 6. ネットワークのコードで押さえること
 
 - **タイムアウトを必ず設定**する（接続、読み取り）。設定しないと無限に待つ。
-- **部分的な読み書き**を前提にする（`read`が、要求より少ないバイト数を返す）。**メッセージの境界**（長さの接頭辞、区切り文字）をプロトコルで決める。
-- **リソース（ソケット、ストリーム）は、`try-with-resources`で閉じる**。
+- **部分的な読み書き**を前提にする（`read`が要求より少ないバイト数を返す）。**メッセージの境界**（長さの接頭辞、区切り文字）をプロトコルで決める。
+- **リソース（ソケット、ストリーム）は`try-with-resources`で閉じる**。
 - **文字コード**を指定する（UTF-8）。
 - **入力を信用しない**（サイズの上限、形式の検証）。
-- **セキュリティ**：TLS（`HTTPS`、`SSLContext`）、認証、**SSRF**（サーバーに、任意のURLを取得させない）に注意する。
+- **セキュリティ**：TLS（`HTTPS`、`SSLContext`）、認証、**SSRF**（サーバーに任意のURLを取得させない）に注意する。
 {% endraw %}
 
 ---

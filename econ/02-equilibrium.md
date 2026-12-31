@@ -38,7 +38,7 @@ date: 2026-12-24
 
 `120 − 2P = −20 + 4P` → `140 = 6P` → **P\* ≒ 23.3**、Q\* ≒ **73.3**
 
-<figure style="margin:1em 0;text-align:center"><svg viewBox="0 0 520 340" style="width:100%;max-width:520px;height:auto" role="img" aria-label="需要シフトによる均衡の変化"><line x1="58" y1="18" x2="58" y2="296" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="296" x2="496" y2="296" stroke="currentColor" stroke-width="1.5"/><text x="496" y="328" text-anchor="end" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">数量（Q）</text><text x="18" y="14" text-anchor="start" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">価格（P）</text><line x1="58.0" y1="64.3" x2="496.0" y2="296.0" stroke="#3a6ea5" stroke-width="2" stroke-dasharray="5,4"/><line x1="58.0" y1="18.0" x2="496.0" y2="249.7" stroke="#3a6ea5" stroke-width="3"/><line x1="58.0" y1="272.8" x2="408.4" y2="180.2" stroke="#c0392b" stroke-width="2.5"/><circle cx="320.8" cy="203.3" r="4" fill="#888"/><circle cx="379.1" cy="188.0" r="5" fill="#2e8b57"/><text x="389.1" y="210.0" text-anchor="start" font-size="12" font-weight="bold" font-family="sans-serif" fill="#2e8b57" stroke="none">新しい均衡</text><text x="312.8" y="221.3" text-anchor="end" font-size="12" font-family="sans-serif" fill="#888" stroke="none">旧均衡</text><text x="487.2" y="276.1" text-anchor="end" font-size="13" font-weight="bold" font-family="sans-serif" fill="#3a6ea5" stroke="none">D</text><text x="487.2" y="232.4" text-anchor="end" font-size="13" font-weight="bold" font-family="sans-serif" fill="#3a6ea5" stroke="none">D′</text><text x="403.6" y="180.2" text-anchor="start" font-size="13" font-weight="bold" font-family="sans-serif" fill="#c0392b" stroke="none">S</text></svg><figcaption style="font-size:90%">需要が増える（D→D′）と、均衡価格・均衡数量がともに上がる</figcaption></figure>
+<figure style="margin:1em 0;text-align:center"><svg viewBox="0 0 520 340" style="width:100%;max-width:520px;height:auto" role="img" aria-label="需要シフトによる均衡の変化"><line x1="58" y1="18" x2="58" y2="296" stroke="currentColor" stroke-width="1.5"/><line x1="58" y1="296" x2="496" y2="296" stroke="currentColor" stroke-width="1.5"/><text x="496" y="328" text-anchor="end" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">数量（Q）</text><text x="18" y="14" text-anchor="start" font-size="12" font-family="sans-serif" fill="currentColor" stroke="none">価格（P）</text><line x1="58.0" y1="64.3" x2="496.0" y2="296.0" stroke="#3a6ea5" stroke-width="2" stroke-dasharray="5,4"/><line x1="58.0" y1="18.0" x2="496.0" y2="249.7" stroke="#3a6ea5" stroke-width="3"/><line x1="58.0" y1="272.8" x2="408.4" y2="180.2" stroke="#c0392b" stroke-width="2.5"/><circle cx="320.8" cy="203.3" r="4" fill="#888"/><circle cx="379.1" cy="188.0" r="5" fill="#2e8b57"/><text x="389.1" y="210.0" text-anchor="start" font-size="12" font-weight="bold" font-family="sans-serif" fill="#2e8b57" stroke="none">新しい均衡</text><text x="312.8" y="221.3" text-anchor="end" font-size="12" font-family="sans-serif" fill="#888" stroke="none">旧均衡</text><text x="487.2" y="276.1" text-anchor="end" font-size="13" font-weight="bold" font-family="sans-serif" fill="#3a6ea5" stroke="none">D</text><text x="487.2" y="232.4" text-anchor="end" font-size="13" font-weight="bold" font-family="sans-serif" fill="#3a6ea5" stroke="none">D′</text><text x="403.6" y="180.2" text-anchor="start" font-size="13" font-weight="bold" font-family="sans-serif" fill="#c0392b" stroke="none">S</text></svg><figcaption style="font-size:90%">需要が増える（D→D′）と均衡価格・均衡数量がともに上がる</figcaption></figure>
 
 ### 4パターンの整理
 
@@ -96,7 +96,7 @@ date: 2026-12-24
 | **超過需要** | excess demand | 需要量が供給量を上回る状態（品不足） |
 | **市場メカニズム** | market mechanism | 価格の動きが需給を調整するしくみ |
 | **比較静学** | comparative statics | 曲線がシフトしたとき、新旧の均衡を比べる方法 |
-| **均衡の安定性** | stability | 均衡からずれても、均衡に戻る性質 |
+| **均衡の安定性** | stability | 均衡からずれても均衡に戻る性質 |
 
 （全章の用語は[用語集](./glossary.html)にまとめています。）
 
@@ -104,7 +104,7 @@ date: 2026-12-24
 
 1. Qd = 80 − P、Qs = −10 + 2P の均衡価格と均衡数量は。
 2. 台風でキャベツの供給が減った。価格と取引量はどう動くか。
-3. 猛暑でエアコンの需要が増え、同時に、生産技術の向上で供給も増えた。均衡価格は上がるか、下がるか。
+3. 猛暑でエアコンの需要が増え、同時に生産技術の向上で供給も増えた。均衡価格は上がるか、下がるか。
 
 **答え**：1. 80−P＝−10+2P → 90＝3P → **P=30、Q=50**。2. 供給が左へ → **価格上昇、取引量減少**。3. **不定**（需要の増加が大きければ上がり、供給の増加が大きければ下がる）。**数量は増える**。
 

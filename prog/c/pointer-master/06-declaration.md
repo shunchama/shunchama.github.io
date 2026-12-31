@@ -39,7 +39,7 @@ printf("%d sizeof(a)=%zu sizeof(b)=%zu\n", c(1), sizeof a, sizeof b);
 
 ## 6-2. `const`の位置
 
-`const`は、「すぐ左」を修飾します（**左に何もなければ、右**）。
+`const`は「すぐ左」を修飾します（**左に何もなければ、右**）。
 
 | 宣言 | 意味 |
 | --- | --- |
@@ -48,7 +48,7 @@ printf("%d sizeof(a)=%zu sizeof(b)=%zu\n", c(1), sizeof a, sizeof b);
 | `int *const p` | ポインタがconst |
 | `const int *const p` | 両方、const |
 
-**覚え方**：**`*`を境にして、左の`const`は、指す先、右の`const`は、ポインタ自身**。
+**覚え方**：**`*`を境にして、左の`const`は指す先、右の`const`はポインタ自身**。
 
 ## 6-3. `typedef`で読みやすくする
 
@@ -60,7 +60,7 @@ int apply(binop op, int a, int b) { return op(a, b); }
 ```
 
 - 複雑な宣言は`typedef`で段階的に分けるのがよい。
-- ポインタ自体を`typedef`で隠すと、`const`の効きが、分かりにくくなる（**`typedef int *IP; const IP p;`は、「ポインタがconst」**）。
+- ポインタ自体を`typedef`で隠すと`const`の効きが分かりにくくなる（**`typedef int *IP; const IP p;`は「ポインタがconst」**）。
 
 ## 6-4. ポインタのポインタ
 
@@ -85,7 +85,7 @@ alloc_int(&p);                      /* pのアドレスを渡す */
 ## 6-6. まとめ
 
 - **宣言は名前から、右、左、括弧の外**の順に読む。
-- **`const`は、すぐ左**。**`*`の左右で意味が変わる**。
+- **`const`はすぐ左**。**`*`の左右で意味が変わる**。
 - 複雑なものは`typedef`で分ける。
 
 ## 練習問題
@@ -101,7 +101,7 @@ alloc_int(&p);                      /* pのアドレスを渡す */
 1. **`char`へのポインタ**へのポインタ。
 2. 引数なし・int戻りの関数へのポインタの配列（4個）。
 3. `const char`へのconstポインタの配列（3個）。
-4. **`signal`は、「int と`void (*)(int)`を受け取り、`void (*)(int)`を返す関数」**。
+4. **`signal`は「int と`void (*)(int)`を受け取り、`void (*)(int)`を返す関数」**。
 
 ## 関連ページ
 - [前：動的メモリとポインタ](./05-heap.html)

@@ -25,7 +25,7 @@ date: 2026-12-21
 
 ## 7-2. AddressSanitizer（ASan）で検出する
 
-gccとclangは、`-fsanitize=address,undefined`で実行時に、多くのバグを検出します。
+gccとclangは`-fsanitize=address,undefined`で実行時に多くのバグを検出します。
 
 ```bash
 gcc -g -fsanitize=address,undefined bad.c -o bad
@@ -57,9 +57,9 @@ int main(int argc, char **argv)
 | `1` | `heap-buffer-overflow`（16バイトの領域の0バイト後ろに4バイト書き込み） |
 | `2` | `heap-use-after-free`（解放済みの領域に書き込み） |
 | `3` | `attempting double-free` |
-| `4` | UBSanが`misaligned address`を報告（未初期化ポインタの値による）。さらに、`malloc`した領域のリークも検出 |
+| `4` | UBSanが`misaligned address`を報告（未初期化ポインタの値による）。さらに`malloc`した領域のリークも検出 |
 
-- ASanの報告には、「どこで確保され、どこで解放されたか」の呼び出し履歴が付くので**原因の特定が速い**。
+- ASanの報告には「どこで確保され、どこで解放されたか」の呼び出し履歴が付くので**原因の特定が速い**。
 - **実行が2倍程度、遅く、メモリも増える**。開発・テスト用で製品版には使わないことが多い。
 
 ## 7-3. その他のツール
@@ -67,16 +67,16 @@ int main(int argc, char **argv)
 | ツール | 内容 |
 | --- | --- |
 | valgrind | コンパイルし直さず、実行時にメモリエラーを検出（遅い） |
-| `-Wall -Wextra` | コンパイル時の警告（`sizeof`の誤用、未使用、型の不一致など）。必ず、有効にする |
+| `-Wall -Wextra` | コンパイル時の警告（`sizeof`の誤用、未使用、型の不一致など）。必ず有効にする |
 | gdb | **`print *p`、`x/16xb p`でメモリの中身を見る** |
 | `-fsanitize=undefined` | 整数オーバーフロー、整列違反などを検出 |
 
 ## 7-4. コーディングの作法
 
-1. **ポインタは宣言と同時に初期化**（`NULL`でも、よい）。
-2. **`malloc`の結果を確認**。`free`後に、`NULL`を代入。
-3. **配列を渡すときは、要素数も渡す**。
-4. **読むだけの引数は、`const`**。
+1. **ポインタは宣言と同時に初期化**（`NULL`でもよい）。
+2. **`malloc`の結果を確認**。`free`後に`NULL`を代入。
+3. **配列を渡すときは要素数も渡す**。
+4. **読むだけの引数は`const`**。
 5. **長さを確認する関数を使う**（`snprintf`など）。
 6. **確保・解放の責任者（所有者）を決める**。関数のコメントに書く（**`/* */`を使う**）。
 7. ASanと`-Wall -Wextra`を常用する。
@@ -112,7 +112,7 @@ int main(int argc, char **argv)
 | 3 | 値渡し、`const`、関数ポインタ、`qsort`、ローカルの番地を返さない |
 | 4 | **`\0`終端、`char a[]`と`char *p`、リテラルは書き換え不可** |
 | 5 | `malloc`/`free`、`realloc`、連結リスト、リーク・二重解放 |
-| 6 | 右左ルール、`const`は、すぐ左、`typedef` |
+| 6 | 右左ルール、`const`はすぐ左、`typedef` |
 | 7 | 未定義動作、ASan、`-Wall -Wextra` |
 
 **ポインタは「番地を扱う道具」**でメモリの図を頭に描ければ、迷いません。次は[ポインタの応用技法](../advanced/pointer-techniques.html)で設計の中での使い方へ。

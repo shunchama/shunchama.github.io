@@ -7,7 +7,7 @@ has_children: true
 
 # プログラミング
 
-C言語・C++・Java・JavaScriptの学習ノートと、アルゴリズム・データ構造をまとめています。**ページ内のコード例は、実際にコンパイル・実行して、結果を確認したもの**です（C言語：gcc 13、Java：JDK 21、C++：g++ 13、JavaScript：Node.js v22とヘッドレスChromium。Javaのライブラリは実際に取得して動作確認）。
+C言語・C++・Java・JavaScriptの学習ノートと、アルゴリズム・データ構造をまとめています。**ページ内のコード例は実際にコンパイル・実行して、結果を確認したもの**です（C言語：gcc 13、Java：JDK 21、C++：g++ 13、JavaScript：Node.js v22とヘッドレスChromium。Javaのライブラリは実際に取得して動作確認）。
 
 ## 言語
 

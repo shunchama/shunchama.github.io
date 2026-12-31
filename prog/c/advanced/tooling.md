@@ -14,7 +14,7 @@ date: 2026-11-29
 
 | ツール | 特徴 |
 | --- | --- |
-| **make** | 古典的。`Makefile`に、依存関係とコマンドを書く（[プリプロセッサ](../preprocessor.html)に基本の例） |
+| **make** | 古典的。`Makefile`に依存関係とコマンドを書く（[プリプロセッサ](../preprocessor.html)に基本の例） |
 | **CMake** | **クロスプラットフォーム**のビルド定義。`make`、Ninja、Visual Studioなどのファイルを生成する。**C/C++の事実上の標準** |
 | **Meson** / **Ninja** | 高速で記述が簡潔 |
 
@@ -82,7 +82,7 @@ cppcheck --enable=all --inconclusive src/
 | **MemorySanitizer（MSan）** | 未初期化メモリの使用（Clangのみ） | `-fsanitize=memory` |
 | **Valgrind** | メモリエラー、リーク（再コンパイル不要） | `valgrind --leak-check=full ./app` |
 
-**CIでは、ASan + UBSanを有効にしたビルドでテストを実行する**のが、効果的です。
+**CIではASan + UBSanを有効にしたビルドでテストを実行する**のが、効果的です。
 
 ```bash
 gcc -std=c11 -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -o app_asan app.c
@@ -91,10 +91,10 @@ ASAN_OPTIONS=detect_leaks=1 ./app_asan
 
 ## 4. ファジング
 
-**ランダムな（または、工夫して生成した）入力を大量に与えて、クラッシュを探す**手法です。パーサや、バイナリ形式の読み込み処理で、**脆弱性を見つける**のに、非常に有効です。
+**ランダムな（または、工夫して生成した）入力を大量に与えて、クラッシュを探す**手法です。パーサや、バイナリ形式の読み込み処理で**脆弱性を見つける**のに非常に有効です。
 
 - **libFuzzer**（Clang）：関数を直接、呼び出して試す。
-- **AFL++**：実行ファイルに対して、カバレッジを見ながら、入力を進化させる。
+- **AFL++**：実行ファイルに対してカバレッジを見ながら、入力を進化させる。
 
 ```c
 // libFuzzer のエントリポイント
@@ -134,12 +134,12 @@ int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)
 | **単体テスト** | **Unity**、**CMocka**、**Check**など。Cの小さなテストフレームワーク |
 | **カバレッジ** | `gcc --coverage`と`gcov`／`lcov`。**テストがどこを通ったか** |
 | **ccache** | コンパイル結果をキャッシュして、再ビルドを高速化 |
-| **pre-commitフック** | コミット前に、整形や静的解析を実行 |
-| **CI（GitHub Actionsなど）** | プッシュのたびに、ビルド・テスト・sanitizerを実行 |
+| **pre-commitフック** | コミット前に整形や静的解析を実行 |
+| **CI（GitHub Actionsなど）** | プッシュのたびにビルド・テスト・sanitizerを実行 |
 
 ## 7. 依存ライブラリの管理
 
-C言語には、標準のパッケージマネージャがありません。
+C言語には標準のパッケージマネージャがありません。
 
 | 方法 | 内容 |
 | --- | --- |

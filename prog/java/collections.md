@@ -52,7 +52,7 @@ true
 
 ## コレクションフレームワーク
 
-要素の数が変わるときは、**コレクション**（`java.util`）を使います。
+要素の数が変わるときは**コレクション**（`java.util`）を使います。
 
 | インターフェース | 主な実装 | 特徴 |
 | --- | --- | --- |
@@ -243,7 +243,7 @@ public class SortDemo {
 
 - 迷ったら、**`ArrayList`、`HashMap`、`HashSet`、`ArrayDeque`**。
 - 順序が必要なら`LinkedHashMap`／`TreeMap`。
-- 宣言の型は、`ArrayList<String>`ではなく、**`List<String>`**（インターフェース）にする。
+- 宣言の型は`ArrayList<String>`ではなく、**`List<String>`**（インターフェース）にする。
 {% endraw %}
 
 ---

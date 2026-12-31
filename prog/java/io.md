@@ -10,7 +10,7 @@ date: 2026-11-29
 {% raw %}
 # ファイル入出力
 
-最近のJavaでは、**`java.nio.file`**（`Path`と`Files`）を使うのが基本です。
+最近のJavaでは**`java.nio.file`**（`Path`と`Files`）を使うのが基本です。
 
 ## ファイルの読み書き（簡単な方法）
 
@@ -195,16 +195,16 @@ public class Input {
 }
 ```
 
-競技プログラミングなど、大量の入力を読むときは、`BufferedReader(new InputStreamReader(System.in))`のほうが速いです。
+競技プログラミングなど、大量の入力を読むときは`BufferedReader(new InputStreamReader(System.in))`のほうが速いです。
 
 ## 文字コード
 
-- Java 18以降は、**標準の文字コードがUTF-8**です。
+- Java 18以降は**標準の文字コードがUTF-8**です。
 - それより前のバージョンや、Windowsの古いファイルは、**文字コードを明示**する（`StandardCharsets.UTF_8`、`Charset.forName("Shift_JIS")`）のが安全です。
 
 ## 古いAPI（`java.io.File`）
 
-`File`クラスや`FileReader`は、古いAPIです。新しく書くときは、`Path`と`Files`を使います。
+`File`クラスや`FileReader`は古いAPIです。新しく書くときは`Path`と`Files`を使います。
 {% endraw %}
 
 ---

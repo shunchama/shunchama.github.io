@@ -40,7 +40,7 @@ testCompileOnly 'org.projectlombok:lombok:1.18.48'
 testAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
 ```
 
-**IDE**：IntelliJ IDEAは**標準で対応**。Eclipse、VS Codeは、プラグイン／拡張が必要な場合がある。**アノテーション処理を有効**にする。
+**IDE**：IntelliJ IDEAは**標準で対応**。Eclipse、VS Codeはプラグイン／拡張が必要な場合がある。**アノテーション処理を有効**にする。
 
 ## 1. 主なアノテーション
 
@@ -149,7 +149,7 @@ IOException
 
 ## 3. `record`との使い分け
 
-Java 16以降は**`record`が、不変のデータクラスを標準で提供**します。Lombokの`@Value`と役割が重なります。
+Java 16以降は**`record`が不変のデータクラスを標準で提供**します。Lombokの`@Value`と役割が重なります。
 
 | | `record` | Lombok |
 | --- | --- | --- |
@@ -157,27 +157,27 @@ Java 16以降は**`record`が、不変のデータクラスを標準で提供**�
 | **可変**のクラス（JPAのエンティティなど） | 使えない | **`@Getter`/`@Setter`/`@Data`** |
 | Builder | 標準にない | `@Builder`（recordにも付けられる） |
 | 継承 | 不可 | 可 |
-| IDEの対応・ツール | 標準なので、問題なし | **プラグイン・設定が必要** |
+| IDEの対応・ツール | 標準なので問題なし | **プラグイン・設定が必要** |
 
 ## 4. 注意点（`@Data`の落とし穴）
 
-- **JPAのエンティティに`@Data`を付けない**：`equals`/`hashCode`/`toString`が、**遅延ロードや双方向の関連（循環参照）**で問題を起こす。`@Getter`/`@Setter`のみ、必要なら`@EqualsAndHashCode(onlyExplicitlyIncluded = true)`。
+- **JPAのエンティティに`@Data`を付けない**：`equals`/`hashCode`/`toString`が**遅延ロードや双方向の関連（循環参照）**で問題を起こす。`@Getter`/`@Setter`のみ、必要なら`@EqualsAndHashCode(onlyExplicitlyIncluded = true)`。
 - **`@EqualsAndHashCode`と継承**：`callSuper`の指定に注意する。
 - **`@ToString`に機密情報（パスワード）を含めない**：`@ToString.Exclude`を使う。
 - **`@Builder`と継承**：`@SuperBuilder`が必要。
 - **コンパイルエラーのメッセージが分かりにくい**場合がある。
-- **デバッグ時に、生成されたコードが見えない**：`delombok`でソースを展開できる。
+- **デバッグ時に生成されたコードが見えない**：`delombok`でソースを展開できる。
 
 ## 5. 賛否
 
 | 利点 | 欠点 |
 | --- | --- |
 | **コードが減る**（ゲッター・セッター・コンストラクタが不要） | **標準のJavaではない**（ツールチェーンの設定が必要） |
-| 項目を追加しても、`equals`などの更新を忘れない | 内部のAPIを使うため、**JDKの新バージョンで動かなくなる**ことがある（追従は早い） |
-| 学習コストが低い | **コードを読む人が、Lombokを知っている必要がある** |
+| 項目を追加しても`equals`などの更新を忘れない | 内部のAPIを使うため、**JDKの新バージョンで動かなくなる**ことがある（追従は早い） |
+| 学習コストが低い | **コードを読む人がLombokを知っている必要がある** |
 | — | **`record`、`sealed`など、標準の機能が同じ目的を果たす**ようになった |
 
-**新規のコードでは、`record`を優先**し、**Lombokは可変のクラス（JPAのエンティティなど）や既存のコードベースで**使う、という方針が現実的です。
+**新規のコードでは`record`を優先**し、**Lombokは可変のクラス（JPAのエンティティなど）や既存のコードベースで**使うという方針が現実的です。
 
 公式：<https://projectlombok.org/>（リンクは記憶に基づく）
 {% endraw %}

@@ -170,7 +170,7 @@ public class BigDemo {
 - Java SE API Documentation（Oracle）：<https://docs.oracle.com/en/java/javase/21/docs/api/>
 - The Java Tutorials：<https://docs.oracle.com/javase/tutorial/>
 
-（リンクは記憶に基づくもので、接続確認はしていません。）
+（リンクは記憶に基づくもので接続確認はしていません。）
 {% endraw %}
 
 ---

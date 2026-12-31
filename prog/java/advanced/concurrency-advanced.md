@@ -62,10 +62,10 @@ public class ProducerConsumer {
 
 | クラス | 用途 |
 | --- | --- |
-| `CountDownLatch` | **N個の処理が終わるまで**、待つ（1回きり） |
+| `CountDownLatch` | **N個の処理が終わるまで**待つ（1回きり） |
 | `CyclicBarrier` | **全員が揃うまで**待つ（繰り返し使える） |
 | `Semaphore` | **同時に実行できる数を制限**する（接続数の制限など） |
-| `Phaser` | 段階的に、参加者が入れ替わる同期 |
+| `Phaser` | 段階的に参加者が入れ替わる同期 |
 | `Exchanger` | 2つのスレッドがデータを交換する |
 
 ```java
@@ -159,7 +159,7 @@ public class Locks {
 ロックを取得
 ```
 
-**仮想スレッド（Java 21）と`synchronized`**：Java 21では、`synchronized`の中でブロックすると仮想スレッドがキャリアスレッドを固定（ピン留め）します。**長時間ブロックする処理には、`ReentrantLock`**が推奨されます。
+**仮想スレッド（Java 21）と`synchronized`**：Java 21では`synchronized`の中でブロックすると仮想スレッドがキャリアスレッドを固定（ピン留め）します。**長時間ブロックする処理には`ReentrantLock`**が推奨されます。
 
 ## 4. ConcurrentHashMapのアトミックな操作
 
@@ -198,7 +198,7 @@ computed-1
 computed-1
 ```
 
-**悪い例**：`if (!map.containsKey(k)) map.put(k, v);`は、**確認と書き込みの間に、他のスレッドが割り込める**ため、競合します（`putIfAbsent`、`computeIfAbsent`を使う）。
+**悪い例**：`if (!map.containsKey(k)) map.put(k, v);`は**確認と書き込みの間に他のスレッドが割り込める**ため、競合します（`putIfAbsent`、`computeIfAbsent`を使う）。
 
 ## 5. 定期実行：ScheduledExecutorService
 
@@ -240,7 +240,7 @@ tick 3
 | `scheduleAtFixedRate` | **開始時刻の間隔**を一定にする（処理が間隔より長いと連続実行になる） |
 | `scheduleWithFixedDelay` | **前の終了から、次の開始まで**の間隔を一定にする |
 
-**定期タスクの中で例外が出ると、以降の実行が止まります**。必ず`try-catch`で包みます。
+**定期タスクの中で例外が出ると以降の実行が止まります**。必ず`try-catch`で包みます。
 
 ## 6. CompletableFutureの合成とタイムアウト
 
@@ -294,7 +294,7 @@ public class CfAdvanced {
 
 **`CompletableFuture`の注意点**
 
-- `supplyAsync`の既定は、**共通のForkJoinPool**。**ブロッキングI/O**は、専用の`Executor`を渡す（または、仮想スレッドを使う）。
+- `supplyAsync`の既定は**共通のForkJoinPool**。**ブロッキングI/O**は専用の`Executor`を渡す（または、仮想スレッドを使う）。
 - **例外は握りつぶされやすい**。`exceptionally`か`handle`で必ず処理する。
 - **タイムアウト**（`orTimeout`、`completeOnTimeout`）を設定する習慣をつける。
 
@@ -341,7 +341,7 @@ public class ForkJoinDemo {
 
 ## 8. スレッドの中断（interrupt）
 
-スレッドを**強制終了する方法はありません**（`stop`は廃止）。**`interrupt()`で中断を依頼**し、スレッド側が、**定期的に確認して終了**します。
+スレッドを**強制終了する方法はありません**（`stop`は廃止）。**`interrupt()`で中断を依頼**し、スレッド側が**定期的に確認して終了**します。
 
 ```java
 public class Interrupt {
@@ -376,11 +376,11 @@ public class Interrupt {
 
 | 概念 | 内容 |
 | --- | --- |
-| **可視性** | あるスレッドの書き込みが、別のスレッドに**見える**とは限らない |
-| **happens-before** | 「この操作は、あの操作より前に起きた」と**保証される関係** |
-| `volatile` | 書き込みと読み込みの間に、happens-beforeが成立。**原子性は保証しない**（`i++`は不可） |
-| `synchronized` / `Lock` | アンロックとロックの間に、happens-before |
-| `Thread.start` / `join` | 開始前の書き込みは、子から見える。終了後の書き込みは、`join`した側から見える |
+| **可視性** | あるスレッドの書き込みが別のスレッドに**見える**とは限らない |
+| **happens-before** | 「この操作はあの操作より前に起きた」と**保証される関係** |
+| `volatile` | 書き込みと読み込みの間にhappens-beforeが成立。**原子性は保証しない**（`i++`は不可） |
+| `synchronized` / `Lock` | アンロックとロックの間にhappens-before |
+| `Thread.start` / `join` | 開始前の書き込みは子から見える。終了後の書き込みは`join`した側から見える |
 | **イミュータブル**（`final`フィールド） | 正しく構築されれば、**安全に公開**できる |
 
 ## 10. 設計の指針

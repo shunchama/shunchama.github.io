@@ -9,7 +9,7 @@ date: 2026-11-29
 
 # 出典と関連ページ
 
-> 本ページは研究機関（Citizen Lab、GreatFire、Freedom House、RSF など）の報告、報道、公開されている法令に基づく**二次情報**の整理です。**一次資料（法令の原文、研究論文）では確認していない部分**があります。**検閲の実態は秘密にされ、変化も速い**ため、個々の数値・手法は、**一例・目安**として読んでください。
+> 本ページは研究機関（Citizen Lab、GreatFire、Freedom House、RSF など）の報告、報道、公開されている法令に基づく**二次情報**の整理です。**一次資料（法令の原文、研究論文）では確認していない部分**があります。**検閲の実態は秘密にされ、変化も速い**ため、個々の数値・手法は**一例・目安**として読んでください。
 
 ## 主な出典（二次情報）
 
@@ -19,7 +19,7 @@ date: 2026-11-29
 - [State Media Monitor「China」](https://statemediamonitor.com/china/)（集計サイト）
 - [WorldWatch「Online safety & content laws in China (2026)」](https://worldwatch.global/china/online-safety)
 
-## 継続的に、情報を公開している団体
+## 継続的に情報を公開している団体
 
 | 団体 | 内容 |
 | --- | --- |

@@ -35,7 +35,7 @@ B
 
 ## switch式（Java 14以降）
 
-従来のswitch文は、`break`を忘れると次の`case`に処理が続く（フォールスルー）という問題がありました。**switch式は、`->`を使い、値を返せます**。
+従来のswitch文は`break`を忘れると次の`case`に処理が続く（フォールスルー）という問題がありました。**switch式は`->`を使い、値を返せます**。
 
 ```java
 public class SwitchDemo {

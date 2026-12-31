@@ -8,7 +8,7 @@ date: 2026-11-29
 
 # Java：用語集
 
-Javaの用語を**分野ごと**にまとめました。右端の「詳しくは」から、解説ページへ移動できます。**忘れやすい用語**は、実際のコード例のページへリンクしています。
+Javaの用語を**分野ごと**にまとめました。右端の「詳しくは」から、解説ページへ移動できます。**忘れやすい用語**は実際のコード例のページへリンクしています。
 
 
 ## まず、これだけ：クラスとインスタンス
@@ -16,7 +16,7 @@ Javaの用語を**分野ごと**にまとめました。右端の「詳しくは
 | 用語 | たとえ | 内容 |
 | --- | --- | --- |
 | **クラス** | **たい焼きの型** | **設計図**。「どんなデータを持ち、何ができるか」を決めたもの |
-| **インスタンス**（オブジェクト） | **型から焼いた、たい焼き1個** | クラスから、`new`で作った**実体**。1つ1つが、**別々のデータ**を持つ |
+| **インスタンス**（オブジェクト） | **型から焼いた、たい焼き1個** | クラスから、`new`で作った**実体**。1つ1つが**別々のデータ**を持つ |
 | **フィールド** | たい焼きの「あんこの種類」 | インスタンスが持つ**データ** |
 | **メソッド** | たい焼きの「食べる」 | インスタンスができる**処理** |
 | **コンストラクタ** | 型に生地を流し込む手順 | `new`のときに呼ばれる、**初期化の処理** |
@@ -63,8 +63,8 @@ false
 ```
 
 - `Dog`が**クラス**、`a`と`b`が**インスタンス**です。
-- `a`と`b`は、**同じクラスから作っても、別々の実体**です（`a.age`を変えても、`b.age`は変わらない）。
-- `Dog c = a;`は、**実体のコピーではなく、同じ実体を指す「参照」のコピー**です。だから、`c`を変えると、`a`も変わります。
+- `a`と`b`は**同じクラスから作っても別々の実体**です（`a.age`を変えても`b.age`は変わらない）。
+- `Dog c = a;`は**実体のコピーではなく、同じ実体を指す「参照」のコピー**です。だから、`c`を変えると`a`も変わります。
 
 ## 目次
 
@@ -82,16 +82,16 @@ false
 | 用語 | 正式名・読み | 意味 | 詳しくは |
 | --- | --- | --- | --- |
 | **JDK** | Java Development Kit | **開発に必要な一式**（コンパイラ`javac`、`java`コマンド、各種ツール、標準ライブラリ）。 | [はじめに](./intro.html) |
-| **JRE** | Java Runtime Environment | **実行だけ**に必要な環境（JVM＋標準ライブラリ）。現在は、JDKだけを入れるのが一般的。 |  |
+| **JRE** | Java Runtime Environment | **実行だけ**に必要な環境（JVM＋標準ライブラリ）。現在はJDKだけを入れるのが一般的。 |  |
 | **JVM** | Java Virtual Machine | **バイトコードを実行する仮想マシン**。OSの違いを吸収する。 | [JVMと性能](./advanced/jvm-performance.html) |
 | **バイトコード** |  | `javac`が作る、**JVM用の中間コード**（`.class`ファイル）。 |  |
-| **JIT** | Just-In-Time コンパイラ | **実行中に、頻繁に使われるコードを機械語へ**コンパイルする仕組み。最初は遅く、慣れると速くなる（ウォームアップ）。 | [JVMと性能](./advanced/jvm-performance.html) |
+| **JIT** | Just-In-Time コンパイラ | **実行中に頻繁に使われるコードを機械語へ**コンパイルする仕組み。最初は遅く、慣れると速くなる（ウォームアップ）。 | [JVMと性能](./advanced/jvm-performance.html) |
 | **GC** | Garbage Collection | **使われなくなったオブジェクトを自動で回収**する仕組み。G1、ZGCなど。 | [JVMと性能](./advanced/jvm-performance.html) |
 | **ヒープ** |  | オブジェクトが置かれるメモリ領域。GCの対象。 |  |
 | **スタック** |  | メソッド呼び出しごとのローカル変数などを置く領域（スレッドごと）。 |  |
 | **クラスパス** | classpath | **クラスやJARを探す場所**の一覧（`-cp`）。 |  |
 | **パッケージ** | package | クラスを**名前空間でまとめる**単位（`com.example.app`）。 | [クラス](./classes.html) |
-| **モジュール** | JPMS | Java 9の**モジュールシステム**。`module-info.java`で、公開範囲と依存を宣言する。 |  |
+| **モジュール** | JPMS | Java 9の**モジュールシステム**。`module-info.java`で公開範囲と依存を宣言する。 |  |
 | **JAR** | Java ARchive | クラスファイルなどを**1つにまとめた配布用ファイル**。 | [ビルドとテスト](./build-test.html) |
 | **LTS** | Long-Term Support | **長期サポート版**のJava（8、11、17、21、25…）。 |  |
 | **OpenJDK** |  | Javaの**オープンソースの実装**。Temurin、Corretto、Zuluなど、配布元が複数ある。 |  |
@@ -103,23 +103,23 @@ false
 | **プリミティブ型** | primitive | `int`、`double`、`boolean`など、**オブジェクトでない基本型**。 | [基本文法](./basics.html) |
 | **参照型** | reference type | オブジェクトを**指す**型（`String`、配列、クラスなど）。変数は参照（アドレス）を持つ。 |  |
 | **ラッパークラス** | wrapper | プリミティブ型をオブジェクトにしたもの（`Integer`、`Double`）。コレクションに入れるときに必要。 | [基本文法](./basics.html) |
-| **オートボクシング** | autoboxing | `int`⇔`Integer`の**自動変換**。`null`の変換で、`NullPointerException`になることがある。 |  |
+| **オートボクシング** | autoboxing | `int`⇔`Integer`の**自動変換**。`null`の変換で`NullPointerException`になることがある。 |  |
 | **クラス** | class | **データ（フィールド）と処理（メソッド）をまとめた設計図**。 | [クラス](./classes.html) |
 | **インスタンス** | instance | クラスから、`new`で作った**実体**。オブジェクトとも言う。 |  |
 | **フィールド** | field | クラスが持つ**変数**（状態）。 |  |
 | **メソッド** | method | クラスが持つ**処理**（関数）。 |  |
 | **コンストラクタ** | constructor | インスタンスを作るときに呼ばれる、**初期化の処理**。 |  |
 | **カプセル化** | encapsulation | **内部のデータを隠し**、メソッド経由でだけ、操作させる設計。`private`を使う。 | [クラス](./classes.html) |
-| **継承** | inheritance | **既存のクラスを引き継いで**、拡張する仕組み（`extends`）。Javaは単一継承。 | [継承](./inheritance.html) |
+| **継承** | inheritance | **既存のクラスを引き継いで**拡張する仕組み（`extends`）。Javaは単一継承。 | [継承](./inheritance.html) |
 | **多態性（ポリモーフィズム）** | polymorphism | **同じ型の変数から、実際の型に応じた処理**が、呼ばれること。 | [継承](./inheritance.html) |
 | **オーバーライド** | override | **親クラスのメソッドを子クラスで上書き**する（`@Override`）。 |  |
 | **オーバーロード** | overload | **同じ名前で引数が異なる**メソッドを複数定義する。 | [制御構文](./control.html) |
-| **抽象クラス** | abstract class | **一部が未実装**で、インスタンスを作れないクラス。 | [継承](./inheritance.html) |
+| **抽象クラス** | abstract class | **一部が未実装**でインスタンスを作れないクラス。 | [継承](./inheritance.html) |
 | **インターフェース** | interface | **クラスが持つべきメソッドの約束**。複数実装できる。`default`メソッドも持てる。 | [継承](./inheritance.html) |
 | **`static`** |  | **インスタンスではなく、クラスに属する**フィールド・メソッド。 |  |
 | **`final`** |  | **変更できない**変数、**上書きできない**メソッド、**継承できない**クラス。 |  |
 | **アクセス修飾子** | access modifier | `public`／`protected`／（なし）／`private`。**どこから使えるか**を決める。 | [クラス](./classes.html) |
-| **内部クラス** | inner class | クラスの中に定義したクラス。`static`な入れ子クラスと、外側のインスタンスを持つ内部クラスがある。 |  |
+| **内部クラス** | inner class | クラスの中に定義したクラス。`static`な入れ子クラスと外側のインスタンスを持つ内部クラスがある。 |  |
 | **無名クラス** | anonymous class | **名前のない、その場限りの**クラス。現在はラムダ式で書くことが多い。 |  |
 | **`this` / `super`** |  | **自分自身**／**親クラス**を指す。 |  |
 | **`Object`** |  | **すべてのクラスの親**。`toString`、`equals`、`hashCode`を持つ。 | [クラス](./classes.html) |
@@ -133,9 +133,9 @@ false
 | --- | --- | --- | --- |
 | **ジェネリクス** | generics | **型をパラメータにして**、型安全に再利用する仕組み（`List<String>`）。 | [ジェネリクス・ラムダ・Stream](./lambda-stream.html) |
 | **型引数** | type argument | `List<String>`の`String`。 |  |
-| **型消去** | type erasure | **コンパイル後に、ジェネリクスの型情報が消える**こと。 | [ジェネリクスの応用](./advanced/generics-advanced.html) |
+| **型消去** | type erasure | **コンパイル後にジェネリクスの型情報が消える**こと。 | [ジェネリクスの応用](./advanced/generics-advanced.html) |
 | **ワイルドカード** | wildcard | `?`、`? extends T`、`? super T`。**型の柔軟性**を補う。 | [ジェネリクスの応用](./advanced/generics-advanced.html) |
-| **PECS** | Producer Extends, Consumer Super | **読むなら`extends`、書くなら`super`**、というワイルドカードの指針。 | [ジェネリクスの応用](./advanced/generics-advanced.html) |
+| **PECS** | Producer Extends, Consumer Super | **読むなら`extends`、書くなら`super`**というワイルドカードの指針。 | [ジェネリクスの応用](./advanced/generics-advanced.html) |
 | **型推論** | type inference | コンパイラが**型を推測**すること。`var`、ダイヤモンド演算子`<>`。 | [基本文法](./basics.html) |
 | **アノテーション** | annotation | コードに付ける**メタデータ**（`@Override`、`@Test`）。 | [リフレクションとアノテーション](./advanced/reflection-annotation.html) |
 | **リフレクション** | reflection | **実行時にクラスの構造を調べ、操作**する仕組み。 | [リフレクションとアノテーション](./advanced/reflection-annotation.html) |
@@ -152,7 +152,7 @@ false
 | --- | --- | --- | --- |
 | **例外** | exception | **実行時のエラー**を表すオブジェクト。 | [例外処理](./exceptions.html) |
 | **チェック例外** | checked exception | **`catch`か`throws`が必須**の例外（`IOException`など）。 | [例外処理](./exceptions.html) |
-| **非チェック例外** | unchecked exception | **宣言不要**の例外（`RuntimeException`の子）。多くは、プログラムのバグ。 | [例外処理](./exceptions.html) |
+| **非チェック例外** | unchecked exception | **宣言不要**の例外（`RuntimeException`の子）。多くはプログラムのバグ。 | [例外処理](./exceptions.html) |
 | **`try-with-resources`** |  | **使い終わったリソースを自動で閉じる**構文。`AutoCloseable`を実装する。 | [例外処理](./exceptions.html) |
 | **`NullPointerException`（NPE）** |  | **`null`のメソッドやフィールドを使った**ときの例外。 |  |
 | **スタックトレース** | stack trace | **例外が起きた時点の呼び出しの履歴**。 |  |
@@ -166,9 +166,9 @@ false
 | **`Deque`** |  | **両端キュー**。スタックとキューの両方に使える（`ArrayDeque`）。 | [配列とコレクション](./collections.html) |
 | **`Comparable` / `Comparator`** |  | **自然な順序を持つ**型／**並べ替えの基準を外から与える**オブジェクト。 | [配列とコレクション](./collections.html) |
 | **イテレータ** | iterator | **要素を順に取り出す**ためのオブジェクト。拡張`for`の裏側。 |  |
-| **ラムダ式** | lambda | **名前のない関数**を、`(x) -> x * 2`のように書く（Java 8以降）。 | [ジェネリクス・ラムダ・Stream](./lambda-stream.html) |
+| **ラムダ式** | lambda | **名前のない関数**を`(x) -> x * 2`のように書く（Java 8以降）。 | [ジェネリクス・ラムダ・Stream](./lambda-stream.html) |
 | **関数型インターフェース** | functional interface | **抽象メソッドが1つだけ**のインターフェース。`Function`、`Predicate`、`Supplier`など。 | [ジェネリクス・ラムダ・Stream](./lambda-stream.html) |
-| **メソッド参照** | method reference | `String::length`のように、**既存のメソッドを関数として渡す**書き方。 |  |
+| **メソッド参照** | method reference | `String::length`のように**既存のメソッドを関数として渡す**書き方。 |  |
 | **Stream** |  | **コレクションの要素を宣言的に処理**するAPI（`filter`、`map`、`collect`）。 | [ジェネリクス・ラムダ・Stream](./lambda-stream.html) |
 | **中間操作／終端操作** | intermediate / terminal | Streamの**遅延される処理**（`filter`など）／**実行を開始する処理**（`collect`、`sum`など）。 | [Streamの応用](./advanced/streams-advanced.html) |
 | **`Collector`** |  | Streamの結果を**まとめる**部品。`groupingBy`、`toList`など。 | [Streamの応用](./advanced/streams-advanced.html) |
@@ -180,12 +180,12 @@ false
 | 用語 | 正式名・読み | 意味 | 詳しくは |
 | --- | --- | --- | --- |
 | **スレッド** | thread | **並行して動く、処理の流れ**。 | [並行処理](./concurrency.html) |
-| **`synchronized`** |  | **同時に1つのスレッドだけ**が、そのブロックを実行できるようにする（排他制御）。 | [並行処理](./concurrency.html) |
+| **`synchronized`** |  | **同時に1つのスレッドだけ**がそのブロックを実行できるようにする（排他制御）。 | [並行処理](./concurrency.html) |
 | **`volatile`** |  | **変数の変更を他のスレッドに確実に見せる**。原子性は保証しない。 | [java.util.concurrent](./advanced/concurrency-advanced.html) |
 | **データ競合** | data race | **複数のスレッドが同じ変数を同時に更新**して、結果が不正になること。 | [並行処理](./concurrency.html) |
-| **デッドロック** | deadlock | **互いに、相手のロックを待ち続けて、止まる**こと。 | [java.util.concurrent](./advanced/concurrency-advanced.html) |
-| **`ExecutorService`** |  | **スレッドプール**に、タスクを渡して実行する仕組み。 | [並行処理](./concurrency.html) |
-| **`Future` / `CompletableFuture`** |  | **非同期処理の結果**を表す。`CompletableFuture`は、連鎖や合成ができる。 | [java.util.concurrent](./advanced/concurrency-advanced.html) |
+| **デッドロック** | deadlock | **互いに相手のロックを待ち続けて、止まる**こと。 | [java.util.concurrent](./advanced/concurrency-advanced.html) |
+| **`ExecutorService`** |  | **スレッドプール**にタスクを渡して実行する仕組み。 | [並行処理](./concurrency.html) |
+| **`Future` / `CompletableFuture`** |  | **非同期処理の結果**を表す。`CompletableFuture`は連鎖や合成ができる。 | [java.util.concurrent](./advanced/concurrency-advanced.html) |
 | **`Atomic*`** |  | **ロックなしで安全に更新**できる変数（`AtomicInteger`）。 | [並行処理](./concurrency.html) |
 | **`ConcurrentHashMap`** |  | **スレッドセーフな`Map`**。 | [java.util.concurrent](./advanced/concurrency-advanced.html) |
 | **仮想スレッド** | virtual thread | **軽量なスレッド**（Java 21）。数万個作れる。待ち時間の多い処理に向く。 | [並行処理](./concurrency.html) |
@@ -198,14 +198,14 @@ false
 | --- | --- | --- | --- |
 | **Maven / Gradle** |  | **ビルドツール**。依存ライブラリの取得、コンパイル、テスト、パッケージ化。 | [ビルドとテスト](./build-test.html) |
 | **`pom.xml`** |  | **Mavenの設定ファイル**。 |  |
-| **依存関係（dependency）** |  | **使うライブラリ**。推移的に、そのライブラリが使うものも入る。 | [ライブラリの選び方](./libs/overview.html) |
+| **依存関係（dependency）** |  | **使うライブラリ**。推移的にそのライブラリが使うものも入る。 | [ライブラリの選び方](./libs/overview.html) |
 | **JUnit** |  | **テストフレームワーク**の定番。 | [テスト](./libs/testing.html) |
 | **モック** | mock | **テスト用の偽の依存オブジェクト**（Mockito）。 | [テスト](./libs/testing.html) |
 | **DI** | Dependency Injection | **依存するオブジェクトを外から渡す**設計。Springなどが自動化する。 | [設計パターン](./advanced/design-patterns.html) |
 | **AOP** | Aspect-Oriented Programming | **ログ・トランザクションなど、横断的な処理**を分離して適用する仕組み。 |  |
 | **POJO** | Plain Old Java Object | **特別なフレームワークに依存しない**、普通のJavaオブジェクト。 |  |
 | **DTO** | Data Transfer Object | **データの受け渡し**専用のオブジェクト（`record`が向く）。 |  |
-| **JavaBeans** |  | `getXxx`／`setXxx`と、引数なしコンストラクタを持つ、**命名規約**のクラス。 |  |
+| **JavaBeans** |  | `getXxx`／`setXxx`と引数なしコンストラクタを持つ、**命名規約**のクラス。 |  |
 | **ORM / JPA** | Object-Relational Mapping / Jakarta Persistence | **オブジェクトとDBのテーブルを対応付ける**仕組み／その標準仕様（Hibernateが実装）。 | [データベース](./libs/database.html) |
 | **JDBC** | Java Database Connectivity | **JavaからDBを使うための標準API**。 | [データベース](./libs/database.html) |
 | **JNI / FFM** | Java Native Interface / Foreign Function & Memory API | **C言語などのネイティブコードを呼び出す**仕組み（FFMは新しい方式）。 |  |
@@ -218,7 +218,7 @@ false
 | --- | --- |
 | **JDK / JRE / JVM** | **JDK**＝開発用の一式、**JRE**＝実行環境、**JVM**＝バイトコードを動かす仮想マシン |
 | **オーバーライド / オーバーロード** | **上書き**（親子で同じ署名）／**同名で引数が違う**（同じクラス内） |
-| **抽象クラス / インターフェース** | **共通の実装と状態を持たせる**／**できることの約束**。複数実装できるのは、インターフェース |
+| **抽象クラス / インターフェース** | **共通の実装と状態を持たせる**／**できることの約束**。複数実装できるのはインターフェース |
 | **チェック例外 / 非チェック例外** | **`catch`か`throws`が必須**／**宣言不要**（バグを表す） |
 | **`==` / `equals`** | **参照が同じか**／**内容が等しいか** |
 | **`List` / `Set` / `Map`** | 順序あり・重複可／重複なし／キーと値 |

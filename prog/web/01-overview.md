@@ -20,7 +20,7 @@ date: 2026-12-21
 5. ブラウザがHTML・CSS・JSを読み込み画面を描画する。
 6. JSが必要なら、さらにAPIを呼んでデータを取得する。
 
-低レベルの仕組みは、[ソケットの基本](../c/net/basics.html)と[HTTP](../c/net/http.html)。
+低レベルの仕組みは[ソケットの基本](../c/net/basics.html)と[HTTP](../c/net/http.html)。
 
 ## 1-2. 作り方の3つの型
 

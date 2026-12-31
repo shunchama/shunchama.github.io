@@ -26,7 +26,7 @@ document.getElementById('hello').innerHTML = 'こんにちは、' + name;
 
 **対策**：
 
-- **入力をHTMLとして、扱わない**：`textContent`を使う。
+- **入力をHTMLとして扱わない**：`textContent`を使う。
 - **出力時にエスケープ**（テンプレートエンジン・フレームワークの標準機能を使う）。
 - CSP（Content-Security-Policy）ヘッダーで**実行できる、スクリプトを制限**。
 - **CookieにHttpOnly**。
@@ -49,7 +49,7 @@ document.getElementById('hello').innerHTML = 'こんにちは、' + name;
 const sql = "SELECT * FROM users WHERE name = '" + name + "'";
 ```
 
-`name`に`' OR '1'='1`が、入ると**条件が常に真になる**。
+`name`に`' OR '1'='1`が入ると**条件が常に真になる**。
 
 **対策**：プレースホルダー（パラメータ化クエリ）を使う。
 
@@ -64,7 +64,7 @@ db.query('SELECT * FROM users WHERE name = $1', [name]);
 - ブラウザは別のオリジン（ドメイン・ポート）への`fetch`を制限する（**同一オリジンポリシー**）。
 - サーバーが`Access-Control-Allow-Origin`などのヘッダーで許可する。
 - **`*`（全許可）を認証の必要なAPIに安易に使わない**。
-- CORSはサーバーを守る、仕組みではない。**ブラウザを守る、仕組み**でcurlなどからは、制限されない。
+- CORSはサーバーを守る、仕組みではない。**ブラウザを守る、仕組み**でcurlなどからは制限されない。
 
 ## 5-5. HTTPS
 

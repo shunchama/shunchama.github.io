@@ -38,7 +38,7 @@ date: 2026-12-21
 </script>
 ```
 
-- ユーザーの入力を、`innerHTML`に直接入れない（**XSSの原因**。[5章](./05-security.html)）。`textContent`を使う。
+- ユーザーの入力を`innerHTML`に直接入れない（**XSSの原因**。[5章](./05-security.html)）。`textContent`を使う。
 
 ## 2-3. サーバーと通信する（`fetch`）
 
@@ -60,7 +60,7 @@ async function addTodo(title) {
 }
 ```
 
-- `fetch`は、404や500でも、例外を投げない。**`res.ok`で確認する**（[非同期](../js/async.html)）。
+- `fetch`は404や500でも例外を投げない。**`res.ok`で確認する**（[非同期](../js/async.html)）。
 - 通信中の表示（読み込み中）、失敗時の表示を**必ず、用意**する。
 
 ## 2-4. フレームワークは必要か
@@ -69,7 +69,7 @@ async function addTodo(title) {
 | --- | --- |
 | 画面が少ない、動きが簡単 | 素のJSで十分 |
 | 状態が複雑、部品が多い | React・Vue・Svelteなど、が整理に役立つ |
-| 学習の順序 | まず、素のJSでDOMと、イベントを理解してから、フレームワークへ |
+| 学習の順序 | まず、素のJSでDOMとイベントを理解してから、フレームワークへ |
 
 フレームワークは「状態から、画面を自動で更新する」ための道具です。
 
@@ -87,7 +87,7 @@ async function addTodo(title) {
 ## 2-7. まとめ
 
 - HTMLが構造、CSSが見た目、JSが動き。
-- `fetch`は、`res.ok`を確認。`innerHTML`に入力を入れない。
+- `fetch`は`res.ok`を確認。`innerHTML`に入力を入れない。
 - フレームワークは規模が大きくなってから、でもよい。
 
 ## 関連ページ

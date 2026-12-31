@@ -34,7 +34,7 @@ console.log(nums.slice(1, 3), nums);     // slice は元の配列を変えない
 ```
 
 - `at(-1)`で末尾の要素を取れる（負の数は後ろから数える）。
-- **`push`・`pop`・`shift`・`unshift`・`splice`・`sort`は、元の配列を変更する**。`slice`・`map`・`filter`などは、変更せず、新しい配列を返す。
+- **`push`・`pop`・`shift`・`unshift`・`splice`・`sort`は、元の配列を変更する**。`slice`・`map`・`filter`などは変更せず、新しい配列を返す。
 
 ## `map`・`filter`・`reduce`
 
@@ -144,8 +144,8 @@ science 90
 { math: 85, english: 70, science: 95 }
 ```
 
-- `Object.keys`・`Object.values`・`Object.entries`で、**キー・値・組**を配列として取り出せる。
-- `Object.fromEntries`は、`entries`の逆で**組の配列から、オブジェクトを作る**。
+- `Object.keys`・`Object.values`・`Object.entries`で**キー・値・組**を配列として取り出せる。
+- `Object.fromEntries`は`entries`の逆で**組の配列から、オブジェクトを作る**。
 
 ## スプレッド構文と分割代入
 
@@ -179,7 +179,7 @@ Taro Tokyo
 2 1
 ```
 
-- **スプレッド（`...`）で、配列・オブジェクトを展開**できる。**新しい配列・オブジェクトを作る**ので、元のデータを変更しない書き方に向く。
+- **スプレッド（`...`）で配列・オブジェクトを展開**できる。**新しい配列・オブジェクトを作る**ので、元のデータを変更しない書き方に向く。
 - **分割代入**：配列・オブジェクトの中身をまとめて変数に取り出す。
 
 ## コピーの注意（浅いコピーと深いコピー）

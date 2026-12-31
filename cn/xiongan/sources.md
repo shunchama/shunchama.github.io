@@ -26,7 +26,7 @@ date: 2026-11-29
 - [Storm Media「Beijing Watch」（台湾）](https://world.storm.mg/articles/1146136)
 - [Fortune「China Xiongan New Area」（2017年）](https://fortune.com/2017/04/28/china-xiongan-new-area)
 
-※ 批判的な報道には、匿名や、個別の事例に基づく推計が含まれます。国営メディアの記事は、**政府・党の公式の主張**として、読んでください。
+※ 批判的な報道には匿名や、個別の事例に基づく推計が含まれます。国営メディアの記事は**政府・党の公式の主張**として読んでください。
 
 ## 関連ページ
 

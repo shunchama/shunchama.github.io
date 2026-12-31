@@ -190,7 +190,7 @@ public class Decimal {
 0.3
 ```
 
-**お金の計算には、`double`を使わず、`BigDecimal`**（文字列から作る）を使います。
+**お金の計算には`double`を使わず、`BigDecimal`**（文字列から作る）を使います。
 
 ## ラッパークラスと`null`
 
@@ -201,7 +201,7 @@ public class Decimal {
 | `boolean` | `Boolean` |
 | `char` | `Character` |
 
-ラッパークラスは、`List<Integer>`のようにコレクションに入れるときに必要です。`int`と`Integer`は自動で変換されます（オートボクシング）。**`Integer`は`null`になれる**ので、変換のときに`NullPointerException`が起きることがあります。
+ラッパークラスは`List<Integer>`のようにコレクションに入れるときに必要です。`int`と`Integer`は自動で変換されます（オートボクシング）。**`Integer`は`null`になれる**ので変換のときに`NullPointerException`が起きることがあります。
 
 ```java
 public class Boxing {
@@ -228,7 +228,7 @@ true
 124 123!
 ```
 
-**参照型の比較は、`==`ではなく`equals`**を使います。
+**参照型の比較は`==`ではなく`equals`**を使います。
 {% endraw %}
 
 ---

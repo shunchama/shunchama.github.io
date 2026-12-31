@@ -27,7 +27,7 @@ Javaの入門から、モダンJava（17／21）までの**基本**です。す�
 13. [ビルドとテスト](./build-test.html)：Maven、Gradle、JUnit 5
 14. [標準ライブラリ早見表](./stdlib.html)：`java.time`、`Math`、HTTPクライアント
 
-次は、[Java：中上級テクニック](./advanced/)、[Java：ライブラリ紹介](./libs/)へ。
+次は[Java：中上級テクニック](./advanced/)、[Java：ライブラリ紹介](./libs/)へ。
 {% endraw %}
 
 ---

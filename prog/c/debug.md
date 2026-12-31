@@ -60,7 +60,7 @@ unsigned int n = 0;
 for (int i = 10; i >= n; i--) { ... }    // n が unsigned なので、i も unsigned に変換される
 ```
 
-`size_t`（符号なし）と`int`を比べるときは、特に注意します。
+`size_t`（符号なし）と`int`を比べるときは特に注意します。
 
 ### 5. `scanf`の使い方
 
@@ -143,11 +143,11 @@ int main(void)
 5
 ```
 
-リリース用のビルドでは、`-DNDEBUG`を付けると、`assert`が無効になります。
+リリース用のビルドでは`-DNDEBUG`を付けると`assert`が無効になります。
 
 ## `printf`デバッグ
 
-標準エラー出力（`stderr`）に、変数の値を出力して確かめます。
+標準エラー出力（`stderr`）に変数の値を出力して確かめます。
 
 ```c
 fprintf(stderr, "DEBUG: i=%d sum=%d\n", i, sum);
@@ -172,7 +172,7 @@ gdb ./app
 | `watch x` | 変数が変化したら停止 |
 | `quit` / `q` | 終了 |
 
-プログラムが「Segmentation fault」で落ちたら、`gdb`で実行して、`bt`で、どこで落ちたか確認します。
+プログラムが「Segmentation fault」で落ちたら、`gdb`で実行して、`bt`でどこで落ちたか確認します。
 
 ## 落ちたときの考え方
 
