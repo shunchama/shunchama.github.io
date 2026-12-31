@@ -103,6 +103,8 @@
     display: block; background: #000080; color: #ffff00; text-align: center;
     font: bold 13px "Courier New", monospace; padding: 4px 8px; letter-spacing: 1px;
   }
+  #rt-counter { margin-top: 3px; font: 12px "Courier New", monospace; color: #fff; letter-spacing: 0; }
+  #rt-count { display: inline-block; background: #000; color: #00ff00; border: 2px inset #808080; padding: 0 5px; font: bold 14px "Courier New", monospace; letter-spacing: 2px; }
   html[data-retro="1"] body,
   html[data-retro="1"] .main-content-wrap,
   html[data-retro="1"] .main-header,
@@ -153,7 +155,7 @@
   html[data-retro="1"] #rt-toggle,
   html[data-retro="1"] #dm-toggle { border-radius: 0; background: #d4d0c8; color: #000; border: 2px outset #fff; }
 </style>
-<div id="rt-banner">*** Welcome to my Home Page! *** Best viewed with Netscape Navigator at 800x600 ***</div>
+<div id="rt-banner">*** Welcome to my Home Page! *** Best viewed with Netscape Navigator at 800x600 ***<div id="rt-counter">あなたの訪問回数： <span id="rt-count" class="notranslate">000001</span> 回目</div></div>
 <button id="rt-toggle" type="button" title="レトロ（初期のウェブ風）テーマ" aria-label="レトロテーマ切り替え">💾</button>
 <script>
 (function(){
@@ -172,6 +174,22 @@
     }
   }
   try { if (localStorage.getItem(RK) === '1') setRetro(true); } catch (e) {}
+  /* 訪問回数：このブラウザに保存した回数。サイト全体の数ではない */
+  function pad(n){ var t = String(n); while (t.length < 6) t = '0' + t; return t; }
+  var visits = 1;
+  try {
+    visits = parseInt(localStorage.getItem('shunchama-visits') || '0', 10) || 0;
+    if (!sessionStorage.getItem('shunchama-counted')) {
+      visits += 1;
+      localStorage.setItem('shunchama-visits', String(visits));
+      sessionStorage.setItem('shunchama-counted', '1');
+    }
+    if (visits < 1) visits = 1;
+  } catch (e) {}
+  document.addEventListener('DOMContentLoaded', function(){
+    var c = document.getElementById('rt-count');
+    if (c) c.textContent = pad(visits);
+  });
   document.addEventListener('DOMContentLoaded', function(){
     var rt = document.getElementById('rt-toggle');
     var dm = document.getElementById('dm-toggle');
