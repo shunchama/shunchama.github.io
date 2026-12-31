@@ -88,3 +88,104 @@
   });
 })();
 </script>
+<style>
+  /* ===== レトロ（初期のウェブ風）テーマ ===== */
+  #rt-toggle {
+    position: fixed; right: 62px; bottom: 14px; z-index: 999;
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid #999; background: #fff; color: #222;
+    font-size: 18px; line-height: 38px; text-align: center;
+    cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.3);
+  }
+  html[data-theme="dark"] #rt-toggle { background: #2a2d34; color: #e8e8e8; border-color: #555; }
+  #rt-banner { display: none; }
+  html[data-retro="1"] #rt-banner {
+    display: block; background: #000080; color: #ffff00; text-align: center;
+    font: bold 13px "Courier New", monospace; padding: 4px 8px; letter-spacing: 1px;
+  }
+  html[data-retro="1"] body,
+  html[data-retro="1"] .main-content-wrap,
+  html[data-retro="1"] .main-header,
+  html[data-retro="1"] .site-header { background-color: #c0c0c0 !important; color: #000 !important; }
+  html[data-retro="1"] body { font-family: "Times New Roman", Times, serif !important; font-size: 16px; }
+  html[data-retro="1"] .side-bar {
+    background-color: #b4b4b4 !important; border-right: 3px ridge #808080 !important; color: #000 !important;
+  }
+  html[data-retro="1"] .site-title { font-family: "Times New Roman", Times, serif !important; font-weight: bold; color: #000080 !important; }
+  html[data-retro="1"] .main-content,
+  html[data-retro="1"] .main-content p,
+  html[data-retro="1"] .main-content li,
+  html[data-retro="1"] .main-content td { font-family: "Times New Roman", Times, serif !important; color: #000 !important; }
+  html[data-retro="1"] .main-content h1 {
+    font-family: "Times New Roman", Times, serif !important; color: #000080 !important;
+    text-align: center; font-size: 2em; font-weight: bold; text-decoration: underline;
+  }
+  html[data-retro="1"] .main-content h2,
+  html[data-retro="1"] .main-content h3,
+  html[data-retro="1"] .main-content h4 {
+    font-family: "Times New Roman", Times, serif !important; color: #800000 !important; font-weight: bold;
+  }
+  html[data-retro="1"] .main-content h2 { border-bottom: 3px ridge #808080; padding-bottom: 2px; }
+  html[data-retro="1"] .main-content a:not(.btn),
+  html[data-retro="1"] .nav-list .nav-list-item .nav-list-link,
+  html[data-retro="1"] .aux-nav .aux-nav-list-item a { color: #0000ee !important; text-decoration: underline !important; }
+  html[data-retro="1"] .main-content a:not(.btn):visited { color: #551a8b !important; }
+  html[data-retro="1"] .main-content a:not(.btn):hover { color: #ff0000 !important; }
+  html[data-retro="1"] .nav-list .nav-list-item .nav-list-link.active,
+  html[data-retro="1"] .nav-list .nav-list-item .nav-list-link:hover { background-color: #ffff99 !important; }
+  html[data-retro="1"] table { border: 2px outset #808080 !important; border-collapse: separate !important; border-spacing: 2px; background: #c0c0c0 !important; }
+  html[data-retro="1"] table th { background-color: #d4d0c8 !important; color: #000 !important; border: 1px inset #808080 !important; }
+  html[data-retro="1"] table td { background-color: #fff !important; color: #000 !important; border: 1px inset #808080 !important; }
+  html[data-retro="1"] code,
+  html[data-retro="1"] pre,
+  html[data-retro="1"] .highlight { font-family: "Courier New", Courier, monospace !important; background-color: #fff !important; color: #000 !important; border: 2px inset #808080 !important; }
+  html[data-retro="1"] blockquote { border-left: 5px ridge #808080 !important; background: #d4d0c8; color: #000 !important; padding: 4px 10px; }
+  html[data-retro="1"] hr { border: 0; border-top: 3px ridge #808080; }
+  html[data-retro="1"] button,
+  html[data-retro="1"] select,
+  html[data-retro="1"] input[type="number"],
+  html[data-retro="1"] input[type="text"],
+  html[data-retro="1"] textarea { background: #d4d0c8; color: #000; border: 2px outset #fff; border-radius: 0 !important; font-family: Arial, Helvetica, sans-serif; }
+  html[data-retro="1"] input[type="number"],
+  html[data-retro="1"] input[type="text"],
+  html[data-retro="1"] textarea { background: #fff; border: 2px inset #808080; }
+  html[data-retro="1"] button:active { border-style: inset; }
+  html[data-retro="1"] #rt-toggle,
+  html[data-retro="1"] #dm-toggle { border-radius: 0; background: #d4d0c8; color: #000; border: 2px outset #fff; }
+</style>
+<div id="rt-banner">*** Welcome to my Home Page! *** Best viewed with Netscape Navigator at 800x600 ***</div>
+<button id="rt-toggle" type="button" title="レトロ（初期のウェブ風）テーマ" aria-label="レトロテーマ切り替え">💾</button>
+<script>
+(function(){
+  var RK = 'shunchama-retro', TK = 'shunchama-theme';
+  var html = document.documentElement;
+  function setRetro(on){
+    if (on) {
+      html.setAttribute('data-retro', '1');
+      html.removeAttribute('data-theme');
+    } else {
+      html.removeAttribute('data-retro');
+      try {
+        var t = localStorage.getItem(TK);
+        if (t === 'dark' || t === 'light') html.setAttribute('data-theme', t);
+      } catch (e) {}
+    }
+  }
+  try { if (localStorage.getItem(RK) === '1') setRetro(true); } catch (e) {}
+  document.addEventListener('DOMContentLoaded', function(){
+    var rt = document.getElementById('rt-toggle');
+    var dm = document.getElementById('dm-toggle');
+    if (rt) rt.addEventListener('click', function(){
+      var on = html.getAttribute('data-retro') !== '1';
+      setRetro(on);
+      try { localStorage.setItem(RK, on ? '1' : '0'); } catch (e) {}
+    });
+    if (dm) dm.addEventListener('click', function(){
+      if (html.getAttribute('data-retro') === '1') {
+        html.removeAttribute('data-retro');
+        try { localStorage.setItem(RK, '0'); } catch (e) {}
+      }
+    });
+  });
+})();
+</script>
