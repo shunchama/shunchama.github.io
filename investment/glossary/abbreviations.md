@@ -193,7 +193,24 @@ date: 2026-12-29
 | **HODL／BTD／FUD** | Hold／Buy The Dip／Fear, Uncertainty and Doubt | **ネットスラング**（保有継続／押し目買い／不安をあおる情報） |
 | **DYOR／NFA** | Do Your Own Research／Not Financial Advice | **自分で調べよう／投資助言ではない** |
 
-## 9. 紛らわしい略語
+## 9. 債務・破綻まわりの用語
+
+| 略語・用語 | 正式名称・英語 | 意味 |
+| --- | --- | --- |
+| **デフォルト** | Default（債務不履行） | **元本・利息を期日に返せない**こと |
+| **SD** | Selective Default（選択的デフォルト） | S&Pの区分。**一部の債務だけ**不履行 |
+| **RD** | Restricted Default（制限付きデフォルト） | フィッチの区分。SDに近い |
+| **クロスデフォルト** | Cross Default | **一つの不履行で、別の債務も不履行扱い**になる条項 |
+| **DES** | Debt Equity Swap（債務の株式化） | **借金を株式に替える** |
+| **MTN** | Medium Term Note（中期手形・中期債） | **中期の社債**のような商品 |
+| **CB** | Convertible Bond（転換社債） | **株式に換えられる**社債 |
+| **LGFV** | Local Government Financing Vehicle | 中国の**地方政府融資平台**。地方政府の資金調達用の会社 |
+| **債務超過** | Insolvency | **負債が資産を上回る**状態 |
+| **格付け** | Credit Rating | **返済の確実さの評価**（S&P・フィッチ・ムーディーズ） |
+
+詳しい説明は、[債務・不動産危機の用語集](../../cn/debt-terms.html)にあります。
+
+## 10. 紛らわしい略語
 
 | 略語 | 注意 |
 | --- | --- |
