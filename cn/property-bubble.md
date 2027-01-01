@@ -110,6 +110,7 @@ date: 2027-01-01
 
 ## 関連ページ
 
+- [債務・不動産危機の用語集](./debt-terms.html)
 - [恒大集団の破産（2026年12月31日）](./evergrande.html)
 - [中国の不動産大手の現状（碧桂園・万科など）](./property-developers.html)
 - [中国の経済（概観）](./overview/economy.html)

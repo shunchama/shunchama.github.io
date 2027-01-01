@@ -113,6 +113,7 @@ HSBCは万科の事態を**一回限りの技術的なデフォルト**で、波
 
 ## 関連ページ
 
+- [債務・不動産危機の用語集](./debt-terms.html)
 - [中国の不動産バブル](./property-bubble.html)
 - [恒大集団の破産（2026年12月31日）](./evergrande.html)
 - [中国の経済（概観）](./overview/economy.html)
